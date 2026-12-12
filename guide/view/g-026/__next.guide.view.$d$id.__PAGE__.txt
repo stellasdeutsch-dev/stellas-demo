@@ -1,31 +1,31 @@
 1:"$Sreact.fragment"
-2:"/stellas-demo/_next/static/chunks/2pg0wpbuiq14j.js"
-3:"/stellas-demo/_next/static/chunks/1wfgr7x-c8-c7.js"
-4:"/stellas-demo/_next/static/chunks/1m93nd7er6dht.js"
-5:"/stellas-demo/_next/static/chunks/2sho1jp7cnr9q.js"
+2:"/stellas-demo/_next/static/chunks/235rnqc3m7p9z.js"
+3:"/stellas-demo/_next/static/chunks/3__54lrzeitma.js"
+4:"/stellas-demo/_next/static/chunks/1-n_h4b_4l5cz.js"
+5:"/stellas-demo/_next/static/chunks/0758mbnqtmdq2.js"
 6:I[32818,["$2","$3","$4","$5"],"TimeTracker"]
 7:I[47168,["$2","$3","$4","$5"],"LiveProvider"]
 8:I[77511,["$2","$3","$4","$5"],"default"]
 9:"/stellas-demo/_next/static/chunks/3zs1iga1tih_5.js"
 a:I[58298,["$2","$3","$4","$5","$9"],"default"]
 b:I[82787,["$2","$3","$4","$5"],"default"]
-c:I[2819,["$2","$3","$4","$5"],"default"]
-d:I[64482,["$2","$3","$4","$5"],""]
-e:I[45844,["$2","$3","$4","$5"],"SiteSearch"]
-19:"/stellas-demo/_next/static/chunks/2wk6ae8a8vsvq.js"
-1a:"/stellas-demo/_next/static/chunks/1g5sqb8pbs411.js"
-1b:I[343,["$2","$3","$4","$5","$19","$1a"],"GuideView"]
-21:"ViewportBoundary"
-22:I[26441,["$2","$3","$4","$5"],"$21"]
-23:"MetadataBoundary"
-24:I[26441,["$2","$3","$4","$5"],"$23"]
-25:"$Sreact.suspense"
+c:I[64482,["$2","$3","$4","$5"],""]
+d:I[45844,["$2","$3","$4","$5"],"SiteSearch"]
+18:"/stellas-demo/_next/static/chunks/2wk6ae8a8vsvq.js"
+19:"/stellas-demo/_next/static/chunks/3z2lir-p6fx-4.js"
+1a:"/stellas-demo/_next/static/chunks/2gzpc6yo97yic.js"
+1b:I[343,["$2","$3","$4","$5","$18","$19","$1a"],"GuideView"]
+22:"ViewportBoundary"
+23:I[26441,["$2","$3","$4","$5"],"$22"]
+24:"MetadataBoundary"
+25:I[26441,["$2","$3","$4","$5"],"$24"]
+26:"$Sreact.suspense"
 :HL["/stellas-demo/_next/static/chunks/2iwv-g99f3uh3.css","style"]
-:HL["/stellas-demo/_next/static/chunks/2xhk0b49uen51.css","style"]
-10:X
-13:X
-13:C
-1c:T27af,<div class="guide-media"><a href="https://gemini.google.com/share/a6f5bb0e7af9" target="_blank" rel="noopener noreferrer">Разбор в чате Gemini</a></div>
+:HL["/stellas-demo/_next/static/chunks/2lqmg5_cht6g6.css","style"]
+f:X
+12:X
+12:C
+1c:T27e6,<div class="guide-media"><a href="https://gemini.google.com/share/a6f5bb0e7af9" target="_blank" rel="noopener noreferrer">Разбор в чате Gemini</a></div>
 
 
 
@@ -43,63 +43,63 @@ Stellas - онлайн курсы немецкого языка
 
 
 
-<p>Винительный падеж (Akkusativ) — это суперважный инструмент, который помогает выразить прямое дополнение, то есть объект, на который направлено действие. Если вы хотите уверенно строить предложения на немецком, с ним обязательно нужно подружиться. Давайте разберемся, как его использовать и когда он необходим!</p>
+<p>Винительный падеж (Akkusativ) — это суперважный инструмент, который помогает выразить прямое дополнение, то есть объект, на который направлено действие. Если вы хотите уверенно строить предложения на немецком, с ним обязательно нужно подружиться. Давайте разберемся, как его использовать и когда он необходим!</p>
 <hr>
 <h2><b>Когда использовать Akkusativ?</b></h2>
 <h3>1️⃣ <b>Прямое дополнение (wen? was?):</b></h3>
-<p>Винительный падеж отвечает на вопросы <i>«кого?»</i> или <i>«что?»</i>.</p>
+<p>Винительный падеж отвечает на вопросы <i>«кого?»</i> или <i>«что?»</i>.</p>
 <p><b>Примеры:</b></p>
 <ul>
-<li>Ich sehe <b>den Mann.</b> — Я вижу мужчину.</li>
+<li>Ich sehe <b>den Mann.</b> — Я вижу мужчину.</li>
 <li>Sie liest <b>das Buch.</b> — Она читает книгу.</li>
 </ul>
-<p>Если в предложении есть объект действия — скорее всего, он в Akkusativ.</p>
+<p>Если в предложении есть объект действия — скорее всего, он в Akkusativ.</p>
 <hr>
 <h3>2️⃣ <b>Направление (wohin?):</b></h3>
-<p>Если мы говорим о движении куда-то, тоже используем Akkusativ.</p>
+<p>Если мы говорим о движении куда-то, тоже используем Akkusativ.</p>
 <p><b>Примеры:</b></p>
 <ul>
-<li>Ich gehe <b>in die Bibliothek.</b> — Я иду в библиотеку.</li>
+<li>Ich gehe <b>in die Bibliothek.</b> — Я иду в библиотеку.</li>
 <li>Wir fahren <b>durch den Tunnel.</b> — Мы едем через тоннель.</li>
 </ul>
-<p>Лайфхак: вопросы типа <i>куда?</i> всегда сигнализируют о необходимости Akkusativ.</p>
+<p>Лайфхак: вопросы типа <i>куда?</i> всегда сигнализируют о необходимости Akkusativ.</p>
 <hr>
-<h3>3️⃣ <b>Время и расстояние:</b></h3>
-<p>Хотите рассказать, как долго что-то длилось или на каком расстоянии произошло действие? Тоже понадобится винительный падеж.</p>
+<h3>3️⃣ <b>Время и расстояние:</b></h3>
+<p>Хотите рассказать, как долго что-то длилось или на каком расстоянии произошло действие? Тоже понадобится винительный падеж.</p>
 <p><b>Примеры:</b></p>
 <ul>
 <li>Er arbeitete <b>den ganzen Tag.</b> — Он работал весь день.</li>
 <li>Wir fuhren <b>zwei Stunden.</b> — Мы ехали два часа.</li>
 </ul>
 <hr>
-<h3>4️⃣ <b>Словосочетания и устойчивые выражения:</b></h3>
+<h3>4️⃣ <b>Словосочетания и устойчивые выражения:</b></h3>
 <p>Есть фразы, где Akkusativ используется автоматически.</p>
 <p><b>Примеры:</b></p>
 <ul>
 <li><b>Einen Walzer tanzen.</b> — Танцевать вальс.</li>
-<li><b>Ski fahren.</b> — Кататься на лыжах.</li>
+<li><b>Ski fahren.</b> — Кататься на лыжах.</li>
 </ul>
 <p>Даже если смысл очевиден без падежа, немцы всё равно его используют.</p>
 <hr>
 <h3>5️⃣ <b>Akkusativ + инфинитив:</b></h3>
-<p>Это редкое, но стильное явление из латинского (Accusativus cum infinitivo). Мы описываем действия, которые воспринимаем через органы чувств.</p>
+<p>Это редкое, но стильное явление из латинского (Accusativus cum infinitivo). Мы описываем действия, которые воспринимаем через органы чувств.</p>
 <p><b>Примеры:</b></p>
 <ul>
-<li>Ich sehe <b>sie tanzen.</b> — Я вижу, как она танцует.</li>
+<li>Ich sehe <b>sie tanzen.</b> — Я вижу, как она танцует.</li>
 <li>Wir hören <b>ihn singen.</b> — Мы слышим, как он поёт.</li>
 </ul>
 <hr>
-<h3><b>Склонение артиклей в Akkusativ</b></h3>
-<p>Главное изменение в винительном падеже касается <b>мужского рода</b>.</p>
+<h3><b>Склонение артиклей в Akkusativ</b></h3>
+<p>Главное изменение в винительном падеже касается <b>мужского рода</b>.</p>
 <div class="guide-table"><table> <tr> <td> <b>Род</b> </td> <td> <b>Определенный</b> </td> <td> <b>Неопределенный</b> </td> <td> <b>Отрицательный</b> </td> </tr> <tr> <td> <b>Мужской</b> </td> <td> den </td> <td> einen </td> <td> keinen </td> </tr> <tr> <td> <b>Средний</b> </td> <td> das </td> <td> ein </td> <td> kein </td> </tr> <tr> <td> <b>Женский</b> </td> <td> die </td> <td> eine </td> <td> keine </td> </tr> <tr> <td> <b>Множественное</b> </td> <td> die </td> <td> — </td> <td> keine </td> </tr> </table></div>
 
 
 
 <p><b>Пример:</b></p>
 <ul>
-<li>Ich sehe <b>einen Hund.</b> — Я вижу собаку.</li>
+<li>Ich sehe <b>einen Hund.</b> — Я вижу собаку.</li>
 <li>Sie kaufen <b>das Buch.</b> — Они покупают книгу.</li>
-<li>Er hat <b>keine Antwort.</b> — У него нет ответа.</li>
+<li>Er hat <b>keine Antwort.</b> — У него нет ответа.</li>
 </ul>
 <hr>
 <h3><b>Предлоги, которые всегда требуют Akkusativ</b></h3>
@@ -108,13 +108,13 @@ Stellas - онлайн курсы немецкого языка
 <li><b>durch</b> (через): <i>Wir laufen durch den Park.</i> — Мы идём через парк.</li>
 <li><b>für</b> (для): <i>Das Geschenk ist für dich.</i> — Этот подарок для тебя.</li>
 <li><b>ohne</b> (без): <i>Ohne dich ist alles leer.</i> — Без тебя всё пусто.</li>
-<li><b>gegen</b> (против): <i>Ich bin gegen diese Idee.</i> — Я против этой идеи.</li>
+<li><b>gegen</b> (против): <i>Ich bin gegen diese Idee.</i> — Я против этой идеи.</li>
 <li><b>um</b> (вокруг): <i>Er läuft um das Haus.</i> — Он бегает вокруг дома.</li>
 </ul>
-<p>Эти предлоги легко выучить, и с ними не бывает исключений.</p>
+<p>Эти предлоги легко выучить, и с ними не бывает исключений.</p>
 <hr>
 <h3><b>Когда Akkusativ встречается неожиданно?</b></h3>
-<p>Иногда винительный падеж появляется там, где мы его не ожидаем. Вот несколько интересных случаев:</p>
+<p>Иногда винительный падеж появляется там, где мы его не ожидаем. Вот несколько интересных случаев:</p>
 <p>1️⃣ <b>Устойчивые выражения:</b></p>
 <ul>
 <li>Bittere Tränen weinen. — Плакать горькими слезами.</li>
@@ -122,29 +122,29 @@ Stellas - онлайн курсы немецкого языка
 <li>Den Heldentod sterben. — Умереть героической смертью.</li>
 </ul>
 <p>Эти фразы просто надо заучить.</p>
-<p>2️⃣ <b>Продолжительность времени и возраст:</b></p>
+<p>2️⃣ <b>Продолжительность времени и возраст:</b></p>
 <ul>
-<li><b>Einen Tag lang</b> — В течение одного дня.</li>
-<li><b>Fünf Jahre alt</b> — Пять лет от роду.</li>
+<li><b>Einen Tag lang</b> — В течение одного дня.</li>
+<li><b>Fünf Jahre alt</b> — Пять лет от роду.</li>
 </ul>
 <p>3️⃣ <b>Конструкция Accusativus cum infinitivo:</b></p>
 <ul>
-<li>Ich sehe <b>sie tanzen.</b> — Я вижу, как она танцует.</li>
+<li>Ich sehe <b>sie tanzen.</b> — Я вижу, как она танцует.</li>
 </ul>
-<p>4️⃣ <b>Сложные конструкции с пояснениями:</b></p>
+<p>4️⃣ <b>Сложные конструкции с пояснениями:</b></p>
 <ul>
 <li>Sie saß da, <b>die Augen voller Tränen.</b> — Она сидела там, глаза полные слёз.</li>
-<li>Er wartete, <b>die Hände in den Taschen.</b> — Он ждал, с руками в карманах.</li>
+<li>Er wartete, <b>die Hände in den Taschen.</b> — Он ждал, с руками в карманах.</li>
 </ul>
 <hr>
 <h3><b>Советы для изучения Akkusativ</b></h3>
-<p>1️⃣ Запомните основные предлоги! Они спасают, когда не знаете, какой падеж использовать.</p>
+<p>1️⃣ Запомните основные предлоги! Они спасают, когда не знаете, какой падеж использовать.</p>
 <p>2️⃣ Если видите мужской род, проверьте окончание: <i>der → den</i>, <i>ein → einen</i>.</p>
-<p>3️⃣ Тренируйтесь на устойчивых выражениях. Они часто встречаются в речи и текстах.</p>
-<p>4️⃣ Практикуйте с вопросами: <i>wen? was? wohin?</i> — это ваш ключ к правильному использованию винительного падежа.</p>
+<p>3️⃣ Тренируйтесь на устойчивых выражениях. Они часто встречаются в речи и текстах.</p>
+<p>4️⃣ Практикуйте с вопросами: <i>wen? was? wohin?</i> — это ваш ключ к правильному использованию винительного падежа.</p>
 <hr>
 <h2>Видео</h2>
-<div class="guide-media"><a href="https://www.youtube.com/watch?v=2YnesimnUvI" target="_blank" rel="noopener noreferrer">Смотреть видео на YouTube</a></div>
+<div class="guide-media"><a href="https://www.youtube.com/watch?v=2YnesimnUvI" target="_blank" rel="noopener noreferrer">Смотреть видео на YouTube</a></div>
 
 
 
@@ -161,7 +161,7 @@ Stellas - онлайн курсы немецкого языка
 Упражнение: найди объект действия 
 </h3>
 
-<p>В каждом предложении укажи слово в <b>винительном падеже (Akkusativ)</b> — то, на что направлено действие.</p>
+<p>В каждом предложении укажи слово в <b>винительном падеже (Akkusativ)</b> — то, на что направлено действие.</p>
 <ol>
 <li><b>Ich sehe den Hund.</b></li>
 <li><b>Sie kauft ein Kleid.</b></li>
@@ -178,55 +178,52 @@ Stellas - онлайн курсы немецкого языка
 
 <ol>
 <li><b>den Hund → Akkusativ</b><p>
-Вижу кого? Собаку. Глагол <i>sehen</i> всегда направлен на объект. <i>Der</i> сменился на <i>den</i> — классика винительного.
+Вижу кого? Собаку. Глагол <i>sehen</i> всегда направлен на объект. <i>Der</i> сменился на <i>den</i> — классика винительного.
 </p></li>
 <li><b>ein Kleid → Akkusativ</b><p>
-Покупает что? Платье. Средний род, артикль не меняется, но действие явно направлено на вещь.
+Покупает что? Платье. Средний род, артикль не меняется, но действие явно направлено на вещь.
 </p></li>
 <li><b>unsere Freunde → Akkusativ plural</b><p>
-Посещаем кого? Друзей. Во множественном артикль остаётся <i>die</i>, но смысл — чистый Akkusativ.
+Посещаем кого? Друзей. Во множественном артикль остаётся <i>die</i>, но смысл — чистый Akkusativ.
 </p></li>
 <li><b>einen Kaffee → Akkusativ</b><p>
 Пьёт что? Кофе. Мужской род снова выдал себя окончанием <i>-en</i>.
 </p></li>
 <li><b>das Buch → Akkusativ</b><p>
-Берёт что? Книгу. Средний род ведёт себя спокойно — <i>das</i> не меняется.
+Берёт что? Книгу. Средний род ведёт себя спокойно — <i>das</i> не меняется.
 </p></li>
 <li><b>keine Zeit → Akkusativ</b><p>
-Не имеет чего? Времени. Женский род, вопрос <i>was?</i>, всё по правилам.
+Не имеет чего? Времени. Женский род, вопрос <i>was?</i>, всё по правилам.
 </p></li>
 <li><b>in die Stadt → Akkusativ (направление)</b><p>
-Куда идём? В город. Предлог <i>in</i> при движении требует Akkusativ — движение = действие.
+Куда идём? В город. Предлог <i>in</i> при движении требует Akkusativ — движение = действие.
 </p></li>
 </ol>
-</details>18:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[["$","$L1b",null,{"id":"g-026","guide":{"title":"Akkusativ","kind":"grammar","level":"A1","html":"$1c","materials":[],"meta":"Недели 7–8"}}],["$L1d","$L1e"],"$L1f"]}],"p":"$@20","v":null,"s":"$10"}}]]
-16:[["children",{"s":{"n":"id","t":"d","k":"g-026","s":[]},"h":96,"d":{"r":["$","$1","c",{"children":[null,["$","$L8",null,{"parallelRouterKey":"children","template":["$","$Lb",null,{}]}]]}],"p":"$@17","v":"$13","s":"$10"},"c":"$Q18"}]]
-14:[["children",{"s":"view","h":96,"d":{"r":["$","$1","c",{"children":[null,["$","$L8",null,{"parallelRouterKey":"children","template":["$","$Lb",null,{}]}]]}],"p":"$@15","v":"$13","s":"$10"},"c":"$Q16"}]]
-11:[["children",{"s":"guide","h":96,"d":{"r":["$","$1","c",{"children":[null,["$","$L8",null,{"parallelRouterKey":"children","template":["$","$Lb",null,{}]}]]}],"p":"$@12","v":"$13","s":"$10"},"c":"$Q14"}]]
-0:{"t":{"t":{"s":"","h":80,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/stellas-demo/_next/static/chunks/2iwv-g99f3uh3.css","precedence":"next"}],["$","link","1",{"rel":"stylesheet","href":"/stellas-demo/_next/static/chunks/2xhk0b49uen51.css","precedence":"next"}],["$","script","script-0",{"src":"/stellas-demo/_next/static/chunks/2pg0wpbuiq14j.js","async":true}],["$","script","script-1",{"src":"/stellas-demo/_next/static/chunks/1wfgr7x-c8-c7.js","async":true}],["$","script","script-2",{"src":"/stellas-demo/_next/static/chunks/1m93nd7er6dht.js","async":true}],["$","script","script-3",{"src":"/stellas-demo/_next/static/chunks/2sho1jp7cnr9q.js","async":true}]],["$","html",null,{"lang":"ru","data-brand":"stellas","children":["$","body",null,{"children":[["$","$L6",null,{}],["$","$L7",null,{"children":["$","$L8",null,{"parallelRouterKey":"children","error":"$a","errorStyles":[],"errorScripts":[["$","script","script-0",{"src":"/stellas-demo/_next/static/chunks/3zs1iga1tih_5.js","async":true}]],"template":["$","$Lb",null,{}],"notFound":[["$","div",null,{"className":"relative flex min-h-dvh flex-col items-center justify-center gap-16 px-16 py-24","children":[["$","div",null,{"aria-hidden":true,"className":"fixed inset-0 -z-10 bg-(image:--gradient-app)"}],["$","main",null,{"className":"flex w-full max-w-(--grid-narrow) flex-col gap-16","children":[["$","div",null,{"className":"flex flex-wrap items-center justify-between gap-12","children":[["$","span",null,{"className":"flex items-center gap-12","children":[["$","span",null,{"aria-hidden":true,"className":"flex size-[30px] shrink-0 items-center justify-center rounded-sm bg-accent text-small-strong text-on-accent","children":"S"}],["$","span",null,{"className":"text-body-strong","children":"Stellas"}]]}],["$","span",null,{"className":"inline-flex min-h-[26px] w-fit shrink-0 items-center gap-4 rounded-tag px-8 text-caption bg-warn text-warn","children":[["$","$Lc",null,{"icon":{"name":"info","size":24,"node":[["circle",{"cx":"12","cy":"12","r":"10","key":"1mglay"}],["path",{"d":"M12 16v-4","key":"1dtifu"}],["path",{"d":"M12 8h.01","key":"e9boi3"}]]},"className":"size-[14px]","aria-hidden":true,"strokeWidth":2}],"Демо: данные никуда не отправляются"]}]]}],["$","section",null,{"className":"flex min-w-0 flex-col gap-12 rounded-lg p-20 md:p-24 bg-surface shadow-[inset_0_0_0_1px_var(--border-card)]","children":[["$","div",null,{"className":"flex flex-col gap-8","children":["$undefined",["$","h1",null,{"className":"text-h1","children":"Такой страницы нет"}],false,["$","p",null,{"className":"card-description text-body text-secondary","children":"Возможно, ссылка устарела."}]]}],["$","$Ld",null,{"href":"/plan","className":"inline-flex h-[46px] items-center justify-center gap-8 rounded-button text-center text-body-strong transition-[color,background-color,transform] active:scale-[0.98] btn-primary bg-accent px-20 text-on-accent hover:bg-accent-hover w-full","children":["$undefined","К плану"]}]]}]]}]]}],[]]}]}],["$","$Le",null,{}]]}]}]]}],"p":"$@f","v":null,"s":"$10"},"c":"$Q11"},"h":{"r":["$","$1","h",{"children":[null,["$","$L22",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1, viewport-fit=cover"}]]}],["$","$L24",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$25",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Akkusativ, A1 · Stellas"}],["$","meta","1",{"name":"description","content":"Akkusativ: разбор темы уровня A1 с примерами и проверкой. Немецкий для русскоязычных."}],["$","meta","2",{"name":"robots","content":"noindex, nofollow"}],["$","link","3",{"rel":"canonical","href":"https://stellasdeutsch-dev.github.io/stellas-demo/guide/view/g-026/"}],["$","meta","4",{"property":"og:title","content":"Akkusativ, A1 · Stellas"}],["$","meta","5",{"property":"og:description","content":"Akkusativ: разбор темы уровня A1 с примерами и проверкой. Немецкий для русскоязычных."}],["$","meta","6",{"property":"og:url","content":"https://stellasdeutsch-dev.github.io/stellas-demo/guide/view/g-026/"}],["$","meta","7",{"property":"og:image","content":"https://stellasdeutsch-dev.github.io/stellas-demo/og.png"}],["$","meta","8",{"property":"og:image:width","content":"1200"}],["$","meta","9",{"property":"og:image:height","content":"630"}],["$","meta","10",{"property":"og:image:alt","content":"Stellas"}],"$L26","$L27","$L28","$L29","$L2a","$L2b","$L2c","$L2d","$L2e","$L2f"]}]}],null]}],null]}],"p":"$@30","v":null,"s":"$10"}},"a":"$@31","u":"$@32","b":"bruv43QquELjjfK6Ucu8_"}
-33:I[26441,["$2","$3","$4","$5"],"OutletBoundary"]
-35:I[5634,["$2","$3","$4","$5"],"IconMark"]
+</details>17:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[["$","$L1b",null,{"id":"g-026","guide":{"title":"Akkusativ","kind":"grammar","level":"A1","html":"$1c","materials":[],"meta":"Недели 7–8"}}],["$L1d","$L1e","$L1f"],"$L20"]}],"p":"$@21","v":null,"s":"$f"}}]]
+15:[["children",{"s":{"n":"id","t":"d","k":"g-026","s":[]},"h":96,"d":{"r":["$","$1","c",{"children":[null,["$","$L8",null,{"parallelRouterKey":"children","template":["$","$Lb",null,{}]}]]}],"p":"$@16","v":"$12","s":"$f"},"c":"$Q17"}]]
+13:[["children",{"s":"view","h":96,"d":{"r":["$","$1","c",{"children":[null,["$","$L8",null,{"parallelRouterKey":"children","template":["$","$Lb",null,{}]}]]}],"p":"$@14","v":"$12","s":"$f"},"c":"$Q15"}]]
+10:[["children",{"s":"guide","h":96,"d":{"r":["$","$1","c",{"children":[null,["$","$L8",null,{"parallelRouterKey":"children","template":["$","$Lb",null,{}]}]]}],"p":"$@11","v":"$12","s":"$f"},"c":"$Q13"}]]
+0:{"t":{"t":{"s":"","h":80,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/stellas-demo/_next/static/chunks/2iwv-g99f3uh3.css","precedence":"next"}],["$","link","1",{"rel":"stylesheet","href":"/stellas-demo/_next/static/chunks/2lqmg5_cht6g6.css","precedence":"next"}],["$","script","script-0",{"src":"/stellas-demo/_next/static/chunks/235rnqc3m7p9z.js","async":true}],["$","script","script-1",{"src":"/stellas-demo/_next/static/chunks/3__54lrzeitma.js","async":true}],["$","script","script-2",{"src":"/stellas-demo/_next/static/chunks/1-n_h4b_4l5cz.js","async":true}],["$","script","script-3",{"src":"/stellas-demo/_next/static/chunks/0758mbnqtmdq2.js","async":true}]],["$","html",null,{"lang":"ru","data-brand":"stellas","children":["$","body",null,{"children":[["$","$L6",null,{}],["$","$L7",null,{"children":["$","$L8",null,{"parallelRouterKey":"children","error":"$a","errorStyles":[],"errorScripts":[["$","script","script-0",{"src":"/stellas-demo/_next/static/chunks/3zs1iga1tih_5.js","async":true}]],"template":["$","$Lb",null,{}],"notFound":[["$","div",null,{"className":"relative flex min-h-dvh flex-col items-center justify-center gap-16 px-16 py-24","children":[["$","div",null,{"aria-hidden":true,"className":"fixed inset-0 -z-10 bg-(image:--gradient-app)"}],["$","main",null,{"className":"flex w-full max-w-(--grid-narrow) flex-col gap-16","children":[["$","div",null,{"className":"flex flex-wrap items-center justify-between gap-12","children":[["$","span",null,{"className":"flex items-center gap-12","children":[["$","span",null,{"aria-hidden":true,"className":"flex size-[30px] shrink-0 items-center justify-center rounded-sm bg-accent text-small-strong text-on-accent","children":"S"}],["$","span",null,{"className":"text-body-strong","children":"Stellas"}]]}],null]}],["$","section",null,{"className":"flex min-w-0 flex-col gap-12 rounded-lg p-20 md:p-24 bg-surface shadow-[inset_0_0_0_1px_var(--border-card)]","children":[["$","div",null,{"className":"flex flex-col gap-8","children":["$undefined",["$","h1",null,{"className":"text-h1","children":"Такой страницы нет"}],false,["$","p",null,{"className":"card-description text-body text-secondary","children":"Возможно, ссылка устарела."}]]}],["$","$Lc",null,{"href":"/plan","className":"inline-flex h-[46px] items-center justify-center gap-8 rounded-button text-center text-body-strong transition-[color,background-color,transform] active:scale-[0.98] btn-primary bg-accent px-20 text-on-accent hover:bg-accent-hover w-full","children":["$undefined","К плану"]}]]}]]}]]}],[]]}]}],["$","$Ld",null,{}]]}]}]]}],"p":"$@e","v":null,"s":"$f"},"c":"$Q10"},"h":{"r":["$","$1","h",{"children":[null,["$","$L23",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1, viewport-fit=cover"}]]}],["$","$L25",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$26",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Akkusativ, A1 · Stellas"}],["$","meta","1",{"name":"description","content":"Akkusativ: разбор темы уровня A1 с примерами и проверкой. Немецкий для русскоязычных."}],["$","meta","2",{"name":"robots","content":"noindex, nofollow"}],["$","link","3",{"rel":"canonical","href":"https://stellasdeutsch-dev.github.io/stellas-demo/guide/view/g-026/"}],["$","meta","4",{"property":"og:title","content":"Akkusativ, A1 · Stellas"}],["$","meta","5",{"property":"og:description","content":"Akkusativ: разбор темы уровня A1 с примерами и проверкой. Немецкий для русскоязычных."}],["$","meta","6",{"property":"og:url","content":"https://stellasdeutsch-dev.github.io/stellas-demo/guide/view/g-026/"}],["$","meta","7",{"property":"og:image","content":"https://stellasdeutsch-dev.github.io/stellas-demo/og.png"}],["$","meta","8",{"property":"og:image:width","content":"1200"}],["$","meta","9",{"property":"og:image:height","content":"630"}],["$","meta","10",{"property":"og:image:alt","content":"Stellas"}],["$","meta","11",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","12",{"name":"twitter:title","content":"Akkusativ, A1 · Stellas"}],["$","meta","13",{"name":"twitter:description","content":"Akkusativ: разбор темы уровня A1 с примерами и проверкой. Немецкий для русскоязычных."}],["$","meta","14",{"name":"twitter:image","content":"https://stellasdeutsch-dev.github.io/stellas-demo/og.png"}],"$L27","$L28","$L29","$L2a","$L2b","$L2c"]}]}],null]}],null]}],"p":"$@2d","v":null,"s":"$f"}},"a":"$@2e","u":"$@2f","b":"Z1MB63IS6D2T9t2JfuMjo"}
+30:I[26441,["$2","$3","$4","$5"],"OutletBoundary"]
+32:I[5634,["$2","$3","$4","$5"],"IconMark"]
 1d:["$","script","script-0",{"src":"/stellas-demo/_next/static/chunks/2wk6ae8a8vsvq.js","async":true}]
-1e:["$","script","script-1",{"src":"/stellas-demo/_next/static/chunks/1g5sqb8pbs411.js","async":true}]
-1f:["$","$L33",null,{"children":["$","$25",null,{"name":"Next.MetadataOutlet","children":"$@34"}]}]
-26:["$","meta","11",{"name":"twitter:card","content":"summary_large_image"}]
-27:["$","meta","12",{"name":"twitter:title","content":"Akkusativ, A1 · Stellas"}]
-28:["$","meta","13",{"name":"twitter:description","content":"Akkusativ: разбор темы уровня A1 с примерами и проверкой. Немецкий для русскоязычных."}]
-29:["$","meta","14",{"name":"twitter:image","content":"https://stellasdeutsch-dev.github.io/stellas-demo/og.png"}]
-2a:["$","meta","15",{"name":"twitter:image:alt","content":"Stellas"}]
-2b:["$","meta","16",{"name":"twitter:image:width","content":"1200"}]
-2c:["$","meta","17",{"name":"twitter:image:height","content":"630"}]
-2d:["$","link","18",{"rel":"icon","href":"/stellas-demo/icon.svg"}]
-2e:["$","link","19",{"rel":"apple-touch-icon","href":"/stellas-demo/apple-touch-icon.png"}]
-2f:["$","$L35","20",{}]
-10:300
-34:null
-32:true
-10:C
-31:0
-17:"$undefined"
-15:"$undefined"
-12:"$undefined"
-f:"$undefined"
-30:"$undefined"
-20:"$undefined"
+1e:["$","script","script-1",{"src":"/stellas-demo/_next/static/chunks/3z2lir-p6fx-4.js","async":true}]
+1f:["$","script","script-2",{"src":"/stellas-demo/_next/static/chunks/2gzpc6yo97yic.js","async":true}]
+20:["$","$L30",null,{"children":["$","$26",null,{"name":"Next.MetadataOutlet","children":"$@31"}]}]
+27:["$","meta","15",{"name":"twitter:image:alt","content":"Stellas"}]
+28:["$","meta","16",{"name":"twitter:image:width","content":"1200"}]
+29:["$","meta","17",{"name":"twitter:image:height","content":"630"}]
+2a:["$","link","18",{"rel":"icon","href":"/stellas-demo/icon.svg"}]
+2b:["$","link","19",{"rel":"apple-touch-icon","href":"/stellas-demo/apple-touch-icon.png"}]
+2c:["$","$L32","20",{}]
+f:300
+31:null
+2f:true
+f:C
+2e:0
+16:"$undefined"
+14:"$undefined"
+11:"$undefined"
+e:"$undefined"
+2d:"$undefined"
+21:"$undefined"

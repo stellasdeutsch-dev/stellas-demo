@@ -1,31 +1,31 @@
 1:"$Sreact.fragment"
-2:"/stellas-demo/_next/static/chunks/2pg0wpbuiq14j.js"
-3:"/stellas-demo/_next/static/chunks/1wfgr7x-c8-c7.js"
-4:"/stellas-demo/_next/static/chunks/1m93nd7er6dht.js"
-5:"/stellas-demo/_next/static/chunks/2sho1jp7cnr9q.js"
+2:"/stellas-demo/_next/static/chunks/235rnqc3m7p9z.js"
+3:"/stellas-demo/_next/static/chunks/3__54lrzeitma.js"
+4:"/stellas-demo/_next/static/chunks/1-n_h4b_4l5cz.js"
+5:"/stellas-demo/_next/static/chunks/0758mbnqtmdq2.js"
 6:I[32818,["$2","$3","$4","$5"],"TimeTracker"]
 7:I[47168,["$2","$3","$4","$5"],"LiveProvider"]
 8:I[77511,["$2","$3","$4","$5"],"default"]
 9:"/stellas-demo/_next/static/chunks/3zs1iga1tih_5.js"
 a:I[58298,["$2","$3","$4","$5","$9"],"default"]
 b:I[82787,["$2","$3","$4","$5"],"default"]
-c:I[2819,["$2","$3","$4","$5"],"default"]
-d:I[64482,["$2","$3","$4","$5"],""]
-e:I[45844,["$2","$3","$4","$5"],"SiteSearch"]
-19:"/stellas-demo/_next/static/chunks/2wk6ae8a8vsvq.js"
-1a:"/stellas-demo/_next/static/chunks/1g5sqb8pbs411.js"
-1b:I[343,["$2","$3","$4","$5","$19","$1a"],"GuideView"]
-21:"ViewportBoundary"
-22:I[26441,["$2","$3","$4","$5"],"$21"]
-23:"MetadataBoundary"
-24:I[26441,["$2","$3","$4","$5"],"$23"]
-25:"$Sreact.suspense"
+c:I[64482,["$2","$3","$4","$5"],""]
+d:I[45844,["$2","$3","$4","$5"],"SiteSearch"]
+18:"/stellas-demo/_next/static/chunks/2wk6ae8a8vsvq.js"
+19:"/stellas-demo/_next/static/chunks/3z2lir-p6fx-4.js"
+1a:"/stellas-demo/_next/static/chunks/2gzpc6yo97yic.js"
+1b:I[343,["$2","$3","$4","$5","$18","$19","$1a"],"GuideView"]
+22:"ViewportBoundary"
+23:I[26441,["$2","$3","$4","$5"],"$22"]
+24:"MetadataBoundary"
+25:I[26441,["$2","$3","$4","$5"],"$24"]
+26:"$Sreact.suspense"
 :HL["/stellas-demo/_next/static/chunks/2iwv-g99f3uh3.css","style"]
-:HL["/stellas-demo/_next/static/chunks/2xhk0b49uen51.css","style"]
-10:X
-13:X
-13:C
-1c:T2d11,<div class="guide-media"><a href="https://gemini.google.com/share/daf7d4f41b6b" target="_blank" rel="noopener noreferrer">Разбор в чате Gemini</a></div>
+:HL["/stellas-demo/_next/static/chunks/2lqmg5_cht6g6.css","style"]
+f:X
+12:X
+12:C
+1c:T2d43,<div class="guide-media"><a href="https://gemini.google.com/share/daf7d4f41b6b" target="_blank" rel="noopener noreferrer">Разбор в чате Gemini</a></div>
 
 
 
@@ -39,28 +39,28 @@ e:I[45844,["$2","$3","$4","$5"],"SiteSearch"]
 
 
 
-<p>Модальные глаголы — это особая группа глаголов, с помощью которых говорящий выражает <b>своё отношение к действию</b>. Они помогают передавать разрешение, необходимость, способность или желание.</p>
+<p>Модальные глаголы — это особая группа глаголов, с помощью которых говорящий выражает <b>своё отношение к действию</b>. Они помогают передавать разрешение, необходимость, способность или желание.</p>
 <hr>
-<h2><b>1. Какие модальные глаголы есть в немецком?</b></h2>
+<h2><b>1. Какие модальные глаголы есть в немецком?</b></h2>
 <p>В немецком всего <b>7 модальных глаголов</b>:</p>
 <ul>
-<li><b>dürfen</b> – мочь (с чьего-то разрешения), иметь право;</li>
-<li><b>können</b> – мочь, уметь, быть в состоянии;</li>
-<li><b>sollen</b> – быть должным (по приказу, правилу);</li>
+<li><b>dürfen</b> – мочь (с чьего-то разрешения), иметь право;</li>
+<li><b>können</b> – мочь, уметь, быть в состоянии;</li>
+<li><b>sollen</b> – быть должным (по приказу, правилу);</li>
 <li><b>müssen</b> – быть вынужденным, обязанным;</li>
 <li><b>wollen</b> – хотеть, намереваться;</li>
 <li><b>möchten</b> – хотеть (вежливая форма);</li>
 <li><b>mögen</b> – любить, нравиться.</li>
 </ul>
 <h3><b>Функции модальных глаголов</b></h3>
-<div class="guide-table"><table> <tr> <td> Глагол </td> <td> Значение </td> <td> Примеры </td> </tr> <tr> <td> <b>dürfen</b> </td> <td> Разрешение, запрет </td> <td> <i>Ich darf ins Kino gehen.</i> (Мне можно пойти в кино.) </td> </tr> <tr> <td> <b>können</b> </td> <td> Способность, возможность </td> <td> <i>Paul kann Gitarre spielen.</i> (Пауль умеет играть на гитаре.) </td> </tr> <tr> <td> <b>sollen</b> </td> <td> Обязанность, приказ </td> <td> <i>Du sollst deine Hausaufgaben machen.</i> (Ты должен сделать домашнее задание.) </td> </tr> <tr> <td> <b>müssen</b> </td> <td> Вынужденная необходимость </td> <td> <i>Ich muss früh aufstehen.</i> (Я должен рано вставать.) </td> </tr> <tr> <td> <b>wollen</b> </td> <td> Намерение, желание </td> <td> <i>Ich will nach Hause gehen.</i> (Я хочу пойти домой.) </td> </tr> <tr> <td> <b>möchten</b> </td> <td> Вежливое желание </td> <td> <i>Ich möchte einen Kaffee.</i> (Я бы хотел кофе.) </td> </tr> <tr> <td> <b>mögen</b> </td> <td> Симпатия, предпочтение </td> <td> <i>Ich mag Pizza.</i> (Я люблю пиццу.) </td> </tr> </table></div>
+<div class="guide-table"><table> <tr> <td> Глагол </td> <td> Значение </td> <td> Примеры </td> </tr> <tr> <td> <b>dürfen</b> </td> <td> Разрешение, запрет </td> <td> <i>Ich darf ins Kino gehen.</i> (Мне можно пойти в кино.) </td> </tr> <tr> <td> <b>können</b> </td> <td> Способность, возможность </td> <td> <i>Paul kann Gitarre spielen.</i> (Пауль умеет играть на гитаре.) </td> </tr> <tr> <td> <b>sollen</b> </td> <td> Обязанность, приказ </td> <td> <i>Du sollst deine Hausaufgaben machen.</i> (Ты должен сделать домашнее задание.) </td> </tr> <tr> <td> <b>müssen</b> </td> <td> Вынужденная необходимость </td> <td> <i>Ich muss früh aufstehen.</i> (Я должен рано вставать.) </td> </tr> <tr> <td> <b>wollen</b> </td> <td> Намерение, желание </td> <td> <i>Ich will nach Hause gehen.</i> (Я хочу пойти домой.) </td> </tr> <tr> <td> <b>möchten</b> </td> <td> Вежливое желание </td> <td> <i>Ich möchte einen Kaffee.</i> (Я бы хотел кофе.) </td> </tr> <tr> <td> <b>mögen</b> </td> <td> Симпатия, предпочтение </td> <td> <i>Ich mag Pizza.</i> (Я люблю пиццу.) </td> </tr> </table></div>
 
 
 
 <hr>
 <h2><b>2. Спряжение модальных глаголов</b></h2>
-<p>Как и другие <b>неправильные глаголы</b>, модальные глаголы меняют корневую гласную в <b>единственном числе</b>. Также у них <b>совпадают формы 1-го и 3-го лица</b> в <b>единственном числе</b> (без окончания).</p>
-<h3><b>Спряжение модальных глаголов в Präsens (настоящее время)</b></h3>
+<p>Как и другие <b>неправильные глаголы</b>, модальные глаголы меняют корневую гласную в <b>единственном числе</b>. Также у них <b>совпадают формы 1-го и 3-го лица</b> в <b>единственном числе</b> (без окончания).</p>
+<h3><b>Спряжение модальных глаголов в Präsens (настоящее время)</b></h3>
 <h3><b>dürfen</b> (мочь, иметь право)</h3>
 <div class="guide-table"><table> <tr> <td> Лицо </td> <td> Форма </td> </tr> <tr> <td> ich </td> <td> darf </td> </tr> <tr> <td> du </td> <td> darfst </td> </tr> <tr> <td> er/sie/es </td> <td> darf </td> </tr> <tr> <td> wir </td> <td> dürfen </td> </tr> <tr> <td> ihr </td> <td> dürft </td> </tr> <tr> <td> Sie/sie </td> <td> dürfen </td> </tr> </table></div>
 
@@ -96,35 +96,35 @@ e:I[45844,["$2","$3","$4","$5"],"SiteSearch"]
 
 
 
-<p>🔹 <b>Важно помнить</b>: Все модальные глаголы (кроме <b>möchten</b>) меняют <b>корневую гласную</b> в единственном числе.</p>
+<p>🔹 <b>Важно помнить</b>: Все модальные глаголы (кроме <b>möchten</b>) меняют <b>корневую гласную</b> в единственном числе.</p>
 <hr>
-<h2><b>3. Как строить предложения с модальными глаголами?</b></h2>
-<p>✅ <b>Если в предложении есть модальный глагол, второй глагол стоит в инфинитиве в конце.</b></p>
+<h2><b>3. Как строить предложения с модальными глаголами?</b></h2>
+<p>✅ <b>Если в предложении есть модальный глагол, второй глагол стоит в инфинитиве в конце.</b></p>
 <p><b>Примеры:</b></p>
 <ul>
-<li><b>Ich kann Deutsch sprechen.</b> — Я могу говорить по-немецки.</li>
+<li><b>Ich kann Deutsch sprechen.</b> — Я могу говорить по-немецки.</li>
 <li><b>Wir dürfen hier parken.</b> — Нам разрешено здесь парковаться.</li>
-<li><b>Sie will ins Kino gehen.</b> — Она хочет пойти в кино.</li>
+<li><b>Sie will ins Kino gehen.</b> — Она хочет пойти в кино.</li>
 <li><b>Er muss heute viel arbeiten.</b> — Ему нужно много работать сегодня.</li>
 </ul>
 <p>✅ <b>После möchten чаще всего идет существительное:</b></p>
 <ul>
-<li><b>Ich möchte einen Kaffee.</b> — Я бы хотел кофе.</li>
+<li><b>Ich möchte einen Kaffee.</b> — Я бы хотел кофе.</li>
 <li><b>Möchtest du ein Stück Kuchen?</b> — Ты хочешь кусок торта?</li>
 </ul>
-<p><b>Разница между wollen и möchten</b></p>
+<p><b>Разница между wollen и möchten</b></p>
 <ul>
-<li><b>Ich will ein Auto kaufen.</b> — Я хочу купить машину (решимость, четкое намерение).</li>
-<li><b>Ich möchte ein Auto kaufen.</b> — Я бы хотел купить машину (более вежливо, менее категорично).</li>
+<li><b>Ich will ein Auto kaufen.</b> — Я хочу купить машину (решимость, четкое намерение).</li>
+<li><b>Ich möchte ein Auto kaufen.</b> — Я бы хотел купить машину (более вежливо, менее категорично).</li>
 </ul>
 <hr>
 <h2><b>4. Итог</b></h2>
-<p>✅ В немецком <b>7 модальных глаголов</b>, они передают разрешение, необходимость, желание и возможность.</p>
-<p>✅ <b>В единственном числе</b> формы <b>1-го и 3-го лица совпадают</b>.</p>
-<p>✅ <b>При модальных глаголах второй глагол стоит в инфинитиве в конце предложения</b>.</p>
+<p>✅ В немецком <b>7 модальных глаголов</b>, они передают разрешение, необходимость, желание и возможность.</p>
+<p>✅ <b>В единственном числе</b> формы <b>1-го и 3-го лица совпадают</b>.</p>
+<p>✅ <b>При модальных глаголах второй глагол стоит в инфинитиве в конце предложения</b>.</p>
 <p>✅ <b>Möchten – это вежливая форма wollen</b>.</p>
 <h3>Видео</h3>
-<div class="guide-media"><a href="https://www.youtube.com/watch?v=4Tld1KNsf_E" target="_blank" rel="noopener noreferrer">Смотреть видео на YouTube</a></div>
+<div class="guide-media"><a href="https://www.youtube.com/watch?v=4Tld1KNsf_E" target="_blank" rel="noopener noreferrer">Смотреть видео на YouTube</a></div>
 
 
 
@@ -147,7 +147,7 @@ e:I[45844,["$2","$3","$4","$5"],"SiteSearch"]
 Упражнение 
 </h3>
 
-<p>Вставь подходящий модальный глагол в правильной форме</p>
+<p>Вставь подходящий модальный глагол в правильной форме</p>
 <ol>
 <li>Ich ________ heute ins Kino gehen. (хочу)</li>
 <li>Wir ________ gut Deutsch sprechen. (умеем)</li>
@@ -156,7 +156,7 @@ e:I[45844,["$2","$3","$4","$5"],"SiteSearch"]
 <li>Ich ________ einen Kaffee. (вежливо хочу)</li>
 </ol>
 <hr>
-<h3>✅ Ответы и объяснения</h3><details><summary>Показать ответы</summary>
+<h3>✅ Ответы и объяснения</h3><details><summary>Показать ответы</summary>
 <ol>
 <li><b>will</b> — <i>Ich will heute ins Kino gehen.</i><p>
 → <i>wollen</i> выражает твёрдое желание или намерение.
@@ -165,55 +165,50 @@ e:I[45844,["$2","$3","$4","$5"],"SiteSearch"]
 → <i>können</i> показывает способность, умение что-то делать.
 </p></li>
 <li><b>darfst</b> — <i>Du darfst hier nicht rauchen.</i><p>
-→ <i>dürfen + nicht</i> = «нельзя», запрет на действие.
+→ <i>dürfen + nicht</i> = «нельзя», запрет на действие.
 </p></li>
 <li><b>muss</b> — <i>Er muss früh aufstehen.</i><p>
 → <i>müssen</i> обозначает необходимость, обязанность.
 </p></li>
 <li><b>möchte</b> — <i>Ich möchte einen Kaffee.</i><p>
-→ <i>möchten</i> — вежливая форма от <i>wollen</i>, используется при просьбах и желаниях.
+→ <i>möchten</i> — вежливая форма от <i>wollen</i>, используется при просьбах и желаниях.
 </p></li>
 </ol>
 <hr>
 </details><h3>Разбор</h3>
-<p>Чтобы не путаться, запомни простое правило:</p>
-<p><b>Модальный глагол всегда на втором месте, смысловой — в конце.</b></p>
+<p>Чтобы не путаться, запомни простое правило:</p>
+<p><b>Модальный глагол всегда на втором месте, смысловой — в конце.</b></p>
 <p>Ich will schlafen. / Du kannst kommen.</p>
-<p><b>Хочешь говорить естественно — играй с интонацией.</b></p>
+<p><b>Хочешь говорить естественно — играй с интонацией.</b></p>
 <p><i>Ich will!</i> звучит решительно.</p>
 <p><i>Ich möchte…</i> — мягко, по-немецки вежливо.</p>
-<p>А ещё: если не уверен, какой модальный использовать — начинай с <b>können</b>.</p>
-<p>Им можно заменить половину немецких конструкций на старте и не ошибиться.</p>18:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[["$","$L1b",null,{"id":"g-029","guide":{"title":"Модальные глаголы, вторая версия гайда","kind":"grammar","level":"A1","html":"$1c","materials":[],"meta":"Недели 9–10"}}],["$L1d","$L1e"],"$L1f"]}],"p":"$@20","v":null,"s":"$10"}}]]
-16:[["children",{"s":{"n":"id","t":"d","k":"g-029","s":[]},"h":96,"d":{"r":["$","$1","c",{"children":[null,["$","$L8",null,{"parallelRouterKey":"children","template":["$","$Lb",null,{}]}]]}],"p":"$@17","v":"$13","s":"$10"},"c":"$Q18"}]]
-14:[["children",{"s":"view","h":96,"d":{"r":["$","$1","c",{"children":[null,["$","$L8",null,{"parallelRouterKey":"children","template":["$","$Lb",null,{}]}]]}],"p":"$@15","v":"$13","s":"$10"},"c":"$Q16"}]]
-11:[["children",{"s":"guide","h":96,"d":{"r":["$","$1","c",{"children":[null,["$","$L8",null,{"parallelRouterKey":"children","template":["$","$Lb",null,{}]}]]}],"p":"$@12","v":"$13","s":"$10"},"c":"$Q14"}]]
-0:{"t":{"t":{"s":"","h":80,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/stellas-demo/_next/static/chunks/2iwv-g99f3uh3.css","precedence":"next"}],["$","link","1",{"rel":"stylesheet","href":"/stellas-demo/_next/static/chunks/2xhk0b49uen51.css","precedence":"next"}],["$","script","script-0",{"src":"/stellas-demo/_next/static/chunks/2pg0wpbuiq14j.js","async":true}],["$","script","script-1",{"src":"/stellas-demo/_next/static/chunks/1wfgr7x-c8-c7.js","async":true}],["$","script","script-2",{"src":"/stellas-demo/_next/static/chunks/1m93nd7er6dht.js","async":true}],["$","script","script-3",{"src":"/stellas-demo/_next/static/chunks/2sho1jp7cnr9q.js","async":true}]],["$","html",null,{"lang":"ru","data-brand":"stellas","children":["$","body",null,{"children":[["$","$L6",null,{}],["$","$L7",null,{"children":["$","$L8",null,{"parallelRouterKey":"children","error":"$a","errorStyles":[],"errorScripts":[["$","script","script-0",{"src":"/stellas-demo/_next/static/chunks/3zs1iga1tih_5.js","async":true}]],"template":["$","$Lb",null,{}],"notFound":[["$","div",null,{"className":"relative flex min-h-dvh flex-col items-center justify-center gap-16 px-16 py-24","children":[["$","div",null,{"aria-hidden":true,"className":"fixed inset-0 -z-10 bg-(image:--gradient-app)"}],["$","main",null,{"className":"flex w-full max-w-(--grid-narrow) flex-col gap-16","children":[["$","div",null,{"className":"flex flex-wrap items-center justify-between gap-12","children":[["$","span",null,{"className":"flex items-center gap-12","children":[["$","span",null,{"aria-hidden":true,"className":"flex size-[30px] shrink-0 items-center justify-center rounded-sm bg-accent text-small-strong text-on-accent","children":"S"}],["$","span",null,{"className":"text-body-strong","children":"Stellas"}]]}],["$","span",null,{"className":"inline-flex min-h-[26px] w-fit shrink-0 items-center gap-4 rounded-tag px-8 text-caption bg-warn text-warn","children":[["$","$Lc",null,{"icon":{"name":"info","size":24,"node":[["circle",{"cx":"12","cy":"12","r":"10","key":"1mglay"}],["path",{"d":"M12 16v-4","key":"1dtifu"}],["path",{"d":"M12 8h.01","key":"e9boi3"}]]},"className":"size-[14px]","aria-hidden":true,"strokeWidth":2}],"Демо: данные никуда не отправляются"]}]]}],["$","section",null,{"className":"flex min-w-0 flex-col gap-12 rounded-lg p-20 md:p-24 bg-surface shadow-[inset_0_0_0_1px_var(--border-card)]","children":[["$","div",null,{"className":"flex flex-col gap-8","children":["$undefined",["$","h1",null,{"className":"text-h1","children":"Такой страницы нет"}],false,["$","p",null,{"className":"card-description text-body text-secondary","children":"Возможно, ссылка устарела."}]]}],["$","$Ld",null,{"href":"/plan","className":"inline-flex h-[46px] items-center justify-center gap-8 rounded-button text-center text-body-strong transition-[color,background-color,transform] active:scale-[0.98] btn-primary bg-accent px-20 text-on-accent hover:bg-accent-hover w-full","children":["$undefined","К плану"]}]]}]]}]]}],[]]}]}],["$","$Le",null,{}]]}]}]]}],"p":"$@f","v":null,"s":"$10"},"c":"$Q11"},"h":{"r":["$","$1","h",{"children":[null,["$","$L22",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1, viewport-fit=cover"}]]}],["$","$L24",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$25",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Модальные глаголы, вторая версия гайда, A1 · Stellas"}],["$","meta","1",{"name":"description","content":"Модальные глаголы, вторая версия гайда: разбор темы уровня A1 с примерами и проверкой. Немецкий для русскоязычных."}],["$","meta","2",{"name":"robots","content":"noindex, nofollow"}],["$","link","3",{"rel":"canonical","href":"https://stellasdeutsch-dev.github.io/stellas-demo/guide/view/g-029/"}],["$","meta","4",{"property":"og:title","content":"Модальные глаголы, вторая версия гайда, A1 · Stellas"}],["$","meta","5",{"property":"og:description","content":"Модальные глаголы, вторая версия гайда: разбор темы уровня A1 с примерами и проверкой. Немецкий для русскоязычных."}],["$","meta","6",{"property":"og:url","content":"https://stellasdeutsch-dev.github.io/stellas-demo/guide/view/g-029/"}],["$","meta","7",{"property":"og:image","content":"https://stellasdeutsch-dev.github.io/stellas-demo/og.png"}],"$L26","$L27","$L28","$L29","$L2a","$L2b","$L2c","$L2d","$L2e","$L2f","$L30","$L31","$L32"]}]}],null]}],null]}],"p":"$@33","v":null,"s":"$10"}},"a":"$@34","u":"$@35","b":"bruv43QquELjjfK6Ucu8_"}
-36:I[26441,["$2","$3","$4","$5"],"OutletBoundary"]
-38:I[5634,["$2","$3","$4","$5"],"IconMark"]
+<p>А ещё: если не уверен, какой модальный использовать — начинай с <b>können</b>.</p>
+<p>Им можно заменить половину немецких конструкций на старте и не ошибиться.</p>17:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[["$","$L1b",null,{"id":"g-029","guide":{"title":"Модальные глаголы, вторая версия гайда","kind":"grammar","level":"A1","html":"$1c","materials":[],"meta":"Недели 9–10"}}],["$L1d","$L1e","$L1f"],"$L20"]}],"p":"$@21","v":null,"s":"$f"}}]]
+15:[["children",{"s":{"n":"id","t":"d","k":"g-029","s":[]},"h":96,"d":{"r":["$","$1","c",{"children":[null,["$","$L8",null,{"parallelRouterKey":"children","template":["$","$Lb",null,{}]}]]}],"p":"$@16","v":"$12","s":"$f"},"c":"$Q17"}]]
+13:[["children",{"s":"view","h":96,"d":{"r":["$","$1","c",{"children":[null,["$","$L8",null,{"parallelRouterKey":"children","template":["$","$Lb",null,{}]}]]}],"p":"$@14","v":"$12","s":"$f"},"c":"$Q15"}]]
+10:[["children",{"s":"guide","h":96,"d":{"r":["$","$1","c",{"children":[null,["$","$L8",null,{"parallelRouterKey":"children","template":["$","$Lb",null,{}]}]]}],"p":"$@11","v":"$12","s":"$f"},"c":"$Q13"}]]
+0:{"t":{"t":{"s":"","h":80,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/stellas-demo/_next/static/chunks/2iwv-g99f3uh3.css","precedence":"next"}],["$","link","1",{"rel":"stylesheet","href":"/stellas-demo/_next/static/chunks/2lqmg5_cht6g6.css","precedence":"next"}],["$","script","script-0",{"src":"/stellas-demo/_next/static/chunks/235rnqc3m7p9z.js","async":true}],["$","script","script-1",{"src":"/stellas-demo/_next/static/chunks/3__54lrzeitma.js","async":true}],["$","script","script-2",{"src":"/stellas-demo/_next/static/chunks/1-n_h4b_4l5cz.js","async":true}],["$","script","script-3",{"src":"/stellas-demo/_next/static/chunks/0758mbnqtmdq2.js","async":true}]],["$","html",null,{"lang":"ru","data-brand":"stellas","children":["$","body",null,{"children":[["$","$L6",null,{}],["$","$L7",null,{"children":["$","$L8",null,{"parallelRouterKey":"children","error":"$a","errorStyles":[],"errorScripts":[["$","script","script-0",{"src":"/stellas-demo/_next/static/chunks/3zs1iga1tih_5.js","async":true}]],"template":["$","$Lb",null,{}],"notFound":[["$","div",null,{"className":"relative flex min-h-dvh flex-col items-center justify-center gap-16 px-16 py-24","children":[["$","div",null,{"aria-hidden":true,"className":"fixed inset-0 -z-10 bg-(image:--gradient-app)"}],["$","main",null,{"className":"flex w-full max-w-(--grid-narrow) flex-col gap-16","children":[["$","div",null,{"className":"flex flex-wrap items-center justify-between gap-12","children":[["$","span",null,{"className":"flex items-center gap-12","children":[["$","span",null,{"aria-hidden":true,"className":"flex size-[30px] shrink-0 items-center justify-center rounded-sm bg-accent text-small-strong text-on-accent","children":"S"}],["$","span",null,{"className":"text-body-strong","children":"Stellas"}]]}],null]}],["$","section",null,{"className":"flex min-w-0 flex-col gap-12 rounded-lg p-20 md:p-24 bg-surface shadow-[inset_0_0_0_1px_var(--border-card)]","children":[["$","div",null,{"className":"flex flex-col gap-8","children":["$undefined",["$","h1",null,{"className":"text-h1","children":"Такой страницы нет"}],false,["$","p",null,{"className":"card-description text-body text-secondary","children":"Возможно, ссылка устарела."}]]}],["$","$Lc",null,{"href":"/plan","className":"inline-flex h-[46px] items-center justify-center gap-8 rounded-button text-center text-body-strong transition-[color,background-color,transform] active:scale-[0.98] btn-primary bg-accent px-20 text-on-accent hover:bg-accent-hover w-full","children":["$undefined","К плану"]}]]}]]}]]}],[]]}]}],["$","$Ld",null,{}]]}]}]]}],"p":"$@e","v":null,"s":"$f"},"c":"$Q10"},"h":{"r":["$","$1","h",{"children":[null,["$","$L23",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1, viewport-fit=cover"}]]}],["$","$L25",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$26",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Модальные глаголы, вторая версия гайда, A1 · Stellas"}],["$","meta","1",{"name":"description","content":"Модальные глаголы, вторая версия гайда: разбор темы уровня A1 с примерами и проверкой. Немецкий для русскоязычных."}],["$","meta","2",{"name":"robots","content":"noindex, nofollow"}],["$","link","3",{"rel":"canonical","href":"https://stellasdeutsch-dev.github.io/stellas-demo/guide/view/g-029/"}],["$","meta","4",{"property":"og:title","content":"Модальные глаголы, вторая версия гайда, A1 · Stellas"}],["$","meta","5",{"property":"og:description","content":"Модальные глаголы, вторая версия гайда: разбор темы уровня A1 с примерами и проверкой. Немецкий для русскоязычных."}],["$","meta","6",{"property":"og:url","content":"https://stellasdeutsch-dev.github.io/stellas-demo/guide/view/g-029/"}],["$","meta","7",{"property":"og:image","content":"https://stellasdeutsch-dev.github.io/stellas-demo/og.png"}],["$","meta","8",{"property":"og:image:width","content":"1200"}],["$","meta","9",{"property":"og:image:height","content":"630"}],["$","meta","10",{"property":"og:image:alt","content":"Stellas"}],["$","meta","11",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","12",{"name":"twitter:title","content":"Модальные глаголы, вторая версия гайда, A1 · Stellas"}],["$","meta","13",{"name":"twitter:description","content":"Модальные глаголы, вторая версия гайда: разбор темы уровня A1 с примерами и проверкой. Немецкий для русскоязычных."}],"$L27","$L28","$L29","$L2a","$L2b","$L2c","$L2d"]}]}],null]}],null]}],"p":"$@2e","v":null,"s":"$f"}},"a":"$@2f","u":"$@30","b":"Z1MB63IS6D2T9t2JfuMjo"}
+31:I[26441,["$2","$3","$4","$5"],"OutletBoundary"]
+33:I[5634,["$2","$3","$4","$5"],"IconMark"]
 1d:["$","script","script-0",{"src":"/stellas-demo/_next/static/chunks/2wk6ae8a8vsvq.js","async":true}]
-1e:["$","script","script-1",{"src":"/stellas-demo/_next/static/chunks/1g5sqb8pbs411.js","async":true}]
-1f:["$","$L36",null,{"children":["$","$25",null,{"name":"Next.MetadataOutlet","children":"$@37"}]}]
-26:["$","meta","8",{"property":"og:image:width","content":"1200"}]
-27:["$","meta","9",{"property":"og:image:height","content":"630"}]
-28:["$","meta","10",{"property":"og:image:alt","content":"Stellas"}]
-29:["$","meta","11",{"name":"twitter:card","content":"summary_large_image"}]
-2a:["$","meta","12",{"name":"twitter:title","content":"Модальные глаголы, вторая версия гайда, A1 · Stellas"}]
-2b:["$","meta","13",{"name":"twitter:description","content":"Модальные глаголы, вторая версия гайда: разбор темы уровня A1 с примерами и проверкой. Немецкий для русскоязычных."}]
-2c:["$","meta","14",{"name":"twitter:image","content":"https://stellasdeutsch-dev.github.io/stellas-demo/og.png"}]
-2d:["$","meta","15",{"name":"twitter:image:alt","content":"Stellas"}]
-2e:["$","meta","16",{"name":"twitter:image:width","content":"1200"}]
-2f:["$","meta","17",{"name":"twitter:image:height","content":"630"}]
-30:["$","link","18",{"rel":"icon","href":"/stellas-demo/icon.svg"}]
-31:["$","link","19",{"rel":"apple-touch-icon","href":"/stellas-demo/apple-touch-icon.png"}]
-32:["$","$L38","20",{}]
-10:300
-37:null
-35:true
-10:C
-34:0
-17:"$undefined"
-15:"$undefined"
-12:"$undefined"
-f:"$undefined"
-33:"$undefined"
-20:"$undefined"
+1e:["$","script","script-1",{"src":"/stellas-demo/_next/static/chunks/3z2lir-p6fx-4.js","async":true}]
+1f:["$","script","script-2",{"src":"/stellas-demo/_next/static/chunks/2gzpc6yo97yic.js","async":true}]
+20:["$","$L31",null,{"children":["$","$26",null,{"name":"Next.MetadataOutlet","children":"$@32"}]}]
+27:["$","meta","14",{"name":"twitter:image","content":"https://stellasdeutsch-dev.github.io/stellas-demo/og.png"}]
+28:["$","meta","15",{"name":"twitter:image:alt","content":"Stellas"}]
+29:["$","meta","16",{"name":"twitter:image:width","content":"1200"}]
+2a:["$","meta","17",{"name":"twitter:image:height","content":"630"}]
+2b:["$","link","18",{"rel":"icon","href":"/stellas-demo/icon.svg"}]
+2c:["$","link","19",{"rel":"apple-touch-icon","href":"/stellas-demo/apple-touch-icon.png"}]
+2d:["$","$L33","20",{}]
+f:300
+32:null
+30:true
+f:C
+2f:0
+16:"$undefined"
+14:"$undefined"
+11:"$undefined"
+e:"$undefined"
+2e:"$undefined"
+21:"$undefined"

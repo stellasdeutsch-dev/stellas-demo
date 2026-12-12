@@ -1,140 +1,140 @@
 1:"$Sreact.fragment"
-2:"/stellas-demo/_next/static/chunks/2pg0wpbuiq14j.js"
-3:"/stellas-demo/_next/static/chunks/1wfgr7x-c8-c7.js"
-4:"/stellas-demo/_next/static/chunks/1m93nd7er6dht.js"
-5:"/stellas-demo/_next/static/chunks/2sho1jp7cnr9q.js"
+2:"/stellas-demo/_next/static/chunks/235rnqc3m7p9z.js"
+3:"/stellas-demo/_next/static/chunks/3__54lrzeitma.js"
+4:"/stellas-demo/_next/static/chunks/1-n_h4b_4l5cz.js"
+5:"/stellas-demo/_next/static/chunks/0758mbnqtmdq2.js"
 6:I[32818,["$2","$3","$4","$5"],"TimeTracker"]
 7:I[47168,["$2","$3","$4","$5"],"LiveProvider"]
 8:I[77511,["$2","$3","$4","$5"],"default"]
 9:"/stellas-demo/_next/static/chunks/3zs1iga1tih_5.js"
 a:I[58298,["$2","$3","$4","$5","$9"],"default"]
 b:I[82787,["$2","$3","$4","$5"],"default"]
-c:I[2819,["$2","$3","$4","$5"],"default"]
-d:I[64482,["$2","$3","$4","$5"],""]
-e:I[45844,["$2","$3","$4","$5"],"SiteSearch"]
-19:"/stellas-demo/_next/static/chunks/2wk6ae8a8vsvq.js"
-1a:"/stellas-demo/_next/static/chunks/1g5sqb8pbs411.js"
-1b:I[343,["$2","$3","$4","$5","$19","$1a"],"GuideView"]
-21:"ViewportBoundary"
-22:I[26441,["$2","$3","$4","$5"],"$21"]
-23:"MetadataBoundary"
-24:I[26441,["$2","$3","$4","$5"],"$23"]
-25:"$Sreact.suspense"
+c:I[64482,["$2","$3","$4","$5"],""]
+d:I[45844,["$2","$3","$4","$5"],"SiteSearch"]
+18:"/stellas-demo/_next/static/chunks/2wk6ae8a8vsvq.js"
+19:"/stellas-demo/_next/static/chunks/3z2lir-p6fx-4.js"
+1a:"/stellas-demo/_next/static/chunks/2gzpc6yo97yic.js"
+1b:I[343,["$2","$3","$4","$5","$18","$19","$1a"],"GuideView"]
+22:"ViewportBoundary"
+23:I[26441,["$2","$3","$4","$5"],"$22"]
+24:"MetadataBoundary"
+25:I[26441,["$2","$3","$4","$5"],"$24"]
+26:"$Sreact.suspense"
 :HL["/stellas-demo/_next/static/chunks/2iwv-g99f3uh3.css","style"]
-:HL["/stellas-demo/_next/static/chunks/2xhk0b49uen51.css","style"]
-10:X
-13:X
-13:C
-1c:T2cc9,<div class="guide-callout">
+:HL["/stellas-demo/_next/static/chunks/2lqmg5_cht6g6.css","style"]
+f:X
+12:X
+12:C
+1c:T2cfc,<div class="guide-callout">
 
 
-<p><b>Короткий гайд в PDF:</b> <a href="https://drive.google.com/file/d/10Ddeglb9ivnMCWPN7YBqVU0AUUgQkXED/view" target="_blank" rel="noopener noreferrer">Konstruktionen mit zu — открыть</a></p>
+<p><b>Короткий гайд в PDF:</b> <a href="https://drive.google.com/file/d/10Ddeglb9ivnMCWPN7YBqVU0AUUgQkXED/view" target="_blank" rel="noopener noreferrer">Konstruktionen mit zu — открыть</a></p>
 </div>
 
 
 
 
 
-<div class="guide-media"><a href="https://gemini.google.com/share/4388857148e5" target="_blank" rel="noopener noreferrer">Разбор в чате Gemini</a></div>
+<div class="guide-media"><a href="https://gemini.google.com/share/4388857148e5" target="_blank" rel="noopener noreferrer">Разбор в чате Gemini</a></div>
 
 
 
-<h2><b>1. Что такое инфинитив с zu?</b></h2>
-<p>В немецком языке глагол в инфинитиве (начальная форма) может использоваться с частицей <b>zu</b>, образуя конструкции <b>zu + Infinitiv</b>. Эти конструкции помогают выразить цель, возможность, необходимость или желание.</p>
+<h2><b>1. Что такое инфинитив с zu?</b></h2>
+<p>В немецком языке глагол в инфинитиве (начальная форма) может использоваться с частицей <b>zu</b>, образуя конструкции <b>zu + Infinitiv</b>. Эти конструкции помогают выразить цель, возможность, необходимость или желание.</p>
 <p>Примеры:</p>
 <ul>
-<li><b>Ich habe vor, jeden Tag Deutsch zu lernen.</b> – Я планирую каждый день учить немецкий язык.</li>
+<li><b>Ich habe vor, jeden Tag Deutsch zu lernen.</b> – Я планирую каждый день учить немецкий язык.</li>
 <li><b>Es ist wichtig, regelmäßig Sport zu treiben.</b> – Важно регулярно заниматься спортом.</li>
 </ul>
 <hr>
 <h2><b>2. Когда инфинитив используется без zu?</b></h2>
-<p>В некоторых случаях <b>zu</b> не требуется:</p>
+<p>В некоторых случаях <b>zu</b> не требуется:</p>
 <h3><b>1. После модальных глаголов</b> <i>(dürfen, können, müssen, sollen, wollen, mögen)</i></h3>
 <div class="guide-table"><table> <tr> <td> Глагол </td> <td> Пример </td> <td> Перевод </td> </tr> <tr> <td> müssen </td> <td> <b>Ich muss arbeiten.</b> </td> <td> Мне нужно работать. </td> </tr> <tr> <td> können </td> <td> <b>Er kann gut schwimmen.</b> </td> <td> Он умеет хорошо плавать. </td> </tr> <tr> <td> dürfen </td> <td> <b>Du darfst hier nicht rauchen.</b> </td> <td> Тебе нельзя здесь курить. </td> </tr> </table></div>
 
 
 
-<h3><b>2. После глаголов bleiben и lassen</b></h3>
+<h3><b>2. После глаголов bleiben и lassen</b></h3>
 <div class="guide-table"><table> <tr> <td> Глагол </td> <td> Пример </td> <td> Перевод </td> </tr> <tr> <td> bleiben </td> <td> <b>Wir bleiben zu Hause spielen.</b> </td> <td> Мы остаемся дома играть. </td> </tr> <tr> <td> lassen </td> <td> <b>Wann lässt du dein Fahrrad reparieren?</b> </td> <td> Когда ты дашь починить свой велосипед? </td> </tr> </table></div>
 
 
 
 <h3><b>3. После глаголов движения (gehen, fahren, sehen, hören)</b></h3>
-<div class="guide-table"><table> <tr> <td> Глагол </td> <td> Пример </td> <td> Перевод </td> </tr> <tr> <td> gehen </td> <td> <b>Er geht einkaufen.</b> </td> <td> Он идет за покупками. </td> </tr> <tr> <td> fahren </td> <td> <b>Wir fahren unsere Oma besuchen.</b> </td> <td> Мы едем навестить бабушку. </td> </tr> <tr> <td> hören </td> <td> <b>Ich höre ihn singen.</b> </td> <td> Я слышу, как он поет. </td> </tr> </table></div>
+<div class="guide-table"><table> <tr> <td> Глагол </td> <td> Пример </td> <td> Перевод </td> </tr> <tr> <td> gehen </td> <td> <b>Er geht einkaufen.</b> </td> <td> Он идет за покупками. </td> </tr> <tr> <td> fahren </td> <td> <b>Wir fahren unsere Oma besuchen.</b> </td> <td> Мы едем навестить бабушку. </td> </tr> <tr> <td> hören </td> <td> <b>Ich höre ihn singen.</b> </td> <td> Я слышу, как он поет. </td> </tr> </table></div>
 
 
 
-<h3><b>4. В будущем времени (Futur I) и с Konjunktiv II</b></h3>
-<div class="guide-table"><table> <tr> <td> Конструкция </td> <td> Пример </td> <td> Перевод </td> </tr> <tr> <td> Futur I </td> <td> <b>Er wird in Berlin studieren.</b> </td> <td> Он будет учиться в Берлине. </td> </tr> <tr> <td> Konjunktiv II </td> <td> <b>Ich würde gerne eine Reise machen.</b> </td> <td> Я бы с удовольствием совершил путешествие. </td> </tr> </table></div>
+<h3><b>4. В будущем времени (Futur I) и с Konjunktiv II</b></h3>
+<div class="guide-table"><table> <tr> <td> Конструкция </td> <td> Пример </td> <td> Перевод </td> </tr> <tr> <td> Futur I </td> <td> <b>Er wird in Berlin studieren.</b> </td> <td> Он будет учиться в Берлине. </td> </tr> <tr> <td> Konjunktiv II </td> <td> <b>Ich würde gerne eine Reise machen.</b> </td> <td> Я бы с удовольствием совершил путешествие. </td> </tr> </table></div>
 
 
 
 <hr>
-<h2><b>3. Когда инфинитив используется с zu?</b></h2>
+<h2><b>3. Когда инфинитив используется с zu?</b></h2>
 <p>В других случаях инфинитив требует частицы <b>zu</b>:</p>
-<h3><b>1. После некоторых глаголов</b> <i>(versuchen, hoffen, vergessen, anfangen, aufhören, planen и т. д.)</i></h3>
-<div class="guide-table"><table> <tr> <td> Глагол </td> <td> Пример </td> <td> Перевод </td> </tr> <tr> <td> versuchen </td> <td> <b>Ich versuche, besser Deutsch zu sprechen.</b> </td> <td> Я пытаюсь лучше говорить по-немецки. </td> </tr> <tr> <td> hoffen </td> <td> <b>Wir hoffen, dich bald zu sehen.</b> </td> <td> Мы надеемся скоро тебя увидеть. </td> </tr> <tr> <td> aufhören </td> <td> <b>Er hört auf, zu rauchen.</b> </td> <td> Он бросает курить. </td> </tr> </table></div>
+<h3><b>1. После некоторых глаголов</b> <i>(versuchen, hoffen, vergessen, anfangen, aufhören, planen и т. д.)</i></h3>
+<div class="guide-table"><table> <tr> <td> Глагол </td> <td> Пример </td> <td> Перевод </td> </tr> <tr> <td> versuchen </td> <td> <b>Ich versuche, besser Deutsch zu sprechen.</b> </td> <td> Я пытаюсь лучше говорить по-немецки. </td> </tr> <tr> <td> hoffen </td> <td> <b>Wir hoffen, dich bald zu sehen.</b> </td> <td> Мы надеемся скоро тебя увидеть. </td> </tr> <tr> <td> aufhören </td> <td> <b>Er hört auf, zu rauchen.</b> </td> <td> Он бросает курить. </td> </tr> </table></div>
 
 
 
-<h3><b>2. После прилагательных</b> <i>(wichtig, schön, schwer, leicht и т. д.)</i></h3>
+<h3><b>2. После прилагательных</b> <i>(wichtig, schön, schwer, leicht и т. д.)</i></h3>
 <div class="guide-table"><table> <tr> <td> Прилагательное </td> <td> Пример </td> <td> Перевод </td> </tr> <tr> <td> wichtig </td> <td> <b>Es ist wichtig, die Regeln zu kennen.</b> </td> <td> Важно знать правила. </td> </tr> <tr> <td> schwer </td> <td> <b>Es ist schwer, diese Sprache zu lernen.</b> </td> <td> Трудно выучить этот язык. </td> </tr> <tr> <td> leicht </td> <td> <b>Dieses Buch ist leicht zu verstehen.</b> </td> <td> Эту книгу легко понять. </td> </tr> </table></div>
 
 
 
-<h3><b>3. После существительных</b> <i>(die Möglichkeit, die Absicht, die Angst, die Freude и т. д.)</i></h3>
-<div class="guide-table"><table> <tr> <td> Существительное </td> <td> Пример </td> <td> Перевод </td> </tr> <tr> <td> die Möglichkeit </td> <td> <b>Ich habe die Möglichkeit, im Ausland zu arbeiten.</b> </td> <td> У меня есть возможность работать за границей. </td> </tr> <tr> <td> die Absicht </td> <td> <b>Er hat die Absicht, ein Haus zu kaufen.</b> </td> <td> Он намеревается купить дом. </td> </tr> <tr> <td> die Freude </td> <td> <b>Sie hat große Freude, Klavier zu spielen.</b> </td> <td> Она получает большое удовольствие от игры на пианино. </td> </tr> </table></div>
+<h3><b>3. После существительных</b> <i>(die Möglichkeit, die Absicht, die Angst, die Freude и т. д.)</i></h3>
+<div class="guide-table"><table> <tr> <td> Существительное </td> <td> Пример </td> <td> Перевод </td> </tr> <tr> <td> die Möglichkeit </td> <td> <b>Ich habe die Möglichkeit, im Ausland zu arbeiten.</b> </td> <td> У меня есть возможность работать за границей. </td> </tr> <tr> <td> die Absicht </td> <td> <b>Er hat die Absicht, ein Haus zu kaufen.</b> </td> <td> Он намеревается купить дом. </td> </tr> <tr> <td> die Freude </td> <td> <b>Sie hat große Freude, Klavier zu spielen.</b> </td> <td> Она получает большое удовольствие от игры на пианино. </td> </tr> </table></div>
 
 
 
 <hr>
-<h2><b>4. Конструкции с zu: устойчивые выражения</b></h2>
+<h2><b>4. Конструкции с zu: устойчивые выражения</b></h2>
 <h3><b>1. um…zu… (чтобы, для того чтобы)</b></h3>
 <p>Используется для выражения цели.</p>
 <ul>
-<li><b>Ich lerne Deutsch, um in Deutschland zu studieren.</b> – Я учу немецкий, чтобы учиться в Германии.</li>
+<li><b>Ich lerne Deutsch, um in Deutschland zu studieren.</b> – Я учу немецкий, чтобы учиться в Германии.</li>
 </ul>
 <h3><b>2. anstatt…zu… (вместо того чтобы)</b></h3>
 <p>Используется для выражения альтернативного действия.</p>
 <ul>
 <li><b>Er sieht fern, anstatt zu lernen.</b> – Он смотрит телевизор вместо того, чтобы учиться.</li>
 </ul>
-<h3><b>3. ohne…zu… (не делая чего-либо)</b></h3>
+<h3><b>3. ohne…zu… (не делая чего-либо)</b></h3>
 <p>Используется, когда одно действие происходит без другого.</p>
 <ul>
-<li><b>Er ging, ohne etwas zu sagen.</b> – Он ушел, не сказав ни слова.</li>
+<li><b>Er ging, ohne etwas zu sagen.</b> – Он ушел, не сказав ни слова.</li>
 </ul>
 <hr>
-<h2><b>5. Инфинитив с zu и отделяемые приставки</b></h2>
-<p>Если глагол имеет <b>отделяемую приставку</b>, то <b>zu</b> ставится между приставкой и основой глагола.</p>
+<h2><b>5. Инфинитив с zu и отделяемые приставки</b></h2>
+<p>Если глагол имеет <b>отделяемую приставку</b>, то <b>zu</b> ставится между приставкой и основой глагола.</p>
 <p>Примеры:</p>
 <ul>
-<li><b>Ich verspreche, das Rauchen aufzugeben.</b> – Я обещаю бросить курить.</li>
-<li><b>Er hat beschlossen, am Wettkampf teilzunehmen.</b> – Он решил участвовать в соревновании.</li>
+<li><b>Ich verspreche, das Rauchen aufzugeben.</b> – Я обещаю бросить курить.</li>
+<li><b>Er hat beschlossen, am Wettkampf teilzunehmen.</b> – Он решил участвовать в соревновании.</li>
 </ul>
 <hr>
 <h2><b>6. Сравнение: zu + Infinitiv vs. dass-предложение</b></h2>
-<p>Иногда можно использовать как конструкцию с <b>zu</b>, так и dass-предложение. Главное правило – в <b>zu + Infinitiv</b> всегда один и тот же субъект!</p>
-<div class="guide-table"><table> <tr> <td> Konstruktion </td> <td> Beispiel </td> <td> Übersetzung </td> </tr> <tr> <td> zu + Infinitiv </td> <td> <b>Ich freue mich, dich zu sehen.</b> </td> <td> Я рад тебя видеть. </td> </tr> <tr> <td> dass-Satz </td> <td> <b>Ich freue mich, dass du kommst.</b> </td> <td> Я рад, что ты придешь. </td> </tr> </table></div>
+<p>Иногда можно использовать как конструкцию с <b>zu</b>, так и dass-предложение. Главное правило – в <b>zu + Infinitiv</b> всегда один и тот же субъект!</p>
+<div class="guide-table"><table> <tr> <td> Konstruktion </td> <td> Beispiel </td> <td> Übersetzung </td> </tr> <tr> <td> zu + Infinitiv </td> <td> <b>Ich freue mich, dich zu sehen.</b> </td> <td> Я рад тебя видеть. </td> </tr> <tr> <td> dass-Satz </td> <td> <b>Ich freue mich, dass du kommst.</b> </td> <td> Я рад, что ты придешь. </td> </tr> </table></div>
 
 
 
-<p><b>Если подлежащие в главном и придаточном предложении разные – используем dass!</b></p>
+<p><b>Если подлежащие в главном и придаточном предложении разные – используем dass!</b></p>
 <ul>
-<li><b>Ich ärgere mich, dass er mich nicht angerufen hat.</b> ❌ (Нельзя заменить на zu + Infinitiv, так как два разных субъекта!)</li>
+<li><b>Ich ärgere mich, dass er mich nicht angerufen hat.</b> ❌ (Нельзя заменить на zu + Infinitiv, так как два разных субъекта!)</li>
 </ul>
 <hr>
 <h2><b>7. Итог</b></h2>
-<p>✅ <b>Без zu</b> – после модальных глаголов, bleiben, lassen, глаголов движения, в Futur I и Konjunktiv II.<br>✅ <b>С zu</b> – после глаголов (versuchen, hoffen, vergessen…), прилагательных (wichtig, schön…), существительных (die Möglichkeit, die Absicht…).<br>✅ <b>Конструкции</b> – um…zu (чтобы), anstatt…zu (вместо того чтобы), ohne…zu (не делая чего-либо).<br>✅ <b>Отделяемые приставки</b> – zu ставится между приставкой и корнем.<br>✅ <b>zu + Infinitiv vs. dass</b> – если подлежащее разное, используем dass.</p>
+<p>✅ <b>Без zu</b> – после модальных глаголов, bleiben, lassen, глаголов движения, в Futur I и Konjunktiv II.<br>✅ <b>С zu</b> – после глаголов (versuchen, hoffen, vergessen…), прилагательных (wichtig, schön…), существительных (die Möglichkeit, die Absicht…).<br>✅ <b>Конструкции</b> – um…zu (чтобы), anstatt…zu (вместо того чтобы), ohne…zu (не делая чего-либо).<br>✅ <b>Отделяемые приставки</b> – zu ставится между приставкой и корнем.<br>✅ <b>zu + Infinitiv vs. dass</b> – если подлежащее разное, используем dass.</p>
 <h3>Видео</h3>
-<div class="guide-media"><a href="https://www.youtube.com/watch?v=lFDSTMTrC3Q" target="_blank" rel="noopener noreferrer">Смотреть видео на YouTube</a></div>
+<div class="guide-media"><a href="https://www.youtube.com/watch?v=lFDSTMTrC3Q" target="_blank" rel="noopener noreferrer">Смотреть видео на YouTube</a></div>
 
 
 
 
 
 <h3><b>Упражнение</b></h3>
-<p>Заполни пропуски, вставляя <b>zu</b>, где это необходимо. В некоторых предложениях <b>zu</b> не нужно.</p>
+<p>Заполни пропуски, вставляя <b>zu</b>, где это необходимо. В некоторых предложениях <b>zu</b> не нужно.</p>
 <ol>
 <li>Ich habe vor, morgen früh aufzustehen und joggen  gehen.</li>
 <li>Er kann sehr gut Auto  fahren.</li>
@@ -171,35 +171,31 @@ e:I[45844,["$2","$3","$4","$5"],"SiteSearch"]
 <li>Wir planen, im Sommer ans Meer <b>zu</b> fahren.</li>
 <li>Ich sehe ihn im Garten arbeiten.</li>
 </ol>
-</details>18:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[["$","$L1b",null,{"id":"g-083","guide":{"title":"Конструкции с zu","kind":"grammar","level":"B1","html":"$1c","materials":[],"meta":"Недели 13–15"}}],["$L1d","$L1e"],"$L1f"]}],"p":"$@20","v":null,"s":"$10"}}]]
-16:[["children",{"s":{"n":"id","t":"d","k":"g-083","s":[]},"h":96,"d":{"r":["$","$1","c",{"children":[null,["$","$L8",null,{"parallelRouterKey":"children","template":["$","$Lb",null,{}]}]]}],"p":"$@17","v":"$13","s":"$10"},"c":"$Q18"}]]
-14:[["children",{"s":"view","h":96,"d":{"r":["$","$1","c",{"children":[null,["$","$L8",null,{"parallelRouterKey":"children","template":["$","$Lb",null,{}]}]]}],"p":"$@15","v":"$13","s":"$10"},"c":"$Q16"}]]
-11:[["children",{"s":"guide","h":96,"d":{"r":["$","$1","c",{"children":[null,["$","$L8",null,{"parallelRouterKey":"children","template":["$","$Lb",null,{}]}]]}],"p":"$@12","v":"$13","s":"$10"},"c":"$Q14"}]]
-0:{"t":{"t":{"s":"","h":80,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/stellas-demo/_next/static/chunks/2iwv-g99f3uh3.css","precedence":"next"}],["$","link","1",{"rel":"stylesheet","href":"/stellas-demo/_next/static/chunks/2xhk0b49uen51.css","precedence":"next"}],["$","script","script-0",{"src":"/stellas-demo/_next/static/chunks/2pg0wpbuiq14j.js","async":true}],["$","script","script-1",{"src":"/stellas-demo/_next/static/chunks/1wfgr7x-c8-c7.js","async":true}],["$","script","script-2",{"src":"/stellas-demo/_next/static/chunks/1m93nd7er6dht.js","async":true}],["$","script","script-3",{"src":"/stellas-demo/_next/static/chunks/2sho1jp7cnr9q.js","async":true}]],["$","html",null,{"lang":"ru","data-brand":"stellas","children":["$","body",null,{"children":[["$","$L6",null,{}],["$","$L7",null,{"children":["$","$L8",null,{"parallelRouterKey":"children","error":"$a","errorStyles":[],"errorScripts":[["$","script","script-0",{"src":"/stellas-demo/_next/static/chunks/3zs1iga1tih_5.js","async":true}]],"template":["$","$Lb",null,{}],"notFound":[["$","div",null,{"className":"relative flex min-h-dvh flex-col items-center justify-center gap-16 px-16 py-24","children":[["$","div",null,{"aria-hidden":true,"className":"fixed inset-0 -z-10 bg-(image:--gradient-app)"}],["$","main",null,{"className":"flex w-full max-w-(--grid-narrow) flex-col gap-16","children":[["$","div",null,{"className":"flex flex-wrap items-center justify-between gap-12","children":[["$","span",null,{"className":"flex items-center gap-12","children":[["$","span",null,{"aria-hidden":true,"className":"flex size-[30px] shrink-0 items-center justify-center rounded-sm bg-accent text-small-strong text-on-accent","children":"S"}],["$","span",null,{"className":"text-body-strong","children":"Stellas"}]]}],["$","span",null,{"className":"inline-flex min-h-[26px] w-fit shrink-0 items-center gap-4 rounded-tag px-8 text-caption bg-warn text-warn","children":[["$","$Lc",null,{"icon":{"name":"info","size":24,"node":[["circle",{"cx":"12","cy":"12","r":"10","key":"1mglay"}],["path",{"d":"M12 16v-4","key":"1dtifu"}],["path",{"d":"M12 8h.01","key":"e9boi3"}]]},"className":"size-[14px]","aria-hidden":true,"strokeWidth":2}],"Демо: данные никуда не отправляются"]}]]}],["$","section",null,{"className":"flex min-w-0 flex-col gap-12 rounded-lg p-20 md:p-24 bg-surface shadow-[inset_0_0_0_1px_var(--border-card)]","children":[["$","div",null,{"className":"flex flex-col gap-8","children":["$undefined",["$","h1",null,{"className":"text-h1","children":"Такой страницы нет"}],false,["$","p",null,{"className":"card-description text-body text-secondary","children":"Возможно, ссылка устарела."}]]}],["$","$Ld",null,{"href":"/plan","className":"inline-flex h-[46px] items-center justify-center gap-8 rounded-button text-center text-body-strong transition-[color,background-color,transform] active:scale-[0.98] btn-primary bg-accent px-20 text-on-accent hover:bg-accent-hover w-full","children":["$undefined","К плану"]}]]}]]}]]}],[]]}]}],["$","$Le",null,{}]]}]}]]}],"p":"$@f","v":null,"s":"$10"},"c":"$Q11"},"h":{"r":["$","$1","h",{"children":[null,["$","$L22",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1, viewport-fit=cover"}]]}],["$","$L24",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$25",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Конструкции с zu, B1 · Stellas"}],["$","meta","1",{"name":"description","content":"Конструкции с zu: разбор темы уровня B1 с примерами и проверкой. Немецкий для русскоязычных."}],["$","meta","2",{"name":"robots","content":"noindex, nofollow"}],["$","link","3",{"rel":"canonical","href":"https://stellasdeutsch-dev.github.io/stellas-demo/guide/view/g-083/"}],["$","meta","4",{"property":"og:title","content":"Конструкции с zu, B1 · Stellas"}],["$","meta","5",{"property":"og:description","content":"Конструкции с zu: разбор темы уровня B1 с примерами и проверкой. Немецкий для русскоязычных."}],["$","meta","6",{"property":"og:url","content":"https://stellasdeutsch-dev.github.io/stellas-demo/guide/view/g-083/"}],["$","meta","7",{"property":"og:image","content":"https://stellasdeutsch-dev.github.io/stellas-demo/og.png"}],["$","meta","8",{"property":"og:image:width","content":"1200"}],["$","meta","9",{"property":"og:image:height","content":"630"}],"$L26","$L27","$L28","$L29","$L2a","$L2b","$L2c","$L2d","$L2e","$L2f","$L30"]}]}],null]}],null]}],"p":"$@31","v":null,"s":"$10"}},"a":"$@32","u":"$@33","b":"bruv43QquELjjfK6Ucu8_"}
-34:I[26441,["$2","$3","$4","$5"],"OutletBoundary"]
-36:I[5634,["$2","$3","$4","$5"],"IconMark"]
+</details>17:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[["$","$L1b",null,{"id":"g-083","guide":{"title":"Конструкции с zu","kind":"grammar","level":"B1","html":"$1c","materials":[],"meta":"Недели 13–15"}}],["$L1d","$L1e","$L1f"],"$L20"]}],"p":"$@21","v":null,"s":"$f"}}]]
+15:[["children",{"s":{"n":"id","t":"d","k":"g-083","s":[]},"h":96,"d":{"r":["$","$1","c",{"children":[null,["$","$L8",null,{"parallelRouterKey":"children","template":["$","$Lb",null,{}]}]]}],"p":"$@16","v":"$12","s":"$f"},"c":"$Q17"}]]
+13:[["children",{"s":"view","h":96,"d":{"r":["$","$1","c",{"children":[null,["$","$L8",null,{"parallelRouterKey":"children","template":["$","$Lb",null,{}]}]]}],"p":"$@14","v":"$12","s":"$f"},"c":"$Q15"}]]
+10:[["children",{"s":"guide","h":96,"d":{"r":["$","$1","c",{"children":[null,["$","$L8",null,{"parallelRouterKey":"children","template":["$","$Lb",null,{}]}]]}],"p":"$@11","v":"$12","s":"$f"},"c":"$Q13"}]]
+0:{"t":{"t":{"s":"","h":80,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/stellas-demo/_next/static/chunks/2iwv-g99f3uh3.css","precedence":"next"}],["$","link","1",{"rel":"stylesheet","href":"/stellas-demo/_next/static/chunks/2lqmg5_cht6g6.css","precedence":"next"}],["$","script","script-0",{"src":"/stellas-demo/_next/static/chunks/235rnqc3m7p9z.js","async":true}],["$","script","script-1",{"src":"/stellas-demo/_next/static/chunks/3__54lrzeitma.js","async":true}],["$","script","script-2",{"src":"/stellas-demo/_next/static/chunks/1-n_h4b_4l5cz.js","async":true}],["$","script","script-3",{"src":"/stellas-demo/_next/static/chunks/0758mbnqtmdq2.js","async":true}]],["$","html",null,{"lang":"ru","data-brand":"stellas","children":["$","body",null,{"children":[["$","$L6",null,{}],["$","$L7",null,{"children":["$","$L8",null,{"parallelRouterKey":"children","error":"$a","errorStyles":[],"errorScripts":[["$","script","script-0",{"src":"/stellas-demo/_next/static/chunks/3zs1iga1tih_5.js","async":true}]],"template":["$","$Lb",null,{}],"notFound":[["$","div",null,{"className":"relative flex min-h-dvh flex-col items-center justify-center gap-16 px-16 py-24","children":[["$","div",null,{"aria-hidden":true,"className":"fixed inset-0 -z-10 bg-(image:--gradient-app)"}],["$","main",null,{"className":"flex w-full max-w-(--grid-narrow) flex-col gap-16","children":[["$","div",null,{"className":"flex flex-wrap items-center justify-between gap-12","children":[["$","span",null,{"className":"flex items-center gap-12","children":[["$","span",null,{"aria-hidden":true,"className":"flex size-[30px] shrink-0 items-center justify-center rounded-sm bg-accent text-small-strong text-on-accent","children":"S"}],["$","span",null,{"className":"text-body-strong","children":"Stellas"}]]}],null]}],["$","section",null,{"className":"flex min-w-0 flex-col gap-12 rounded-lg p-20 md:p-24 bg-surface shadow-[inset_0_0_0_1px_var(--border-card)]","children":[["$","div",null,{"className":"flex flex-col gap-8","children":["$undefined",["$","h1",null,{"className":"text-h1","children":"Такой страницы нет"}],false,["$","p",null,{"className":"card-description text-body text-secondary","children":"Возможно, ссылка устарела."}]]}],["$","$Lc",null,{"href":"/plan","className":"inline-flex h-[46px] items-center justify-center gap-8 rounded-button text-center text-body-strong transition-[color,background-color,transform] active:scale-[0.98] btn-primary bg-accent px-20 text-on-accent hover:bg-accent-hover w-full","children":["$undefined","К плану"]}]]}]]}]]}],[]]}]}],["$","$Ld",null,{}]]}]}]]}],"p":"$@e","v":null,"s":"$f"},"c":"$Q10"},"h":{"r":["$","$1","h",{"children":[null,["$","$L23",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1, viewport-fit=cover"}]]}],["$","$L25",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$26",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Конструкции с zu, B1 · Stellas"}],["$","meta","1",{"name":"description","content":"Конструкции с zu: разбор темы уровня B1 с примерами и проверкой. Немецкий для русскоязычных."}],["$","meta","2",{"name":"robots","content":"noindex, nofollow"}],["$","link","3",{"rel":"canonical","href":"https://stellasdeutsch-dev.github.io/stellas-demo/guide/view/g-083/"}],["$","meta","4",{"property":"og:title","content":"Конструкции с zu, B1 · Stellas"}],["$","meta","5",{"property":"og:description","content":"Конструкции с zu: разбор темы уровня B1 с примерами и проверкой. Немецкий для русскоязычных."}],["$","meta","6",{"property":"og:url","content":"https://stellasdeutsch-dev.github.io/stellas-demo/guide/view/g-083/"}],["$","meta","7",{"property":"og:image","content":"https://stellasdeutsch-dev.github.io/stellas-demo/og.png"}],["$","meta","8",{"property":"og:image:width","content":"1200"}],["$","meta","9",{"property":"og:image:height","content":"630"}],["$","meta","10",{"property":"og:image:alt","content":"Stellas"}],["$","meta","11",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","12",{"name":"twitter:title","content":"Конструкции с zu, B1 · Stellas"}],["$","meta","13",{"name":"twitter:description","content":"Конструкции с zu: разбор темы уровня B1 с примерами и проверкой. Немецкий для русскоязычных."}],["$","meta","14",{"name":"twitter:image","content":"https://stellasdeutsch-dev.github.io/stellas-demo/og.png"}],"$L27","$L28","$L29","$L2a","$L2b","$L2c"]}]}],null]}],null]}],"p":"$@2d","v":null,"s":"$f"}},"a":"$@2e","u":"$@2f","b":"Z1MB63IS6D2T9t2JfuMjo"}
+30:I[26441,["$2","$3","$4","$5"],"OutletBoundary"]
+32:I[5634,["$2","$3","$4","$5"],"IconMark"]
 1d:["$","script","script-0",{"src":"/stellas-demo/_next/static/chunks/2wk6ae8a8vsvq.js","async":true}]
-1e:["$","script","script-1",{"src":"/stellas-demo/_next/static/chunks/1g5sqb8pbs411.js","async":true}]
-1f:["$","$L34",null,{"children":["$","$25",null,{"name":"Next.MetadataOutlet","children":"$@35"}]}]
-26:["$","meta","10",{"property":"og:image:alt","content":"Stellas"}]
-27:["$","meta","11",{"name":"twitter:card","content":"summary_large_image"}]
-28:["$","meta","12",{"name":"twitter:title","content":"Конструкции с zu, B1 · Stellas"}]
-29:["$","meta","13",{"name":"twitter:description","content":"Конструкции с zu: разбор темы уровня B1 с примерами и проверкой. Немецкий для русскоязычных."}]
-2a:["$","meta","14",{"name":"twitter:image","content":"https://stellasdeutsch-dev.github.io/stellas-demo/og.png"}]
-2b:["$","meta","15",{"name":"twitter:image:alt","content":"Stellas"}]
-2c:["$","meta","16",{"name":"twitter:image:width","content":"1200"}]
-2d:["$","meta","17",{"name":"twitter:image:height","content":"630"}]
-2e:["$","link","18",{"rel":"icon","href":"/stellas-demo/icon.svg"}]
-2f:["$","link","19",{"rel":"apple-touch-icon","href":"/stellas-demo/apple-touch-icon.png"}]
-30:["$","$L36","20",{}]
-10:300
-35:null
-33:true
-10:C
-32:0
-17:"$undefined"
-15:"$undefined"
-12:"$undefined"
-f:"$undefined"
-31:"$undefined"
-20:"$undefined"
+1e:["$","script","script-1",{"src":"/stellas-demo/_next/static/chunks/3z2lir-p6fx-4.js","async":true}]
+1f:["$","script","script-2",{"src":"/stellas-demo/_next/static/chunks/2gzpc6yo97yic.js","async":true}]
+20:["$","$L30",null,{"children":["$","$26",null,{"name":"Next.MetadataOutlet","children":"$@31"}]}]
+27:["$","meta","15",{"name":"twitter:image:alt","content":"Stellas"}]
+28:["$","meta","16",{"name":"twitter:image:width","content":"1200"}]
+29:["$","meta","17",{"name":"twitter:image:height","content":"630"}]
+2a:["$","link","18",{"rel":"icon","href":"/stellas-demo/icon.svg"}]
+2b:["$","link","19",{"rel":"apple-touch-icon","href":"/stellas-demo/apple-touch-icon.png"}]
+2c:["$","$L32","20",{}]
+f:300
+31:null
+2f:true
+f:C
+2e:0
+16:"$undefined"
+14:"$undefined"
+11:"$undefined"
+e:"$undefined"
+2d:"$undefined"
+21:"$undefined"

@@ -1,39 +1,39 @@
 1:"$Sreact.fragment"
-2:"/stellas-demo/_next/static/chunks/2pg0wpbuiq14j.js"
-3:"/stellas-demo/_next/static/chunks/1wfgr7x-c8-c7.js"
-4:"/stellas-demo/_next/static/chunks/1m93nd7er6dht.js"
-5:"/stellas-demo/_next/static/chunks/2sho1jp7cnr9q.js"
+2:"/stellas-demo/_next/static/chunks/235rnqc3m7p9z.js"
+3:"/stellas-demo/_next/static/chunks/3__54lrzeitma.js"
+4:"/stellas-demo/_next/static/chunks/1-n_h4b_4l5cz.js"
+5:"/stellas-demo/_next/static/chunks/0758mbnqtmdq2.js"
 6:I[32818,["$2","$3","$4","$5"],"TimeTracker"]
 7:I[47168,["$2","$3","$4","$5"],"LiveProvider"]
 8:I[77511,["$2","$3","$4","$5"],"default"]
 9:"/stellas-demo/_next/static/chunks/3zs1iga1tih_5.js"
 a:I[58298,["$2","$3","$4","$5","$9"],"default"]
 b:I[82787,["$2","$3","$4","$5"],"default"]
-c:I[2819,["$2","$3","$4","$5"],"default"]
-d:I[64482,["$2","$3","$4","$5"],""]
-e:I[45844,["$2","$3","$4","$5"],"SiteSearch"]
-15:I[26441,["$2","$3","$4","$5"],"OutletBoundary"]
-16:"$Sreact.suspense"
-18:"ViewportBoundary"
-19:I[26441,["$2","$3","$4","$5"],"$18"]
-1b:"MetadataBoundary"
-1c:I[26441,["$2","$3","$4","$5"],"$1b"]
-1e:"/stellas-demo/_next/static/chunks/2_k8b0b3vhuty.js"
-1f:I[63491,["$2","$3","$4","$5","$1e"],"default"]
+c:I[64482,["$2","$3","$4","$5"],""]
+d:I[45844,["$2","$3","$4","$5"],"SiteSearch"]
+14:I[26441,["$2","$3","$4","$5"],"OutletBoundary"]
+15:"$Sreact.suspense"
+17:"ViewportBoundary"
+18:I[26441,["$2","$3","$4","$5"],"$17"]
+1a:"MetadataBoundary"
+1b:I[26441,["$2","$3","$4","$5"],"$1a"]
+1d:"/stellas-demo/_next/static/chunks/2_k8b0b3vhuty.js"
+1e:I[63491,["$2","$3","$4","$5","$1d"],"default"]
 :HL["/stellas-demo/_next/static/chunks/2iwv-g99f3uh3.css","style"]
-:HL["/stellas-demo/_next/static/chunks/2xhk0b49uen51.css","style"]
+:HL["/stellas-demo/_next/static/chunks/2lqmg5_cht6g6.css","style"]
 :HC["/",""]
-10:X
-13:[["children",{"s":"__PAGE__","h":512,"d":{"r":["$","$1","c",{"children":["$L14",[["$","script","script-0",{"src":"/stellas-demo/_next/static/chunks/2wk6ae8a8vsvq.js","async":true,"nonce":"$undefined"}],["$","script","script-1",{"src":"/stellas-demo/_next/static/chunks/1g5sqb8pbs411.js","async":true,"nonce":"$undefined"}]],["$","$L15",null,{"children":["$","$16",null,{"name":"Next.MetadataOutlet","children":"$@17"}]}]]}],"p":false,"v":null}}]]
-12:[["children",{"s":{"n":"id","t":"d","k":"g-015","s":[]},"h":512,"d":{"r":["$","$1","c",{"children":[null,["$","$L8",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$Lb",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":"$10"},"c":"$Q13"}]]
-11:[["children",{"s":"view","h":512,"d":{"r":["$","$1","c",{"children":[null,["$","$L8",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$Lb",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":"$10"},"c":"$Q12"}]]
-f:[["children",{"s":"guide","h":512,"d":{"r":["$","$1","c",{"children":[null,["$","$L8",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$Lb",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":"$10"},"c":"$Q11"}]]
-0:{"P":null,"c":["","guide","view","g-015",""],"q":"","i":false,"t":{"t":{"s":"","h":528,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/stellas-demo/_next/static/chunks/2iwv-g99f3uh3.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","link","1",{"rel":"stylesheet","href":"/stellas-demo/_next/static/chunks/2xhk0b49uen51.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","script","script-0",{"src":"/stellas-demo/_next/static/chunks/2pg0wpbuiq14j.js","async":true,"nonce":"$undefined"}],["$","script","script-1",{"src":"/stellas-demo/_next/static/chunks/1wfgr7x-c8-c7.js","async":true,"nonce":"$undefined"}],["$","script","script-2",{"src":"/stellas-demo/_next/static/chunks/1m93nd7er6dht.js","async":true,"nonce":"$undefined"}],["$","script","script-3",{"src":"/stellas-demo/_next/static/chunks/2sho1jp7cnr9q.js","async":true,"nonce":"$undefined"}]],["$","html",null,{"lang":"ru","data-brand":"stellas","children":["$","body",null,{"children":[["$","$L6",null,{}],["$","$L7",null,{"children":["$","$L8",null,{"parallelRouterKey":"children","error":"$a","errorStyles":[],"errorScripts":[["$","script","script-0",{"src":"/stellas-demo/_next/static/chunks/3zs1iga1tih_5.js","async":true,"nonce":"$undefined"}]],"template":["$","$Lb",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[["$","div",null,{"className":"relative flex min-h-dvh flex-col items-center justify-center gap-16 px-16 py-24","children":[["$","div",null,{"aria-hidden":true,"className":"fixed inset-0 -z-10 bg-(image:--gradient-app)"}],["$","main",null,{"className":"flex w-full max-w-(--grid-narrow) flex-col gap-16","children":[["$","div",null,{"className":"flex flex-wrap items-center justify-between gap-12","children":[["$","span",null,{"className":"flex items-center gap-12","children":[["$","span",null,{"aria-hidden":true,"className":"flex size-[30px] shrink-0 items-center justify-center rounded-sm bg-accent text-small-strong text-on-accent","children":"S"}],["$","span",null,{"className":"text-body-strong","children":"Stellas"}]]}],["$","span",null,{"className":"inline-flex min-h-[26px] w-fit shrink-0 items-center gap-4 rounded-tag px-8 text-caption bg-warn text-warn","children":[["$","$Lc",null,{"ref":"$undefined","icon":{"name":"info","size":24,"node":[["circle",{"cx":"12","cy":"12","r":"10","key":"1mglay"}],["path",{"d":"M12 16v-4","key":"1dtifu"}],["path",{"d":"M12 8h.01","key":"e9boi3"}]]},"className":"size-[14px]","aria-hidden":true,"strokeWidth":2}],"Демо: данные никуда не отправляются"]}]]}],["$","section",null,{"className":"flex min-w-0 flex-col gap-12 rounded-lg p-20 md:p-24 bg-surface shadow-[inset_0_0_0_1px_var(--border-card)]","children":[["$","div",null,{"className":"flex flex-col gap-8","children":["$undefined",["$","h1",null,{"className":"text-h1","children":"Такой страницы нет"}],false,["$","p",null,{"className":"card-description text-body text-secondary","children":"Возможно, ссылка устарела."}]]}],["$","$Ld",null,{"href":"/plan","className":"inline-flex h-[46px] items-center justify-center gap-8 rounded-button text-center text-body-strong transition-[color,background-color,transform] active:scale-[0.98] btn-primary bg-accent px-20 text-on-accent hover:bg-accent-hover w-full","children":["$undefined","К плану"]}]]}]]}]]}],[]],"forbidden":"$undefined","unauthorized":"$undefined"}]}],["$","$Le",null,{}]]}]}]]}],"p":false,"v":null},"c":"$Qf"},"h":{"r":["$","$1","h",{"children":[null,["$","$L19",null,{"children":"$L1a"}],["$","$L1c",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$16",null,{"name":"Next.Metadata","children":"$L1d"}]}],null]}],null]}],"p":false,"v":null}},"m":"$undefined","G":["$1f",[["$","link","0",{"rel":"stylesheet","href":"/stellas-demo/_next/static/chunks/2iwv-g99f3uh3.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","link","1",{"rel":"stylesheet","href":"/stellas-demo/_next/static/chunks/2xhk0b49uen51.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]]],"S":true,"r":"$undefined","s":"$undefined","a":"$undefined","l":"$undefined","p":"$undefined","d":"$undefined","b":"bruv43QquELjjfK6Ucu8_"}
-20:"/stellas-demo/_next/static/chunks/2wk6ae8a8vsvq.js"
-21:"/stellas-demo/_next/static/chunks/1g5sqb8pbs411.js"
-22:I[343,["$2","$3","$4","$5","$20","$21"],"GuideView"]
-10:C
-23:T2077,<div class="guide-media"><a href="https://gemini.google.com/share/6bd2547854e6" target="_blank" rel="noopener noreferrer">Разбор в чате Gemini</a></div>
+f:X
+12:[["children",{"s":"__PAGE__","h":512,"d":{"r":["$","$1","c",{"children":["$L13",[["$","script","script-0",{"src":"/stellas-demo/_next/static/chunks/2wk6ae8a8vsvq.js","async":true,"nonce":"$undefined"}],["$","script","script-1",{"src":"/stellas-demo/_next/static/chunks/3z2lir-p6fx-4.js","async":true,"nonce":"$undefined"}],["$","script","script-2",{"src":"/stellas-demo/_next/static/chunks/2gzpc6yo97yic.js","async":true,"nonce":"$undefined"}]],["$","$L14",null,{"children":["$","$15",null,{"name":"Next.MetadataOutlet","children":"$@16"}]}]]}],"p":false,"v":null}}]]
+11:[["children",{"s":{"n":"id","t":"d","k":"g-015","s":[]},"h":512,"d":{"r":["$","$1","c",{"children":[null,["$","$L8",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$Lb",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":"$f"},"c":"$Q12"}]]
+10:[["children",{"s":"view","h":512,"d":{"r":["$","$1","c",{"children":[null,["$","$L8",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$Lb",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":"$f"},"c":"$Q11"}]]
+e:[["children",{"s":"guide","h":512,"d":{"r":["$","$1","c",{"children":[null,["$","$L8",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$Lb",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":"$f"},"c":"$Q10"}]]
+0:{"P":null,"c":["","guide","view","g-015",""],"q":"","i":false,"t":{"t":{"s":"","h":528,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/stellas-demo/_next/static/chunks/2iwv-g99f3uh3.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","link","1",{"rel":"stylesheet","href":"/stellas-demo/_next/static/chunks/2lqmg5_cht6g6.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","script","script-0",{"src":"/stellas-demo/_next/static/chunks/235rnqc3m7p9z.js","async":true,"nonce":"$undefined"}],["$","script","script-1",{"src":"/stellas-demo/_next/static/chunks/3__54lrzeitma.js","async":true,"nonce":"$undefined"}],["$","script","script-2",{"src":"/stellas-demo/_next/static/chunks/1-n_h4b_4l5cz.js","async":true,"nonce":"$undefined"}],["$","script","script-3",{"src":"/stellas-demo/_next/static/chunks/0758mbnqtmdq2.js","async":true,"nonce":"$undefined"}]],["$","html",null,{"lang":"ru","data-brand":"stellas","children":["$","body",null,{"children":[["$","$L6",null,{}],["$","$L7",null,{"children":["$","$L8",null,{"parallelRouterKey":"children","error":"$a","errorStyles":[],"errorScripts":[["$","script","script-0",{"src":"/stellas-demo/_next/static/chunks/3zs1iga1tih_5.js","async":true,"nonce":"$undefined"}]],"template":["$","$Lb",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[["$","div",null,{"className":"relative flex min-h-dvh flex-col items-center justify-center gap-16 px-16 py-24","children":[["$","div",null,{"aria-hidden":true,"className":"fixed inset-0 -z-10 bg-(image:--gradient-app)"}],["$","main",null,{"className":"flex w-full max-w-(--grid-narrow) flex-col gap-16","children":[["$","div",null,{"className":"flex flex-wrap items-center justify-between gap-12","children":[["$","span",null,{"className":"flex items-center gap-12","children":[["$","span",null,{"aria-hidden":true,"className":"flex size-[30px] shrink-0 items-center justify-center rounded-sm bg-accent text-small-strong text-on-accent","children":"S"}],["$","span",null,{"className":"text-body-strong","children":"Stellas"}]]}],null]}],["$","section",null,{"className":"flex min-w-0 flex-col gap-12 rounded-lg p-20 md:p-24 bg-surface shadow-[inset_0_0_0_1px_var(--border-card)]","children":[["$","div",null,{"className":"flex flex-col gap-8","children":["$undefined",["$","h1",null,{"className":"text-h1","children":"Такой страницы нет"}],false,["$","p",null,{"className":"card-description text-body text-secondary","children":"Возможно, ссылка устарела."}]]}],["$","$Lc",null,{"href":"/plan","className":"inline-flex h-[46px] items-center justify-center gap-8 rounded-button text-center text-body-strong transition-[color,background-color,transform] active:scale-[0.98] btn-primary bg-accent px-20 text-on-accent hover:bg-accent-hover w-full","children":["$undefined","К плану"]}]]}]]}]]}],[]],"forbidden":"$undefined","unauthorized":"$undefined"}]}],["$","$Ld",null,{}]]}]}]]}],"p":false,"v":null},"c":"$Qe"},"h":{"r":["$","$1","h",{"children":[null,["$","$L18",null,{"children":"$L19"}],["$","$L1b",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$15",null,{"name":"Next.Metadata","children":"$L1c"}]}],null]}],null]}],"p":false,"v":null}},"m":"$undefined","G":["$1e",[["$","link","0",{"rel":"stylesheet","href":"/stellas-demo/_next/static/chunks/2iwv-g99f3uh3.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","link","1",{"rel":"stylesheet","href":"/stellas-demo/_next/static/chunks/2lqmg5_cht6g6.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]]],"S":true,"r":"$undefined","s":"$undefined","a":"$undefined","l":"$undefined","p":"$undefined","d":"$undefined","b":"Z1MB63IS6D2T9t2JfuMjo"}
+1f:"/stellas-demo/_next/static/chunks/2wk6ae8a8vsvq.js"
+20:"/stellas-demo/_next/static/chunks/3z2lir-p6fx-4.js"
+21:"/stellas-demo/_next/static/chunks/2gzpc6yo97yic.js"
+22:I[343,["$2","$3","$4","$5","$1f","$20","$21"],"GuideView"]
+f:C
+23:T20a4,<div class="guide-media"><a href="https://gemini.google.com/share/6bd2547854e6" target="_blank" rel="noopener noreferrer">Разбор в чате Gemini</a></div>
 
 
 
@@ -47,10 +47,10 @@ f:[["children",{"s":"guide","h":512,"d":{"r":["$","$1","c",{"children":[null,["$
 
 
 
-<p>В немецком языке отрицание выражается различными способами в зависимости от того, что именно отрицается: действие, предмет или утверждение в целом. Важно помнить, что в немецком предложении <b>может быть только одно отрицание</b>.</p>
+<p>В немецком языке отрицание выражается различными способами в зависимости от того, что именно отрицается: действие, предмет или утверждение в целом. Важно помнить, что в немецком предложении <b>может быть только одно отрицание</b>.</p>
 <hr>
 <h2>1. <b>Отрицательное слово </b><i><b>nein</b></i></h2>
-<p><i>Nein</i> используется как самостоятельное слово, чаще всего в ответах на вопросы.</p>
+<p><i>Nein</i> используется как самостоятельное слово, чаще всего в ответах на вопросы.</p>
 <p><b>Пример:</b></p>
 <ul>
 <li>Möchten Sie diesen Platz nehmen?</li>
@@ -62,14 +62,14 @@ f:[["children",{"s":"guide","h":512,"d":{"r":["$","$1","c",{"children":[null,["$
 <p><b>Пример:</b></p>
 <ul>
 <li>Warst du gestern nicht an der Uni?</li>
-<li>Doch, ich war gestern an der Uni.<i>(Ты вчера не был в университете? — Нет, был.)</i></li>
+<li>Doch, ich war gestern an der Uni.<i>(Ты вчера не был в университете? — Нет, был.)</i></li>
 </ul>
 <hr>
 <h3>3. <b>Отрицательный артикль </b><i><b>kein</b></i><b> / </b><i><b>keine</b></i></h3>
 <p>Артикль <i>kein</i> используется для отрицания существительных, чаще всего переводится как «никакой», «не».</p>
 <p><b>Пример:</b></p>
 <ul>
-<li>Ich kaufe noch keinen Mantel.<i>(Я еще не купила никакого пальто.)</i></li>
+<li>Ich kaufe noch keinen Mantel.<i>(Я еще не купила никакого пальто.)</i></li>
 </ul>
 <p><i>Kein</i> склоняется так же, как неопределенный артикль.</p>
 <div class="guide-table"><table> <tr> <td> Род </td> <td> Nominativ </td> <td> Akkusativ </td> <td> Dativ </td> <td> Genitiv </td> </tr> <tr> <td> Мужской </td> <td> kein </td> <td> keinen </td> <td> keinem </td> <td> keines </td> </tr> <tr> <td> Средний </td> <td> kein </td> <td> kein </td> <td> keinem </td> <td> keines </td> </tr> <tr> <td> Женский </td> <td> keine </td> <td> keine </td> <td> keiner </td> <td> keiner </td> </tr> <tr> <td> Мн. число </td> <td> keine </td> <td> keine </td> <td> keinen (+n) </td> <td> keiner </td> </tr> </table></div>
@@ -86,20 +86,20 @@ f:[["children",{"s":"guide","h":512,"d":{"r":["$","$1","c",{"children":[null,["$
 <li>целых предложений.</li>
 </ul>
 <h3><b>Позиция </b><i><b>nicht</b></i><b>:</b></h3>
-<p>1️⃣ Если <i>nicht</i> отрицает <b>глагол</b>, оно ставится в конец предложения.</p>
+<p>1️⃣ Если <i>nicht</i> отрицает <b>глагол</b>, оно ставится в конец предложения.</p>
 <p><b>Пример:</b></p>
 <ul>
-<li>Ich gehe heute in die Schule nicht.<i>(Я сегодня не иду в школу.)</i></li>
+<li>Ich gehe heute in die Schule nicht.<i>(Я сегодня не иду в школу.)</i></li>
 </ul>
 <p>2️⃣ Если <i>nicht</i> отрицает <b>другие части речи</b>, оно стоит перед отрицаемым словом.</p>
 <p><b>Пример:</b></p>
 <ul>
-<li>Nicht so viele Blumen wachsen in unserem Garten.<i>(Не так уж много цветов растет в нашем саду.)</i></li>
+<li>Nicht so viele Blumen wachsen in unserem Garten.<i>(Не так уж много цветов растет в нашем саду.)</i></li>
 </ul>
 <hr>
 <h3>5. <b>Отрицательные слова</b></h3>
-<p>Эти слова используются для усиленного отрицания и могут стоять в предложении самостоятельно.</p>
-<div class="guide-table"><table> <tr> <td> <b>Отрицательное слово</b> </td> <td> <b>Перевод</b> </td> <td> <b>Пример</b> </td> <td> <b>Перевод</b> </td> </tr> <tr> <td> <b>nie</b> </td> <td> никогда </td> <td> Ich habe nie dieses Buch gelesen. </td> <td> Я никогда не читал эту книгу. </td> </tr> <tr> <td> <b>nichts</b> </td> <td> ничто, ничего </td> <td> Ich habe gestern nichts gehört. </td> <td> Я вчера ничего не слышал. </td> </tr> <tr> <td> <b>niemals</b> </td> <td> никогда, ни разу </td> <td> Niemals war ich im Ausland. </td> <td> Я никогда не был за границей. </td> </tr> <tr> <td> <b>niemand</b> </td> <td> никто </td> <td> Niemand sagt uns diese Wörter. </td> <td> Никто не говорит нам эти слова. </td> </tr> </table></div>
+<p>Эти слова используются для усиленного отрицания и могут стоять в предложении самостоятельно.</p>
+<div class="guide-table"><table> <tr> <td> <b>Отрицательное слово</b> </td> <td> <b>Перевод</b> </td> <td> <b>Пример</b> </td> <td> <b>Перевод</b> </td> </tr> <tr> <td> <b>nie</b> </td> <td> никогда </td> <td> Ich habe nie dieses Buch gelesen. </td> <td> Я никогда не читал эту книгу. </td> </tr> <tr> <td> <b>nichts</b> </td> <td> ничто, ничего </td> <td> Ich habe gestern nichts gehört. </td> <td> Я вчера ничего не слышал. </td> </tr> <tr> <td> <b>niemals</b> </td> <td> никогда, ни разу </td> <td> Niemals war ich im Ausland. </td> <td> Я никогда не был за границей. </td> </tr> <tr> <td> <b>niemand</b> </td> <td> никто </td> <td> Niemand sagt uns diese Wörter. </td> <td> Никто не говорит нам эти слова. </td> </tr> </table></div>
 
 
 
@@ -115,22 +115,22 @@ f:[["children",{"s":"guide","h":512,"d":{"r":["$","$1","c",{"children":[null,["$
 
 <hr>
 <h3>Краткие советы:</h3>
-<p>1️⃣ Всегда используйте только <b>одно отрицание</b> в немецком предложении. Например:</p>
+<p>1️⃣ Всегда используйте только <b>одно отрицание</b> в немецком предложении. Например:</p>
 <ul>
-<li>Ich habe nichts gehört. <i>(Я ничего не слышал.)</i></li>
+<li>Ich habe nichts gehört. <i>(Я ничего не слышал.)</i></li>
 </ul>
-<p>2️⃣ Для существительных используйте <i>kein</i> / <i>keine</i>, а для действий и прилагательных – <i>nicht</i>.</p>
-<p>3️⃣ Помните, что <i>doch</i> отменяет отрицание, отвечая на вопрос с отрицанием.</p>
-<p>Теперь попробуйте составить предложения с отрицаниями, чтобы попрактиковаться!</p>
+<p>2️⃣ Для существительных используйте <i>kein</i> / <i>keine</i>, а для действий и прилагательных – <i>nicht</i>.</p>
+<p>3️⃣ Помните, что <i>doch</i> отменяет отрицание, отвечая на вопрос с отрицанием.</p>
+<p>Теперь попробуйте составить предложения с отрицаниями, чтобы попрактиковаться!</p>
 <h3>Видео</h3>
-<div class="guide-media"><a href="https://www.youtube.com/watch?v=fIinuYbhcZo" target="_blank" rel="noopener noreferrer">Смотреть видео на YouTube</a></div>
+<div class="guide-media"><a href="https://www.youtube.com/watch?v=fIinuYbhcZo" target="_blank" rel="noopener noreferrer">Смотреть видео на YouTube</a></div>
 
 
 
 
 
 <h3>Упражнение: Вставьте правильное отрицание</h3>
-<p>Выберите <b>не, kein, doch, nein, никогда/ничто</b> так, чтобы предложение было грамматически правильным и логичным.</p>
+<p>Выберите <b>не, kein, doch, nein, никогда/ничто</b> так, чтобы предложение было грамматически правильным и логичным.</p>
 <ol>
 <li>Ich habe gestern ___ gegessen. (ничего)</li>
 <li>Hast du den Film gesehen? – ___! (отмена отрицания)</li>
@@ -138,29 +138,29 @@ f:[["children",{"s":"guide","h":512,"d":{"r":["$","$1","c",{"children":[null,["$
 <li>___ war ich so müde. (никогда)</li>
 <li>Möchten Sie Kaffee? – ___, danke. (нет)</li>
 <li>Er liest ___ das Buch, sondern spielt draußen. (не)</li>
-<li>Im Garten wachsen ___ Blumen. (не так много)</li>
+<li>Im Garten wachsen ___ Blumen. (не так много)</li>
 </ol>
 <hr>
-<h3>Ответы с объяснениями в стиле Backdoor</h3><details><summary>Показать ответы</summary>
+<h3>Ответы с объяснениями в стиле Backdoor</h3><details><summary>Показать ответы</summary>
 <ol>
 <li><b>Ich habe gestern nichts gegessen.</b><ul>
-<li><i>Объяснение:</i> Отрицание действия → используем <b>nichts</b> → стоит на месте дополнения.</li>
+<li><i>Объяснение:</i> Отрицание действия → используем <b>nichts</b> → стоит на месте дополнения.</li>
 </ul>
 </li>
 <li><b>Doch!</b><ul>
-<li><i>Объяснение:</i> Вопрос уже с отрицанием → <b>doch</b> отменяет его.</li>
+<li><i>Объяснение:</i> Вопрос уже с отрицанием → <b>doch</b> отменяет его.</li>
 </ul>
 </li>
 <li><b>Wir haben kein Auto.</b><ul>
-<li><i>Объяснение:</i> Отрицание существительного → <b>kein</b> → согласуется с родом существительного (Neutrum: das Auto → kein).</li>
+<li><i>Объяснение:</i> Отрицание существительного → <b>kein</b> → согласуется с родом существительного (Neutrum: das Auto → kein).</li>
 </ul>
 </li>
 <li><b>Nie war ich so müde.</b><ul>
-<li><i>Объяснение:</i> Усиленное отрицание → <b>nie</b> ставим в начале предложения для акцента.</li>
+<li><i>Объяснение:</i> Усиленное отрицание → <b>nie</b> ставим в начале предложения для акцента.</li>
 </ul>
 </li>
 <li><b>Nein, danke.</b><ul>
-<li><i>Объяснение:</i> Простой отказ на вопрос → <b>nein</b> как самостоятельное слово.</li>
+<li><i>Объяснение:</i> Простой отказ на вопрос → <b>nein</b> как самостоятельное слово.</li>
 </ul>
 </li>
 <li><b>Er liest nicht das Buch, sondern spielt draußen.</b><ul>
@@ -172,8 +172,8 @@ f:[["children",{"s":"guide","h":512,"d":{"r":["$","$1","c",{"children":[null,["$
 </ul>
 </li>
 </ol>
-</details>14:["$","$L22",null,{"id":"g-015","guide":{"title":"Отрицание: nicht или kein","kind":"grammar","level":"A1","html":"$23","materials":[],"meta":"Недели 3–4"}}]
-1a:[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1, viewport-fit=cover"}]]
+</details>13:["$","$L22",null,{"id":"g-015","guide":{"title":"Отрицание: nicht или kein","kind":"grammar","level":"A1","html":"$23","materials":[],"meta":"Недели 3–4"}}]
+19:[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1, viewport-fit=cover"}]]
 24:I[5634,["$2","$3","$4","$5"],"IconMark"]
-17:null
-1d:[["$","title","0",{"children":"Отрицание: nicht или kein, A1 · Stellas"}],["$","meta","1",{"name":"description","content":"Отрицание: nicht или kein: разбор темы уровня A1 с примерами и проверкой. Немецкий для русскоязычных."}],["$","meta","2",{"name":"robots","content":"noindex, nofollow"}],["$","link","3",{"rel":"canonical","href":"https://stellasdeutsch-dev.github.io/stellas-demo/guide/view/g-015/"}],["$","meta","4",{"property":"og:title","content":"Отрицание: nicht или kein, A1 · Stellas"}],["$","meta","5",{"property":"og:description","content":"Отрицание: nicht или kein: разбор темы уровня A1 с примерами и проверкой. Немецкий для русскоязычных."}],["$","meta","6",{"property":"og:url","content":"https://stellasdeutsch-dev.github.io/stellas-demo/guide/view/g-015/"}],["$","meta","7",{"property":"og:image","content":"https://stellasdeutsch-dev.github.io/stellas-demo/og.png"}],["$","meta","8",{"property":"og:image:width","content":"1200"}],["$","meta","9",{"property":"og:image:height","content":"630"}],["$","meta","10",{"property":"og:image:alt","content":"Stellas"}],["$","meta","11",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","12",{"name":"twitter:title","content":"Отрицание: nicht или kein, A1 · Stellas"}],["$","meta","13",{"name":"twitter:description","content":"Отрицание: nicht или kein: разбор темы уровня A1 с примерами и проверкой. Немецкий для русскоязычных."}],["$","meta","14",{"name":"twitter:image","content":"https://stellasdeutsch-dev.github.io/stellas-demo/og.png"}],["$","meta","15",{"name":"twitter:image:alt","content":"Stellas"}],["$","meta","16",{"name":"twitter:image:width","content":"1200"}],["$","meta","17",{"name":"twitter:image:height","content":"630"}],["$","link","18",{"rel":"icon","href":"/stellas-demo/icon.svg"}],["$","link","19",{"rel":"apple-touch-icon","href":"/stellas-demo/apple-touch-icon.png"}],["$","$L24","20",{}]]
+16:null
+1c:[["$","title","0",{"children":"Отрицание: nicht или kein, A1 · Stellas"}],["$","meta","1",{"name":"description","content":"Отрицание: nicht или kein: разбор темы уровня A1 с примерами и проверкой. Немецкий для русскоязычных."}],["$","meta","2",{"name":"robots","content":"noindex, nofollow"}],["$","link","3",{"rel":"canonical","href":"https://stellasdeutsch-dev.github.io/stellas-demo/guide/view/g-015/"}],["$","meta","4",{"property":"og:title","content":"Отрицание: nicht или kein, A1 · Stellas"}],["$","meta","5",{"property":"og:description","content":"Отрицание: nicht или kein: разбор темы уровня A1 с примерами и проверкой. Немецкий для русскоязычных."}],["$","meta","6",{"property":"og:url","content":"https://stellasdeutsch-dev.github.io/stellas-demo/guide/view/g-015/"}],["$","meta","7",{"property":"og:image","content":"https://stellasdeutsch-dev.github.io/stellas-demo/og.png"}],["$","meta","8",{"property":"og:image:width","content":"1200"}],["$","meta","9",{"property":"og:image:height","content":"630"}],["$","meta","10",{"property":"og:image:alt","content":"Stellas"}],["$","meta","11",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","12",{"name":"twitter:title","content":"Отрицание: nicht или kein, A1 · Stellas"}],["$","meta","13",{"name":"twitter:description","content":"Отрицание: nicht или kein: разбор темы уровня A1 с примерами и проверкой. Немецкий для русскоязычных."}],["$","meta","14",{"name":"twitter:image","content":"https://stellasdeutsch-dev.github.io/stellas-demo/og.png"}],["$","meta","15",{"name":"twitter:image:alt","content":"Stellas"}],["$","meta","16",{"name":"twitter:image:width","content":"1200"}],["$","meta","17",{"name":"twitter:image:height","content":"630"}],["$","link","18",{"rel":"icon","href":"/stellas-demo/icon.svg"}],["$","link","19",{"rel":"apple-touch-icon","href":"/stellas-demo/apple-touch-icon.png"}],["$","$L24","20",{}]]

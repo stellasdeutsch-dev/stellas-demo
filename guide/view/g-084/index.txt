@@ -1,61 +1,61 @@
 1:"$Sreact.fragment"
-2:"/stellas-demo/_next/static/chunks/2pg0wpbuiq14j.js"
-3:"/stellas-demo/_next/static/chunks/1wfgr7x-c8-c7.js"
-4:"/stellas-demo/_next/static/chunks/1m93nd7er6dht.js"
-5:"/stellas-demo/_next/static/chunks/2sho1jp7cnr9q.js"
+2:"/stellas-demo/_next/static/chunks/235rnqc3m7p9z.js"
+3:"/stellas-demo/_next/static/chunks/3__54lrzeitma.js"
+4:"/stellas-demo/_next/static/chunks/1-n_h4b_4l5cz.js"
+5:"/stellas-demo/_next/static/chunks/0758mbnqtmdq2.js"
 6:I[32818,["$2","$3","$4","$5"],"TimeTracker"]
 7:I[47168,["$2","$3","$4","$5"],"LiveProvider"]
 8:I[77511,["$2","$3","$4","$5"],"default"]
 9:"/stellas-demo/_next/static/chunks/3zs1iga1tih_5.js"
 a:I[58298,["$2","$3","$4","$5","$9"],"default"]
 b:I[82787,["$2","$3","$4","$5"],"default"]
-c:I[2819,["$2","$3","$4","$5"],"default"]
-d:I[64482,["$2","$3","$4","$5"],""]
-e:I[45844,["$2","$3","$4","$5"],"SiteSearch"]
-15:I[26441,["$2","$3","$4","$5"],"OutletBoundary"]
-16:"$Sreact.suspense"
-18:"ViewportBoundary"
-19:I[26441,["$2","$3","$4","$5"],"$18"]
-1b:"MetadataBoundary"
-1c:I[26441,["$2","$3","$4","$5"],"$1b"]
-1e:"/stellas-demo/_next/static/chunks/2_k8b0b3vhuty.js"
-1f:I[63491,["$2","$3","$4","$5","$1e"],"default"]
+c:I[64482,["$2","$3","$4","$5"],""]
+d:I[45844,["$2","$3","$4","$5"],"SiteSearch"]
+14:I[26441,["$2","$3","$4","$5"],"OutletBoundary"]
+15:"$Sreact.suspense"
+17:"ViewportBoundary"
+18:I[26441,["$2","$3","$4","$5"],"$17"]
+1a:"MetadataBoundary"
+1b:I[26441,["$2","$3","$4","$5"],"$1a"]
+1d:"/stellas-demo/_next/static/chunks/2_k8b0b3vhuty.js"
+1e:I[63491,["$2","$3","$4","$5","$1d"],"default"]
 :HL["/stellas-demo/_next/static/chunks/2iwv-g99f3uh3.css","style"]
-:HL["/stellas-demo/_next/static/chunks/2xhk0b49uen51.css","style"]
+:HL["/stellas-demo/_next/static/chunks/2lqmg5_cht6g6.css","style"]
 :HC["/",""]
-10:X
-13:[["children",{"s":"__PAGE__","h":512,"d":{"r":["$","$1","c",{"children":["$L14",[["$","script","script-0",{"src":"/stellas-demo/_next/static/chunks/2wk6ae8a8vsvq.js","async":true,"nonce":"$undefined"}],["$","script","script-1",{"src":"/stellas-demo/_next/static/chunks/1g5sqb8pbs411.js","async":true,"nonce":"$undefined"}]],["$","$L15",null,{"children":["$","$16",null,{"name":"Next.MetadataOutlet","children":"$@17"}]}]]}],"p":false,"v":null}}]]
-12:[["children",{"s":{"n":"id","t":"d","k":"g-084","s":[]},"h":512,"d":{"r":["$","$1","c",{"children":[null,["$","$L8",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$Lb",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":"$10"},"c":"$Q13"}]]
-11:[["children",{"s":"view","h":512,"d":{"r":["$","$1","c",{"children":[null,["$","$L8",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$Lb",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":"$10"},"c":"$Q12"}]]
-f:[["children",{"s":"guide","h":512,"d":{"r":["$","$1","c",{"children":[null,["$","$L8",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$Lb",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":"$10"},"c":"$Q11"}]]
-0:{"P":null,"c":["","guide","view","g-084",""],"q":"","i":false,"t":{"t":{"s":"","h":528,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/stellas-demo/_next/static/chunks/2iwv-g99f3uh3.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","link","1",{"rel":"stylesheet","href":"/stellas-demo/_next/static/chunks/2xhk0b49uen51.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","script","script-0",{"src":"/stellas-demo/_next/static/chunks/2pg0wpbuiq14j.js","async":true,"nonce":"$undefined"}],["$","script","script-1",{"src":"/stellas-demo/_next/static/chunks/1wfgr7x-c8-c7.js","async":true,"nonce":"$undefined"}],["$","script","script-2",{"src":"/stellas-demo/_next/static/chunks/1m93nd7er6dht.js","async":true,"nonce":"$undefined"}],["$","script","script-3",{"src":"/stellas-demo/_next/static/chunks/2sho1jp7cnr9q.js","async":true,"nonce":"$undefined"}]],["$","html",null,{"lang":"ru","data-brand":"stellas","children":["$","body",null,{"children":[["$","$L6",null,{}],["$","$L7",null,{"children":["$","$L8",null,{"parallelRouterKey":"children","error":"$a","errorStyles":[],"errorScripts":[["$","script","script-0",{"src":"/stellas-demo/_next/static/chunks/3zs1iga1tih_5.js","async":true,"nonce":"$undefined"}]],"template":["$","$Lb",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[["$","div",null,{"className":"relative flex min-h-dvh flex-col items-center justify-center gap-16 px-16 py-24","children":[["$","div",null,{"aria-hidden":true,"className":"fixed inset-0 -z-10 bg-(image:--gradient-app)"}],["$","main",null,{"className":"flex w-full max-w-(--grid-narrow) flex-col gap-16","children":[["$","div",null,{"className":"flex flex-wrap items-center justify-between gap-12","children":[["$","span",null,{"className":"flex items-center gap-12","children":[["$","span",null,{"aria-hidden":true,"className":"flex size-[30px] shrink-0 items-center justify-center rounded-sm bg-accent text-small-strong text-on-accent","children":"S"}],["$","span",null,{"className":"text-body-strong","children":"Stellas"}]]}],["$","span",null,{"className":"inline-flex min-h-[26px] w-fit shrink-0 items-center gap-4 rounded-tag px-8 text-caption bg-warn text-warn","children":[["$","$Lc",null,{"ref":"$undefined","icon":{"name":"info","size":24,"node":[["circle",{"cx":"12","cy":"12","r":"10","key":"1mglay"}],["path",{"d":"M12 16v-4","key":"1dtifu"}],["path",{"d":"M12 8h.01","key":"e9boi3"}]]},"className":"size-[14px]","aria-hidden":true,"strokeWidth":2}],"Демо: данные никуда не отправляются"]}]]}],["$","section",null,{"className":"flex min-w-0 flex-col gap-12 rounded-lg p-20 md:p-24 bg-surface shadow-[inset_0_0_0_1px_var(--border-card)]","children":[["$","div",null,{"className":"flex flex-col gap-8","children":["$undefined",["$","h1",null,{"className":"text-h1","children":"Такой страницы нет"}],false,["$","p",null,{"className":"card-description text-body text-secondary","children":"Возможно, ссылка устарела."}]]}],["$","$Ld",null,{"href":"/plan","className":"inline-flex h-[46px] items-center justify-center gap-8 rounded-button text-center text-body-strong transition-[color,background-color,transform] active:scale-[0.98] btn-primary bg-accent px-20 text-on-accent hover:bg-accent-hover w-full","children":["$undefined","К плану"]}]]}]]}]]}],[]],"forbidden":"$undefined","unauthorized":"$undefined"}]}],["$","$Le",null,{}]]}]}]]}],"p":false,"v":null},"c":"$Qf"},"h":{"r":["$","$1","h",{"children":[null,["$","$L19",null,{"children":"$L1a"}],["$","$L1c",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$16",null,{"name":"Next.Metadata","children":"$L1d"}]}],null]}],null]}],"p":false,"v":null}},"m":"$undefined","G":["$1f",[["$","link","0",{"rel":"stylesheet","href":"/stellas-demo/_next/static/chunks/2iwv-g99f3uh3.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","link","1",{"rel":"stylesheet","href":"/stellas-demo/_next/static/chunks/2xhk0b49uen51.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]]],"S":true,"r":"$undefined","s":"$undefined","a":"$undefined","l":"$undefined","p":"$undefined","d":"$undefined","b":"bruv43QquELjjfK6Ucu8_"}
-20:"/stellas-demo/_next/static/chunks/2wk6ae8a8vsvq.js"
-21:"/stellas-demo/_next/static/chunks/1g5sqb8pbs411.js"
-22:I[343,["$2","$3","$4","$5","$20","$21"],"GuideView"]
-10:C
-23:T2955,<div class="guide-callout">
+f:X
+12:[["children",{"s":"__PAGE__","h":512,"d":{"r":["$","$1","c",{"children":["$L13",[["$","script","script-0",{"src":"/stellas-demo/_next/static/chunks/2wk6ae8a8vsvq.js","async":true,"nonce":"$undefined"}],["$","script","script-1",{"src":"/stellas-demo/_next/static/chunks/3z2lir-p6fx-4.js","async":true,"nonce":"$undefined"}],["$","script","script-2",{"src":"/stellas-demo/_next/static/chunks/2gzpc6yo97yic.js","async":true,"nonce":"$undefined"}]],["$","$L14",null,{"children":["$","$15",null,{"name":"Next.MetadataOutlet","children":"$@16"}]}]]}],"p":false,"v":null}}]]
+11:[["children",{"s":{"n":"id","t":"d","k":"g-084","s":[]},"h":512,"d":{"r":["$","$1","c",{"children":[null,["$","$L8",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$Lb",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":"$f"},"c":"$Q12"}]]
+10:[["children",{"s":"view","h":512,"d":{"r":["$","$1","c",{"children":[null,["$","$L8",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$Lb",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":"$f"},"c":"$Q11"}]]
+e:[["children",{"s":"guide","h":512,"d":{"r":["$","$1","c",{"children":[null,["$","$L8",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$Lb",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":"$f"},"c":"$Q10"}]]
+0:{"P":null,"c":["","guide","view","g-084",""],"q":"","i":false,"t":{"t":{"s":"","h":528,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/stellas-demo/_next/static/chunks/2iwv-g99f3uh3.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","link","1",{"rel":"stylesheet","href":"/stellas-demo/_next/static/chunks/2lqmg5_cht6g6.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","script","script-0",{"src":"/stellas-demo/_next/static/chunks/235rnqc3m7p9z.js","async":true,"nonce":"$undefined"}],["$","script","script-1",{"src":"/stellas-demo/_next/static/chunks/3__54lrzeitma.js","async":true,"nonce":"$undefined"}],["$","script","script-2",{"src":"/stellas-demo/_next/static/chunks/1-n_h4b_4l5cz.js","async":true,"nonce":"$undefined"}],["$","script","script-3",{"src":"/stellas-demo/_next/static/chunks/0758mbnqtmdq2.js","async":true,"nonce":"$undefined"}]],["$","html",null,{"lang":"ru","data-brand":"stellas","children":["$","body",null,{"children":[["$","$L6",null,{}],["$","$L7",null,{"children":["$","$L8",null,{"parallelRouterKey":"children","error":"$a","errorStyles":[],"errorScripts":[["$","script","script-0",{"src":"/stellas-demo/_next/static/chunks/3zs1iga1tih_5.js","async":true,"nonce":"$undefined"}]],"template":["$","$Lb",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[["$","div",null,{"className":"relative flex min-h-dvh flex-col items-center justify-center gap-16 px-16 py-24","children":[["$","div",null,{"aria-hidden":true,"className":"fixed inset-0 -z-10 bg-(image:--gradient-app)"}],["$","main",null,{"className":"flex w-full max-w-(--grid-narrow) flex-col gap-16","children":[["$","div",null,{"className":"flex flex-wrap items-center justify-between gap-12","children":[["$","span",null,{"className":"flex items-center gap-12","children":[["$","span",null,{"aria-hidden":true,"className":"flex size-[30px] shrink-0 items-center justify-center rounded-sm bg-accent text-small-strong text-on-accent","children":"S"}],["$","span",null,{"className":"text-body-strong","children":"Stellas"}]]}],null]}],["$","section",null,{"className":"flex min-w-0 flex-col gap-12 rounded-lg p-20 md:p-24 bg-surface shadow-[inset_0_0_0_1px_var(--border-card)]","children":[["$","div",null,{"className":"flex flex-col gap-8","children":["$undefined",["$","h1",null,{"className":"text-h1","children":"Такой страницы нет"}],false,["$","p",null,{"className":"card-description text-body text-secondary","children":"Возможно, ссылка устарела."}]]}],["$","$Lc",null,{"href":"/plan","className":"inline-flex h-[46px] items-center justify-center gap-8 rounded-button text-center text-body-strong transition-[color,background-color,transform] active:scale-[0.98] btn-primary bg-accent px-20 text-on-accent hover:bg-accent-hover w-full","children":["$undefined","К плану"]}]]}]]}]]}],[]],"forbidden":"$undefined","unauthorized":"$undefined"}]}],["$","$Ld",null,{}]]}]}]]}],"p":false,"v":null},"c":"$Qe"},"h":{"r":["$","$1","h",{"children":[null,["$","$L18",null,{"children":"$L19"}],["$","$L1b",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$15",null,{"name":"Next.Metadata","children":"$L1c"}]}],null]}],null]}],"p":false,"v":null}},"m":"$undefined","G":["$1e",[["$","link","0",{"rel":"stylesheet","href":"/stellas-demo/_next/static/chunks/2iwv-g99f3uh3.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","link","1",{"rel":"stylesheet","href":"/stellas-demo/_next/static/chunks/2lqmg5_cht6g6.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]]],"S":true,"r":"$undefined","s":"$undefined","a":"$undefined","l":"$undefined","p":"$undefined","d":"$undefined","b":"Z1MB63IS6D2T9t2JfuMjo"}
+1f:"/stellas-demo/_next/static/chunks/2wk6ae8a8vsvq.js"
+20:"/stellas-demo/_next/static/chunks/3z2lir-p6fx-4.js"
+21:"/stellas-demo/_next/static/chunks/2gzpc6yo97yic.js"
+22:I[343,["$2","$3","$4","$5","$1f","$20","$21"],"GuideView"]
+f:C
+23:T2973,<div class="guide-callout">
 
 
-<p><b>Короткий гайд в PDF:</b> <a href="https://drive.google.com/file/d/1vyoneUsbcX_3b0diC2zHJH8-Q07WI4uD/view" target="_blank" rel="noopener noreferrer">Partizip I und II — открыть</a></p>
+<p><b>Короткий гайд в PDF:</b> <a href="https://drive.google.com/file/d/1vyoneUsbcX_3b0diC2zHJH8-Q07WI4uD/view" target="_blank" rel="noopener noreferrer">Partizip I und II — открыть</a></p>
 </div>
 
 
 
 
 
-<div class="guide-media"><a href="https://gemini.google.com/share/0efc8f8645b8" target="_blank" rel="noopener noreferrer">Разбор в чате Gemini</a></div>
+<div class="guide-media"><a href="https://gemini.google.com/share/0efc8f8645b8" target="_blank" rel="noopener noreferrer">Разбор в чате Gemini</a></div>
 
 
 
-<p><b>Что такое Partizip I и Partizip II?</b></p>
+<p><b>Что такое Partizip I и Partizip II?</b></p>
 <p>В немецком языке есть две формы причастий:</p>
 <ul>
 <li><b>Partizip I</b> (причастие настоящего времени) — показывает незавершенное действие (например, &quot;идущий&quot;, &quot;пишущий&quot;).</li>
 <li><b>Partizip II</b> (причастие прошедшего времени) — показывает завершенное действие (например, &quot;написанный&quot;, &quot;прочитанный&quot;).</li>
 </ul>
-<p>Обе формы причастий могут использоваться как <b>прилагательные</b>, <b>деепричастия</b> и <b>временные формы</b>.</p>
+<p>Обе формы причастий могут использоваться как <b>прилагательные</b>, <b>деепричастия</b> и <b>временные формы</b>.</p>
 <hr>
-<h2><b>Образование Partizip I и Partizip II</b></h2>
+<h2><b>Образование Partizip I и Partizip II</b></h2>
 <h3><b>1. Образование Partizip I</b></h3>
 <p>Форма Partizip I образуется очень просто: <b>к инфинитиву добавляется окончание -d</b>.</p>
 <div class="guide-table"><table> <tr> <td> Инфинитив </td> <td> Partizip I </td> </tr> <tr> <td> gehen (идти) </td> <td> gehend (идущий) </td> </tr> <tr> <td> malen (рисовать) </td> <td> malend (рисующий) </td> </tr> <tr> <td> schreiben (писать) </td> <td> schreibend (пишущий) </td> </tr> </table></div>
@@ -67,19 +67,19 @@ f:[["children",{"s":"guide","h":512,"d":{"r":["$","$1","c",{"children":[null,["$
 <blockquote>
 
 
-<p>Примеры в предложении:</p>
+<p>Примеры в предложении:</p>
 <ul>
 <li><b>Das weinende Kind</b> – плачущий ребенок.</li>
 <li><b>Die spielenden Kinder</b> – играющие дети.</li>
-<li><b>Eine auf dem Tisch stehende Tasse</b> – стоящая на столе чашка.</li>
+<li><b>Eine auf dem Tisch stehende Tasse</b> – стоящая на столе чашка.</li>
 </ul>
 </blockquote>
 
 
 
 <h3><b>2. Образование Partizip II</b></h3>
-<p>Форма Partizip II образуется по-разному в зависимости от глагола.</p>
-<div class="guide-table"><table> <tr> <td> Глаголы </td> <td> Правило образования Partizip II </td> <td> Примеры </td> </tr> <tr> <td> <b>Правильные глаголы</b> </td> <td> ge- + основа глагола + -t </td> <td> machen → <b>gemacht</b> (сделанный) </td> </tr> <tr> <td> <b>Неправильные глаголы</b> </td> <td> ge- + измененный корень + -en </td> <td> sehen → <b>gesehen</b> (увиденный) </td> </tr> <tr> <td> <b>Глаголы с отделяемыми приставками</b> </td> <td> приставка + ge- + основа + -t/-en </td> <td> ankommen → <b>angekommen</b> (прибывший) </td> </tr> <tr> <td> <b>Глаголы без ge- (на -ieren и с неотделяемыми приставками)</b> </td> <td> основа + -t/-en </td> <td> studieren → <b>studiert</b> (изученный) </td> </tr> </table></div>
+<p>Форма Partizip II образуется по-разному в зависимости от глагола.</p>
+<div class="guide-table"><table> <tr> <td> Глаголы </td> <td> Правило образования Partizip II </td> <td> Примеры </td> </tr> <tr> <td> <b>Правильные глаголы</b> </td> <td> ge- + основа глагола + -t </td> <td> machen → <b>gemacht</b> (сделанный) </td> </tr> <tr> <td> <b>Неправильные глаголы</b> </td> <td> ge- + измененный корень + -en </td> <td> sehen → <b>gesehen</b> (увиденный) </td> </tr> <tr> <td> <b>Глаголы с отделяемыми приставками</b> </td> <td> приставка + ge- + основа + -t/-en </td> <td> ankommen → <b>angekommen</b> (прибывший) </td> </tr> <tr> <td> <b>Глаголы без ge- (на -ieren и с неотделяемыми приставками)</b> </td> <td> основа + -t/-en </td> <td> studieren → <b>studiert</b> (изученный) </td> </tr> </table></div>
 
 
 
@@ -88,7 +88,7 @@ f:[["children",{"s":"guide","h":512,"d":{"r":["$","$1","c",{"children":[null,["$
 <blockquote>
 
 
-<p>Примеры в предложении:</p>
+<p>Примеры в предложении:</p>
 <ul>
 <li><b>Das geschriebene Buch</b> – написанная книга.</li>
 <li><b>Der gekochte Tee</b> – заваренный чай.</li>
@@ -99,11 +99,11 @@ f:[["children",{"s":"guide","h":512,"d":{"r":["$","$1","c",{"children":[null,["$
 
 
 <hr>
-<h2><b>Как используется Partizip I и Partizip II?</b></h2>
-<h3><b>1. Partizip I в предложении</b></h3>
+<h2><b>Как используется Partizip I и Partizip II?</b></h2>
+<h3><b>1. Partizip I в предложении</b></h3>
 <h3><b>Как прилагательное</b></h3>
 <ul>
-<li><b>Ein weinendes Kind sitzt auf der Bank.</b> – Плачущий ребенок сидит на скамейке.</li>
+<li><b>Ein weinendes Kind sitzt auf der Bank.</b> – Плачущий ребенок сидит на скамейке.</li>
 <li><b>Die singende Frau ist meine Lehrerin.</b> – Поющая женщина – моя учительница.</li>
 </ul>
 <blockquote>
@@ -121,21 +121,21 @@ f:[["children",{"s":"guide","h":512,"d":{"r":["$","$1","c",{"children":[null,["$
 
 <h3><b>Как деепричастие (что делая?)</b></h3>
 <ul>
-<li><b>Er geht lachend die Straße entlang.</b> – Он идет по улице, смеясь.</li>
+<li><b>Er geht lachend die Straße entlang.</b> – Он идет по улице, смеясь.</li>
 <li><b>Das Kind schläft weinend.</b> – Ребенок спит, плача.</li>
 </ul>
 <blockquote>
 
 
-<p>Немцы редко используют Partizip I в таком значении. Они предпочитают конструкции типа:</p>
+<p>Немцы редко используют Partizip I в таком значении. Они предпочитают конструкции типа:</p>
 <ul>
-<li><b>Er geht und lacht.</b> – Он идет и смеется.</li>
+<li><b>Er geht und lacht.</b> – Он идет и смеется.</li>
 </ul>
 </blockquote>
 
 
 
-<h3><b>2. Partizip II в предложении</b></h3>
+<h3><b>2. Partizip II в предложении</b></h3>
 <h3><b>Как прилагательное</b></h3>
 <ul>
 <li><b>Das reparierte Auto fährt wieder.</b> – Отремонтированная машина снова едет.</li>
@@ -171,7 +171,7 @@ f:[["children",{"s":"guide","h":512,"d":{"r":["$","$1","c",{"children":[null,["$
 
 
 <hr>
-<h2><b>Сравнение Partizip I и Partizip II</b></h2>
+<h2><b>Сравнение Partizip I и Partizip II</b></h2>
 <div class="guide-table"><table> <tr> <td> Причастие </td> <td> Значение </td> <td> Примеры </td> </tr> <tr> <td> <b>Partizip I</b> </td> <td> Незавершенное действие ("делающий") </td> <td> ein <b>schreibender</b> Mann (пишущий мужчина) </td> </tr> <tr> <td> <b>Partizip II</b> </td> <td> Завершенное действие ("написанный") </td> <td> ein <b>geschriebenes</b> Buch (написанная книга) </td> </tr> </table></div>
 
 
@@ -196,7 +196,7 @@ f:[["children",{"s":"guide","h":512,"d":{"r":["$","$1","c",{"children":[null,["$
 
 <hr>
 <h2><b>Дополнительная конструкция: zu + Partizip I</b></h2>
-<p>В редких случаях Partizip I можно использовать с частицей <b>zu</b>. Эта конструкция означает &quot;что-то, что нужно сделать&quot;:</p>
+<p>В редких случаях Partizip I можно использовать с частицей <b>zu</b>. Эта конструкция означает &quot;что-то, что нужно сделать&quot;:</p>
 <ul>
 <li><b>Eine zu erledigende Aufgabe</b> – Задача, которую нужно выполнить.</li>
 <li><b>Ein zu lesendes Buch</b> – Книга, которую нужно прочитать.</li>
@@ -207,17 +207,17 @@ f:[["children",{"s":"guide","h":512,"d":{"r":["$","$1","c",{"children":[null,["$
 </ul>
 <hr>
 <h2><b>Вывод</b></h2>
-<p>✅ <b>Partizip I</b> показывает <b>незавершенное действие</b> и используется как прилагательное или деепричастие (например, &quot;плачущий ребенок&quot;).<br>✅ <b>Partizip II</b> показывает <b>завершенное действие</b> и используется как прилагательное или деепричастие (например, &quot;прочитанная книга&quot;).<br>✅ <b>В пассивном значении</b> Partizip I можно использовать только с <b>zu</b> (например, &quot;eine zu reparierende Maschine&quot;).</p>
-<p>Теперь вы точно знаете, как использовать Partizip I и Partizip II! 🚀</p>
+<p>✅ <b>Partizip I</b> показывает <b>незавершенное действие</b> и используется как прилагательное или деепричастие (например, &quot;плачущий ребенок&quot;).<br>✅ <b>Partizip II</b> показывает <b>завершенное действие</b> и используется как прилагательное или деепричастие (например, &quot;прочитанная книга&quot;).<br>✅ <b>В пассивном значении</b> Partizip I можно использовать только с <b>zu</b> (например, &quot;eine zu reparierende Maschine&quot;).</p>
+<p>Теперь вы точно знаете, как использовать Partizip I и Partizip II! 🚀</p>
 <h3>Видео</h3>
-<div class="guide-media"><a href="https://www.youtube.com/watch?v=M9u1MJ9Z0OU" target="_blank" rel="noopener noreferrer">Смотреть видео на YouTube</a></div>
+<div class="guide-media"><a href="https://www.youtube.com/watch?v=M9u1MJ9Z0OU" target="_blank" rel="noopener noreferrer">Смотреть видео на YouTube</a></div>
 
 
 
 
 
 <h3><b>Упражнение</b></h3>
-<p>Определи, какую форму нужно использовать — <b>Partizip I</b> или <b>Partizip II</b>, и вставь её в предложение. Склонение оформи правильно.</p>
+<p>Определи, какую форму нужно использовать — <b>Partizip I</b> или <b>Partizip II</b>, и вставь её в предложение. Склонение оформи правильно.</p>
 <ol>
 <li>Das  (lesen) Buch liegt auf dem Tisch.</li>
 <li>Der Mann spricht mit dem  (weinen) Kind.</li>
@@ -244,8 +244,8 @@ f:[["children",{"s":"guide","h":512,"d":{"r":["$","$1","c",{"children":[null,["$
 <li>Die Polizei fand den <b>fliehenden</b> Täter.</li>
 <li>Ich habe eine zu <b>machende</b> Aufgabe.</li>
 </ol>
-</details>14:["$","$L22",null,{"id":"g-084","guide":{"title":"Partizip I и Partizip II","kind":"grammar","level":"B1","html":"$23","materials":[],"meta":"Недели 13–15"}}]
-1a:[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1, viewport-fit=cover"}]]
+</details>13:["$","$L22",null,{"id":"g-084","guide":{"title":"Partizip I и Partizip II","kind":"grammar","level":"B1","html":"$23","materials":[],"meta":"Недели 13–15"}}]
+19:[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1, viewport-fit=cover"}]]
 24:I[5634,["$2","$3","$4","$5"],"IconMark"]
-17:null
-1d:[["$","title","0",{"children":"Partizip I и Partizip II, B1 · Stellas"}],["$","meta","1",{"name":"description","content":"Partizip I и Partizip II: разбор темы уровня B1 с примерами и проверкой. Немецкий для русскоязычных."}],["$","meta","2",{"name":"robots","content":"noindex, nofollow"}],["$","link","3",{"rel":"canonical","href":"https://stellasdeutsch-dev.github.io/stellas-demo/guide/view/g-084/"}],["$","meta","4",{"property":"og:title","content":"Partizip I и Partizip II, B1 · Stellas"}],["$","meta","5",{"property":"og:description","content":"Partizip I и Partizip II: разбор темы уровня B1 с примерами и проверкой. Немецкий для русскоязычных."}],["$","meta","6",{"property":"og:url","content":"https://stellasdeutsch-dev.github.io/stellas-demo/guide/view/g-084/"}],["$","meta","7",{"property":"og:image","content":"https://stellasdeutsch-dev.github.io/stellas-demo/og.png"}],["$","meta","8",{"property":"og:image:width","content":"1200"}],["$","meta","9",{"property":"og:image:height","content":"630"}],["$","meta","10",{"property":"og:image:alt","content":"Stellas"}],["$","meta","11",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","12",{"name":"twitter:title","content":"Partizip I и Partizip II, B1 · Stellas"}],["$","meta","13",{"name":"twitter:description","content":"Partizip I и Partizip II: разбор темы уровня B1 с примерами и проверкой. Немецкий для русскоязычных."}],["$","meta","14",{"name":"twitter:image","content":"https://stellasdeutsch-dev.github.io/stellas-demo/og.png"}],["$","meta","15",{"name":"twitter:image:alt","content":"Stellas"}],["$","meta","16",{"name":"twitter:image:width","content":"1200"}],["$","meta","17",{"name":"twitter:image:height","content":"630"}],["$","link","18",{"rel":"icon","href":"/stellas-demo/icon.svg"}],["$","link","19",{"rel":"apple-touch-icon","href":"/stellas-demo/apple-touch-icon.png"}],["$","$L24","20",{}]]
+16:null
+1c:[["$","title","0",{"children":"Partizip I и Partizip II, B1 · Stellas"}],["$","meta","1",{"name":"description","content":"Partizip I и Partizip II: разбор темы уровня B1 с примерами и проверкой. Немецкий для русскоязычных."}],["$","meta","2",{"name":"robots","content":"noindex, nofollow"}],["$","link","3",{"rel":"canonical","href":"https://stellasdeutsch-dev.github.io/stellas-demo/guide/view/g-084/"}],["$","meta","4",{"property":"og:title","content":"Partizip I и Partizip II, B1 · Stellas"}],["$","meta","5",{"property":"og:description","content":"Partizip I и Partizip II: разбор темы уровня B1 с примерами и проверкой. Немецкий для русскоязычных."}],["$","meta","6",{"property":"og:url","content":"https://stellasdeutsch-dev.github.io/stellas-demo/guide/view/g-084/"}],["$","meta","7",{"property":"og:image","content":"https://stellasdeutsch-dev.github.io/stellas-demo/og.png"}],["$","meta","8",{"property":"og:image:width","content":"1200"}],["$","meta","9",{"property":"og:image:height","content":"630"}],["$","meta","10",{"property":"og:image:alt","content":"Stellas"}],["$","meta","11",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","12",{"name":"twitter:title","content":"Partizip I и Partizip II, B1 · Stellas"}],["$","meta","13",{"name":"twitter:description","content":"Partizip I и Partizip II: разбор темы уровня B1 с примерами и проверкой. Немецкий для русскоязычных."}],["$","meta","14",{"name":"twitter:image","content":"https://stellasdeutsch-dev.github.io/stellas-demo/og.png"}],["$","meta","15",{"name":"twitter:image:alt","content":"Stellas"}],["$","meta","16",{"name":"twitter:image:width","content":"1200"}],["$","meta","17",{"name":"twitter:image:height","content":"630"}],["$","link","18",{"rel":"icon","href":"/stellas-demo/icon.svg"}],["$","link","19",{"rel":"apple-touch-icon","href":"/stellas-demo/apple-touch-icon.png"}],["$","$L24","20",{}]]

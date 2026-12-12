@@ -1,64 +1,64 @@
 1:"$Sreact.fragment"
-2:"/stellas-demo/_next/static/chunks/2pg0wpbuiq14j.js"
-3:"/stellas-demo/_next/static/chunks/1wfgr7x-c8-c7.js"
-4:"/stellas-demo/_next/static/chunks/1m93nd7er6dht.js"
-5:"/stellas-demo/_next/static/chunks/2sho1jp7cnr9q.js"
+2:"/stellas-demo/_next/static/chunks/235rnqc3m7p9z.js"
+3:"/stellas-demo/_next/static/chunks/3__54lrzeitma.js"
+4:"/stellas-demo/_next/static/chunks/1-n_h4b_4l5cz.js"
+5:"/stellas-demo/_next/static/chunks/0758mbnqtmdq2.js"
 6:I[32818,["$2","$3","$4","$5"],"TimeTracker"]
 7:I[47168,["$2","$3","$4","$5"],"LiveProvider"]
 8:I[77511,["$2","$3","$4","$5"],"default"]
 9:"/stellas-demo/_next/static/chunks/3zs1iga1tih_5.js"
 a:I[58298,["$2","$3","$4","$5","$9"],"default"]
 b:I[82787,["$2","$3","$4","$5"],"default"]
-c:I[2819,["$2","$3","$4","$5"],"default"]
-d:I[64482,["$2","$3","$4","$5"],""]
-e:I[45844,["$2","$3","$4","$5"],"SiteSearch"]
-15:I[26441,["$2","$3","$4","$5"],"OutletBoundary"]
-16:"$Sreact.suspense"
-18:"ViewportBoundary"
-19:I[26441,["$2","$3","$4","$5"],"$18"]
-1b:"MetadataBoundary"
-1c:I[26441,["$2","$3","$4","$5"],"$1b"]
-1e:"/stellas-demo/_next/static/chunks/2_k8b0b3vhuty.js"
-1f:I[63491,["$2","$3","$4","$5","$1e"],"default"]
+c:I[64482,["$2","$3","$4","$5"],""]
+d:I[45844,["$2","$3","$4","$5"],"SiteSearch"]
+14:I[26441,["$2","$3","$4","$5"],"OutletBoundary"]
+15:"$Sreact.suspense"
+17:"ViewportBoundary"
+18:I[26441,["$2","$3","$4","$5"],"$17"]
+1a:"MetadataBoundary"
+1b:I[26441,["$2","$3","$4","$5"],"$1a"]
+1d:"/stellas-demo/_next/static/chunks/2_k8b0b3vhuty.js"
+1e:I[63491,["$2","$3","$4","$5","$1d"],"default"]
 :HL["/stellas-demo/_next/static/chunks/2iwv-g99f3uh3.css","style"]
-:HL["/stellas-demo/_next/static/chunks/2xhk0b49uen51.css","style"]
+:HL["/stellas-demo/_next/static/chunks/2lqmg5_cht6g6.css","style"]
 :HC["/",""]
-10:X
-13:[["children",{"s":"__PAGE__","h":512,"d":{"r":["$","$1","c",{"children":["$L14",[["$","script","script-0",{"src":"/stellas-demo/_next/static/chunks/2wk6ae8a8vsvq.js","async":true,"nonce":"$undefined"}],["$","script","script-1",{"src":"/stellas-demo/_next/static/chunks/1g5sqb8pbs411.js","async":true,"nonce":"$undefined"}]],["$","$L15",null,{"children":["$","$16",null,{"name":"Next.MetadataOutlet","children":"$@17"}]}]]}],"p":false,"v":null}}]]
-12:[["children",{"s":{"n":"id","t":"d","k":"g-113","s":[]},"h":512,"d":{"r":["$","$1","c",{"children":[null,["$","$L8",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$Lb",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":"$10"},"c":"$Q13"}]]
-11:[["children",{"s":"view","h":512,"d":{"r":["$","$1","c",{"children":[null,["$","$L8",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$Lb",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":"$10"},"c":"$Q12"}]]
-f:[["children",{"s":"guide","h":512,"d":{"r":["$","$1","c",{"children":[null,["$","$L8",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$Lb",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":"$10"},"c":"$Q11"}]]
-0:{"P":null,"c":["","guide","view","g-113",""],"q":"","i":false,"t":{"t":{"s":"","h":528,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/stellas-demo/_next/static/chunks/2iwv-g99f3uh3.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","link","1",{"rel":"stylesheet","href":"/stellas-demo/_next/static/chunks/2xhk0b49uen51.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","script","script-0",{"src":"/stellas-demo/_next/static/chunks/2pg0wpbuiq14j.js","async":true,"nonce":"$undefined"}],["$","script","script-1",{"src":"/stellas-demo/_next/static/chunks/1wfgr7x-c8-c7.js","async":true,"nonce":"$undefined"}],["$","script","script-2",{"src":"/stellas-demo/_next/static/chunks/1m93nd7er6dht.js","async":true,"nonce":"$undefined"}],["$","script","script-3",{"src":"/stellas-demo/_next/static/chunks/2sho1jp7cnr9q.js","async":true,"nonce":"$undefined"}]],["$","html",null,{"lang":"ru","data-brand":"stellas","children":["$","body",null,{"children":[["$","$L6",null,{}],["$","$L7",null,{"children":["$","$L8",null,{"parallelRouterKey":"children","error":"$a","errorStyles":[],"errorScripts":[["$","script","script-0",{"src":"/stellas-demo/_next/static/chunks/3zs1iga1tih_5.js","async":true,"nonce":"$undefined"}]],"template":["$","$Lb",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[["$","div",null,{"className":"relative flex min-h-dvh flex-col items-center justify-center gap-16 px-16 py-24","children":[["$","div",null,{"aria-hidden":true,"className":"fixed inset-0 -z-10 bg-(image:--gradient-app)"}],["$","main",null,{"className":"flex w-full max-w-(--grid-narrow) flex-col gap-16","children":[["$","div",null,{"className":"flex flex-wrap items-center justify-between gap-12","children":[["$","span",null,{"className":"flex items-center gap-12","children":[["$","span",null,{"aria-hidden":true,"className":"flex size-[30px] shrink-0 items-center justify-center rounded-sm bg-accent text-small-strong text-on-accent","children":"S"}],["$","span",null,{"className":"text-body-strong","children":"Stellas"}]]}],["$","span",null,{"className":"inline-flex min-h-[26px] w-fit shrink-0 items-center gap-4 rounded-tag px-8 text-caption bg-warn text-warn","children":[["$","$Lc",null,{"ref":"$undefined","icon":{"name":"info","size":24,"node":[["circle",{"cx":"12","cy":"12","r":"10","key":"1mglay"}],["path",{"d":"M12 16v-4","key":"1dtifu"}],["path",{"d":"M12 8h.01","key":"e9boi3"}]]},"className":"size-[14px]","aria-hidden":true,"strokeWidth":2}],"Демо: данные никуда не отправляются"]}]]}],["$","section",null,{"className":"flex min-w-0 flex-col gap-12 rounded-lg p-20 md:p-24 bg-surface shadow-[inset_0_0_0_1px_var(--border-card)]","children":[["$","div",null,{"className":"flex flex-col gap-8","children":["$undefined",["$","h1",null,{"className":"text-h1","children":"Такой страницы нет"}],false,["$","p",null,{"className":"card-description text-body text-secondary","children":"Возможно, ссылка устарела."}]]}],["$","$Ld",null,{"href":"/plan","className":"inline-flex h-[46px] items-center justify-center gap-8 rounded-button text-center text-body-strong transition-[color,background-color,transform] active:scale-[0.98] btn-primary bg-accent px-20 text-on-accent hover:bg-accent-hover w-full","children":["$undefined","К плану"]}]]}]]}]]}],[]],"forbidden":"$undefined","unauthorized":"$undefined"}]}],["$","$Le",null,{}]]}]}]]}],"p":false,"v":null},"c":"$Qf"},"h":{"r":["$","$1","h",{"children":[null,["$","$L19",null,{"children":"$L1a"}],["$","$L1c",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$16",null,{"name":"Next.Metadata","children":"$L1d"}]}],null]}],null]}],"p":false,"v":null}},"m":"$undefined","G":["$1f",[["$","link","0",{"rel":"stylesheet","href":"/stellas-demo/_next/static/chunks/2iwv-g99f3uh3.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","link","1",{"rel":"stylesheet","href":"/stellas-demo/_next/static/chunks/2xhk0b49uen51.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]]],"S":true,"r":"$undefined","s":"$undefined","a":"$undefined","l":"$undefined","p":"$undefined","d":"$undefined","b":"bruv43QquELjjfK6Ucu8_"}
-20:"/stellas-demo/_next/static/chunks/2wk6ae8a8vsvq.js"
-21:"/stellas-demo/_next/static/chunks/1g5sqb8pbs411.js"
-22:I[343,["$2","$3","$4","$5","$20","$21"],"GuideView"]
-10:C
-23:T243a,<div class="guide-media"><a href="https://gemini.google.com/share/0d4dc04d8bf7" target="_blank" rel="noopener noreferrer">Разбор в чате Gemini</a></div>
+f:X
+12:[["children",{"s":"__PAGE__","h":512,"d":{"r":["$","$1","c",{"children":["$L13",[["$","script","script-0",{"src":"/stellas-demo/_next/static/chunks/2wk6ae8a8vsvq.js","async":true,"nonce":"$undefined"}],["$","script","script-1",{"src":"/stellas-demo/_next/static/chunks/3z2lir-p6fx-4.js","async":true,"nonce":"$undefined"}],["$","script","script-2",{"src":"/stellas-demo/_next/static/chunks/2gzpc6yo97yic.js","async":true,"nonce":"$undefined"}]],["$","$L14",null,{"children":["$","$15",null,{"name":"Next.MetadataOutlet","children":"$@16"}]}]]}],"p":false,"v":null}}]]
+11:[["children",{"s":{"n":"id","t":"d","k":"g-113","s":[]},"h":512,"d":{"r":["$","$1","c",{"children":[null,["$","$L8",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$Lb",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":"$f"},"c":"$Q12"}]]
+10:[["children",{"s":"view","h":512,"d":{"r":["$","$1","c",{"children":[null,["$","$L8",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$Lb",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":"$f"},"c":"$Q11"}]]
+e:[["children",{"s":"guide","h":512,"d":{"r":["$","$1","c",{"children":[null,["$","$L8",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$Lb",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":"$f"},"c":"$Q10"}]]
+0:{"P":null,"c":["","guide","view","g-113",""],"q":"","i":false,"t":{"t":{"s":"","h":528,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/stellas-demo/_next/static/chunks/2iwv-g99f3uh3.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","link","1",{"rel":"stylesheet","href":"/stellas-demo/_next/static/chunks/2lqmg5_cht6g6.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","script","script-0",{"src":"/stellas-demo/_next/static/chunks/235rnqc3m7p9z.js","async":true,"nonce":"$undefined"}],["$","script","script-1",{"src":"/stellas-demo/_next/static/chunks/3__54lrzeitma.js","async":true,"nonce":"$undefined"}],["$","script","script-2",{"src":"/stellas-demo/_next/static/chunks/1-n_h4b_4l5cz.js","async":true,"nonce":"$undefined"}],["$","script","script-3",{"src":"/stellas-demo/_next/static/chunks/0758mbnqtmdq2.js","async":true,"nonce":"$undefined"}]],["$","html",null,{"lang":"ru","data-brand":"stellas","children":["$","body",null,{"children":[["$","$L6",null,{}],["$","$L7",null,{"children":["$","$L8",null,{"parallelRouterKey":"children","error":"$a","errorStyles":[],"errorScripts":[["$","script","script-0",{"src":"/stellas-demo/_next/static/chunks/3zs1iga1tih_5.js","async":true,"nonce":"$undefined"}]],"template":["$","$Lb",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[["$","div",null,{"className":"relative flex min-h-dvh flex-col items-center justify-center gap-16 px-16 py-24","children":[["$","div",null,{"aria-hidden":true,"className":"fixed inset-0 -z-10 bg-(image:--gradient-app)"}],["$","main",null,{"className":"flex w-full max-w-(--grid-narrow) flex-col gap-16","children":[["$","div",null,{"className":"flex flex-wrap items-center justify-between gap-12","children":[["$","span",null,{"className":"flex items-center gap-12","children":[["$","span",null,{"aria-hidden":true,"className":"flex size-[30px] shrink-0 items-center justify-center rounded-sm bg-accent text-small-strong text-on-accent","children":"S"}],["$","span",null,{"className":"text-body-strong","children":"Stellas"}]]}],null]}],["$","section",null,{"className":"flex min-w-0 flex-col gap-12 rounded-lg p-20 md:p-24 bg-surface shadow-[inset_0_0_0_1px_var(--border-card)]","children":[["$","div",null,{"className":"flex flex-col gap-8","children":["$undefined",["$","h1",null,{"className":"text-h1","children":"Такой страницы нет"}],false,["$","p",null,{"className":"card-description text-body text-secondary","children":"Возможно, ссылка устарела."}]]}],["$","$Lc",null,{"href":"/plan","className":"inline-flex h-[46px] items-center justify-center gap-8 rounded-button text-center text-body-strong transition-[color,background-color,transform] active:scale-[0.98] btn-primary bg-accent px-20 text-on-accent hover:bg-accent-hover w-full","children":["$undefined","К плану"]}]]}]]}]]}],[]],"forbidden":"$undefined","unauthorized":"$undefined"}]}],["$","$Ld",null,{}]]}]}]]}],"p":false,"v":null},"c":"$Qe"},"h":{"r":["$","$1","h",{"children":[null,["$","$L18",null,{"children":"$L19"}],["$","$L1b",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$15",null,{"name":"Next.Metadata","children":"$L1c"}]}],null]}],null]}],"p":false,"v":null}},"m":"$undefined","G":["$1e",[["$","link","0",{"rel":"stylesheet","href":"/stellas-demo/_next/static/chunks/2iwv-g99f3uh3.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","link","1",{"rel":"stylesheet","href":"/stellas-demo/_next/static/chunks/2lqmg5_cht6g6.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]]],"S":true,"r":"$undefined","s":"$undefined","a":"$undefined","l":"$undefined","p":"$undefined","d":"$undefined","b":"Z1MB63IS6D2T9t2JfuMjo"}
+1f:"/stellas-demo/_next/static/chunks/2wk6ae8a8vsvq.js"
+20:"/stellas-demo/_next/static/chunks/3z2lir-p6fx-4.js"
+21:"/stellas-demo/_next/static/chunks/2gzpc6yo97yic.js"
+22:I[343,["$2","$3","$4","$5","$1f","$20","$21"],"GuideView"]
+f:C
+23:T245b,<div class="guide-media"><a href="https://gemini.google.com/share/0d4dc04d8bf7" target="_blank" rel="noopener noreferrer">Разбор в чате Gemini</a></div>
 
 
 
 <p><b>НЕ ПРОСТО „НЕ“!</b></p>
-<p>Как НЕМЦЫ образуют отрицательные прилагательные и говорят НЕТ стильно 💅</p>
-<p>Забудь школьное &quot;nicht + прилагательное&quot;. У немцев есть целый АРСЕНАЛ способов сказать, что <b>что-то не так</b>. В этом посте ты узнаешь:</p>
+<p>Как НЕМЦЫ образуют отрицательные прилагательные и говорят НЕТ стильно 💅</p>
+<p>Забудь школьное &quot;nicht + прилагательное&quot;. У немцев есть целый АРСЕНАЛ способов сказать, что <b>что-то не так</b>. В этом посте ты узнаешь:</p>
 <ul>
 <li>
-Как отрицать с помощью приставок 
+Как отрицать с помощью приставок 
 </li>
 <li>
 Где уместны суффиксы 🚫
 </li>
 <li>
-Чем <b>uninteressant</b> отличается от <b>desinteressiert</b>
+Чем <b>uninteressant</b> отличается от <b>desinteressiert</b>
 </li>
 <li>
-Почему <b>sinnlos</b> — это не "без греха" 😅
+Почему <b>sinnlos</b> — это не "без греха" 😅
 </li>
 </ul>
 
 <hr>
-<h2>1. <b>ПРИСТАВКИ</b>, которые встраиваются в ДНК слова</h2>
-<p>Они добавляют перед корнем, и — бац! — уже антоним:</p>
-<div class="guide-table"><table> <tr> <td> 🔗 Приставка </td> <td> Значение </td> <td> 💬 Пример </td> </tr> <tr> <td> <b>a-</b> </td> <td> не- (как «a-typical») </td> <td> <i>atypisch</i> — нетипичный </td> </tr> <tr> <td> <b>des-</b> </td> <td> разрушение, лишение </td> <td> <i>desillusioniert</i> — разочарованный </td> </tr> <tr> <td> <b>ir-</b> </td> <td> противоположность </td> <td> <i>irrelevant</i> — неактуальный </td> </tr> <tr> <td> <b>miss-</b> </td> <td> ошибка, неправильность </td> <td> <i>missverständlich</i> — вводящий в заблуждение </td> </tr> <tr> <td> <b>non-</b> </td> <td> нет, отсутствие </td> <td> <i>nonverbal</i> — невербальный </td> </tr> <tr> <td> <b>un-</b> </td> <td> самый частый антониматор </td> <td> <i>unfreundlich</i> — недружелюбный </td> </tr> </table></div>
+<h2>1. <b>ПРИСТАВКИ</b>, которые встраиваются в ДНК слова</h2>
+<p>Они добавляют перед корнем, и — бац! — уже антоним:</p>
+<div class="guide-table"><table> <tr> <td> 🔗 Приставка </td> <td> Значение </td> <td> 💬 Пример </td> </tr> <tr> <td> <b>a-</b> </td> <td> не- (как «a-typical») </td> <td> <i>atypisch</i> — нетипичный </td> </tr> <tr> <td> <b>des-</b> </td> <td> разрушение, лишение </td> <td> <i>desillusioniert</i> — разочарованный </td> </tr> <tr> <td> <b>ir-</b> </td> <td> противоположность </td> <td> <i>irrelevant</i> — неактуальный </td> </tr> <tr> <td> <b>miss-</b> </td> <td> ошибка, неправильность </td> <td> <i>missverständlich</i> — вводящий в заблуждение </td> </tr> <tr> <td> <b>non-</b> </td> <td> нет, отсутствие </td> <td> <i>nonverbal</i> — невербальный </td> </tr> <tr> <td> <b>un-</b> </td> <td> самый частый антониматор </td> <td> <i>unfreundlich</i> — недружелюбный </td> </tr> </table></div>
 
 
 
@@ -76,34 +76,34 @@ f:[["children",{"s":"guide","h":512,"d":{"r":["$","$1","c",{"children":[null,["$
 <p><i>Hilfe (помощь) → hilflos (без помощи)</i></p>
 <hr>
 <h3>🚨 3. НЕ ВСЕ ОДИНАКОВО ОТРИЦАТЕЛЬНЫ</h3>
-<p>Некоторые пары выглядят похоже, но по смыслу – совсем разные звери:</p>
-<div class="guide-table"><table> <tr> <td> ❗️Слово </td> <td> 🎯 Значение </td> </tr> <tr> <td> <i>uninteressant</i> </td> <td> просто неинтересный </td> </tr> <tr> <td> <i>desinteressiert</i> </td> <td> равнодушный, отрешённый </td> </tr> <tr> <td> <i>hilflos</i> </td> <td> беспомощный </td> </tr> <tr> <td> <i>hilfsbedürftig</i> </td> <td> нуждающийся в помощи </td> </tr> </table></div>
+<p>Некоторые пары выглядят похоже, но по смыслу – совсем разные звери:</p>
+<div class="guide-table"><table> <tr> <td> ❗️Слово </td> <td> 🎯 Значение </td> </tr> <tr> <td> <i>uninteressant</i> </td> <td> просто неинтересный </td> </tr> <tr> <td> <i>desinteressiert</i> </td> <td> равнодушный, отрешённый </td> </tr> <tr> <td> <i>hilflos</i> </td> <td> беспомощный </td> </tr> <tr> <td> <i>hilfsbedürftig</i> </td> <td> нуждающийся в помощи </td> </tr> </table></div>
 
 
 
 <hr>
 <h3>ПОДКАЧАЙ СЛОВАРНЫЙ ЗАПАС</h3>
 <p>Вот топ 🔝 универсальных негативных прилагательных, чтобы впечатлить любого преподавателя или нативчика:</p>
-<div class="guide-table"><table> <tr> <td> Слово </td> <td> Перевод </td> </tr> <tr> <td> <i>ungerecht</i> </td> <td> несправедливый </td> </tr> <tr> <td> <i>unhöflich</i> </td> <td> невежливый </td> </tr> <tr> <td> <i>instabil</i> </td> <td> нестабильный </td> </tr> <tr> <td> <i>intolerant</i> </td> <td> нетерпимый </td> </tr> <tr> <td> <i>irreparabel</i> </td> <td> непоправимый </td> </tr> <tr> <td> <i>unglaublich</i> </td> <td> невероятный (но в хорошем смысле!) </td> </tr> </table></div>
+<div class="guide-table"><table> <tr> <td> Слово </td> <td> Перевод </td> </tr> <tr> <td> <i>ungerecht</i> </td> <td> несправедливый </td> </tr> <tr> <td> <i>unhöflich</i> </td> <td> невежливый </td> </tr> <tr> <td> <i>instabil</i> </td> <td> нестабильный </td> </tr> <tr> <td> <i>intolerant</i> </td> <td> нетерпимый </td> </tr> <tr> <td> <i>irreparabel</i> </td> <td> непоправимый </td> </tr> <tr> <td> <i>unglaublich</i> </td> <td> невероятный (но в хорошем смысле!) </td> </tr> </table></div>
 
 
 
 <hr>
 <h3>💡 ВИЖН ПО ПРОСТОМУ</h3>
-<div class="guide-table"><table> <tr> <td> 🔧 Структура </td> <td> 🛠 Пример </td> <td> 💥 Значение </td> </tr> <tr> <td> <b>un-</b> + прилагательное </td> <td> <i>unmöglich</i> </td> <td> невозможный </td> </tr> <tr> <td> <b>-los</b> после корня </td> <td> <i>wertlos</i> </td> <td> бесполезный, ничего не стоит </td> </tr> <tr> <td> <b>a-/in-/ir-/des-</b> </td> <td> <i>asozial, irrelevant, desinteressiert</i> </td> <td> антисоциальный, неважный, без интереса </td> </tr> </table></div>
+<div class="guide-table"><table> <tr> <td> 🔧 Структура </td> <td> 🛠 Пример </td> <td> 💥 Значение </td> </tr> <tr> <td> <b>un-</b> + прилагательное </td> <td> <i>unmöglich</i> </td> <td> невозможный </td> </tr> <tr> <td> <b>-los</b> после корня </td> <td> <i>wertlos</i> </td> <td> бесполезный, ничего не стоит </td> </tr> <tr> <td> <b>a-/in-/ir-/des-</b> </td> <td> <i>asozial, irrelevant, desinteressiert</i> </td> <td> антисоциальный, неважный, без интереса </td> </tr> </table></div>
 
 
 
 <hr>
 <h3>🚀 БОНУС: ОТРИЦАТЕЛЬНЫЕ ПРЕДЛОЖЕНИЯ ПО-ГЕНИАЛЬНОМУ</h3>
-<p>Ты ведь не всегда хочешь сказать просто &quot;нет&quot;? Вот тебе КОМБО-ХОДЫ:</p>
+<p>Ты ведь не всегда хочешь сказать просто &quot;нет&quot;? Вот тебе КОМБО-ХОДЫ:</p>
 <div class="guide-table"><table> <tr> <td> Конструкция </td> <td> Пример </td> </tr> <tr> <td> <b>nicht …, sondern …</b> </td> <td> <i>Nicht ich, sondern er hat das gemacht.</i> </td> </tr> <tr> <td> <b>weder … noch …</b> </td> <td> <i>Ich mag weder Kaffee noch Tee.</i> </td> </tr> <tr> <td> <b>ohne … zu + Inf.</b> </td> <td> <i>Sie ging, ohne sich zu verabschieden.</i> </td> </tr> <tr> <td> <b>außer + Dativ</b> </td> <td> <i>Alle kamen pünktlich, außer dem Chef.</i> </td> </tr> </table></div>
 
 
 
 <hr>
 <h3>Видео</h3>
-<div class="guide-media"><a href="https://www.youtube.com/watch?v=wSTSaIB0Kcg" target="_blank" rel="noopener noreferrer">Смотреть видео на YouTube</a></div>
+<div class="guide-media"><a href="https://www.youtube.com/watch?v=wSTSaIB0Kcg" target="_blank" rel="noopener noreferrer">Смотреть видео на YouTube</a></div>
 
 
 
@@ -116,9 +116,9 @@ f:[["children",{"s":"guide","h":512,"d":{"r":["$","$1","c",{"children":[null,["$
 
 
 
-<h3>УПРАЖНЕНИЕ. Отрицательные прилагательные в деле</h3>
+<h3>УПРАЖНЕНИЕ. Отрицательные прилагательные в деле</h3>
 <p><b>Задание:</b></p>
-<p>Выбери ПРАВИЛЬНЫЙ вариант. Где нужно, обрати внимание, приставка это или суффикс и меняется ли смысл слова.</p>
+<p>Выбери ПРАВИЛЬНЫЙ вариант. Где нужно, обрати внимание, приставка это или суффикс и меняется ли смысл слова.</p>
 <ol>
 <li>Der Film war total ___ (интересный).<p>
 a) desinteressiert
@@ -164,26 +164,26 @@ b) instabil
 </p></li>
 </ol>
 <hr>
-<h2>✅ ОТВЕТЫ И ОБЪЯСНЕНИЯ</h2>
+<h2>✅ ОТВЕТЫ И ОБЪЯСНЕНИЯ</h2>
 <p><b>1) b) uninteressant</b></p>
-<p>Речь о фильме. Он просто неинтересный.</p>
-<p><i>desinteressiert</i> используется ТОЛЬКО про людей и их отношение.</p>
+<p>Речь о фильме. Он просто неинтересный.</p>
+<p><i>desinteressiert</i> используется ТОЛЬКО про людей и их отношение.</p>
 <p><b>2) b) sinnlose</b></p>
 <p><i>sinnlos</i> = без смысла. Суффикс -los показывает отсутствие чего-то важного.</p>
 <p><b>3) a) missverständlich</b></p>
 <p><i>miss-</i> = ошибка, неправильность.</p>
-<p>Объяснение есть, но оно вводит в заблуждение.</p>
-<p><i>unverständlich</i> было бы если вообще ничего не понятно.</p>
+<p>Объяснение есть, но оно вводит в заблуждение.</p>
+<p><i>unverständlich</i> было бы если вообще ничего не понятно.</p>
 <p><b>4) b) desinteressiert</b></p>
 <p>Опять человек.</p>
 <p><i>desinteressiert</i> = равнодушная, отрешенная.</p>
-<p><i>uninteressant</i> тут логически не подходит.</p>
+<p><i>uninteressant</i> тут логически не подходит.</p>
 <p><b>5) b) hilflos</b></p>
 <p><i>hilflos</i> = без помощи, беспомощный.</p>
-<p><i>hilfsbedürftig</i> означает нуждающийся в помощи, но не обязательно беспомощный.</p>
+<p><i>hilfsbedürftig</i> означает нуждающийся в помощи, но не обязательно беспомощный.</p>
 <p><b>6) a) irreparabel</b></p>
 <p><i>irreparabel</i> = непоправимый.</p>
-<p><i>instabil</i> = нестабильный, это про состояние, а не про невозможность исправить.</p>
+<p><i>instabil</i> = нестабильный, это про состояние, а не про невозможность исправить.</p>
 <hr>
 <h3>🔑 КОРОТКОЕ ПРАВИЛО, ЧТОБЫ НЕ ТУПИТЬ</h3>
 <ul>
@@ -191,8 +191,8 @@ b) instabil
 <li><b>des-</b> часто про потерю интереса, состояния</li>
 <li><b>miss-</b> всегда про ошибку</li>
 <li><b>los</b> = без этого, ноль, пусто</li>
-</ul>14:["$","$L22",null,{"id":"g-113","guide":{"title":"Отрицание приставками и суффиксами","kind":"grammar","level":"B2","html":"$23","materials":[],"meta":"Недели 29–32"}}]
-1a:[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1, viewport-fit=cover"}]]
+</ul>13:["$","$L22",null,{"id":"g-113","guide":{"title":"Отрицание приставками и суффиксами","kind":"grammar","level":"B2","html":"$23","materials":[],"meta":"Недели 29–32"}}]
+19:[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1, viewport-fit=cover"}]]
 24:I[5634,["$2","$3","$4","$5"],"IconMark"]
-17:null
-1d:[["$","title","0",{"children":"Отрицание приставками и суффиксами, B2 · Stellas"}],["$","meta","1",{"name":"description","content":"Отрицание приставками и суффиксами: разбор темы уровня B2 с примерами и проверкой. Немецкий для русскоязычных."}],["$","meta","2",{"name":"robots","content":"noindex, nofollow"}],["$","link","3",{"rel":"canonical","href":"https://stellasdeutsch-dev.github.io/stellas-demo/guide/view/g-113/"}],["$","meta","4",{"property":"og:title","content":"Отрицание приставками и суффиксами, B2 · Stellas"}],["$","meta","5",{"property":"og:description","content":"Отрицание приставками и суффиксами: разбор темы уровня B2 с примерами и проверкой. Немецкий для русскоязычных."}],["$","meta","6",{"property":"og:url","content":"https://stellasdeutsch-dev.github.io/stellas-demo/guide/view/g-113/"}],["$","meta","7",{"property":"og:image","content":"https://stellasdeutsch-dev.github.io/stellas-demo/og.png"}],["$","meta","8",{"property":"og:image:width","content":"1200"}],["$","meta","9",{"property":"og:image:height","content":"630"}],["$","meta","10",{"property":"og:image:alt","content":"Stellas"}],["$","meta","11",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","12",{"name":"twitter:title","content":"Отрицание приставками и суффиксами, B2 · Stellas"}],["$","meta","13",{"name":"twitter:description","content":"Отрицание приставками и суффиксами: разбор темы уровня B2 с примерами и проверкой. Немецкий для русскоязычных."}],["$","meta","14",{"name":"twitter:image","content":"https://stellasdeutsch-dev.github.io/stellas-demo/og.png"}],["$","meta","15",{"name":"twitter:image:alt","content":"Stellas"}],["$","meta","16",{"name":"twitter:image:width","content":"1200"}],["$","meta","17",{"name":"twitter:image:height","content":"630"}],["$","link","18",{"rel":"icon","href":"/stellas-demo/icon.svg"}],["$","link","19",{"rel":"apple-touch-icon","href":"/stellas-demo/apple-touch-icon.png"}],["$","$L24","20",{}]]
+16:null
+1c:[["$","title","0",{"children":"Отрицание приставками и суффиксами, B2 · Stellas"}],["$","meta","1",{"name":"description","content":"Отрицание приставками и суффиксами: разбор темы уровня B2 с примерами и проверкой. Немецкий для русскоязычных."}],["$","meta","2",{"name":"robots","content":"noindex, nofollow"}],["$","link","3",{"rel":"canonical","href":"https://stellasdeutsch-dev.github.io/stellas-demo/guide/view/g-113/"}],["$","meta","4",{"property":"og:title","content":"Отрицание приставками и суффиксами, B2 · Stellas"}],["$","meta","5",{"property":"og:description","content":"Отрицание приставками и суффиксами: разбор темы уровня B2 с примерами и проверкой. Немецкий для русскоязычных."}],["$","meta","6",{"property":"og:url","content":"https://stellasdeutsch-dev.github.io/stellas-demo/guide/view/g-113/"}],["$","meta","7",{"property":"og:image","content":"https://stellasdeutsch-dev.github.io/stellas-demo/og.png"}],["$","meta","8",{"property":"og:image:width","content":"1200"}],["$","meta","9",{"property":"og:image:height","content":"630"}],["$","meta","10",{"property":"og:image:alt","content":"Stellas"}],["$","meta","11",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","12",{"name":"twitter:title","content":"Отрицание приставками и суффиксами, B2 · Stellas"}],["$","meta","13",{"name":"twitter:description","content":"Отрицание приставками и суффиксами: разбор темы уровня B2 с примерами и проверкой. Немецкий для русскоязычных."}],["$","meta","14",{"name":"twitter:image","content":"https://stellasdeutsch-dev.github.io/stellas-demo/og.png"}],["$","meta","15",{"name":"twitter:image:alt","content":"Stellas"}],["$","meta","16",{"name":"twitter:image:width","content":"1200"}],["$","meta","17",{"name":"twitter:image:height","content":"630"}],["$","link","18",{"rel":"icon","href":"/stellas-demo/icon.svg"}],["$","link","19",{"rel":"apple-touch-icon","href":"/stellas-demo/apple-touch-icon.png"}],["$","$L24","20",{}]]

@@ -1,44 +1,44 @@
 1:"$Sreact.fragment"
-2:"/stellas-demo/_next/static/chunks/2pg0wpbuiq14j.js"
-3:"/stellas-demo/_next/static/chunks/1wfgr7x-c8-c7.js"
-4:"/stellas-demo/_next/static/chunks/1m93nd7er6dht.js"
-5:"/stellas-demo/_next/static/chunks/2sho1jp7cnr9q.js"
+2:"/stellas-demo/_next/static/chunks/235rnqc3m7p9z.js"
+3:"/stellas-demo/_next/static/chunks/3__54lrzeitma.js"
+4:"/stellas-demo/_next/static/chunks/1-n_h4b_4l5cz.js"
+5:"/stellas-demo/_next/static/chunks/0758mbnqtmdq2.js"
 6:I[32818,["$2","$3","$4","$5"],"TimeTracker"]
 7:I[47168,["$2","$3","$4","$5"],"LiveProvider"]
 8:I[77511,["$2","$3","$4","$5"],"default"]
 9:"/stellas-demo/_next/static/chunks/3zs1iga1tih_5.js"
 a:I[58298,["$2","$3","$4","$5","$9"],"default"]
 b:I[82787,["$2","$3","$4","$5"],"default"]
-c:I[2819,["$2","$3","$4","$5"],"default"]
-d:I[64482,["$2","$3","$4","$5"],""]
-e:I[45844,["$2","$3","$4","$5"],"SiteSearch"]
-15:I[26441,["$2","$3","$4","$5"],"OutletBoundary"]
-16:"$Sreact.suspense"
-18:"ViewportBoundary"
-19:I[26441,["$2","$3","$4","$5"],"$18"]
-1b:"MetadataBoundary"
-1c:I[26441,["$2","$3","$4","$5"],"$1b"]
-1e:"/stellas-demo/_next/static/chunks/2_k8b0b3vhuty.js"
-1f:I[63491,["$2","$3","$4","$5","$1e"],"default"]
+c:I[64482,["$2","$3","$4","$5"],""]
+d:I[45844,["$2","$3","$4","$5"],"SiteSearch"]
+14:I[26441,["$2","$3","$4","$5"],"OutletBoundary"]
+15:"$Sreact.suspense"
+17:"ViewportBoundary"
+18:I[26441,["$2","$3","$4","$5"],"$17"]
+1a:"MetadataBoundary"
+1b:I[26441,["$2","$3","$4","$5"],"$1a"]
+1d:"/stellas-demo/_next/static/chunks/2_k8b0b3vhuty.js"
+1e:I[63491,["$2","$3","$4","$5","$1d"],"default"]
 :HL["/stellas-demo/_next/static/chunks/2iwv-g99f3uh3.css","style"]
-:HL["/stellas-demo/_next/static/chunks/2xhk0b49uen51.css","style"]
+:HL["/stellas-demo/_next/static/chunks/2lqmg5_cht6g6.css","style"]
 :HC["/",""]
-10:X
-13:[["children",{"s":"__PAGE__","h":512,"d":{"r":["$","$1","c",{"children":["$L14",[["$","script","script-0",{"src":"/stellas-demo/_next/static/chunks/2wk6ae8a8vsvq.js","async":true,"nonce":"$undefined"}],["$","script","script-1",{"src":"/stellas-demo/_next/static/chunks/1g5sqb8pbs411.js","async":true,"nonce":"$undefined"}]],["$","$L15",null,{"children":["$","$16",null,{"name":"Next.MetadataOutlet","children":"$@17"}]}]]}],"p":false,"v":null}}]]
-12:[["children",{"s":{"n":"id","t":"d","k":"g-128","s":[]},"h":512,"d":{"r":["$","$1","c",{"children":[null,["$","$L8",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$Lb",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":"$10"},"c":"$Q13"}]]
-11:[["children",{"s":"view","h":512,"d":{"r":["$","$1","c",{"children":[null,["$","$L8",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$Lb",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":"$10"},"c":"$Q12"}]]
-f:[["children",{"s":"guide","h":512,"d":{"r":["$","$1","c",{"children":[null,["$","$L8",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$Lb",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":"$10"},"c":"$Q11"}]]
-0:{"P":null,"c":["","guide","view","g-128",""],"q":"","i":false,"t":{"t":{"s":"","h":528,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/stellas-demo/_next/static/chunks/2iwv-g99f3uh3.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","link","1",{"rel":"stylesheet","href":"/stellas-demo/_next/static/chunks/2xhk0b49uen51.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","script","script-0",{"src":"/stellas-demo/_next/static/chunks/2pg0wpbuiq14j.js","async":true,"nonce":"$undefined"}],["$","script","script-1",{"src":"/stellas-demo/_next/static/chunks/1wfgr7x-c8-c7.js","async":true,"nonce":"$undefined"}],["$","script","script-2",{"src":"/stellas-demo/_next/static/chunks/1m93nd7er6dht.js","async":true,"nonce":"$undefined"}],["$","script","script-3",{"src":"/stellas-demo/_next/static/chunks/2sho1jp7cnr9q.js","async":true,"nonce":"$undefined"}]],["$","html",null,{"lang":"ru","data-brand":"stellas","children":["$","body",null,{"children":[["$","$L6",null,{}],["$","$L7",null,{"children":["$","$L8",null,{"parallelRouterKey":"children","error":"$a","errorStyles":[],"errorScripts":[["$","script","script-0",{"src":"/stellas-demo/_next/static/chunks/3zs1iga1tih_5.js","async":true,"nonce":"$undefined"}]],"template":["$","$Lb",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[["$","div",null,{"className":"relative flex min-h-dvh flex-col items-center justify-center gap-16 px-16 py-24","children":[["$","div",null,{"aria-hidden":true,"className":"fixed inset-0 -z-10 bg-(image:--gradient-app)"}],["$","main",null,{"className":"flex w-full max-w-(--grid-narrow) flex-col gap-16","children":[["$","div",null,{"className":"flex flex-wrap items-center justify-between gap-12","children":[["$","span",null,{"className":"flex items-center gap-12","children":[["$","span",null,{"aria-hidden":true,"className":"flex size-[30px] shrink-0 items-center justify-center rounded-sm bg-accent text-small-strong text-on-accent","children":"S"}],["$","span",null,{"className":"text-body-strong","children":"Stellas"}]]}],["$","span",null,{"className":"inline-flex min-h-[26px] w-fit shrink-0 items-center gap-4 rounded-tag px-8 text-caption bg-warn text-warn","children":[["$","$Lc",null,{"ref":"$undefined","icon":{"name":"info","size":24,"node":[["circle",{"cx":"12","cy":"12","r":"10","key":"1mglay"}],["path",{"d":"M12 16v-4","key":"1dtifu"}],["path",{"d":"M12 8h.01","key":"e9boi3"}]]},"className":"size-[14px]","aria-hidden":true,"strokeWidth":2}],"Демо: данные никуда не отправляются"]}]]}],["$","section",null,{"className":"flex min-w-0 flex-col gap-12 rounded-lg p-20 md:p-24 bg-surface shadow-[inset_0_0_0_1px_var(--border-card)]","children":[["$","div",null,{"className":"flex flex-col gap-8","children":["$undefined",["$","h1",null,{"className":"text-h1","children":"Такой страницы нет"}],false,["$","p",null,{"className":"card-description text-body text-secondary","children":"Возможно, ссылка устарела."}]]}],["$","$Ld",null,{"href":"/plan","className":"inline-flex h-[46px] items-center justify-center gap-8 rounded-button text-center text-body-strong transition-[color,background-color,transform] active:scale-[0.98] btn-primary bg-accent px-20 text-on-accent hover:bg-accent-hover w-full","children":["$undefined","К плану"]}]]}]]}]]}],[]],"forbidden":"$undefined","unauthorized":"$undefined"}]}],["$","$Le",null,{}]]}]}]]}],"p":false,"v":null},"c":"$Qf"},"h":{"r":["$","$1","h",{"children":[null,["$","$L19",null,{"children":"$L1a"}],["$","$L1c",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$16",null,{"name":"Next.Metadata","children":"$L1d"}]}],null]}],null]}],"p":false,"v":null}},"m":"$undefined","G":["$1f",[["$","link","0",{"rel":"stylesheet","href":"/stellas-demo/_next/static/chunks/2iwv-g99f3uh3.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","link","1",{"rel":"stylesheet","href":"/stellas-demo/_next/static/chunks/2xhk0b49uen51.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]]],"S":true,"r":"$undefined","s":"$undefined","a":"$undefined","l":"$undefined","p":"$undefined","d":"$undefined","b":"bruv43QquELjjfK6Ucu8_"}
-20:"/stellas-demo/_next/static/chunks/2wk6ae8a8vsvq.js"
-21:"/stellas-demo/_next/static/chunks/1g5sqb8pbs411.js"
-22:I[343,["$2","$3","$4","$5","$20","$21"],"GuideView"]
-10:C
-23:T1ccc,<div class="guide-media"><a href="https://gemini.google.com/share/8268c89f71ef" target="_blank" rel="noopener noreferrer">Разбор в чате Gemini</a></div>
+f:X
+12:[["children",{"s":"__PAGE__","h":512,"d":{"r":["$","$1","c",{"children":["$L13",[["$","script","script-0",{"src":"/stellas-demo/_next/static/chunks/2wk6ae8a8vsvq.js","async":true,"nonce":"$undefined"}],["$","script","script-1",{"src":"/stellas-demo/_next/static/chunks/3z2lir-p6fx-4.js","async":true,"nonce":"$undefined"}],["$","script","script-2",{"src":"/stellas-demo/_next/static/chunks/2gzpc6yo97yic.js","async":true,"nonce":"$undefined"}]],["$","$L14",null,{"children":["$","$15",null,{"name":"Next.MetadataOutlet","children":"$@16"}]}]]}],"p":false,"v":null}}]]
+11:[["children",{"s":{"n":"id","t":"d","k":"g-128","s":[]},"h":512,"d":{"r":["$","$1","c",{"children":[null,["$","$L8",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$Lb",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":"$f"},"c":"$Q12"}]]
+10:[["children",{"s":"view","h":512,"d":{"r":["$","$1","c",{"children":[null,["$","$L8",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$Lb",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":"$f"},"c":"$Q11"}]]
+e:[["children",{"s":"guide","h":512,"d":{"r":["$","$1","c",{"children":[null,["$","$L8",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$Lb",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":"$f"},"c":"$Q10"}]]
+0:{"P":null,"c":["","guide","view","g-128",""],"q":"","i":false,"t":{"t":{"s":"","h":528,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/stellas-demo/_next/static/chunks/2iwv-g99f3uh3.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","link","1",{"rel":"stylesheet","href":"/stellas-demo/_next/static/chunks/2lqmg5_cht6g6.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","script","script-0",{"src":"/stellas-demo/_next/static/chunks/235rnqc3m7p9z.js","async":true,"nonce":"$undefined"}],["$","script","script-1",{"src":"/stellas-demo/_next/static/chunks/3__54lrzeitma.js","async":true,"nonce":"$undefined"}],["$","script","script-2",{"src":"/stellas-demo/_next/static/chunks/1-n_h4b_4l5cz.js","async":true,"nonce":"$undefined"}],["$","script","script-3",{"src":"/stellas-demo/_next/static/chunks/0758mbnqtmdq2.js","async":true,"nonce":"$undefined"}]],["$","html",null,{"lang":"ru","data-brand":"stellas","children":["$","body",null,{"children":[["$","$L6",null,{}],["$","$L7",null,{"children":["$","$L8",null,{"parallelRouterKey":"children","error":"$a","errorStyles":[],"errorScripts":[["$","script","script-0",{"src":"/stellas-demo/_next/static/chunks/3zs1iga1tih_5.js","async":true,"nonce":"$undefined"}]],"template":["$","$Lb",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[["$","div",null,{"className":"relative flex min-h-dvh flex-col items-center justify-center gap-16 px-16 py-24","children":[["$","div",null,{"aria-hidden":true,"className":"fixed inset-0 -z-10 bg-(image:--gradient-app)"}],["$","main",null,{"className":"flex w-full max-w-(--grid-narrow) flex-col gap-16","children":[["$","div",null,{"className":"flex flex-wrap items-center justify-between gap-12","children":[["$","span",null,{"className":"flex items-center gap-12","children":[["$","span",null,{"aria-hidden":true,"className":"flex size-[30px] shrink-0 items-center justify-center rounded-sm bg-accent text-small-strong text-on-accent","children":"S"}],["$","span",null,{"className":"text-body-strong","children":"Stellas"}]]}],null]}],["$","section",null,{"className":"flex min-w-0 flex-col gap-12 rounded-lg p-20 md:p-24 bg-surface shadow-[inset_0_0_0_1px_var(--border-card)]","children":[["$","div",null,{"className":"flex flex-col gap-8","children":["$undefined",["$","h1",null,{"className":"text-h1","children":"Такой страницы нет"}],false,["$","p",null,{"className":"card-description text-body text-secondary","children":"Возможно, ссылка устарела."}]]}],["$","$Lc",null,{"href":"/plan","className":"inline-flex h-[46px] items-center justify-center gap-8 rounded-button text-center text-body-strong transition-[color,background-color,transform] active:scale-[0.98] btn-primary bg-accent px-20 text-on-accent hover:bg-accent-hover w-full","children":["$undefined","К плану"]}]]}]]}]]}],[]],"forbidden":"$undefined","unauthorized":"$undefined"}]}],["$","$Ld",null,{}]]}]}]]}],"p":false,"v":null},"c":"$Qe"},"h":{"r":["$","$1","h",{"children":[null,["$","$L18",null,{"children":"$L19"}],["$","$L1b",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$15",null,{"name":"Next.Metadata","children":"$L1c"}]}],null]}],null]}],"p":false,"v":null}},"m":"$undefined","G":["$1e",[["$","link","0",{"rel":"stylesheet","href":"/stellas-demo/_next/static/chunks/2iwv-g99f3uh3.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","link","1",{"rel":"stylesheet","href":"/stellas-demo/_next/static/chunks/2lqmg5_cht6g6.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]]],"S":true,"r":"$undefined","s":"$undefined","a":"$undefined","l":"$undefined","p":"$undefined","d":"$undefined","b":"Z1MB63IS6D2T9t2JfuMjo"}
+1f:"/stellas-demo/_next/static/chunks/2wk6ae8a8vsvq.js"
+20:"/stellas-demo/_next/static/chunks/3z2lir-p6fx-4.js"
+21:"/stellas-demo/_next/static/chunks/2gzpc6yo97yic.js"
+22:I[343,["$2","$3","$4","$5","$1f","$20","$21"],"GuideView"]
+f:C
+23:T1ce5,<div class="guide-media"><a href="https://gemini.google.com/share/8268c89f71ef" target="_blank" rel="noopener noreferrer">Разбор в чате Gemini</a></div>
 
 
 
 <p><b>Как? Каким образом? Без чего? — Говорим по-немецки модально</b></p>
-<p>Гайд по <b>модальным связям</b>: <b>indem</b>, <b>dadurch, dass</b>, <b>ohne… zu</b>, <b>durch</b>, <b>anstatt dass…</b> — и ты звучишь как продвинутый спикер из Goethe-Zertifikat C1</p>
+<p>Гайд по <b>модальным связям</b>: <b>indem</b>, <b>dadurch, dass</b>, <b>ohne… zu</b>, <b>durch</b>, <b>anstatt dass…</b> — и ты звучишь как продвинутый спикер из Goethe-Zertifikat C1</p>
 <hr>
 <h2>🤔 Что такое модальные связи?</h2>
 <p>Модальные конструкции (Modale Zusammenhänge) объясняют <b>КАК совершается действие</b>:</p>
@@ -49,11 +49,11 @@ f:[["children",{"s":"guide","h":512,"d":{"r":["$","$1","c",{"children":[null,["$
 <li>вместо чего</li>
 <li>без чего</li>
 </ul>
-<p>📌 Отвечают на вопросы:</p>
+<p>📌 Отвечают на вопросы:</p>
 <p><b>Wie? Wodurch? Auf welche Art und Weise?</b></p>
 <hr>
 <h3>🔗 СХЕМЫ: 3 формата выражения</h3>
-<div class="guide-table"><table> <tr> <td> Тип </td> <td> Пример </td> <td> Что делает </td> </tr> <tr> <td> <b>Союзы</b> </td> <td> <b>indem</b>, <b>dadurch, dass</b> </td> <td> вводят придаточные, глагол в конец </td> </tr> <tr> <td> <b>Инфинитивы с zu</b> </td> <td> <b>ohne… zu</b>, <b>anstatt… zu</b> </td> <td> инфинитивные конструкции </td> </tr> <tr> <td> <b>Предлоги</b> </td> <td> <b>durch</b>, <b>ohne</b>, <b>statt</b> </td> <td> работают с существительными </td> </tr> </table></div>
+<div class="guide-table"><table> <tr> <td> Тип </td> <td> Пример </td> <td> Что делает </td> </tr> <tr> <td> <b>Союзы</b> </td> <td> <b>indem</b>, <b>dadurch, dass</b> </td> <td> вводят придаточные, глагол в конец </td> </tr> <tr> <td> <b>Инфинитивы с zu</b> </td> <td> <b>ohne… zu</b>, <b>anstatt… zu</b> </td> <td> инфинитивные конструкции </td> </tr> <tr> <td> <b>Предлоги</b> </td> <td> <b>durch</b>, <b>ohne</b>, <b>statt</b> </td> <td> работают с существительными </td> </tr> </table></div>
 
 
 
@@ -62,8 +62,8 @@ f:[["children",{"s":"guide","h":512,"d":{"r":["$","$1","c",{"children":[null,["$
 <blockquote>
 
 
-<p>Один из самых удобных союзов.</p>
-<p>Используется, когда <b>один и тот же субъект</b> делает действие <b>и в главном, и в придаточном</b>.</p>
+<p>Один из самых удобных союзов.</p>
+<p>Используется, когда <b>один и тот же субъект</b> делает действие <b>и в главном, и в придаточном</b>.</p>
 </blockquote>
 
 
@@ -82,8 +82,8 @@ f:[["children",{"s":"guide","h":512,"d":{"r":["$","$1","c",{"children":[null,["$
 
 
 <p>Подчёркивает способ/средство, при помощи которого происходит действие.</p>
-<p>Можно разделить на 2 части:</p>
-<p><b>„dadurch“ в главном + „dass“ в придаточном</b></p>
+<p>Можно разделить на 2 части:</p>
+<p><b>„dadurch“ в главном + „dass“ в придаточном</b></p>
 </blockquote>
 
 
@@ -97,12 +97,12 @@ f:[["children",{"s":"guide","h":512,"d":{"r":["$","$1","c",{"children":[null,["$
 </ul>
 <hr>
 <h3>❌ <b>ohne dass / ohne … zu</b> — «не делая чего-то»</h3>
-<div class="guide-table"><table> <tr> <td> Формат </td> <td> Пример </td> <td> Условие </td> </tr> <tr> <td> <b>ohne dass</b> </td> <td> Ich gehe, <b>ohne dass</b> du etwas sagst. </td> <td> разные субъекты </td> </tr> <tr> <td> <b>ohne … zu</b> </td> <td> Ich gehe, <b>ohne etwas zu sagen.</b> </td> <td> один и тот же субъект </td> </tr> </table></div>
+<div class="guide-table"><table> <tr> <td> Формат </td> <td> Пример </td> <td> Условие </td> </tr> <tr> <td> <b>ohne dass</b> </td> <td> Ich gehe, <b>ohne dass</b> du etwas sagst. </td> <td> разные субъекты </td> </tr> <tr> <td> <b>ohne … zu</b> </td> <td> Ich gehe, <b>ohne etwas zu sagen.</b> </td> <td> один и тот же субъект </td> </tr> </table></div>
 
 
 
 <p>📌 Важно:</p>
-<p>Если подлежащее одинаковое — используем <b>без „dass“</b> и с <b>„zu“</b>.</p>
+<p>Если подлежащее одинаковое — используем <b>без „dass“</b> и с <b>„zu“</b>.</p>
 <hr>
 <h3>🔄 <b>anstatt dass / anstatt … zu</b> — «вместо того, чтобы»</h3>
 <div class="guide-table"><table> <tr> <td> Формат </td> <td> Пример </td> <td> Условие </td> </tr> <tr> <td> <b>anstatt dass</b> </td> <td> Er spielt, <b>anstatt dass</b> er lernt. </td> <td> разные подлежащие </td> </tr> <tr> <td> <b>anstatt … zu</b> </td> <td> Er spielt, <b>anstatt zu lernen.</b> </td> <td> одно подлежащее </td> </tr> </table></div>
@@ -117,13 +117,13 @@ f:[["children",{"s":"guide","h":512,"d":{"r":["$","$1","c",{"children":[null,["$
 
 
 <hr>
-<h3>🧱 Модальные конструкции с предлогами</h3>
-<p>Используются чаще в <b>письменной речи</b>. Работают с существительными.</p>
-<div class="guide-table"><table> <tr> <td> Предлог </td> <td> Перевод </td> <td> Пример </td> </tr> <tr> <td> <b>durch + Akk.</b> </td> <td> путём / с помощью </td> <td> <b>Durch</b> regelmäßiges Training wird man fitter. </td> </tr> <tr> <td> <b>ohne + Akk.</b> </td> <td> без </td> <td> <b>Ohne</b> Beweise ist jede Aussage sinnlos. </td> </tr> <tr> <td> <b>statt + Gen.</b> </td> <td> вместо </td> <td> <b>Statt</b> der Arbeit ging er spazieren. </td> </tr> </table></div>
+<h3>🧱 Модальные конструкции с предлогами</h3>
+<p>Используются чаще в <b>письменной речи</b>. Работают с существительными.</p>
+<div class="guide-table"><table> <tr> <td> Предлог </td> <td> Перевод </td> <td> Пример </td> </tr> <tr> <td> <b>durch + Akk.</b> </td> <td> путём / с помощью </td> <td> <b>Durch</b> regelmäßiges Training wird man fitter. </td> </tr> <tr> <td> <b>ohne + Akk.</b> </td> <td> без </td> <td> <b>Ohne</b> Beweise ist jede Aussage sinnlos. </td> </tr> <tr> <td> <b>statt + Gen.</b> </td> <td> вместо </td> <td> <b>Statt</b> der Arbeit ging er spazieren. </td> </tr> </table></div>
 
 
 
-<p>📌 Предлоги требуют падежа — <b>durch, ohne</b> — Akk, <b>statt</b> — Gen (или Dativ в разговорном).</p>
+<p>📌 Предлоги требуют падежа — <b>durch, ohne</b> — Akk, <b>statt</b> — Gen (или Dativ в разговорном).</p>
 <hr>
 <h3>Практика: соедини предложения</h3>
 <ol>
@@ -142,9 +142,9 @@ f:[["children",{"s":"guide","h":512,"d":{"r":["$","$1","c",{"children":[null,["$
 </ol>
 <hr>
 <h3>📌 ИТОГ</h3>
-<p>Модальные конструкции делают твою речь <b>гибкой, чёткой и выразительной</b>. Вот твоя мини-шпаргалка:</p>
-<div class="guide-table"><table> <tr> <td> Тип </td> <td> Пример </td> </tr> <tr> <td> <b>indem</b> </td> <td> Er spart Geld, <b>indem</b> er kocht. </td> </tr> <tr> <td> <b>dadurch, dass</b> </td> <td> Er spart Geld, <b>dadurch dass</b> er kocht. </td> </tr> <tr> <td> <b>ohne … zu</b> </td> <td> Er ging, <b>ohne zu zahlen.</b> </td> </tr> <tr> <td> <b>anstatt … zu</b> </td> <td> Er schläft, <b>anstatt zu lernen.</b> </td> </tr> <tr> <td> <b>durch</b> </td> <td> <b>Durch</b> Übung wird man besser. </td> </tr> <tr> <td> <b>ohne</b> </td> <td> <b>Ohne</b> Kaffee bin ich nicht produktiv. </td> </tr> <tr> <td> <b>statt</b> </td> <td> <b>Statt</b> der Sitzung machte er Urlaub. </td> </tr> </table></div>14:["$","$L22",null,{"id":"g-128","guide":{"title":"Модальные связи","kind":"grammar","level":"B2","html":"$23","materials":[],"meta":"Недели 38–42"}}]
-1a:[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1, viewport-fit=cover"}]]
+<p>Модальные конструкции делают твою речь <b>гибкой, чёткой и выразительной</b>. Вот твоя мини-шпаргалка:</p>
+<div class="guide-table"><table> <tr> <td> Тип </td> <td> Пример </td> </tr> <tr> <td> <b>indem</b> </td> <td> Er spart Geld, <b>indem</b> er kocht. </td> </tr> <tr> <td> <b>dadurch, dass</b> </td> <td> Er spart Geld, <b>dadurch dass</b> er kocht. </td> </tr> <tr> <td> <b>ohne … zu</b> </td> <td> Er ging, <b>ohne zu zahlen.</b> </td> </tr> <tr> <td> <b>anstatt … zu</b> </td> <td> Er schläft, <b>anstatt zu lernen.</b> </td> </tr> <tr> <td> <b>durch</b> </td> <td> <b>Durch</b> Übung wird man besser. </td> </tr> <tr> <td> <b>ohne</b> </td> <td> <b>Ohne</b> Kaffee bin ich nicht produktiv. </td> </tr> <tr> <td> <b>statt</b> </td> <td> <b>Statt</b> der Sitzung machte er Urlaub. </td> </tr> </table></div>13:["$","$L22",null,{"id":"g-128","guide":{"title":"Модальные связи","kind":"grammar","level":"B2","html":"$23","materials":[],"meta":"Недели 38–42"}}]
+19:[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1, viewport-fit=cover"}]]
 24:I[5634,["$2","$3","$4","$5"],"IconMark"]
-17:null
-1d:[["$","title","0",{"children":"Модальные связи, B2 · Stellas"}],["$","meta","1",{"name":"description","content":"Модальные связи: разбор темы уровня B2 с примерами и проверкой. Немецкий для русскоязычных."}],["$","meta","2",{"name":"robots","content":"noindex, nofollow"}],["$","link","3",{"rel":"canonical","href":"https://stellasdeutsch-dev.github.io/stellas-demo/guide/view/g-128/"}],["$","meta","4",{"property":"og:title","content":"Модальные связи, B2 · Stellas"}],["$","meta","5",{"property":"og:description","content":"Модальные связи: разбор темы уровня B2 с примерами и проверкой. Немецкий для русскоязычных."}],["$","meta","6",{"property":"og:url","content":"https://stellasdeutsch-dev.github.io/stellas-demo/guide/view/g-128/"}],["$","meta","7",{"property":"og:image","content":"https://stellasdeutsch-dev.github.io/stellas-demo/og.png"}],["$","meta","8",{"property":"og:image:width","content":"1200"}],["$","meta","9",{"property":"og:image:height","content":"630"}],["$","meta","10",{"property":"og:image:alt","content":"Stellas"}],["$","meta","11",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","12",{"name":"twitter:title","content":"Модальные связи, B2 · Stellas"}],["$","meta","13",{"name":"twitter:description","content":"Модальные связи: разбор темы уровня B2 с примерами и проверкой. Немецкий для русскоязычных."}],["$","meta","14",{"name":"twitter:image","content":"https://stellasdeutsch-dev.github.io/stellas-demo/og.png"}],["$","meta","15",{"name":"twitter:image:alt","content":"Stellas"}],["$","meta","16",{"name":"twitter:image:width","content":"1200"}],["$","meta","17",{"name":"twitter:image:height","content":"630"}],["$","link","18",{"rel":"icon","href":"/stellas-demo/icon.svg"}],["$","link","19",{"rel":"apple-touch-icon","href":"/stellas-demo/apple-touch-icon.png"}],["$","$L24","20",{}]]
+16:null
+1c:[["$","title","0",{"children":"Модальные связи, B2 · Stellas"}],["$","meta","1",{"name":"description","content":"Модальные связи: разбор темы уровня B2 с примерами и проверкой. Немецкий для русскоязычных."}],["$","meta","2",{"name":"robots","content":"noindex, nofollow"}],["$","link","3",{"rel":"canonical","href":"https://stellasdeutsch-dev.github.io/stellas-demo/guide/view/g-128/"}],["$","meta","4",{"property":"og:title","content":"Модальные связи, B2 · Stellas"}],["$","meta","5",{"property":"og:description","content":"Модальные связи: разбор темы уровня B2 с примерами и проверкой. Немецкий для русскоязычных."}],["$","meta","6",{"property":"og:url","content":"https://stellasdeutsch-dev.github.io/stellas-demo/guide/view/g-128/"}],["$","meta","7",{"property":"og:image","content":"https://stellasdeutsch-dev.github.io/stellas-demo/og.png"}],["$","meta","8",{"property":"og:image:width","content":"1200"}],["$","meta","9",{"property":"og:image:height","content":"630"}],["$","meta","10",{"property":"og:image:alt","content":"Stellas"}],["$","meta","11",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","12",{"name":"twitter:title","content":"Модальные связи, B2 · Stellas"}],["$","meta","13",{"name":"twitter:description","content":"Модальные связи: разбор темы уровня B2 с примерами и проверкой. Немецкий для русскоязычных."}],["$","meta","14",{"name":"twitter:image","content":"https://stellasdeutsch-dev.github.io/stellas-demo/og.png"}],["$","meta","15",{"name":"twitter:image:alt","content":"Stellas"}],["$","meta","16",{"name":"twitter:image:width","content":"1200"}],["$","meta","17",{"name":"twitter:image:height","content":"630"}],["$","link","18",{"rel":"icon","href":"/stellas-demo/icon.svg"}],["$","link","19",{"rel":"apple-touch-icon","href":"/stellas-demo/apple-touch-icon.png"}],["$","$L24","20",{}]]

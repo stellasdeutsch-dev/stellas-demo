@@ -1,39 +1,39 @@
 1:"$Sreact.fragment"
-2:"/stellas-demo/_next/static/chunks/2pg0wpbuiq14j.js"
-3:"/stellas-demo/_next/static/chunks/1wfgr7x-c8-c7.js"
-4:"/stellas-demo/_next/static/chunks/1m93nd7er6dht.js"
-5:"/stellas-demo/_next/static/chunks/2sho1jp7cnr9q.js"
+2:"/stellas-demo/_next/static/chunks/235rnqc3m7p9z.js"
+3:"/stellas-demo/_next/static/chunks/3__54lrzeitma.js"
+4:"/stellas-demo/_next/static/chunks/1-n_h4b_4l5cz.js"
+5:"/stellas-demo/_next/static/chunks/0758mbnqtmdq2.js"
 6:I[32818,["$2","$3","$4","$5"],"TimeTracker"]
 7:I[47168,["$2","$3","$4","$5"],"LiveProvider"]
 8:I[77511,["$2","$3","$4","$5"],"default"]
 9:"/stellas-demo/_next/static/chunks/3zs1iga1tih_5.js"
 a:I[58298,["$2","$3","$4","$5","$9"],"default"]
 b:I[82787,["$2","$3","$4","$5"],"default"]
-c:I[2819,["$2","$3","$4","$5"],"default"]
-d:I[64482,["$2","$3","$4","$5"],""]
-e:I[45844,["$2","$3","$4","$5"],"SiteSearch"]
-15:I[26441,["$2","$3","$4","$5"],"OutletBoundary"]
-16:"$Sreact.suspense"
-18:"ViewportBoundary"
-19:I[26441,["$2","$3","$4","$5"],"$18"]
-1b:"MetadataBoundary"
-1c:I[26441,["$2","$3","$4","$5"],"$1b"]
-1e:"/stellas-demo/_next/static/chunks/2_k8b0b3vhuty.js"
-1f:I[63491,["$2","$3","$4","$5","$1e"],"default"]
+c:I[64482,["$2","$3","$4","$5"],""]
+d:I[45844,["$2","$3","$4","$5"],"SiteSearch"]
+14:I[26441,["$2","$3","$4","$5"],"OutletBoundary"]
+15:"$Sreact.suspense"
+17:"ViewportBoundary"
+18:I[26441,["$2","$3","$4","$5"],"$17"]
+1a:"MetadataBoundary"
+1b:I[26441,["$2","$3","$4","$5"],"$1a"]
+1d:"/stellas-demo/_next/static/chunks/2_k8b0b3vhuty.js"
+1e:I[63491,["$2","$3","$4","$5","$1d"],"default"]
 :HL["/stellas-demo/_next/static/chunks/2iwv-g99f3uh3.css","style"]
-:HL["/stellas-demo/_next/static/chunks/2xhk0b49uen51.css","style"]
+:HL["/stellas-demo/_next/static/chunks/2lqmg5_cht6g6.css","style"]
 :HC["/",""]
-10:X
-13:[["children",{"s":"__PAGE__","h":512,"d":{"r":["$","$1","c",{"children":["$L14",[["$","script","script-0",{"src":"/stellas-demo/_next/static/chunks/2wk6ae8a8vsvq.js","async":true,"nonce":"$undefined"}],["$","script","script-1",{"src":"/stellas-demo/_next/static/chunks/1g5sqb8pbs411.js","async":true,"nonce":"$undefined"}]],["$","$L15",null,{"children":["$","$16",null,{"name":"Next.MetadataOutlet","children":"$@17"}]}]]}],"p":false,"v":null}}]]
-12:[["children",{"s":{"n":"id","t":"d","k":"g-017","s":[]},"h":512,"d":{"r":["$","$1","c",{"children":[null,["$","$L8",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$Lb",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":"$10"},"c":"$Q13"}]]
-11:[["children",{"s":"view","h":512,"d":{"r":["$","$1","c",{"children":[null,["$","$L8",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$Lb",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":"$10"},"c":"$Q12"}]]
-f:[["children",{"s":"guide","h":512,"d":{"r":["$","$1","c",{"children":[null,["$","$L8",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$Lb",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":"$10"},"c":"$Q11"}]]
-0:{"P":null,"c":["","guide","view","g-017",""],"q":"","i":false,"t":{"t":{"s":"","h":528,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/stellas-demo/_next/static/chunks/2iwv-g99f3uh3.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","link","1",{"rel":"stylesheet","href":"/stellas-demo/_next/static/chunks/2xhk0b49uen51.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","script","script-0",{"src":"/stellas-demo/_next/static/chunks/2pg0wpbuiq14j.js","async":true,"nonce":"$undefined"}],["$","script","script-1",{"src":"/stellas-demo/_next/static/chunks/1wfgr7x-c8-c7.js","async":true,"nonce":"$undefined"}],["$","script","script-2",{"src":"/stellas-demo/_next/static/chunks/1m93nd7er6dht.js","async":true,"nonce":"$undefined"}],["$","script","script-3",{"src":"/stellas-demo/_next/static/chunks/2sho1jp7cnr9q.js","async":true,"nonce":"$undefined"}]],["$","html",null,{"lang":"ru","data-brand":"stellas","children":["$","body",null,{"children":[["$","$L6",null,{}],["$","$L7",null,{"children":["$","$L8",null,{"parallelRouterKey":"children","error":"$a","errorStyles":[],"errorScripts":[["$","script","script-0",{"src":"/stellas-demo/_next/static/chunks/3zs1iga1tih_5.js","async":true,"nonce":"$undefined"}]],"template":["$","$Lb",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[["$","div",null,{"className":"relative flex min-h-dvh flex-col items-center justify-center gap-16 px-16 py-24","children":[["$","div",null,{"aria-hidden":true,"className":"fixed inset-0 -z-10 bg-(image:--gradient-app)"}],["$","main",null,{"className":"flex w-full max-w-(--grid-narrow) flex-col gap-16","children":[["$","div",null,{"className":"flex flex-wrap items-center justify-between gap-12","children":[["$","span",null,{"className":"flex items-center gap-12","children":[["$","span",null,{"aria-hidden":true,"className":"flex size-[30px] shrink-0 items-center justify-center rounded-sm bg-accent text-small-strong text-on-accent","children":"S"}],["$","span",null,{"className":"text-body-strong","children":"Stellas"}]]}],["$","span",null,{"className":"inline-flex min-h-[26px] w-fit shrink-0 items-center gap-4 rounded-tag px-8 text-caption bg-warn text-warn","children":[["$","$Lc",null,{"ref":"$undefined","icon":{"name":"info","size":24,"node":[["circle",{"cx":"12","cy":"12","r":"10","key":"1mglay"}],["path",{"d":"M12 16v-4","key":"1dtifu"}],["path",{"d":"M12 8h.01","key":"e9boi3"}]]},"className":"size-[14px]","aria-hidden":true,"strokeWidth":2}],"Демо: данные никуда не отправляются"]}]]}],["$","section",null,{"className":"flex min-w-0 flex-col gap-12 rounded-lg p-20 md:p-24 bg-surface shadow-[inset_0_0_0_1px_var(--border-card)]","children":[["$","div",null,{"className":"flex flex-col gap-8","children":["$undefined",["$","h1",null,{"className":"text-h1","children":"Такой страницы нет"}],false,["$","p",null,{"className":"card-description text-body text-secondary","children":"Возможно, ссылка устарела."}]]}],["$","$Ld",null,{"href":"/plan","className":"inline-flex h-[46px] items-center justify-center gap-8 rounded-button text-center text-body-strong transition-[color,background-color,transform] active:scale-[0.98] btn-primary bg-accent px-20 text-on-accent hover:bg-accent-hover w-full","children":["$undefined","К плану"]}]]}]]}]]}],[]],"forbidden":"$undefined","unauthorized":"$undefined"}]}],["$","$Le",null,{}]]}]}]]}],"p":false,"v":null},"c":"$Qf"},"h":{"r":["$","$1","h",{"children":[null,["$","$L19",null,{"children":"$L1a"}],["$","$L1c",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$16",null,{"name":"Next.Metadata","children":"$L1d"}]}],null]}],null]}],"p":false,"v":null}},"m":"$undefined","G":["$1f",[["$","link","0",{"rel":"stylesheet","href":"/stellas-demo/_next/static/chunks/2iwv-g99f3uh3.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","link","1",{"rel":"stylesheet","href":"/stellas-demo/_next/static/chunks/2xhk0b49uen51.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]]],"S":true,"r":"$undefined","s":"$undefined","a":"$undefined","l":"$undefined","p":"$undefined","d":"$undefined","b":"bruv43QquELjjfK6Ucu8_"}
-20:"/stellas-demo/_next/static/chunks/2wk6ae8a8vsvq.js"
-21:"/stellas-demo/_next/static/chunks/1g5sqb8pbs411.js"
-22:I[343,["$2","$3","$4","$5","$20","$21"],"GuideView"]
-10:C
-23:T25bf,<div class="guide-media"><a href="https://gemini.google.com/share/5a2f76cafb2b" target="_blank" rel="noopener noreferrer">Разбор в чате Gemini</a></div>
+f:X
+12:[["children",{"s":"__PAGE__","h":512,"d":{"r":["$","$1","c",{"children":["$L13",[["$","script","script-0",{"src":"/stellas-demo/_next/static/chunks/2wk6ae8a8vsvq.js","async":true,"nonce":"$undefined"}],["$","script","script-1",{"src":"/stellas-demo/_next/static/chunks/3z2lir-p6fx-4.js","async":true,"nonce":"$undefined"}],["$","script","script-2",{"src":"/stellas-demo/_next/static/chunks/2gzpc6yo97yic.js","async":true,"nonce":"$undefined"}]],["$","$L14",null,{"children":["$","$15",null,{"name":"Next.MetadataOutlet","children":"$@16"}]}]]}],"p":false,"v":null}}]]
+11:[["children",{"s":{"n":"id","t":"d","k":"g-017","s":[]},"h":512,"d":{"r":["$","$1","c",{"children":[null,["$","$L8",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$Lb",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":"$f"},"c":"$Q12"}]]
+10:[["children",{"s":"view","h":512,"d":{"r":["$","$1","c",{"children":[null,["$","$L8",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$Lb",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":"$f"},"c":"$Q11"}]]
+e:[["children",{"s":"guide","h":512,"d":{"r":["$","$1","c",{"children":[null,["$","$L8",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$Lb",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":"$f"},"c":"$Q10"}]]
+0:{"P":null,"c":["","guide","view","g-017",""],"q":"","i":false,"t":{"t":{"s":"","h":528,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/stellas-demo/_next/static/chunks/2iwv-g99f3uh3.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","link","1",{"rel":"stylesheet","href":"/stellas-demo/_next/static/chunks/2lqmg5_cht6g6.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","script","script-0",{"src":"/stellas-demo/_next/static/chunks/235rnqc3m7p9z.js","async":true,"nonce":"$undefined"}],["$","script","script-1",{"src":"/stellas-demo/_next/static/chunks/3__54lrzeitma.js","async":true,"nonce":"$undefined"}],["$","script","script-2",{"src":"/stellas-demo/_next/static/chunks/1-n_h4b_4l5cz.js","async":true,"nonce":"$undefined"}],["$","script","script-3",{"src":"/stellas-demo/_next/static/chunks/0758mbnqtmdq2.js","async":true,"nonce":"$undefined"}]],["$","html",null,{"lang":"ru","data-brand":"stellas","children":["$","body",null,{"children":[["$","$L6",null,{}],["$","$L7",null,{"children":["$","$L8",null,{"parallelRouterKey":"children","error":"$a","errorStyles":[],"errorScripts":[["$","script","script-0",{"src":"/stellas-demo/_next/static/chunks/3zs1iga1tih_5.js","async":true,"nonce":"$undefined"}]],"template":["$","$Lb",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[["$","div",null,{"className":"relative flex min-h-dvh flex-col items-center justify-center gap-16 px-16 py-24","children":[["$","div",null,{"aria-hidden":true,"className":"fixed inset-0 -z-10 bg-(image:--gradient-app)"}],["$","main",null,{"className":"flex w-full max-w-(--grid-narrow) flex-col gap-16","children":[["$","div",null,{"className":"flex flex-wrap items-center justify-between gap-12","children":[["$","span",null,{"className":"flex items-center gap-12","children":[["$","span",null,{"aria-hidden":true,"className":"flex size-[30px] shrink-0 items-center justify-center rounded-sm bg-accent text-small-strong text-on-accent","children":"S"}],["$","span",null,{"className":"text-body-strong","children":"Stellas"}]]}],null]}],["$","section",null,{"className":"flex min-w-0 flex-col gap-12 rounded-lg p-20 md:p-24 bg-surface shadow-[inset_0_0_0_1px_var(--border-card)]","children":[["$","div",null,{"className":"flex flex-col gap-8","children":["$undefined",["$","h1",null,{"className":"text-h1","children":"Такой страницы нет"}],false,["$","p",null,{"className":"card-description text-body text-secondary","children":"Возможно, ссылка устарела."}]]}],["$","$Lc",null,{"href":"/plan","className":"inline-flex h-[46px] items-center justify-center gap-8 rounded-button text-center text-body-strong transition-[color,background-color,transform] active:scale-[0.98] btn-primary bg-accent px-20 text-on-accent hover:bg-accent-hover w-full","children":["$undefined","К плану"]}]]}]]}]]}],[]],"forbidden":"$undefined","unauthorized":"$undefined"}]}],["$","$Ld",null,{}]]}]}]]}],"p":false,"v":null},"c":"$Qe"},"h":{"r":["$","$1","h",{"children":[null,["$","$L18",null,{"children":"$L19"}],["$","$L1b",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$15",null,{"name":"Next.Metadata","children":"$L1c"}]}],null]}],null]}],"p":false,"v":null}},"m":"$undefined","G":["$1e",[["$","link","0",{"rel":"stylesheet","href":"/stellas-demo/_next/static/chunks/2iwv-g99f3uh3.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","link","1",{"rel":"stylesheet","href":"/stellas-demo/_next/static/chunks/2lqmg5_cht6g6.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]]],"S":true,"r":"$undefined","s":"$undefined","a":"$undefined","l":"$undefined","p":"$undefined","d":"$undefined","b":"Z1MB63IS6D2T9t2JfuMjo"}
+1f:"/stellas-demo/_next/static/chunks/2wk6ae8a8vsvq.js"
+20:"/stellas-demo/_next/static/chunks/3z2lir-p6fx-4.js"
+21:"/stellas-demo/_next/static/chunks/2gzpc6yo97yic.js"
+22:I[343,["$2","$3","$4","$5","$1f","$20","$21"],"GuideView"]
+f:C
+23:T25f6,<div class="guide-media"><a href="https://gemini.google.com/share/5a2f76cafb2b" target="_blank" rel="noopener noreferrer">Разбор в чате Gemini</a></div>
 
 
 
@@ -41,7 +41,7 @@ f:[["children",{"s":"guide","h":512,"d":{"r":["$","$1","c",{"children":[null,["$
 <p>В немецком языке нет отдельного варианта для текущего, будущего или исторического времени – <b>Präsens</b> всё охватывает. Хотите описать, что происходит прямо сейчас, что происходит регулярно или даже сказать, что будет завтра? Просто используйте Präsens!</p>
 <hr>
 <h3>2. Когда применять Präsens? Разбираем кейсы</h3>
-<p>Präsens – настоящий мастер на все руки. Вот несколько ситуаций, когда оно приходит на помощь:</p>
+<p>Präsens – настоящий мастер на все руки. Вот несколько ситуаций, когда оно приходит на помощь:</p>
 <ul>
 <li><b>Текущее действие</b></li>
 </ul>
@@ -61,7 +61,7 @@ f:[["children",{"s":"guide","h":512,"d":{"r":["$","$1","c",{"children":[null,["$
 
 
 <p>  Georgiana geht jeden Montag zum Karate.</p>
-<p>  (Джорджиана ходит на карате каждый понедельник.)</p>
+<p>  (Джорджиана ходит на карате каждый понедельник.)</p>
 <p>  <i>Сигнальные слова:</i> <b>jeden Montag, jeden Morgen</b></p>
 </blockquote>
 
@@ -73,7 +73,7 @@ f:[["children",{"s":"guide","h":512,"d":{"r":["$","$1","c",{"children":[null,["$
 
 
 <p>  Georgiana ist seit letzter Woche krank.</p>
-<p>  (Джорджиана болеет с прошлой недели.)</p>
+<p>  (Джорджиана болеет с прошлой недели.)</p>
 <p>  <i>Сигнальное слово:</i> <b>seit</b></p>
 </blockquote>
 
@@ -96,7 +96,7 @@ f:[["children",{"s":"guide","h":512,"d":{"r":["$","$1","c",{"children":[null,["$
 
 
 <p>  Nach meinem Studium mache ich ein Volontariat in einer Werbeagentur.</p>
-<p>  (После учёбы я буду стажировать в рекламном агентстве.)</p>
+<p>  (После учёбы я буду стажировать в рекламном агентстве.)</p>
 </blockquote>
 
 
@@ -114,14 +114,14 @@ f:[["children",{"s":"guide","h":512,"d":{"r":["$","$1","c",{"children":[null,["$
 
 
 <hr>
-<h3>3. Как образуется Präsens – простота в каждом глаголе</h3>
-<p>Первый шаг – определить, с каким глаголом вы имеете дело: <b>слабый</b> или <b>сильный</b>.</p>
+<h3>3. Как образуется Präsens – простота в каждом глаголе</h3>
+<p>Первый шаг – определить, с каким глаголом вы имеете дело: <b>слабый</b> или <b>сильный</b>.</p>
 <h3>Слабые глаголы – стандартное спряжение</h3>
-<p>Берём инфинитив, отбрасываем окончание <b>-en</b> и добавляем личное окончание:</p>
+<p>Берём инфинитив, отбрасываем окончание <b>-en</b> и добавляем личное окончание:</p>
 <blockquote>
 
 
-<p>Пример с gehen (идти):</p>
+<p>Пример с gehen (идти):</p>
 <ul>
 <li><b>ich gehe</b></li>
 <li><b>du gehst</b></li>
@@ -135,11 +135,11 @@ f:[["children",{"s":"guide","h":512,"d":{"r":["$","$1","c",{"children":[null,["$
 
 
 <h3>Сильные глаголы – чуть больше волшебства</h3>
-<p>У них во 2-м и 3-м лице единственного числа часто меняется корневая гласная.</p>
+<p>У них во 2-м и 3-м лице единственного числа часто меняется корневая гласная.</p>
 <blockquote>
 
 
-<p>Пример с essen (есть):</p>
+<p>Пример с essen (есть):</p>
 <ul>
 <li><b>ich esse</b></li>
 <li><b>du isst</b></li>
@@ -152,15 +152,15 @@ f:[["children",{"s":"guide","h":512,"d":{"r":["$","$1","c",{"children":[null,["$
 
 
 
-<p>Также обратите внимание на глаголы <b>fahren</b> и подобные – в них гласная может превращаться в умлаут (a → ä):</p>
+<p>Также обратите внимание на глаголы <b>fahren</b> и подобные – в них гласная может превращаться в умлаут (a → ä):</p>
 <blockquote>
 <p>ich fahre – du fährst – er fährt</p>
 </blockquote>
 <hr>
-<h3>4. Особые случаи и исключения – запомни их, чтобы не попасть в ловушку!</h3>
-<p>В немецком языке есть <b>исключения</b>, которые не вписываются в стандартную схему спряжения:</p>
+<h3>4. Особые случаи и исключения – запомни их, чтобы не попасть в ловушку!</h3>
+<p>В немецком языке есть <b>исключения</b>, которые не вписываются в стандартную схему спряжения:</p>
 <ul>
-<li><b>Глаголы на -s, -ß, -ss или -z</b></li>
+<li><b>Глаголы на -s, -ß, -ss или -z</b></li>
 </ul>
 <blockquote>
 
@@ -174,8 +174,8 @@ f:[["children",{"s":"guide","h":512,"d":{"r":["$","$1","c",{"children":[null,["$
 
 
 <ul>
-<li><b>Глаголы, основа которых заканчивается на t или d</b><p>
-Здесь в Präsens во 2-м и 3-м лице единственного числа добавляется дополнительное <b>e</b> для удобства произношения.
+<li><b>Глаголы, основа которых заканчивается на t или d</b><p>
+Здесь в Präsens во 2-м и 3-м лице единственного числа добавляется дополнительное <b>e</b> для удобства произношения.
 </p></li>
 </ul>
 <blockquote>
@@ -191,8 +191,8 @@ f:[["children",{"s":"guide","h":512,"d":{"r":["$","$1","c",{"children":[null,["$
 
 
 <ul>
-<li><b>Глаголы с окончанием -eln или -ern</b><p>
-В некоторых формах буква <b>e</b> может опускаться, а окончание <b>-n</b> уже служит личным окончанием.
+<li><b>Глаголы с окончанием -eln или -ern</b><p>
+В некоторых формах буква <b>e</b> может опускаться, а окончание <b>-n</b> уже служит личным окончанием.
 </p></li>
 </ul>
 <blockquote>
@@ -208,24 +208,24 @@ f:[["children",{"s":"guide","h":512,"d":{"r":["$","$1","c",{"children":[null,["$
 
 
 
-<p>Запомните: исключений много, но они не настолько страшны, как могут показаться. Просто старайтесь практиковаться, и скоро эти нюансы станут для вас естественными!</p>
+<p>Запомните: исключений много, но они не настолько страшны, как могут показаться. Просто старайтесь практиковаться, и скоро эти нюансы станут для вас естественными!</p>
 <hr>
 <h3>Итог</h3>
 <p><b>Präsens – настоящая сила немецкой грамматики:</b></p>
 <ul>
-<li>Оно описывает текущее, повторяющееся, общее, будущие и даже исторические события!</li>
-<li>Формируется по чётким правилам для слабых глаголов и по своим «магическим» правилам для сильных.</li>
-<li>Исключения? Да, они есть, но их можно запомнить и не переживать!</li>
+<li>Оно описывает текущее, повторяющееся, общее, будущие и даже исторические события!</li>
+<li>Формируется по чётким правилам для слабых глаголов и по своим «магическим» правилам для сильных.</li>
+<li>Исключения? Да, они есть, но их можно запомнить и не переживать!</li>
 </ul>
 <p><b>Вывод:</b></p>
-<p>В мире немецкого языка Präsens – это ваш верный спутник. Не бойтесь экспериментировать, используйте сигнальные слова, запоминайте особенности спряжения и делайте ошибки – так учиться проще!</p>
-<p><b>Вперёд, к новым языковым вершинам!</b> 👊</p>
+<p>В мире немецкого языка Präsens – это ваш верный спутник. Не бойтесь экспериментировать, используйте сигнальные слова, запоминайте особенности спряжения и делайте ошибки – так учиться проще!</p>
+<p><b>Вперёд, к новым языковым вершинам!</b> 👊</p>
 <hr>
 <blockquote>
-<p>Подсказка: Практикуйте спряжение, составляйте таблицы для слабых и сильных глаголов, и уже скоро немецкий Präsens будет звучать у вас как родной!</p>
+<p>Подсказка: Практикуйте спряжение, составляйте таблицы для слабых и сильных глаголов, и уже скоро немецкий Präsens будет звучать у вас как родной!</p>
 </blockquote>
 <h3>Видео</h3>
-<div class="guide-media"><a href="https://www.youtube.com/watch?v=IU1jX_ov79s" target="_blank" rel="noopener noreferrer">Смотреть видео на YouTube</a></div>
+<div class="guide-media"><a href="https://www.youtube.com/watch?v=IU1jX_ov79s" target="_blank" rel="noopener noreferrer">Смотреть видео на YouTube</a></div>
 
 
 
@@ -246,7 +246,7 @@ f:[["children",{"s":"guide","h":512,"d":{"r":["$","$1","c",{"children":[null,["$
 
 <h3>Упражнение</h3>
 <hr>
-<p>Поставь глагол в Präsens. Потом сверяйся с ответами ниже.</p>
+<p>Поставь глагол в Präsens. Потом сверяйся с ответами ниже.</p>
 <ol>
 <li>Ich (essen) jeden Morgen Müsli.</li>
 <li>Du (fahren) heute zur Arbeit mit dem Rad.</li>
@@ -264,15 +264,15 @@ f:[["children",{"s":"guide","h":512,"d":{"r":["$","$1","c",{"children":[null,["$
 <li><b>Er liest gerade ein interessantes Buch.</b></li>
 </ol>
 <hr>
-</details><h3>Разбор коротко и прямо</h3>
+</details><h3>Разбор коротко и прямо</h3>
 <ol>
-<li><b>essen</b> - сильный глагол. Только du и er меняют корень, ich остается essen.</li>
-<li><b>fahren</b> - умлаут появляется в du, поэтому fährst.</li>
-<li><b>arbeiten</b> - глагол на t. Для удобства er arbeitet с дополнительным e.</li>
+<li><b>essen</b> - сильный глагол. Только du и er меняют корень, ich остается essen.</li>
+<li><b>fahren</b> - умлаут появляется в du, поэтому fährst.</li>
+<li><b>arbeiten</b> - глагол на t. Для удобства er arbeitet с дополнительным e.</li>
 <li><b>gehen</b> - слабый глагол. Чистое стандартное спряжение.</li>
-<li><b>lesen</b> - корневая гласная меняется в er, поэтому liest.</li>
-</ol>14:["$","$L22",null,{"id":"g-017","guide":{"title":"Präsens: настоящее время","kind":"grammar","level":"A1","html":"$23","materials":[],"meta":"Недели 5–6"}}]
-1a:[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1, viewport-fit=cover"}]]
+<li><b>lesen</b> - корневая гласная меняется в er, поэтому liest.</li>
+</ol>13:["$","$L22",null,{"id":"g-017","guide":{"title":"Präsens: настоящее время","kind":"grammar","level":"A1","html":"$23","materials":[],"meta":"Недели 5–6"}}]
+19:[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1, viewport-fit=cover"}]]
 24:I[5634,["$2","$3","$4","$5"],"IconMark"]
-17:null
-1d:[["$","title","0",{"children":"Präsens: настоящее время, A1 · Stellas"}],["$","meta","1",{"name":"description","content":"Präsens: настоящее время: разбор темы уровня A1 с примерами и проверкой. Немецкий для русскоязычных."}],["$","meta","2",{"name":"robots","content":"noindex, nofollow"}],["$","link","3",{"rel":"canonical","href":"https://stellasdeutsch-dev.github.io/stellas-demo/guide/view/g-017/"}],["$","meta","4",{"property":"og:title","content":"Präsens: настоящее время, A1 · Stellas"}],["$","meta","5",{"property":"og:description","content":"Präsens: настоящее время: разбор темы уровня A1 с примерами и проверкой. Немецкий для русскоязычных."}],["$","meta","6",{"property":"og:url","content":"https://stellasdeutsch-dev.github.io/stellas-demo/guide/view/g-017/"}],["$","meta","7",{"property":"og:image","content":"https://stellasdeutsch-dev.github.io/stellas-demo/og.png"}],["$","meta","8",{"property":"og:image:width","content":"1200"}],["$","meta","9",{"property":"og:image:height","content":"630"}],["$","meta","10",{"property":"og:image:alt","content":"Stellas"}],["$","meta","11",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","12",{"name":"twitter:title","content":"Präsens: настоящее время, A1 · Stellas"}],["$","meta","13",{"name":"twitter:description","content":"Präsens: настоящее время: разбор темы уровня A1 с примерами и проверкой. Немецкий для русскоязычных."}],["$","meta","14",{"name":"twitter:image","content":"https://stellasdeutsch-dev.github.io/stellas-demo/og.png"}],["$","meta","15",{"name":"twitter:image:alt","content":"Stellas"}],["$","meta","16",{"name":"twitter:image:width","content":"1200"}],["$","meta","17",{"name":"twitter:image:height","content":"630"}],["$","link","18",{"rel":"icon","href":"/stellas-demo/icon.svg"}],["$","link","19",{"rel":"apple-touch-icon","href":"/stellas-demo/apple-touch-icon.png"}],["$","$L24","20",{}]]
+16:null
+1c:[["$","title","0",{"children":"Präsens: настоящее время, A1 · Stellas"}],["$","meta","1",{"name":"description","content":"Präsens: настоящее время: разбор темы уровня A1 с примерами и проверкой. Немецкий для русскоязычных."}],["$","meta","2",{"name":"robots","content":"noindex, nofollow"}],["$","link","3",{"rel":"canonical","href":"https://stellasdeutsch-dev.github.io/stellas-demo/guide/view/g-017/"}],["$","meta","4",{"property":"og:title","content":"Präsens: настоящее время, A1 · Stellas"}],["$","meta","5",{"property":"og:description","content":"Präsens: настоящее время: разбор темы уровня A1 с примерами и проверкой. Немецкий для русскоязычных."}],["$","meta","6",{"property":"og:url","content":"https://stellasdeutsch-dev.github.io/stellas-demo/guide/view/g-017/"}],["$","meta","7",{"property":"og:image","content":"https://stellasdeutsch-dev.github.io/stellas-demo/og.png"}],["$","meta","8",{"property":"og:image:width","content":"1200"}],["$","meta","9",{"property":"og:image:height","content":"630"}],["$","meta","10",{"property":"og:image:alt","content":"Stellas"}],["$","meta","11",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","12",{"name":"twitter:title","content":"Präsens: настоящее время, A1 · Stellas"}],["$","meta","13",{"name":"twitter:description","content":"Präsens: настоящее время: разбор темы уровня A1 с примерами и проверкой. Немецкий для русскоязычных."}],["$","meta","14",{"name":"twitter:image","content":"https://stellasdeutsch-dev.github.io/stellas-demo/og.png"}],["$","meta","15",{"name":"twitter:image:alt","content":"Stellas"}],["$","meta","16",{"name":"twitter:image:width","content":"1200"}],["$","meta","17",{"name":"twitter:image:height","content":"630"}],["$","link","18",{"rel":"icon","href":"/stellas-demo/icon.svg"}],["$","link","19",{"rel":"apple-touch-icon","href":"/stellas-demo/apple-touch-icon.png"}],["$","$L24","20",{}]]

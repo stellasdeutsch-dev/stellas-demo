@@ -1,39 +1,39 @@
 1:"$Sreact.fragment"
-2:"/stellas-demo/_next/static/chunks/2pg0wpbuiq14j.js"
-3:"/stellas-demo/_next/static/chunks/1wfgr7x-c8-c7.js"
-4:"/stellas-demo/_next/static/chunks/1m93nd7er6dht.js"
-5:"/stellas-demo/_next/static/chunks/2sho1jp7cnr9q.js"
+2:"/stellas-demo/_next/static/chunks/235rnqc3m7p9z.js"
+3:"/stellas-demo/_next/static/chunks/3__54lrzeitma.js"
+4:"/stellas-demo/_next/static/chunks/1-n_h4b_4l5cz.js"
+5:"/stellas-demo/_next/static/chunks/0758mbnqtmdq2.js"
 6:I[32818,["$2","$3","$4","$5"],"TimeTracker"]
 7:I[47168,["$2","$3","$4","$5"],"LiveProvider"]
 8:I[77511,["$2","$3","$4","$5"],"default"]
 9:"/stellas-demo/_next/static/chunks/3zs1iga1tih_5.js"
 a:I[58298,["$2","$3","$4","$5","$9"],"default"]
 b:I[82787,["$2","$3","$4","$5"],"default"]
-c:I[2819,["$2","$3","$4","$5"],"default"]
-d:I[64482,["$2","$3","$4","$5"],""]
-e:I[45844,["$2","$3","$4","$5"],"SiteSearch"]
-15:I[26441,["$2","$3","$4","$5"],"OutletBoundary"]
-16:"$Sreact.suspense"
-18:"ViewportBoundary"
-19:I[26441,["$2","$3","$4","$5"],"$18"]
-1b:"MetadataBoundary"
-1c:I[26441,["$2","$3","$4","$5"],"$1b"]
-1e:"/stellas-demo/_next/static/chunks/2_k8b0b3vhuty.js"
-1f:I[63491,["$2","$3","$4","$5","$1e"],"default"]
+c:I[64482,["$2","$3","$4","$5"],""]
+d:I[45844,["$2","$3","$4","$5"],"SiteSearch"]
+14:I[26441,["$2","$3","$4","$5"],"OutletBoundary"]
+15:"$Sreact.suspense"
+17:"ViewportBoundary"
+18:I[26441,["$2","$3","$4","$5"],"$17"]
+1a:"MetadataBoundary"
+1b:I[26441,["$2","$3","$4","$5"],"$1a"]
+1d:"/stellas-demo/_next/static/chunks/2_k8b0b3vhuty.js"
+1e:I[63491,["$2","$3","$4","$5","$1d"],"default"]
 :HL["/stellas-demo/_next/static/chunks/2iwv-g99f3uh3.css","style"]
-:HL["/stellas-demo/_next/static/chunks/2xhk0b49uen51.css","style"]
+:HL["/stellas-demo/_next/static/chunks/2lqmg5_cht6g6.css","style"]
 :HC["/",""]
-10:X
-13:[["children",{"s":"__PAGE__","h":512,"d":{"r":["$","$1","c",{"children":["$L14",[["$","script","script-0",{"src":"/stellas-demo/_next/static/chunks/2wk6ae8a8vsvq.js","async":true,"nonce":"$undefined"}],["$","script","script-1",{"src":"/stellas-demo/_next/static/chunks/1g5sqb8pbs411.js","async":true,"nonce":"$undefined"}]],["$","$L15",null,{"children":["$","$16",null,{"name":"Next.MetadataOutlet","children":"$@17"}]}]]}],"p":false,"v":null}}]]
-12:[["children",{"s":{"n":"id","t":"d","k":"g-012","s":[]},"h":512,"d":{"r":["$","$1","c",{"children":[null,["$","$L8",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$Lb",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":"$10"},"c":"$Q13"}]]
-11:[["children",{"s":"view","h":512,"d":{"r":["$","$1","c",{"children":[null,["$","$L8",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$Lb",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":"$10"},"c":"$Q12"}]]
-f:[["children",{"s":"guide","h":512,"d":{"r":["$","$1","c",{"children":[null,["$","$L8",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$Lb",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":"$10"},"c":"$Q11"}]]
-0:{"P":null,"c":["","guide","view","g-012",""],"q":"","i":false,"t":{"t":{"s":"","h":528,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/stellas-demo/_next/static/chunks/2iwv-g99f3uh3.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","link","1",{"rel":"stylesheet","href":"/stellas-demo/_next/static/chunks/2xhk0b49uen51.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","script","script-0",{"src":"/stellas-demo/_next/static/chunks/2pg0wpbuiq14j.js","async":true,"nonce":"$undefined"}],["$","script","script-1",{"src":"/stellas-demo/_next/static/chunks/1wfgr7x-c8-c7.js","async":true,"nonce":"$undefined"}],["$","script","script-2",{"src":"/stellas-demo/_next/static/chunks/1m93nd7er6dht.js","async":true,"nonce":"$undefined"}],["$","script","script-3",{"src":"/stellas-demo/_next/static/chunks/2sho1jp7cnr9q.js","async":true,"nonce":"$undefined"}]],["$","html",null,{"lang":"ru","data-brand":"stellas","children":["$","body",null,{"children":[["$","$L6",null,{}],["$","$L7",null,{"children":["$","$L8",null,{"parallelRouterKey":"children","error":"$a","errorStyles":[],"errorScripts":[["$","script","script-0",{"src":"/stellas-demo/_next/static/chunks/3zs1iga1tih_5.js","async":true,"nonce":"$undefined"}]],"template":["$","$Lb",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[["$","div",null,{"className":"relative flex min-h-dvh flex-col items-center justify-center gap-16 px-16 py-24","children":[["$","div",null,{"aria-hidden":true,"className":"fixed inset-0 -z-10 bg-(image:--gradient-app)"}],["$","main",null,{"className":"flex w-full max-w-(--grid-narrow) flex-col gap-16","children":[["$","div",null,{"className":"flex flex-wrap items-center justify-between gap-12","children":[["$","span",null,{"className":"flex items-center gap-12","children":[["$","span",null,{"aria-hidden":true,"className":"flex size-[30px] shrink-0 items-center justify-center rounded-sm bg-accent text-small-strong text-on-accent","children":"S"}],["$","span",null,{"className":"text-body-strong","children":"Stellas"}]]}],["$","span",null,{"className":"inline-flex min-h-[26px] w-fit shrink-0 items-center gap-4 rounded-tag px-8 text-caption bg-warn text-warn","children":[["$","$Lc",null,{"ref":"$undefined","icon":{"name":"info","size":24,"node":[["circle",{"cx":"12","cy":"12","r":"10","key":"1mglay"}],["path",{"d":"M12 16v-4","key":"1dtifu"}],["path",{"d":"M12 8h.01","key":"e9boi3"}]]},"className":"size-[14px]","aria-hidden":true,"strokeWidth":2}],"Демо: данные никуда не отправляются"]}]]}],["$","section",null,{"className":"flex min-w-0 flex-col gap-12 rounded-lg p-20 md:p-24 bg-surface shadow-[inset_0_0_0_1px_var(--border-card)]","children":[["$","div",null,{"className":"flex flex-col gap-8","children":["$undefined",["$","h1",null,{"className":"text-h1","children":"Такой страницы нет"}],false,["$","p",null,{"className":"card-description text-body text-secondary","children":"Возможно, ссылка устарела."}]]}],["$","$Ld",null,{"href":"/plan","className":"inline-flex h-[46px] items-center justify-center gap-8 rounded-button text-center text-body-strong transition-[color,background-color,transform] active:scale-[0.98] btn-primary bg-accent px-20 text-on-accent hover:bg-accent-hover w-full","children":["$undefined","К плану"]}]]}]]}]]}],[]],"forbidden":"$undefined","unauthorized":"$undefined"}]}],["$","$Le",null,{}]]}]}]]}],"p":false,"v":null},"c":"$Qf"},"h":{"r":["$","$1","h",{"children":[null,["$","$L19",null,{"children":"$L1a"}],["$","$L1c",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$16",null,{"name":"Next.Metadata","children":"$L1d"}]}],null]}],null]}],"p":false,"v":null}},"m":"$undefined","G":["$1f",[["$","link","0",{"rel":"stylesheet","href":"/stellas-demo/_next/static/chunks/2iwv-g99f3uh3.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","link","1",{"rel":"stylesheet","href":"/stellas-demo/_next/static/chunks/2xhk0b49uen51.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]]],"S":true,"r":"$undefined","s":"$undefined","a":"$undefined","l":"$undefined","p":"$undefined","d":"$undefined","b":"bruv43QquELjjfK6Ucu8_"}
-20:"/stellas-demo/_next/static/chunks/2wk6ae8a8vsvq.js"
-21:"/stellas-demo/_next/static/chunks/1g5sqb8pbs411.js"
-22:I[343,["$2","$3","$4","$5","$20","$21"],"GuideView"]
-10:C
-23:T41b8,<div class="guide-media"><a href="https://gemini.google.com/share/4630b9360133" target="_blank" rel="noopener noreferrer">Разбор в чате Gemini</a></div>
+f:X
+12:[["children",{"s":"__PAGE__","h":512,"d":{"r":["$","$1","c",{"children":["$L13",[["$","script","script-0",{"src":"/stellas-demo/_next/static/chunks/2wk6ae8a8vsvq.js","async":true,"nonce":"$undefined"}],["$","script","script-1",{"src":"/stellas-demo/_next/static/chunks/3z2lir-p6fx-4.js","async":true,"nonce":"$undefined"}],["$","script","script-2",{"src":"/stellas-demo/_next/static/chunks/2gzpc6yo97yic.js","async":true,"nonce":"$undefined"}]],["$","$L14",null,{"children":["$","$15",null,{"name":"Next.MetadataOutlet","children":"$@16"}]}]]}],"p":false,"v":null}}]]
+11:[["children",{"s":{"n":"id","t":"d","k":"g-012","s":[]},"h":512,"d":{"r":["$","$1","c",{"children":[null,["$","$L8",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$Lb",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":"$f"},"c":"$Q12"}]]
+10:[["children",{"s":"view","h":512,"d":{"r":["$","$1","c",{"children":[null,["$","$L8",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$Lb",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":"$f"},"c":"$Q11"}]]
+e:[["children",{"s":"guide","h":512,"d":{"r":["$","$1","c",{"children":[null,["$","$L8",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$Lb",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":"$f"},"c":"$Q10"}]]
+0:{"P":null,"c":["","guide","view","g-012",""],"q":"","i":false,"t":{"t":{"s":"","h":528,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/stellas-demo/_next/static/chunks/2iwv-g99f3uh3.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","link","1",{"rel":"stylesheet","href":"/stellas-demo/_next/static/chunks/2lqmg5_cht6g6.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","script","script-0",{"src":"/stellas-demo/_next/static/chunks/235rnqc3m7p9z.js","async":true,"nonce":"$undefined"}],["$","script","script-1",{"src":"/stellas-demo/_next/static/chunks/3__54lrzeitma.js","async":true,"nonce":"$undefined"}],["$","script","script-2",{"src":"/stellas-demo/_next/static/chunks/1-n_h4b_4l5cz.js","async":true,"nonce":"$undefined"}],["$","script","script-3",{"src":"/stellas-demo/_next/static/chunks/0758mbnqtmdq2.js","async":true,"nonce":"$undefined"}]],["$","html",null,{"lang":"ru","data-brand":"stellas","children":["$","body",null,{"children":[["$","$L6",null,{}],["$","$L7",null,{"children":["$","$L8",null,{"parallelRouterKey":"children","error":"$a","errorStyles":[],"errorScripts":[["$","script","script-0",{"src":"/stellas-demo/_next/static/chunks/3zs1iga1tih_5.js","async":true,"nonce":"$undefined"}]],"template":["$","$Lb",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[["$","div",null,{"className":"relative flex min-h-dvh flex-col items-center justify-center gap-16 px-16 py-24","children":[["$","div",null,{"aria-hidden":true,"className":"fixed inset-0 -z-10 bg-(image:--gradient-app)"}],["$","main",null,{"className":"flex w-full max-w-(--grid-narrow) flex-col gap-16","children":[["$","div",null,{"className":"flex flex-wrap items-center justify-between gap-12","children":[["$","span",null,{"className":"flex items-center gap-12","children":[["$","span",null,{"aria-hidden":true,"className":"flex size-[30px] shrink-0 items-center justify-center rounded-sm bg-accent text-small-strong text-on-accent","children":"S"}],["$","span",null,{"className":"text-body-strong","children":"Stellas"}]]}],null]}],["$","section",null,{"className":"flex min-w-0 flex-col gap-12 rounded-lg p-20 md:p-24 bg-surface shadow-[inset_0_0_0_1px_var(--border-card)]","children":[["$","div",null,{"className":"flex flex-col gap-8","children":["$undefined",["$","h1",null,{"className":"text-h1","children":"Такой страницы нет"}],false,["$","p",null,{"className":"card-description text-body text-secondary","children":"Возможно, ссылка устарела."}]]}],["$","$Lc",null,{"href":"/plan","className":"inline-flex h-[46px] items-center justify-center gap-8 rounded-button text-center text-body-strong transition-[color,background-color,transform] active:scale-[0.98] btn-primary bg-accent px-20 text-on-accent hover:bg-accent-hover w-full","children":["$undefined","К плану"]}]]}]]}]]}],[]],"forbidden":"$undefined","unauthorized":"$undefined"}]}],["$","$Ld",null,{}]]}]}]]}],"p":false,"v":null},"c":"$Qe"},"h":{"r":["$","$1","h",{"children":[null,["$","$L18",null,{"children":"$L19"}],["$","$L1b",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$15",null,{"name":"Next.Metadata","children":"$L1c"}]}],null]}],null]}],"p":false,"v":null}},"m":"$undefined","G":["$1e",[["$","link","0",{"rel":"stylesheet","href":"/stellas-demo/_next/static/chunks/2iwv-g99f3uh3.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","link","1",{"rel":"stylesheet","href":"/stellas-demo/_next/static/chunks/2lqmg5_cht6g6.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]]],"S":true,"r":"$undefined","s":"$undefined","a":"$undefined","l":"$undefined","p":"$undefined","d":"$undefined","b":"Z1MB63IS6D2T9t2JfuMjo"}
+1f:"/stellas-demo/_next/static/chunks/2wk6ae8a8vsvq.js"
+20:"/stellas-demo/_next/static/chunks/3z2lir-p6fx-4.js"
+21:"/stellas-demo/_next/static/chunks/2gzpc6yo97yic.js"
+22:I[343,["$2","$3","$4","$5","$1f","$20","$21"],"GuideView"]
+f:C
+23:T4237,<div class="guide-media"><a href="https://gemini.google.com/share/4630b9360133" target="_blank" rel="noopener noreferrer">Разбор в чате Gemini</a></div>
 
 
 
@@ -47,12 +47,12 @@ f:[["children",{"s":"guide","h":512,"d":{"r":["$","$1","c",{"children":[null,["$
 
 
 
-<h2>Ein, eine и вся их родня</h2>
-<p>Освоил der, die, das. Думаешь, дальше легче. А дальше ein.</p>
-<p>Хорошая новость. Неопределённый артикль проще определённого. Форм меньше, логика тупее. Разбираемся такт за тактом.</p>
+<h2>Ein, eine и вся их родня</h2>
+<p>Освоил der, die, das. Думаешь, дальше легче. А дальше ein.</p>
+<p>Хорошая новость. Неопределённый артикль проще определённого. Форм меньше, логика тупее. Разбираемся такт за тактом.</p>
 <hr>
 <h2>Зачем он вообще нужен</h2>
-<p>Артикль ein ставится, когда вещь в разговоре всплывает впервые. Собеседник про неё ещё не знает. Ты как бы вытаскиваешь её из ниоткуда и кладёшь на стол.</p>
+<p>Артикль ein ставится, когда вещь в разговоре всплывает впервые. Собеседник про неё ещё не знает. Ты как бы вытаскиваешь её из ниоткуда и кладёшь на стол.</p>
 <div class="guide-table"><table>
 <thead>
 <tr>
@@ -87,17 +87,17 @@ f:[["children",{"s":"guide","h":512,"d":{"r":["$","$1","c",{"children":[null,["$
 <td>Снимаю видео. Первый раз про него говорю</td>
 </tr>
 <tr>
-<td>Видео уже на столе</td>
+<td>Видео уже на столе</td>
 <td><b>Das</b> Video ist interessant.</td>
 <td>Это видео интересное</td>
 </tr>
 </tbody></table></div>
 <blockquote>
-<p><b>Лайфхак.</b> ein и der делят работу. Первое появление — ein, гость с улицы. Второе появление — der, уже знакомый. Один и тот же предмет за две реплики меняет паспорт.</p>
+<p><b>Лайфхак.</b> ein и der делят работу. Первое появление — ein, гость с улицы. Второе появление — der, уже знакомый. Один и тот же предмет за две реплики меняет паспорт.</p>
 </blockquote>
 <hr>
-<h2>Формы по падежам</h2>
-<p>Вся таблица. Запоминаешь её и закрываешь половину темы.</p>
+<h2>Формы по падежам</h2>
+<p>Вся таблица. Запоминаешь её и закрываешь половину темы.</p>
 <div class="guide-table"><table>
 <thead>
 <tr>
@@ -130,7 +130,7 @@ f:[["children",{"s":"guide","h":512,"d":{"r":["$","$1","c",{"children":[null,["$
 <td>ein<b>er</b></td>
 </tr>
 </tbody></table></div>
-<p>Множественного числа в таблице нет. И не будет. У множественного неопределённого артикля не существует в принципе.</p>
+<p>Множественного числа в таблице нет. И не будет. У множественного неопределённого артикля не существует в принципе.</p>
 <div class="guide-table"><table>
 <thead>
 <tr>
@@ -143,15 +143,15 @@ f:[["children",{"s":"guide","h":512,"d":{"r":["$","$1","c",{"children":[null,["$
 <td>Видел немецкие фильмы?</td>
 </tr>
 </tbody></table></div>
-<p>Где по логике стоял бы ein во множественном, там стоит голое существительное. Потому что ein родственник слова eins, единица. Единиц во множественном не бывает. Отсюда и дырка в таблице.</p>
+<p>Где по логике стоял бы ein во множественном, там стоит голое существительное. Потому что ein родственник слова eins, единица. Единиц во множественном не бывает. Отсюда и дырка в таблице.</p>
 <blockquote>
-<p><b>Лайфхак.</b> Мужской и средний род в Nominativ совпадают, оба ein. Различаются только в Akkusativ. einen Hund против ein Auto. Запоминаешь одну точку различия вместо целого столбца.</p>
+<p><b>Лайфхак.</b> Мужской и средний род в Nominativ совпадают, оба ein. Различаются только в Akkusativ. einen Hund против ein Auto. Запоминаешь одну точку различия вместо целого столбца.</p>
 </blockquote>
 <hr>
 <h2>Лингвистический слой. Откуда ein взялся</h2>
 <p>Полезно понимать, почему окончания именно такие.</p>
-<p>ein исторически вырос из числительного eins, один. В древневерхненемецком это было одно слово. Поэтому неопределённый артикль и значение один до сих пор сидят в одной форме, язык их так и не развёл.</p>
-<p>Окончания у ein те же, что у притяжательных mein, dein, sein и у отрицания kein. Их так и зовут — ein-слова. Выучил окончания ein, автоматически получил окончания ещё пяти слов.</p>
+<p>ein исторически вырос из числительного eins, один. В древневерхненемецком это было одно слово. Поэтому неопределённый артикль и значение один до сих пор сидят в одной форме, язык их так и не развёл.</p>
+<p>Окончания у ein те же, что у притяжательных mein, dein, sein и у отрицания kein. Их так и зовут — ein-слова. Выучил окончания ein, автоматически получил окончания ещё пяти слов.</p>
 <div class="guide-table"><table>
 <thead>
 <tr>
@@ -184,14 +184,14 @@ f:[["children",{"s":"guide","h":512,"d":{"r":["$","$1","c",{"children":[null,["$
 <td>наш, ваш, их</td>
 </tr>
 </tbody></table></div>
-<p>Все склоняются по одной таблице выше. Меняется только корень.</p>
+<p>Все склоняются по одной таблице выше. Меняется только корень.</p>
 <blockquote>
-<p><b>Лайфхак.</b> Не учи окончания шесть раз. Учи один раз на ein, дальше просто меняй начало слова. mein Hund, meinen Hund, meinem Hund. Окончания те же, что у ein.</p>
+<p><b>Лайфхак.</b> Не учи окончания шесть раз. Учи один раз на ein, дальше просто меняй начало слова. mein Hund, meinen Hund, meinem Hund. Окончания те же, что у ein.</p>
 </blockquote>
 <hr>
 <h2>Когда ставить ein</h2>
 <h3>Предмет всплывает впервые</h3>
-<p>Появилось в речи в первый раз — ставишь ein или eine.</p>
+<p>Появилось в речи в первый раз — ставишь ein или eine.</p>
 <div class="guide-table"><table>
 <thead>
 <tr>
@@ -205,7 +205,7 @@ f:[["children",{"s":"guide","h":512,"d":{"r":["$","$1","c",{"children":[null,["$
 </tr>
 </tbody></table></div>
 <h3>В значении один штука</h3>
-<p>Когда давишь на количество, ровно один.</p>
+<p>Когда давишь на количество, ровно один.</p>
 <div class="guide-table"><table>
 <thead>
 <tr>
@@ -219,7 +219,7 @@ f:[["children",{"s":"guide","h":512,"d":{"r":["$","$1","c",{"children":[null,["$
 </tr>
 </tbody></table></div>
 <h3>После es gibt, haben, brauchen</h3>
-<p>После этих глаголов существительное в единственном числе тянет за собой ein почти всегда.</p>
+<p>После этих глаголов существительное в единственном числе тянет за собой ein почти всегда.</p>
 <div class="guide-table"><table>
 <thead>
 <tr>
@@ -236,7 +236,7 @@ f:[["children",{"s":"guide","h":512,"d":{"r":["$","$1","c",{"children":[null,["$
 <td>Есть возможность</td>
 </tr>
 </tbody></table></div>
-<h3>В сравнениях с wie</h3>
+<h3>В сравнениях с wie</h3>
 <p>Сравниваешь через wie, как — ставишь артикль, чтобы сравнение звучало.</p>
 <div class="guide-table"><table>
 <thead>
@@ -251,11 +251,11 @@ f:[["children",{"s":"guide","h":512,"d":{"r":["$","$1","c",{"children":[null,["$
 </tr>
 </tbody></table></div>
 <blockquote>
-<p><b>Лайфхак.</b> es gibt всегда требует Akkusativ. Поэтому мужской род даёт einen. Es gibt einen Garten. Не ein, а einen. Маленькая ловушка, на которой валятся все.</p>
+<p><b>Лайфхак.</b> es gibt всегда требует Akkusativ. Поэтому мужской род даёт einen. Es gibt einen Garten. Не ein, а einen. Маленькая ловушка, на которой валятся все.</p>
 </blockquote>
 <hr>
 <h2>Зеркало. Отрицание через kein</h2>
-<p>Важная штука, которой в обычных гайдах нет. Чтобы сказать нет чего-то, ein не отрицают через nicht. Берут kein.</p>
+<p>Важная штука, которой в обычных гайдах нет. Чтобы сказать нет чего-то, ein не отрицают через nicht. Берут kein.</p>
 <div class="guide-table"><table>
 <thead>
 <tr>
@@ -272,15 +272,15 @@ f:[["children",{"s":"guide","h":512,"d":{"r":["$","$1","c",{"children":[null,["$
 <tr>
 <td>Das ist <b>eine</b> Idee.</td>
 <td>Das ist <b>keine</b> Idee.</td>
-<td>Это не идея</td>
+<td>Это не идея</td>
 </tr>
 <tr>
 <td>Hast du <b>ein</b> Auto?</td>
 <td>Nein, ich habe <b>kein</b> Auto.</td>
-<td>Нет, у меня нет машины</td>
+<td>Нет, у меня нет машины</td>
 </tr>
 </tbody></table></div>
-<p>kein склоняется ровно как ein, плюс работает там, где ein бессилен — во множественном числе. У ein множественного нет, у kein есть.</p>
+<p>kein склоняется ровно как ein, плюс работает там, где ein бессилен — во множественном числе. У ein множественного нет, у kein есть.</p>
 <div class="guide-table"><table>
 <thead>
 <tr>
@@ -294,11 +294,11 @@ f:[["children",{"s":"guide","h":512,"d":{"r":["$","$1","c",{"children":[null,["$
 </tr>
 </tbody></table></div>
 <blockquote>
-<p><b>Лайфхак.</b> Видишь неопределённый артикль или голое существительное, хочешь сказать нет — ставь kein, не nicht. Ein habe ich nicht звучит коряво. Ich habe kein звучит по немецки.</p>
+<p><b>Лайфхак.</b> Видишь неопределённый артикль или голое существительное, хочешь сказать нет — ставь kein, не nicht. Ein habe ich nicht звучит коряво. Ich habe kein звучит по немецки.</p>
 </blockquote>
 <hr>
 <h2>Лингвистический слой. ein без существительного</h2>
-<p>Ещё момент, который отличает новичка от человека с языком. ein умеет стоять один, без существительного, если предмет уже назвали.</p>
+<p>Ещё момент, который отличает новичка от человека с языком. ein умеет стоять один, без существительного, если предмет уже назвали.</p>
 <div class="guide-table"><table>
 <thead>
 <tr>
@@ -312,17 +312,17 @@ f:[["children",{"s":"guide","h":512,"d":{"r":["$","$1","c",{"children":[null,["$
 </tr>
 <tr>
 <td>Brauchst du eine Tüte? Nein danke, ich habe <b>eine</b>.</td>
-<td>Нужен пакет? Нет, у меня есть</td>
+<td>Нужен пакет? Нет, у меня есть</td>
 </tr>
 </tbody></table></div>
-<p>Тут ein превращается в местоимение и забирает себе полное окончание. einen, а не ein. Потому что существительное исчезло, и всю падежную работу тащит артикль.</p>
+<p>Тут ein превращается в местоимение и забирает себе полное окончание. einen, а не ein. Потому что существительное исчезло, и всю падежную работу тащит артикль.</p>
 <blockquote>
-<p><b>Лайфхак.</b> Пропал предмет — артикль отращивает окончание. ein Hund, но Ich habe einen. Без существительного ein всегда в полной форме.</p>
+<p><b>Лайфхак.</b> Пропал предмет — артикль отращивает окончание. ein Hund, но Ich habe einen. Без существительного ein всегда в полной форме.</p>
 </blockquote>
 <hr>
 <h2>Лингвистический слой. Прилагательное после ein</h2>
-<p>Самое подлое. Между ein и существительным влезает прилагательное, и оно меняет окончание в зависимости от того, договорил ли уже артикль про род и падеж.</p>
-<p>После ein в мужском и среднем роде Nominativ артикль не показывает род. Значит, окончание берёт на себя прилагательное.</p>
+<p>Самое подлое. Между ein и существительным влезает прилагательное, и оно меняет окончание в зависимости от того, договорил ли уже артикль про род и падеж.</p>
+<p>После ein в мужском и среднем роде Nominativ артикль не показывает род. Значит, окончание берёт на себя прилагательное.</p>
 <div class="guide-table"><table>
 <thead>
 <tr>
@@ -347,15 +347,15 @@ f:[["children",{"s":"guide","h":512,"d":{"r":["$","$1","c",{"children":[null,["$
 <td>eine род уже показала, прилагательному легче</td>
 </tr>
 </tbody></table></div>
-<p>Это называется смешанное склонение прилагательных. Полная таблица отдельная большая тема, но логика одна. Чем меньше сказал артикль, тем больше досказывает прилагательное.</p>
+<p>Это называется смешанное склонение прилагательных. Полная таблица отдельная большая тема, но логика одна. Чем меньше сказал артикль, тем больше досказывает прилагательное.</p>
 <blockquote>
-<p><b>Лайфхак.</b> Запомни картинку. Артикль и прилагательное вдвоём обязаны показать род и падеж. Сказал артикль — прилагательное отдыхает на e. Промолчал артикль — прилагательное договаривает за него.</p>
+<p><b>Лайфхак.</b> Запомни картинку. Артикль и прилагательное вдвоём обязаны показать род и падеж. Сказал артикль — прилагательное отдыхает на e. Промолчал артикль — прилагательное договаривает за него.</p>
 </blockquote>
 <hr>
-<h2>Фонетика. einen в живой речи</h2>
-<p>Лингвистический факт, который сэкономит тебе уши. В разговоре окончание en у einen почти проглатывается. einen Hund звучит ближе к ein&#39;n Hund. На письме пишешь полностью, на слух ловишь короткий хвост.</p>
+<h2>Фонетика. einen в живой речи</h2>
+<p>Лингвистический факт, который сэкономит тебе уши. В разговоре окончание en у einen почти проглатывается. einen Hund звучит ближе к ein&#39;n Hund. На письме пишешь полностью, на слух ловишь короткий хвост.</p>
 <blockquote>
-<p><b>Лайфхак.</b> Не жди в речи чёткое einen. Носитель скажет einn, слитно. Поэтому на слух ориентируйся не на окончание, а на то, есть ли вообще ein перед словом.</p>
+<p><b>Лайфхак.</b> Не жди в речи чёткое einen. Носитель скажет einn, слитно. Поэтому на слух ориентируйся не на окончание, а на то, есть ли вообще ein перед словом.</p>
 </blockquote>
 <hr>
 <h2>Шпаргалка целиком</h2>
@@ -370,27 +370,27 @@ f:[["children",{"s":"guide","h":512,"d":{"r":["$","$1","c",{"children":[null,["$
 <tbody><tr>
 <td>1</td>
 <td>Предмет впервые</td>
-<td>Гость с улицы получает ein</td>
+<td>Гость с улицы получает ein</td>
 </tr>
 <tr>
 <td>2</td>
 <td>Значение один</td>
-<td>Давишь на счёт — ein</td>
+<td>Давишь на счёт — ein</td>
 </tr>
 <tr>
 <td>3</td>
 <td>es gibt, haben, brauchen</td>
-<td>Эти глаголы тянут ein, а es gibt ещё и Akkusativ</td>
+<td>Эти глаголы тянут ein, а es gibt ещё и Akkusativ</td>
 </tr>
 <tr>
 <td>4</td>
 <td>Сравнение wie</td>
-<td>Как лев, как звезда, всегда с артиклем</td>
+<td>Как лев, как звезда, всегда с артиклем</td>
 </tr>
 <tr>
 <td>5</td>
 <td>Отрицание</td>
-<td>Не nicht, а kein</td>
+<td>Не nicht, а kein</td>
 </tr>
 <tr>
 <td>6</td>
@@ -409,8 +409,8 @@ f:[["children",{"s":"guide","h":512,"d":{"r":["$","$1","c",{"children":[null,["$
 </tr>
 </tbody></table></div>
 <hr>
-<h2>Советы по запоминанию</h2>
-<p>Ставь ein рядом с der и смотри, как меняется хвост:</p>
+<h2>Советы по запоминанию</h2>
+<p>Ставь ein рядом с der и смотри, как меняется хвост:</p>
 <div class="guide-table"><table>
 <thead>
 <tr>
@@ -431,16 +431,16 @@ f:[["children",{"s":"guide","h":512,"d":{"r":["$","$1","c",{"children":[null,["$
 <td>dem Film</td>
 </tr>
 </tbody></table></div>
-<p>Хвосты у ein и der в косвенных падежах почти близнецы. einen и den, einem и dem. Знаешь один ряд, угадываешь второй.</p>
-<p>Гоняй вслух полный ряд, пока не ляжет на язык:</p>
+<p>Хвосты у ein и der в косвенных падежах почти близнецы. einen и den, einem и dem. Знаешь один ряд, угадываешь второй.</p>
+<p>Гоняй вслух полный ряд, пока не ляжет на язык:</p>
 <p>ein Hund, einen Hund, einem Hund, eines Hundes.</p>
-<p>И привязывай к картинке. eine Banane спасает тебя от голода. Глупо, зато не забудешь.</p>
+<p>И привязывай к картинке. eine Banane спасает тебя от голода. Глупо, зато не забудешь.</p>
 <hr>
 <h2>Итог</h2>
-<p>Неопределённый артикль ставится там, где предмет в разговоре новый. Формы простые, склонение короче, чем у der. Главное держать в голове три вещи. ein для новенького. kein для отрицания. И прилагательное между ними договаривает то, что артикль не сказал.</p>
+<p>Неопределённый артикль ставится там, где предмет в разговоре новый. Формы простые, склонение короче, чем у der. Главное держать в голове три вещи. ein для новенького. kein для отрицания. И прилагательное между ними договаривает то, что артикль не сказал.</p>
 <hr>
 <h2>Видео</h2>
-<div class="guide-media"><a href="https://www.youtube.com/watch?v=CKlXb1SY6s8" target="_blank" rel="noopener noreferrer">Смотреть видео на YouTube</a></div>
+<div class="guide-media"><a href="https://www.youtube.com/watch?v=CKlXb1SY6s8" target="_blank" rel="noopener noreferrer">Смотреть видео на YouTube</a></div>
 
 
 
@@ -453,8 +453,8 @@ f:[["children",{"s":"guide","h":512,"d":{"r":["$","$1","c",{"children":[null,["$
 
 
 
-<div class="guide-media"><a href="https://talkpal.ai/ru/grammar_exercises/artikel-%D1%83%D0%BF%D1%80%D0%B0%D0%B6%D0%BD%D0%B5%D0%BD%D0%B8%D1%8F-%D0%B4%D0%BB%D1%8F-%D0%BD%D0%B5%D0%BC%D0%B5%D1%86%D0%BA%D0%BE%D0%B9-%D0%B3%D1%80%D0%B0%D0%BC%D0%BC%D0%B0%D1%82%D0%B8%D0%BA%D0%B8/" target="_blank" rel="noopener noreferrer">talkpal.ai</a></div>14:["$","$L22",null,{"id":"g-012","guide":{"title":"Неопределённый артикль","kind":"grammar","level":"A1","html":"$23","materials":[],"meta":"Недели 3–4"}}]
-1a:[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1, viewport-fit=cover"}]]
+<div class="guide-media"><a href="https://talkpal.ai/ru/grammar_exercises/artikel-%D1%83%D0%BF%D1%80%D0%B0%D0%B6%D0%BD%D0%B5%D0%BD%D0%B8%D1%8F-%D0%B4%D0%BB%D1%8F-%D0%BD%D0%B5%D0%BC%D0%B5%D1%86%D0%BA%D0%BE%D0%B9-%D0%B3%D1%80%D0%B0%D0%BC%D0%BC%D0%B0%D1%82%D0%B8%D0%BA%D0%B8/" target="_blank" rel="noopener noreferrer">talkpal.ai</a></div>13:["$","$L22",null,{"id":"g-012","guide":{"title":"Неопределённый артикль","kind":"grammar","level":"A1","html":"$23","materials":[],"meta":"Недели 3–4"}}]
+19:[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1, viewport-fit=cover"}]]
 24:I[5634,["$2","$3","$4","$5"],"IconMark"]
-17:null
-1d:[["$","title","0",{"children":"Неопределённый артикль, A1 · Stellas"}],["$","meta","1",{"name":"description","content":"Неопределённый артикль: разбор темы уровня A1 с примерами и проверкой. Немецкий для русскоязычных."}],["$","meta","2",{"name":"robots","content":"noindex, nofollow"}],["$","link","3",{"rel":"canonical","href":"https://stellasdeutsch-dev.github.io/stellas-demo/guide/view/g-012/"}],["$","meta","4",{"property":"og:title","content":"Неопределённый артикль, A1 · Stellas"}],["$","meta","5",{"property":"og:description","content":"Неопределённый артикль: разбор темы уровня A1 с примерами и проверкой. Немецкий для русскоязычных."}],["$","meta","6",{"property":"og:url","content":"https://stellasdeutsch-dev.github.io/stellas-demo/guide/view/g-012/"}],["$","meta","7",{"property":"og:image","content":"https://stellasdeutsch-dev.github.io/stellas-demo/og.png"}],["$","meta","8",{"property":"og:image:width","content":"1200"}],["$","meta","9",{"property":"og:image:height","content":"630"}],["$","meta","10",{"property":"og:image:alt","content":"Stellas"}],["$","meta","11",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","12",{"name":"twitter:title","content":"Неопределённый артикль, A1 · Stellas"}],["$","meta","13",{"name":"twitter:description","content":"Неопределённый артикль: разбор темы уровня A1 с примерами и проверкой. Немецкий для русскоязычных."}],["$","meta","14",{"name":"twitter:image","content":"https://stellasdeutsch-dev.github.io/stellas-demo/og.png"}],["$","meta","15",{"name":"twitter:image:alt","content":"Stellas"}],["$","meta","16",{"name":"twitter:image:width","content":"1200"}],["$","meta","17",{"name":"twitter:image:height","content":"630"}],["$","link","18",{"rel":"icon","href":"/stellas-demo/icon.svg"}],["$","link","19",{"rel":"apple-touch-icon","href":"/stellas-demo/apple-touch-icon.png"}],["$","$L24","20",{}]]
+16:null
+1c:[["$","title","0",{"children":"Неопределённый артикль, A1 · Stellas"}],["$","meta","1",{"name":"description","content":"Неопределённый артикль: разбор темы уровня A1 с примерами и проверкой. Немецкий для русскоязычных."}],["$","meta","2",{"name":"robots","content":"noindex, nofollow"}],["$","link","3",{"rel":"canonical","href":"https://stellasdeutsch-dev.github.io/stellas-demo/guide/view/g-012/"}],["$","meta","4",{"property":"og:title","content":"Неопределённый артикль, A1 · Stellas"}],["$","meta","5",{"property":"og:description","content":"Неопределённый артикль: разбор темы уровня A1 с примерами и проверкой. Немецкий для русскоязычных."}],["$","meta","6",{"property":"og:url","content":"https://stellasdeutsch-dev.github.io/stellas-demo/guide/view/g-012/"}],["$","meta","7",{"property":"og:image","content":"https://stellasdeutsch-dev.github.io/stellas-demo/og.png"}],["$","meta","8",{"property":"og:image:width","content":"1200"}],["$","meta","9",{"property":"og:image:height","content":"630"}],["$","meta","10",{"property":"og:image:alt","content":"Stellas"}],["$","meta","11",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","12",{"name":"twitter:title","content":"Неопределённый артикль, A1 · Stellas"}],["$","meta","13",{"name":"twitter:description","content":"Неопределённый артикль: разбор темы уровня A1 с примерами и проверкой. Немецкий для русскоязычных."}],["$","meta","14",{"name":"twitter:image","content":"https://stellasdeutsch-dev.github.io/stellas-demo/og.png"}],["$","meta","15",{"name":"twitter:image:alt","content":"Stellas"}],["$","meta","16",{"name":"twitter:image:width","content":"1200"}],["$","meta","17",{"name":"twitter:image:height","content":"630"}],["$","link","18",{"rel":"icon","href":"/stellas-demo/icon.svg"}],["$","link","19",{"rel":"apple-touch-icon","href":"/stellas-demo/apple-touch-icon.png"}],["$","$L24","20",{}]]

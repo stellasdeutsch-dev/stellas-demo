@@ -1,52 +1,52 @@
 1:"$Sreact.fragment"
-2:"/stellas-demo/_next/static/chunks/2pg0wpbuiq14j.js"
-3:"/stellas-demo/_next/static/chunks/1wfgr7x-c8-c7.js"
-4:"/stellas-demo/_next/static/chunks/1m93nd7er6dht.js"
-5:"/stellas-demo/_next/static/chunks/2sho1jp7cnr9q.js"
+2:"/stellas-demo/_next/static/chunks/235rnqc3m7p9z.js"
+3:"/stellas-demo/_next/static/chunks/3__54lrzeitma.js"
+4:"/stellas-demo/_next/static/chunks/1-n_h4b_4l5cz.js"
+5:"/stellas-demo/_next/static/chunks/0758mbnqtmdq2.js"
 6:I[32818,["$2","$3","$4","$5"],"TimeTracker"]
 7:I[47168,["$2","$3","$4","$5"],"LiveProvider"]
 8:I[77511,["$2","$3","$4","$5"],"default"]
 9:"/stellas-demo/_next/static/chunks/3zs1iga1tih_5.js"
 a:I[58298,["$2","$3","$4","$5","$9"],"default"]
 b:I[82787,["$2","$3","$4","$5"],"default"]
-c:I[2819,["$2","$3","$4","$5"],"default"]
-d:I[64482,["$2","$3","$4","$5"],""]
-e:I[45844,["$2","$3","$4","$5"],"SiteSearch"]
-15:I[26441,["$2","$3","$4","$5"],"OutletBoundary"]
-16:"$Sreact.suspense"
-18:"ViewportBoundary"
-19:I[26441,["$2","$3","$4","$5"],"$18"]
-1b:"MetadataBoundary"
-1c:I[26441,["$2","$3","$4","$5"],"$1b"]
-1e:"/stellas-demo/_next/static/chunks/2_k8b0b3vhuty.js"
-1f:I[63491,["$2","$3","$4","$5","$1e"],"default"]
+c:I[64482,["$2","$3","$4","$5"],""]
+d:I[45844,["$2","$3","$4","$5"],"SiteSearch"]
+14:I[26441,["$2","$3","$4","$5"],"OutletBoundary"]
+15:"$Sreact.suspense"
+17:"ViewportBoundary"
+18:I[26441,["$2","$3","$4","$5"],"$17"]
+1a:"MetadataBoundary"
+1b:I[26441,["$2","$3","$4","$5"],"$1a"]
+1d:"/stellas-demo/_next/static/chunks/2_k8b0b3vhuty.js"
+1e:I[63491,["$2","$3","$4","$5","$1d"],"default"]
 :HL["/stellas-demo/_next/static/chunks/2iwv-g99f3uh3.css","style"]
-:HL["/stellas-demo/_next/static/chunks/2xhk0b49uen51.css","style"]
+:HL["/stellas-demo/_next/static/chunks/2lqmg5_cht6g6.css","style"]
 :HC["/",""]
-10:X
-13:[["children",{"s":"__PAGE__","h":512,"d":{"r":["$","$1","c",{"children":["$L14",[["$","script","script-0",{"src":"/stellas-demo/_next/static/chunks/2wk6ae8a8vsvq.js","async":true,"nonce":"$undefined"}],["$","script","script-1",{"src":"/stellas-demo/_next/static/chunks/1g5sqb8pbs411.js","async":true,"nonce":"$undefined"}]],["$","$L15",null,{"children":["$","$16",null,{"name":"Next.MetadataOutlet","children":"$@17"}]}]]}],"p":false,"v":null}}]]
-12:[["children",{"s":{"n":"id","t":"d","k":"g-126","s":[]},"h":512,"d":{"r":["$","$1","c",{"children":[null,["$","$L8",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$Lb",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":"$10"},"c":"$Q13"}]]
-11:[["children",{"s":"view","h":512,"d":{"r":["$","$1","c",{"children":[null,["$","$L8",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$Lb",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":"$10"},"c":"$Q12"}]]
-f:[["children",{"s":"guide","h":512,"d":{"r":["$","$1","c",{"children":[null,["$","$L8",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$Lb",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":"$10"},"c":"$Q11"}]]
-0:{"P":null,"c":["","guide","view","g-126",""],"q":"","i":false,"t":{"t":{"s":"","h":528,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/stellas-demo/_next/static/chunks/2iwv-g99f3uh3.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","link","1",{"rel":"stylesheet","href":"/stellas-demo/_next/static/chunks/2xhk0b49uen51.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","script","script-0",{"src":"/stellas-demo/_next/static/chunks/2pg0wpbuiq14j.js","async":true,"nonce":"$undefined"}],["$","script","script-1",{"src":"/stellas-demo/_next/static/chunks/1wfgr7x-c8-c7.js","async":true,"nonce":"$undefined"}],["$","script","script-2",{"src":"/stellas-demo/_next/static/chunks/1m93nd7er6dht.js","async":true,"nonce":"$undefined"}],["$","script","script-3",{"src":"/stellas-demo/_next/static/chunks/2sho1jp7cnr9q.js","async":true,"nonce":"$undefined"}]],["$","html",null,{"lang":"ru","data-brand":"stellas","children":["$","body",null,{"children":[["$","$L6",null,{}],["$","$L7",null,{"children":["$","$L8",null,{"parallelRouterKey":"children","error":"$a","errorStyles":[],"errorScripts":[["$","script","script-0",{"src":"/stellas-demo/_next/static/chunks/3zs1iga1tih_5.js","async":true,"nonce":"$undefined"}]],"template":["$","$Lb",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[["$","div",null,{"className":"relative flex min-h-dvh flex-col items-center justify-center gap-16 px-16 py-24","children":[["$","div",null,{"aria-hidden":true,"className":"fixed inset-0 -z-10 bg-(image:--gradient-app)"}],["$","main",null,{"className":"flex w-full max-w-(--grid-narrow) flex-col gap-16","children":[["$","div",null,{"className":"flex flex-wrap items-center justify-between gap-12","children":[["$","span",null,{"className":"flex items-center gap-12","children":[["$","span",null,{"aria-hidden":true,"className":"flex size-[30px] shrink-0 items-center justify-center rounded-sm bg-accent text-small-strong text-on-accent","children":"S"}],["$","span",null,{"className":"text-body-strong","children":"Stellas"}]]}],["$","span",null,{"className":"inline-flex min-h-[26px] w-fit shrink-0 items-center gap-4 rounded-tag px-8 text-caption bg-warn text-warn","children":[["$","$Lc",null,{"ref":"$undefined","icon":{"name":"info","size":24,"node":[["circle",{"cx":"12","cy":"12","r":"10","key":"1mglay"}],["path",{"d":"M12 16v-4","key":"1dtifu"}],["path",{"d":"M12 8h.01","key":"e9boi3"}]]},"className":"size-[14px]","aria-hidden":true,"strokeWidth":2}],"Демо: данные никуда не отправляются"]}]]}],["$","section",null,{"className":"flex min-w-0 flex-col gap-12 rounded-lg p-20 md:p-24 bg-surface shadow-[inset_0_0_0_1px_var(--border-card)]","children":[["$","div",null,{"className":"flex flex-col gap-8","children":["$undefined",["$","h1",null,{"className":"text-h1","children":"Такой страницы нет"}],false,["$","p",null,{"className":"card-description text-body text-secondary","children":"Возможно, ссылка устарела."}]]}],["$","$Ld",null,{"href":"/plan","className":"inline-flex h-[46px] items-center justify-center gap-8 rounded-button text-center text-body-strong transition-[color,background-color,transform] active:scale-[0.98] btn-primary bg-accent px-20 text-on-accent hover:bg-accent-hover w-full","children":["$undefined","К плану"]}]]}]]}]]}],[]],"forbidden":"$undefined","unauthorized":"$undefined"}]}],["$","$Le",null,{}]]}]}]]}],"p":false,"v":null},"c":"$Qf"},"h":{"r":["$","$1","h",{"children":[null,["$","$L19",null,{"children":"$L1a"}],["$","$L1c",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$16",null,{"name":"Next.Metadata","children":"$L1d"}]}],null]}],null]}],"p":false,"v":null}},"m":"$undefined","G":["$1f",[["$","link","0",{"rel":"stylesheet","href":"/stellas-demo/_next/static/chunks/2iwv-g99f3uh3.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","link","1",{"rel":"stylesheet","href":"/stellas-demo/_next/static/chunks/2xhk0b49uen51.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]]],"S":true,"r":"$undefined","s":"$undefined","a":"$undefined","l":"$undefined","p":"$undefined","d":"$undefined","b":"bruv43QquELjjfK6Ucu8_"}
-20:"/stellas-demo/_next/static/chunks/2wk6ae8a8vsvq.js"
-21:"/stellas-demo/_next/static/chunks/1g5sqb8pbs411.js"
-22:I[343,["$2","$3","$4","$5","$20","$21"],"GuideView"]
-10:C
-23:T1d5b,<div class="guide-media"><a href="https://gemini.google.com/share/817086d8f594" target="_blank" rel="noopener noreferrer">Разбор в чате Gemini</a></div>
+f:X
+12:[["children",{"s":"__PAGE__","h":512,"d":{"r":["$","$1","c",{"children":["$L13",[["$","script","script-0",{"src":"/stellas-demo/_next/static/chunks/2wk6ae8a8vsvq.js","async":true,"nonce":"$undefined"}],["$","script","script-1",{"src":"/stellas-demo/_next/static/chunks/3z2lir-p6fx-4.js","async":true,"nonce":"$undefined"}],["$","script","script-2",{"src":"/stellas-demo/_next/static/chunks/2gzpc6yo97yic.js","async":true,"nonce":"$undefined"}]],["$","$L14",null,{"children":["$","$15",null,{"name":"Next.MetadataOutlet","children":"$@16"}]}]]}],"p":false,"v":null}}]]
+11:[["children",{"s":{"n":"id","t":"d","k":"g-126","s":[]},"h":512,"d":{"r":["$","$1","c",{"children":[null,["$","$L8",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$Lb",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":"$f"},"c":"$Q12"}]]
+10:[["children",{"s":"view","h":512,"d":{"r":["$","$1","c",{"children":[null,["$","$L8",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$Lb",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":"$f"},"c":"$Q11"}]]
+e:[["children",{"s":"guide","h":512,"d":{"r":["$","$1","c",{"children":[null,["$","$L8",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$Lb",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":"$f"},"c":"$Q10"}]]
+0:{"P":null,"c":["","guide","view","g-126",""],"q":"","i":false,"t":{"t":{"s":"","h":528,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/stellas-demo/_next/static/chunks/2iwv-g99f3uh3.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","link","1",{"rel":"stylesheet","href":"/stellas-demo/_next/static/chunks/2lqmg5_cht6g6.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","script","script-0",{"src":"/stellas-demo/_next/static/chunks/235rnqc3m7p9z.js","async":true,"nonce":"$undefined"}],["$","script","script-1",{"src":"/stellas-demo/_next/static/chunks/3__54lrzeitma.js","async":true,"nonce":"$undefined"}],["$","script","script-2",{"src":"/stellas-demo/_next/static/chunks/1-n_h4b_4l5cz.js","async":true,"nonce":"$undefined"}],["$","script","script-3",{"src":"/stellas-demo/_next/static/chunks/0758mbnqtmdq2.js","async":true,"nonce":"$undefined"}]],["$","html",null,{"lang":"ru","data-brand":"stellas","children":["$","body",null,{"children":[["$","$L6",null,{}],["$","$L7",null,{"children":["$","$L8",null,{"parallelRouterKey":"children","error":"$a","errorStyles":[],"errorScripts":[["$","script","script-0",{"src":"/stellas-demo/_next/static/chunks/3zs1iga1tih_5.js","async":true,"nonce":"$undefined"}]],"template":["$","$Lb",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[["$","div",null,{"className":"relative flex min-h-dvh flex-col items-center justify-center gap-16 px-16 py-24","children":[["$","div",null,{"aria-hidden":true,"className":"fixed inset-0 -z-10 bg-(image:--gradient-app)"}],["$","main",null,{"className":"flex w-full max-w-(--grid-narrow) flex-col gap-16","children":[["$","div",null,{"className":"flex flex-wrap items-center justify-between gap-12","children":[["$","span",null,{"className":"flex items-center gap-12","children":[["$","span",null,{"aria-hidden":true,"className":"flex size-[30px] shrink-0 items-center justify-center rounded-sm bg-accent text-small-strong text-on-accent","children":"S"}],["$","span",null,{"className":"text-body-strong","children":"Stellas"}]]}],null]}],["$","section",null,{"className":"flex min-w-0 flex-col gap-12 rounded-lg p-20 md:p-24 bg-surface shadow-[inset_0_0_0_1px_var(--border-card)]","children":[["$","div",null,{"className":"flex flex-col gap-8","children":["$undefined",["$","h1",null,{"className":"text-h1","children":"Такой страницы нет"}],false,["$","p",null,{"className":"card-description text-body text-secondary","children":"Возможно, ссылка устарела."}]]}],["$","$Lc",null,{"href":"/plan","className":"inline-flex h-[46px] items-center justify-center gap-8 rounded-button text-center text-body-strong transition-[color,background-color,transform] active:scale-[0.98] btn-primary bg-accent px-20 text-on-accent hover:bg-accent-hover w-full","children":["$undefined","К плану"]}]]}]]}]]}],[]],"forbidden":"$undefined","unauthorized":"$undefined"}]}],["$","$Ld",null,{}]]}]}]]}],"p":false,"v":null},"c":"$Qe"},"h":{"r":["$","$1","h",{"children":[null,["$","$L18",null,{"children":"$L19"}],["$","$L1b",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$15",null,{"name":"Next.Metadata","children":"$L1c"}]}],null]}],null]}],"p":false,"v":null}},"m":"$undefined","G":["$1e",[["$","link","0",{"rel":"stylesheet","href":"/stellas-demo/_next/static/chunks/2iwv-g99f3uh3.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","link","1",{"rel":"stylesheet","href":"/stellas-demo/_next/static/chunks/2lqmg5_cht6g6.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]]],"S":true,"r":"$undefined","s":"$undefined","a":"$undefined","l":"$undefined","p":"$undefined","d":"$undefined","b":"Z1MB63IS6D2T9t2JfuMjo"}
+1f:"/stellas-demo/_next/static/chunks/2wk6ae8a8vsvq.js"
+20:"/stellas-demo/_next/static/chunks/3z2lir-p6fx-4.js"
+21:"/stellas-demo/_next/static/chunks/2gzpc6yo97yic.js"
+22:I[343,["$2","$3","$4","$5","$1f","$20","$21"],"GuideView"]
+f:C
+23:T1d77,<div class="guide-media"><a href="https://gemini.google.com/share/817086d8f594" target="_blank" rel="noopener noreferrer">Разбор в чате Gemini</a></div>
 
 
 
 <p><b>TROTZDEM пошёл — хотя был БОЛЕН!</b></p>
-<p>Полный гайд по уступительным конструкциям в немецком:</p>
-<p><b>obwohl, auch wenn, trotzdem, trotz, selbst bei…</b> и всё, что нужно, чтобы говорить вопреки здравому смыслу 😅🇩🇪</p>
+<p>Полный гайд по уступительным конструкциям в немецком:</p>
+<p><b>obwohl, auch wenn, trotzdem, trotz, selbst bei…</b> и всё, что нужно, чтобы говорить вопреки здравому смыслу 😅🇩🇪</p>
 <hr>
 <h2>Что такое <i>Konzessivsatz</i>?</h2>
 <p><b>Konzessivsatz</b> — это придаточное уступки, которое описывает:</p>
 <blockquote>
 
 
-<p>💬 &quot;Несмотря на то, что…&quot;</p>
+<p>💬 &quot;Несмотря на то, что…&quot;</p>
 <p>💬 &quot;Хотя…&quot;</p>
 <p>💬 &quot;Пусть даже…&quot;</p>
 <p>💬 &quot;Вопреки…&quot;</p>
@@ -54,10 +54,10 @@ f:[["children",{"s":"guide","h":512,"d":{"r":["$","$1","c",{"children":[null,["$
 
 
 
-<p>👉 Главное предложение всё равно <b>происходит</b>, <b>несмотря на</b> препятствие в придаточном.</p>
+<p>👉 Главное предложение всё равно <b>происходит</b>, <b>несмотря на</b> препятствие в придаточном.</p>
 <hr>
 <h3>ТОП-СОЮЗЫ УСТУПКИ</h3>
-<div class="guide-table"><table> <tr> <td> 💣 Союз / слово </td> <td> 💬 Перевод </td> <td> ⚙️ Структура </td> </tr> <tr> <td> <b>obwohl</b> </td> <td> хотя </td> <td> Подчинённый союз, глагол в конце </td> </tr> <tr> <td> <b>trotzdem / dennoch</b> </td> <td> несмотря на это, всё же </td> <td> Наречие, прямой порядок слов </td> </tr> <tr> <td> <b>trotz + Genitiv</b> </td> <td> несмотря на </td> <td> Предлог </td> </tr> <tr> <td> <b>auch wenn / selbst wenn</b> </td> <td> даже если </td> <td> Подчинённый союз </td> </tr> <tr> <td> <b>wenn… auch noch so</b> </td> <td> пусть даже… </td> <td> Подчинённый, часто с "so/doch" </td> </tr> <tr> <td> <b>selbst bei + D</b> </td> <td> даже при… </td> <td> Предлог </td> </tr> </table></div>
+<div class="guide-table"><table> <tr> <td> 💣 Союз / слово </td> <td> 💬 Перевод </td> <td> ⚙️ Структура </td> </tr> <tr> <td> <b>obwohl</b> </td> <td> хотя </td> <td> Подчинённый союз, глагол в конце </td> </tr> <tr> <td> <b>trotzdem / dennoch</b> </td> <td> несмотря на это, всё же </td> <td> Наречие, прямой порядок слов </td> </tr> <tr> <td> <b>trotz + Genitiv</b> </td> <td> несмотря на </td> <td> Предлог </td> </tr> <tr> <td> <b>auch wenn / selbst wenn</b> </td> <td> даже если </td> <td> Подчинённый союз </td> </tr> <tr> <td> <b>wenn… auch noch so</b> </td> <td> пусть даже… </td> <td> Подчинённый, часто с "so/doch" </td> </tr> <tr> <td> <b>selbst bei + D</b> </td> <td> даже при… </td> <td> Предлог </td> </tr> </table></div>
 
 
 
@@ -82,13 +82,13 @@ f:[["children",{"s":"guide","h":512,"d":{"r":["$","$1","c",{"children":[null,["$
 
 
 
-<div class="guide-table"><table> <tr> <td> 🔥 Пример </td> <td> 💬 Перевод </td> </tr> <tr> <td> Ich bin krank. <b>Trotzdem</b> gehe ich arbeiten. </td> <td> Я болен. Несмотря на это, иду на работу. </td> </tr> <tr> <td> Es war kalt. <b>Dennoch</b> gingen wir schwimmen. </td> <td> Было холодно. Всё же мы пошли плавать. </td> </tr> </table></div>
+<div class="guide-table"><table> <tr> <td> 🔥 Пример </td> <td> 💬 Перевод </td> </tr> <tr> <td> Ich bin krank. <b>Trotzdem</b> gehe ich arbeiten. </td> <td> Я болен. Несмотря на это, иду на работу. </td> </tr> <tr> <td> Es war kalt. <b>Dennoch</b> gingen wir schwimmen. </td> <td> Было холодно. Всё же мы пошли плавать. </td> </tr> </table></div>
 
 
 
 <hr>
 <h3>3. <b>trotz + Genitiv</b> — предлог</h3>
-<div class="guide-table"><table> <tr> <td> 🔧 Пример </td> <td> 💬 Перевод </td> </tr> <tr> <td> <b>Trotz</b> der Kälte gingen wir spazieren. </td> <td> Несмотря на холод, мы гуляли. </td> </tr> </table></div>
+<div class="guide-table"><table> <tr> <td> 🔧 Пример </td> <td> 💬 Перевод </td> </tr> <tr> <td> <b>Trotz</b> der Kälte gingen wir spazieren. </td> <td> Несмотря на холод, мы гуляли. </td> </tr> </table></div>
 
 
 
@@ -99,8 +99,8 @@ f:[["children",{"s":"guide","h":512,"d":{"r":["$","$1","c",{"children":[null,["$
 </blockquote>
 <hr>
 <h3>4. <b>auch wenn / selbst wenn</b> — даже если</h3>
-<p>Используется не только для <b>нереальных условий</b>, но и для <b>уступок</b>:</p>
-<div class="guide-table"><table> <tr> <td> 🔧 Пример </td> <td> 💬 Перевод </td> </tr> <tr> <td> <b>Auch wenn</b> ich keine Zeit habe, helfe ich dir. </td> <td> Даже если у меня нет времени, я помогу. </td> </tr> <tr> <td> <b>Selbst wenn</b> es regnet, gehen wir wandern. </td> <td> Даже если пойдёт дождь, мы идём в поход. </td> </tr> </table></div>
+<p>Используется не только для <b>нереальных условий</b>, но и для <b>уступок</b>:</p>
+<div class="guide-table"><table> <tr> <td> 🔧 Пример </td> <td> 💬 Перевод </td> </tr> <tr> <td> <b>Auch wenn</b> ich keine Zeit habe, helfe ich dir. </td> <td> Даже если у меня нет времени, я помогу. </td> </tr> <tr> <td> <b>Selbst wenn</b> es regnet, gehen wir wandern. </td> <td> Даже если пойдёт дождь, мы идём в поход. </td> </tr> </table></div>
 
 
 
@@ -114,13 +114,13 @@ f:[["children",{"s":"guide","h":512,"d":{"r":["$","$1","c",{"children":[null,["$
 <hr>
 <h3>6. <b>zwar … aber / doch</b></h3>
 <blockquote>
-<p>Комбинация в одном предложении. Порядок слов — прямой.</p>
+<p>Комбинация в одном предложении. Порядок слов — прямой.</p>
 </blockquote>
-<div class="guide-table"><table> <tr> <td> 🔧 Пример </td> <td> 💬 Перевод </td> </tr> <tr> <td> <b>Zwar</b> war der Film lang, <b>aber</b> er war spannend. </td> <td> Фильм был длинным, но интересным. </td> </tr> </table></div>
+<div class="guide-table"><table> <tr> <td> 🔧 Пример </td> <td> 💬 Перевод </td> </tr> <tr> <td> <b>Zwar</b> war der Film lang, <b>aber</b> er war spannend. </td> <td> Фильм был длинным, но интересным. </td> </tr> </table></div>
 
 
 
-<p>📌 <b>zwar</b> можно заменить на <b>auch wenn</b>, но эта форма = 💅 элегантная</p>
+<p>📌 <b>zwar</b> можно заменить на <b>auch wenn</b>, но эта форма = 💅 элегантная</p>
 <hr>
 <h3>7. <b>selbst/auch bei + Dativ</b> — даже при</h3>
 <div class="guide-table"><table> <tr> <td> 🔧 Пример </td> <td> 💬 Перевод </td> </tr> <tr> <td> <b>Selbst bei</b> starkem Wind wurde gesegelt. </td> <td> Даже при сильном ветре они продолжали плавать. </td> </tr> </table></div>
@@ -151,14 +151,14 @@ f:[["children",{"s":"guide","h":512,"d":{"r":["$","$1","c",{"children":[null,["$
 </ol>
 <hr>
 <h3>📌 ИТОГ</h3>
-<p><b>Konzessivsätze</b> — ключ к <b>живой, контрастной, выразительной речи</b>:</p>
-<div class="guide-table"><table> <tr> <td> 💥 Хочешь сказать… </td> <td> 🚀 Используй… </td> </tr> <tr> <td> хотя </td> <td> obwohl, obgleich, auch wenn </td> </tr> <tr> <td> несмотря на </td> <td> trotzdem, dennoch, trotz </td> </tr> <tr> <td> даже при </td> <td> selbst bei </td> </tr> <tr> <td> пусть даже </td> <td> wenn auch noch so </td> </tr> <tr> <td> хотя… но </td> <td> zwar… aber / doch </td> </tr> </table></div>
+<p><b>Konzessivsätze</b> — ключ к <b>живой, контрастной, выразительной речи</b>:</p>
+<div class="guide-table"><table> <tr> <td> 💥 Хочешь сказать… </td> <td> 🚀 Используй… </td> </tr> <tr> <td> хотя </td> <td> obwohl, obgleich, auch wenn </td> </tr> <tr> <td> несмотря на </td> <td> trotzdem, dennoch, trotz </td> </tr> <tr> <td> даже при </td> <td> selbst bei </td> </tr> <tr> <td> пусть даже </td> <td> wenn auch noch so </td> </tr> <tr> <td> хотя… но </td> <td> zwar… aber / doch </td> </tr> </table></div>
 
 
 
 <h3>Видео</h3>
-<div class="guide-media"><a href="https://www.youtube.com/watch?v=6jvRM85jyy0" target="_blank" rel="noopener noreferrer">Смотреть видео на YouTube</a></div>14:["$","$L22",null,{"id":"g-126","guide":{"title":"Уступительные связи","kind":"grammar","level":"B2","html":"$23","materials":[],"meta":"Недели 38–42"}}]
-1a:[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1, viewport-fit=cover"}]]
+<div class="guide-media"><a href="https://www.youtube.com/watch?v=6jvRM85jyy0" target="_blank" rel="noopener noreferrer">Смотреть видео на YouTube</a></div>13:["$","$L22",null,{"id":"g-126","guide":{"title":"Уступительные связи","kind":"grammar","level":"B2","html":"$23","materials":[],"meta":"Недели 38–42"}}]
+19:[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1, viewport-fit=cover"}]]
 24:I[5634,["$2","$3","$4","$5"],"IconMark"]
-17:null
-1d:[["$","title","0",{"children":"Уступительные связи, B2 · Stellas"}],["$","meta","1",{"name":"description","content":"Уступительные связи: разбор темы уровня B2 с примерами и проверкой. Немецкий для русскоязычных."}],["$","meta","2",{"name":"robots","content":"noindex, nofollow"}],["$","link","3",{"rel":"canonical","href":"https://stellasdeutsch-dev.github.io/stellas-demo/guide/view/g-126/"}],["$","meta","4",{"property":"og:title","content":"Уступительные связи, B2 · Stellas"}],["$","meta","5",{"property":"og:description","content":"Уступительные связи: разбор темы уровня B2 с примерами и проверкой. Немецкий для русскоязычных."}],["$","meta","6",{"property":"og:url","content":"https://stellasdeutsch-dev.github.io/stellas-demo/guide/view/g-126/"}],["$","meta","7",{"property":"og:image","content":"https://stellasdeutsch-dev.github.io/stellas-demo/og.png"}],["$","meta","8",{"property":"og:image:width","content":"1200"}],["$","meta","9",{"property":"og:image:height","content":"630"}],["$","meta","10",{"property":"og:image:alt","content":"Stellas"}],["$","meta","11",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","12",{"name":"twitter:title","content":"Уступительные связи, B2 · Stellas"}],["$","meta","13",{"name":"twitter:description","content":"Уступительные связи: разбор темы уровня B2 с примерами и проверкой. Немецкий для русскоязычных."}],["$","meta","14",{"name":"twitter:image","content":"https://stellasdeutsch-dev.github.io/stellas-demo/og.png"}],["$","meta","15",{"name":"twitter:image:alt","content":"Stellas"}],["$","meta","16",{"name":"twitter:image:width","content":"1200"}],["$","meta","17",{"name":"twitter:image:height","content":"630"}],["$","link","18",{"rel":"icon","href":"/stellas-demo/icon.svg"}],["$","link","19",{"rel":"apple-touch-icon","href":"/stellas-demo/apple-touch-icon.png"}],["$","$L24","20",{}]]
+16:null
+1c:[["$","title","0",{"children":"Уступительные связи, B2 · Stellas"}],["$","meta","1",{"name":"description","content":"Уступительные связи: разбор темы уровня B2 с примерами и проверкой. Немецкий для русскоязычных."}],["$","meta","2",{"name":"robots","content":"noindex, nofollow"}],["$","link","3",{"rel":"canonical","href":"https://stellasdeutsch-dev.github.io/stellas-demo/guide/view/g-126/"}],["$","meta","4",{"property":"og:title","content":"Уступительные связи, B2 · Stellas"}],["$","meta","5",{"property":"og:description","content":"Уступительные связи: разбор темы уровня B2 с примерами и проверкой. Немецкий для русскоязычных."}],["$","meta","6",{"property":"og:url","content":"https://stellasdeutsch-dev.github.io/stellas-demo/guide/view/g-126/"}],["$","meta","7",{"property":"og:image","content":"https://stellasdeutsch-dev.github.io/stellas-demo/og.png"}],["$","meta","8",{"property":"og:image:width","content":"1200"}],["$","meta","9",{"property":"og:image:height","content":"630"}],["$","meta","10",{"property":"og:image:alt","content":"Stellas"}],["$","meta","11",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","12",{"name":"twitter:title","content":"Уступительные связи, B2 · Stellas"}],["$","meta","13",{"name":"twitter:description","content":"Уступительные связи: разбор темы уровня B2 с примерами и проверкой. Немецкий для русскоязычных."}],["$","meta","14",{"name":"twitter:image","content":"https://stellasdeutsch-dev.github.io/stellas-demo/og.png"}],["$","meta","15",{"name":"twitter:image:alt","content":"Stellas"}],["$","meta","16",{"name":"twitter:image:width","content":"1200"}],["$","meta","17",{"name":"twitter:image:height","content":"630"}],["$","link","18",{"rel":"icon","href":"/stellas-demo/icon.svg"}],["$","link","19",{"rel":"apple-touch-icon","href":"/stellas-demo/apple-touch-icon.png"}],["$","$L24","20",{}]]

@@ -1,31 +1,31 @@
 1:"$Sreact.fragment"
-2:"/stellas-demo/_next/static/chunks/2pg0wpbuiq14j.js"
-3:"/stellas-demo/_next/static/chunks/1wfgr7x-c8-c7.js"
-4:"/stellas-demo/_next/static/chunks/1m93nd7er6dht.js"
-5:"/stellas-demo/_next/static/chunks/2sho1jp7cnr9q.js"
+2:"/stellas-demo/_next/static/chunks/235rnqc3m7p9z.js"
+3:"/stellas-demo/_next/static/chunks/3__54lrzeitma.js"
+4:"/stellas-demo/_next/static/chunks/1-n_h4b_4l5cz.js"
+5:"/stellas-demo/_next/static/chunks/0758mbnqtmdq2.js"
 6:I[32818,["$2","$3","$4","$5"],"TimeTracker"]
 7:I[47168,["$2","$3","$4","$5"],"LiveProvider"]
 8:I[77511,["$2","$3","$4","$5"],"default"]
 9:"/stellas-demo/_next/static/chunks/3zs1iga1tih_5.js"
 a:I[58298,["$2","$3","$4","$5","$9"],"default"]
 b:I[82787,["$2","$3","$4","$5"],"default"]
-c:I[2819,["$2","$3","$4","$5"],"default"]
-d:I[64482,["$2","$3","$4","$5"],""]
-e:I[45844,["$2","$3","$4","$5"],"SiteSearch"]
-19:"/stellas-demo/_next/static/chunks/2wk6ae8a8vsvq.js"
-1a:"/stellas-demo/_next/static/chunks/1g5sqb8pbs411.js"
-1b:I[343,["$2","$3","$4","$5","$19","$1a"],"GuideView"]
-21:"ViewportBoundary"
-22:I[26441,["$2","$3","$4","$5"],"$21"]
-23:"MetadataBoundary"
-24:I[26441,["$2","$3","$4","$5"],"$23"]
-25:"$Sreact.suspense"
+c:I[64482,["$2","$3","$4","$5"],""]
+d:I[45844,["$2","$3","$4","$5"],"SiteSearch"]
+18:"/stellas-demo/_next/static/chunks/2wk6ae8a8vsvq.js"
+19:"/stellas-demo/_next/static/chunks/3z2lir-p6fx-4.js"
+1a:"/stellas-demo/_next/static/chunks/2gzpc6yo97yic.js"
+1b:I[343,["$2","$3","$4","$5","$18","$19","$1a"],"GuideView"]
+22:"ViewportBoundary"
+23:I[26441,["$2","$3","$4","$5"],"$22"]
+24:"MetadataBoundary"
+25:I[26441,["$2","$3","$4","$5"],"$24"]
+26:"$Sreact.suspense"
 :HL["/stellas-demo/_next/static/chunks/2iwv-g99f3uh3.css","style"]
-:HL["/stellas-demo/_next/static/chunks/2xhk0b49uen51.css","style"]
-10:X
-13:X
-13:C
-1c:T30cc,<div class="guide-media"><a href="https://gemini.google.com/share/1426aba5219c" target="_blank" rel="noopener noreferrer">Разбор в чате Gemini</a></div>
+:HL["/stellas-demo/_next/static/chunks/2lqmg5_cht6g6.css","style"]
+f:X
+12:X
+12:C
+1c:T310e,<div class="guide-media"><a href="https://gemini.google.com/share/1426aba5219c" target="_blank" rel="noopener noreferrer">Разбор в чате Gemini</a></div>
 
 
 
@@ -39,12 +39,12 @@ e:I[45844,["$2","$3","$4","$5"],"SiteSearch"]
 
 
 
-<p>Иногда перед существительным стоит der, die, das. Иногда ein, eine. А иногда не стоит ничего. Вот это ничего и называется нулевым артиклем.</p>
-<p>Звучит страшно. На деле просто. Запоминаешь шесть ситуаций, и больше не паришься, ставить артикль или не ставить.</p>
+<p>Иногда перед существительным стоит der, die, das. Иногда ein, eine. А иногда не стоит ничего. Вот это ничего и называется нулевым артиклем.</p>
+<p>Звучит страшно. На деле просто. Запоминаешь шесть ситуаций, и больше не паришься, ставить артикль или не ставить.</p>
 <p>Поехали.</p>
 <hr>
 <h2>Правило 1. Обращения</h2>
-<p>Зовёшь человека по имени, по должности, орёшь предупреждение, желаешь добра. Артикль не нужен. Кидаешь существительное голым.</p>
+<p>Зовёшь человека по имени, по должности, орёшь предупреждение, желаешь добра. Артикль не нужен. Кидаешь существительное голым.</p>
 <div class="guide-table"><table>
 <thead>
 <tr>
@@ -56,7 +56,7 @@ e:I[45844,["$2","$3","$4","$5"],"SiteSearch"]
 <tbody><tr>
 <td>Зовёшь человека</td>
 <td>Ich melde mich noch einmal bei Ihnen, <b>Herr Müller</b>.</td>
-<td>Свяжусь с вами ещё раз, господин Мюллер</td>
+<td>Свяжусь с вами ещё раз, господин Мюллер</td>
 </tr>
 <tr>
 <td>Зовёшь маму</td>
@@ -64,7 +64,7 @@ e:I[45844,["$2","$3","$4","$5"],"SiteSearch"]
 <td>Мам, поможешь?</td>
 </tr>
 <tr>
-<td>Должность в обращении</td>
+<td>Должность в обращении</td>
 <td>Sehr geehrter <b>Herr Dr. Müller</b>!</td>
 <td>Уважаемый господин доктор Мюллер!</td>
 </tr>
@@ -76,15 +76,15 @@ e:I[45844,["$2","$3","$4","$5"],"SiteSearch"]
 <tr>
 <td>Желаешь добра</td>
 <td><b>Guten Tag! Frohe Weihnachten!</b></td>
-<td>Добрый день! С Рождеством!</td>
+<td>Добрый день! С Рождеством!</td>
 </tr>
 </tbody></table></div>
 <blockquote>
-<p><b>Лайфхак.</b> Кричишь или зовёшь - артикля нет. Никто не орёт das Feuer, когда горит. Орут Feuer. Потому что в панике на артикль времени нет.</p>
+<p><b>Лайфхак.</b> Кричишь или зовёшь - артикля нет. Никто не орёт das Feuer, когда горит. Орут Feuer. Потому что в панике на артикль времени нет.</p>
 </blockquote>
 <hr>
 <h2>Правило 2. Множественное число, первый раз</h2>
-<p>Упоминаешь что-то во множественном числе впервые. Артикль не ставишь. А вот когда говоришь про это же второй раз, ставишь die. Потому что собеседник уже в курсе, о чём речь.</p>
+<p>Упоминаешь что-то во множественном числе впервые. Артикль не ставишь. А вот когда говоришь про это же второй раз, ставишь die. Потому что собеседник уже в курсе, о чём речь.</p>
 <div class="guide-table"><table>
 <thead>
 <tr>
@@ -99,17 +99,17 @@ e:I[45844,["$2","$3","$4","$5"],"SiteSearch"]
 <td>В понедельник было несколько аварий</td>
 </tr>
 <tr>
-<td>Второй раз, с die</td>
+<td>Второй раз, с die</td>
 <td><b>Die Unfälle</b> ereigneten sich früh am Morgen.</td>
 <td>Эти аварии случились рано утром</td>
 </tr>
 </tbody></table></div>
 <blockquote>
-<p><b>Лайфхак.</b> Первое упоминание - гость с улицы, ты его не знаешь, артикля нет. Второе упоминание - уже знакомый, ставишь die. Простое правило знакомства.</p>
+<p><b>Лайфхак.</b> Первое упоминание - гость с улицы, ты его не знаешь, артикля нет. Второе упоминание - уже знакомый, ставишь die. Простое правило знакомства.</p>
 </blockquote>
 <hr>
-<h2>Правило 3. Вещества и материалы</h2>
-<p>Картошка, мука, молоко, ткань. Всё, что льётся, сыпется и меряется. Упоминаешь впервые без артикля.</p>
+<h2>Правило 3. Вещества и материалы</h2>
+<p>Картошка, мука, молоко, ткань. Всё, что льётся, сыпется и меряется. Упоминаешь впервые без артикля.</p>
 <div class="guide-table"><table>
 <thead>
 <tr>
@@ -123,11 +123,11 @@ e:I[45844,["$2","$3","$4","$5"],"SiteSearch"]
 </tr>
 </tbody></table></div>
 <blockquote>
-<p><b>Лайфхак.</b> Пишешь рецепт или список покупок - артикль выкидывай весь. Никто не пишет das Mehl в списке продуктов. Пишут Mehl.</p>
+<p><b>Лайфхак.</b> Пишешь рецепт или список покупок - артикль выкидывай весь. Никто не пишет das Mehl в списке продуктов. Пишут Mehl.</p>
 </blockquote>
 <hr>
 <h2>Правило 4. Сухие тексты</h2>
-<p>Телеграмма, словарь, анкета, вывеска, название книги. Тексты, где каждый символ на счету или где артикль просто лишний. Артикль убираешь.</p>
+<p>Телеграмма, словарь, анкета, вывеска, название книги. Тексты, где каждый символ на счету или где артикль просто лишний. Артикль убираешь.</p>
 <div class="guide-table"><table>
 <thead>
 <tr>
@@ -163,11 +163,11 @@ e:I[45844,["$2","$3","$4","$5"],"SiteSearch"]
 </tr>
 </tbody></table></div>
 <blockquote>
-<p><b>Лайфхак.</b> Чем суше текст, тем меньше артиклей. Телеграмма платится за слово. Лишний der стоит денег. Поэтому его и нет.</p>
+<p><b>Лайфхак.</b> Чем суше текст, тем меньше артиклей. Телеграмма платится за слово. Лишний der стоит денег. Поэтому его и нет.</p>
 </blockquote>
 <hr>
 <h2>Дополнительные случаи</h2>
-<p>Сюда падает всё, что не влезло в четыре правила выше. Тоже без артикля.</p>
+<p>Сюда падает всё, что не влезло в четыре правила выше. Тоже без артикля.</p>
 <div class="guide-table"><table>
 <thead>
 <tr>
@@ -187,7 +187,7 @@ e:I[45844,["$2","$3","$4","$5"],"SiteSearch"]
 <td>Два слова через und</td>
 <td>-</td>
 <td><b>Mit Auto und Bahn</b></td>
-<td>На машине и на поезде</td>
+<td>На машине и на поезде</td>
 </tr>
 <tr>
 <td>Размер, вес, объём</td>
@@ -197,7 +197,7 @@ e:I[45844,["$2","$3","$4","$5"],"SiteSearch"]
 </tr>
 </tbody></table></div>
 <blockquote>
-<p><b>Лайфхак.</b> Меряешь метрами, литрами, килограммами - артикль не нужен. Drei Liter Milch. Не die Milch, не ein Liter. Цифра уже всё сказала.</p>
+<p><b>Лайфхак.</b> Меряешь метрами, литрами, килограммами - артикль не нужен. Drei Liter Milch. Не die Milch, не ein Liter. Цифра уже всё сказала.</p>
 </blockquote>
 <hr>
 <h2>Шпаргалка целиком</h2>
@@ -218,12 +218,12 @@ e:I[45844,["$2","$3","$4","$5"],"SiteSearch"]
 <tr>
 <td>2</td>
 <td>Множественное, первый раз</td>
-<td>Незнакомец без артикля, знакомый с die</td>
+<td>Незнакомец без артикля, знакомый с die</td>
 </tr>
 <tr>
 <td>3</td>
-<td>Вещества и материалы</td>
-<td>Льётся и сыпется - голое слово</td>
+<td>Вещества и материалы</td>
+<td>Льётся и сыпется - голое слово</td>
 </tr>
 <tr>
 <td>4</td>
@@ -233,20 +233,20 @@ e:I[45844,["$2","$3","$4","$5"],"SiteSearch"]
 <tr>
 <td>5</td>
 <td>Чьё-то через имя</td>
-<td>Ingrids Wagen, и никаких der</td>
+<td>Ingrids Wagen, и никаких der</td>
 </tr>
 <tr>
 <td>6</td>
-<td>Меры и количество</td>
+<td>Меры и количество</td>
 <td>Цифра сказала всё</td>
 </tr>
 </tbody></table></div>
 <hr>
 <h2>Итог</h2>
-<p>Нулевой артикль появляется там, где артикль ничего не добавляет. В обращениях, в криках, в списках продуктов, в телеграммах, в мерах веса.</p>
-<p>Правило одно на всё. Можешь выкинуть артикль и смысл не сломается - выкидывай. Речь станет короче, а ты умнее.</p>
+<p>Нулевой артикль появляется там, где артикль ничего не добавляет. В обращениях, в криках, в списках продуктов, в телеграммах, в мерах веса.</p>
+<p>Правило одно на всё. Можешь выкинуть артикль и смысл не сломается - выкидывай. Речь станет короче, а ты умнее.</p>
 <h2>Видео</h2>
-<div class="guide-media"><a href="https://www.youtube.com/watch?v=qtfviItP-_4" target="_blank" rel="noopener noreferrer">Смотреть видео на YouTube</a></div>
+<div class="guide-media"><a href="https://www.youtube.com/watch?v=qtfviItP-_4" target="_blank" rel="noopener noreferrer">Смотреть видео на YouTube</a></div>
 
 
 
@@ -271,25 +271,25 @@ e:I[45844,["$2","$3","$4","$5"],"SiteSearch"]
 <li>Mit ___ Auto und Bahn sind wir schnell unterwegs.</li>
 </ol>
 <hr>
-<h3>Ответы с объяснениями</h3><details><summary>Показать ответы</summary>
+<h3>Ответы с объяснениями</h3><details><summary>Показать ответы</summary>
 <ol>
 <li><b>Äpfel</b> - множественное число, впервые упоминаются, нулевой артикль.<p>
-<i>Объяснение:</i> В немецком множественное число без артикля используется при первом упоминании.
+<i>Объяснение:</i> В немецком множественное число без артикля используется при первом упоминании.
 </p></li>
-<li><b>Herr Schmidt</b> - обращение к человеку, нулевой артикль.<p>
-<i>Объяснение:</i> Перед именами при прямом обращении артикль не нужен.
+<li><b>Herr Schmidt</b> - обращение к человеку, нулевой артикль.<p>
+<i>Объяснение:</i> Перед именами при прямом обращении артикль не нужен.
 </p></li>
 <li><b>eine Lösung</b> - неопределённый артикль, предмет упоминается впервые.<p>
-<i>Объяснение:</i> Используется неопределённый артикль, когда речь о каком-то неопределённом объекте.
+<i>Объяснение:</i> Используется неопределённый артикль, когда речь о каком-то неопределённом объекте.
 </p></li>
 <li><b>Die Sonne</b> - определённый артикль, уникальный объект.<p>
-<i>Объяснение:</i> Для уникальных объектов, о которых известно всем, используется определённый артикль.
+<i>Объяснение:</i> Для уникальных объектов, о которых известно всем, используется определённый артикль.
 </p></li>
 <li><b>Mehl und Zucker</b> - вещества/материалы, нулевой артикль.<p>
 <i>Объяснение:</i> При упоминании материалов или продуктов впервые артикль опускается.
 </p></li>
-<li><b>Bier</b> - вещество/напиток в обобщении, нулевой артикль.<p>
-<i>Объяснение:</i> Напитки и вещества часто употребляются без артикля.
+<li><b>Bier</b> - вещество/напиток в обобщении, нулевой артикль.<p>
+<i>Объяснение:</i> Напитки и вещества часто употребляются без артикля.
 </p></li>
 <li><b>eine Katze</b> - неопределённый артикль, впервые упоминается.<p>
 <i>Объяснение:</i> Предмет упоминается первый раз, поэтому используется неопределённый артикль.
@@ -298,41 +298,37 @@ e:I[45844,["$2","$3","$4","$5"],"SiteSearch"]
 <i>Объяснение:</i> Множественное число без артикля используется при первом упоминании.
 </p></li>
 <li><b>Feuer</b> - призыв/предупреждение, нулевой артикль.<p>
-<i>Объяснение:</i> В командах и предупреждениях артикль не используется.
+<i>Объяснение:</i> В командах и предупреждениях артикль не используется.
 </p></li>
 <li><b>Auto und Bahn</b> - связанные существительные через «und», нулевой артикль.<p>
 <i>Объяснение:</i> При соединении существительных союзом <i>und</i> артикль опускается.
 </p></li>
 </ol>
-</details>18:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[["$","$L1b",null,{"id":"g-013","guide":{"title":"Нулевой артикль","kind":"grammar","level":"A1","html":"$1c","materials":[],"meta":"Недели 3–4"}}],["$L1d","$L1e"],"$L1f"]}],"p":"$@20","v":null,"s":"$10"}}]]
-16:[["children",{"s":{"n":"id","t":"d","k":"g-013","s":[]},"h":96,"d":{"r":["$","$1","c",{"children":[null,["$","$L8",null,{"parallelRouterKey":"children","template":["$","$Lb",null,{}]}]]}],"p":"$@17","v":"$13","s":"$10"},"c":"$Q18"}]]
-14:[["children",{"s":"view","h":96,"d":{"r":["$","$1","c",{"children":[null,["$","$L8",null,{"parallelRouterKey":"children","template":["$","$Lb",null,{}]}]]}],"p":"$@15","v":"$13","s":"$10"},"c":"$Q16"}]]
-11:[["children",{"s":"guide","h":96,"d":{"r":["$","$1","c",{"children":[null,["$","$L8",null,{"parallelRouterKey":"children","template":["$","$Lb",null,{}]}]]}],"p":"$@12","v":"$13","s":"$10"},"c":"$Q14"}]]
-0:{"t":{"t":{"s":"","h":80,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/stellas-demo/_next/static/chunks/2iwv-g99f3uh3.css","precedence":"next"}],["$","link","1",{"rel":"stylesheet","href":"/stellas-demo/_next/static/chunks/2xhk0b49uen51.css","precedence":"next"}],["$","script","script-0",{"src":"/stellas-demo/_next/static/chunks/2pg0wpbuiq14j.js","async":true}],["$","script","script-1",{"src":"/stellas-demo/_next/static/chunks/1wfgr7x-c8-c7.js","async":true}],["$","script","script-2",{"src":"/stellas-demo/_next/static/chunks/1m93nd7er6dht.js","async":true}],["$","script","script-3",{"src":"/stellas-demo/_next/static/chunks/2sho1jp7cnr9q.js","async":true}]],["$","html",null,{"lang":"ru","data-brand":"stellas","children":["$","body",null,{"children":[["$","$L6",null,{}],["$","$L7",null,{"children":["$","$L8",null,{"parallelRouterKey":"children","error":"$a","errorStyles":[],"errorScripts":[["$","script","script-0",{"src":"/stellas-demo/_next/static/chunks/3zs1iga1tih_5.js","async":true}]],"template":["$","$Lb",null,{}],"notFound":[["$","div",null,{"className":"relative flex min-h-dvh flex-col items-center justify-center gap-16 px-16 py-24","children":[["$","div",null,{"aria-hidden":true,"className":"fixed inset-0 -z-10 bg-(image:--gradient-app)"}],["$","main",null,{"className":"flex w-full max-w-(--grid-narrow) flex-col gap-16","children":[["$","div",null,{"className":"flex flex-wrap items-center justify-between gap-12","children":[["$","span",null,{"className":"flex items-center gap-12","children":[["$","span",null,{"aria-hidden":true,"className":"flex size-[30px] shrink-0 items-center justify-center rounded-sm bg-accent text-small-strong text-on-accent","children":"S"}],["$","span",null,{"className":"text-body-strong","children":"Stellas"}]]}],["$","span",null,{"className":"inline-flex min-h-[26px] w-fit shrink-0 items-center gap-4 rounded-tag px-8 text-caption bg-warn text-warn","children":[["$","$Lc",null,{"icon":{"name":"info","size":24,"node":[["circle",{"cx":"12","cy":"12","r":"10","key":"1mglay"}],["path",{"d":"M12 16v-4","key":"1dtifu"}],["path",{"d":"M12 8h.01","key":"e9boi3"}]]},"className":"size-[14px]","aria-hidden":true,"strokeWidth":2}],"Демо: данные никуда не отправляются"]}]]}],["$","section",null,{"className":"flex min-w-0 flex-col gap-12 rounded-lg p-20 md:p-24 bg-surface shadow-[inset_0_0_0_1px_var(--border-card)]","children":[["$","div",null,{"className":"flex flex-col gap-8","children":["$undefined",["$","h1",null,{"className":"text-h1","children":"Такой страницы нет"}],false,["$","p",null,{"className":"card-description text-body text-secondary","children":"Возможно, ссылка устарела."}]]}],["$","$Ld",null,{"href":"/plan","className":"inline-flex h-[46px] items-center justify-center gap-8 rounded-button text-center text-body-strong transition-[color,background-color,transform] active:scale-[0.98] btn-primary bg-accent px-20 text-on-accent hover:bg-accent-hover w-full","children":["$undefined","К плану"]}]]}]]}]]}],[]]}]}],["$","$Le",null,{}]]}]}]]}],"p":"$@f","v":null,"s":"$10"},"c":"$Q11"},"h":{"r":["$","$1","h",{"children":[null,["$","$L22",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1, viewport-fit=cover"}]]}],["$","$L24",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$25",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Нулевой артикль, A1 · Stellas"}],["$","meta","1",{"name":"description","content":"Нулевой артикль: разбор темы уровня A1 с примерами и проверкой. Немецкий для русскоязычных."}],["$","meta","2",{"name":"robots","content":"noindex, nofollow"}],["$","link","3",{"rel":"canonical","href":"https://stellasdeutsch-dev.github.io/stellas-demo/guide/view/g-013/"}],["$","meta","4",{"property":"og:title","content":"Нулевой артикль, A1 · Stellas"}],["$","meta","5",{"property":"og:description","content":"Нулевой артикль: разбор темы уровня A1 с примерами и проверкой. Немецкий для русскоязычных."}],["$","meta","6",{"property":"og:url","content":"https://stellasdeutsch-dev.github.io/stellas-demo/guide/view/g-013/"}],["$","meta","7",{"property":"og:image","content":"https://stellasdeutsch-dev.github.io/stellas-demo/og.png"}],["$","meta","8",{"property":"og:image:width","content":"1200"}],["$","meta","9",{"property":"og:image:height","content":"630"}],"$L26","$L27","$L28","$L29","$L2a","$L2b","$L2c","$L2d","$L2e","$L2f","$L30"]}]}],null]}],null]}],"p":"$@31","v":null,"s":"$10"}},"a":"$@32","u":"$@33","b":"bruv43QquELjjfK6Ucu8_"}
-34:I[26441,["$2","$3","$4","$5"],"OutletBoundary"]
-36:I[5634,["$2","$3","$4","$5"],"IconMark"]
+</details>17:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[["$","$L1b",null,{"id":"g-013","guide":{"title":"Нулевой артикль","kind":"grammar","level":"A1","html":"$1c","materials":[],"meta":"Недели 3–4"}}],["$L1d","$L1e","$L1f"],"$L20"]}],"p":"$@21","v":null,"s":"$f"}}]]
+15:[["children",{"s":{"n":"id","t":"d","k":"g-013","s":[]},"h":96,"d":{"r":["$","$1","c",{"children":[null,["$","$L8",null,{"parallelRouterKey":"children","template":["$","$Lb",null,{}]}]]}],"p":"$@16","v":"$12","s":"$f"},"c":"$Q17"}]]
+13:[["children",{"s":"view","h":96,"d":{"r":["$","$1","c",{"children":[null,["$","$L8",null,{"parallelRouterKey":"children","template":["$","$Lb",null,{}]}]]}],"p":"$@14","v":"$12","s":"$f"},"c":"$Q15"}]]
+10:[["children",{"s":"guide","h":96,"d":{"r":["$","$1","c",{"children":[null,["$","$L8",null,{"parallelRouterKey":"children","template":["$","$Lb",null,{}]}]]}],"p":"$@11","v":"$12","s":"$f"},"c":"$Q13"}]]
+0:{"t":{"t":{"s":"","h":80,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/stellas-demo/_next/static/chunks/2iwv-g99f3uh3.css","precedence":"next"}],["$","link","1",{"rel":"stylesheet","href":"/stellas-demo/_next/static/chunks/2lqmg5_cht6g6.css","precedence":"next"}],["$","script","script-0",{"src":"/stellas-demo/_next/static/chunks/235rnqc3m7p9z.js","async":true}],["$","script","script-1",{"src":"/stellas-demo/_next/static/chunks/3__54lrzeitma.js","async":true}],["$","script","script-2",{"src":"/stellas-demo/_next/static/chunks/1-n_h4b_4l5cz.js","async":true}],["$","script","script-3",{"src":"/stellas-demo/_next/static/chunks/0758mbnqtmdq2.js","async":true}]],["$","html",null,{"lang":"ru","data-brand":"stellas","children":["$","body",null,{"children":[["$","$L6",null,{}],["$","$L7",null,{"children":["$","$L8",null,{"parallelRouterKey":"children","error":"$a","errorStyles":[],"errorScripts":[["$","script","script-0",{"src":"/stellas-demo/_next/static/chunks/3zs1iga1tih_5.js","async":true}]],"template":["$","$Lb",null,{}],"notFound":[["$","div",null,{"className":"relative flex min-h-dvh flex-col items-center justify-center gap-16 px-16 py-24","children":[["$","div",null,{"aria-hidden":true,"className":"fixed inset-0 -z-10 bg-(image:--gradient-app)"}],["$","main",null,{"className":"flex w-full max-w-(--grid-narrow) flex-col gap-16","children":[["$","div",null,{"className":"flex flex-wrap items-center justify-between gap-12","children":[["$","span",null,{"className":"flex items-center gap-12","children":[["$","span",null,{"aria-hidden":true,"className":"flex size-[30px] shrink-0 items-center justify-center rounded-sm bg-accent text-small-strong text-on-accent","children":"S"}],["$","span",null,{"className":"text-body-strong","children":"Stellas"}]]}],null]}],["$","section",null,{"className":"flex min-w-0 flex-col gap-12 rounded-lg p-20 md:p-24 bg-surface shadow-[inset_0_0_0_1px_var(--border-card)]","children":[["$","div",null,{"className":"flex flex-col gap-8","children":["$undefined",["$","h1",null,{"className":"text-h1","children":"Такой страницы нет"}],false,["$","p",null,{"className":"card-description text-body text-secondary","children":"Возможно, ссылка устарела."}]]}],["$","$Lc",null,{"href":"/plan","className":"inline-flex h-[46px] items-center justify-center gap-8 rounded-button text-center text-body-strong transition-[color,background-color,transform] active:scale-[0.98] btn-primary bg-accent px-20 text-on-accent hover:bg-accent-hover w-full","children":["$undefined","К плану"]}]]}]]}]]}],[]]}]}],["$","$Ld",null,{}]]}]}]]}],"p":"$@e","v":null,"s":"$f"},"c":"$Q10"},"h":{"r":["$","$1","h",{"children":[null,["$","$L23",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1, viewport-fit=cover"}]]}],["$","$L25",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$26",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Нулевой артикль, A1 · Stellas"}],["$","meta","1",{"name":"description","content":"Нулевой артикль: разбор темы уровня A1 с примерами и проверкой. Немецкий для русскоязычных."}],["$","meta","2",{"name":"robots","content":"noindex, nofollow"}],["$","link","3",{"rel":"canonical","href":"https://stellasdeutsch-dev.github.io/stellas-demo/guide/view/g-013/"}],["$","meta","4",{"property":"og:title","content":"Нулевой артикль, A1 · Stellas"}],["$","meta","5",{"property":"og:description","content":"Нулевой артикль: разбор темы уровня A1 с примерами и проверкой. Немецкий для русскоязычных."}],["$","meta","6",{"property":"og:url","content":"https://stellasdeutsch-dev.github.io/stellas-demo/guide/view/g-013/"}],["$","meta","7",{"property":"og:image","content":"https://stellasdeutsch-dev.github.io/stellas-demo/og.png"}],["$","meta","8",{"property":"og:image:width","content":"1200"}],["$","meta","9",{"property":"og:image:height","content":"630"}],["$","meta","10",{"property":"og:image:alt","content":"Stellas"}],["$","meta","11",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","12",{"name":"twitter:title","content":"Нулевой артикль, A1 · Stellas"}],["$","meta","13",{"name":"twitter:description","content":"Нулевой артикль: разбор темы уровня A1 с примерами и проверкой. Немецкий для русскоязычных."}],["$","meta","14",{"name":"twitter:image","content":"https://stellasdeutsch-dev.github.io/stellas-demo/og.png"}],"$L27","$L28","$L29","$L2a","$L2b","$L2c"]}]}],null]}],null]}],"p":"$@2d","v":null,"s":"$f"}},"a":"$@2e","u":"$@2f","b":"Z1MB63IS6D2T9t2JfuMjo"}
+30:I[26441,["$2","$3","$4","$5"],"OutletBoundary"]
+32:I[5634,["$2","$3","$4","$5"],"IconMark"]
 1d:["$","script","script-0",{"src":"/stellas-demo/_next/static/chunks/2wk6ae8a8vsvq.js","async":true}]
-1e:["$","script","script-1",{"src":"/stellas-demo/_next/static/chunks/1g5sqb8pbs411.js","async":true}]
-1f:["$","$L34",null,{"children":["$","$25",null,{"name":"Next.MetadataOutlet","children":"$@35"}]}]
-26:["$","meta","10",{"property":"og:image:alt","content":"Stellas"}]
-27:["$","meta","11",{"name":"twitter:card","content":"summary_large_image"}]
-28:["$","meta","12",{"name":"twitter:title","content":"Нулевой артикль, A1 · Stellas"}]
-29:["$","meta","13",{"name":"twitter:description","content":"Нулевой артикль: разбор темы уровня A1 с примерами и проверкой. Немецкий для русскоязычных."}]
-2a:["$","meta","14",{"name":"twitter:image","content":"https://stellasdeutsch-dev.github.io/stellas-demo/og.png"}]
-2b:["$","meta","15",{"name":"twitter:image:alt","content":"Stellas"}]
-2c:["$","meta","16",{"name":"twitter:image:width","content":"1200"}]
-2d:["$","meta","17",{"name":"twitter:image:height","content":"630"}]
-2e:["$","link","18",{"rel":"icon","href":"/stellas-demo/icon.svg"}]
-2f:["$","link","19",{"rel":"apple-touch-icon","href":"/stellas-demo/apple-touch-icon.png"}]
-30:["$","$L36","20",{}]
-10:300
-35:null
-33:true
-10:C
-32:0
-17:"$undefined"
-15:"$undefined"
-12:"$undefined"
-f:"$undefined"
-31:"$undefined"
-20:"$undefined"
+1e:["$","script","script-1",{"src":"/stellas-demo/_next/static/chunks/3z2lir-p6fx-4.js","async":true}]
+1f:["$","script","script-2",{"src":"/stellas-demo/_next/static/chunks/2gzpc6yo97yic.js","async":true}]
+20:["$","$L30",null,{"children":["$","$26",null,{"name":"Next.MetadataOutlet","children":"$@31"}]}]
+27:["$","meta","15",{"name":"twitter:image:alt","content":"Stellas"}]
+28:["$","meta","16",{"name":"twitter:image:width","content":"1200"}]
+29:["$","meta","17",{"name":"twitter:image:height","content":"630"}]
+2a:["$","link","18",{"rel":"icon","href":"/stellas-demo/icon.svg"}]
+2b:["$","link","19",{"rel":"apple-touch-icon","href":"/stellas-demo/apple-touch-icon.png"}]
+2c:["$","$L32","20",{}]
+f:300
+31:null
+2f:true
+f:C
+2e:0
+16:"$undefined"
+14:"$undefined"
+11:"$undefined"
+e:"$undefined"
+2d:"$undefined"
+21:"$undefined"
