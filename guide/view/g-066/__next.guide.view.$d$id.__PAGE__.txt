@@ -1,6 +1,6 @@
 1:"$Sreact.fragment"
 2:"/stellas-demo/_next/static/chunks/441en-bm2hag7.js"
-3:"/stellas-demo/_next/static/chunks/0qzywfngz-fsl.js"
+3:"/stellas-demo/_next/static/chunks/06ex9qc-wn_ce.js"
 4:"/stellas-demo/_next/static/chunks/0gnxo17ouvyhl.js"
 5:"/stellas-demo/_next/static/chunks/1ecujyrwpuozb.js"
 6:I[32818,["$2","$3","$4","$5"],"TimeTracker"]
@@ -15,127 +15,38 @@ d:I[45844,["$2","$3","$4","$5"],"SiteSearch"]
 19:"/stellas-demo/_next/static/chunks/0fw9jbqk9x4lr.js"
 1a:"/stellas-demo/_next/static/chunks/2_-62zhylf8_r.js"
 1b:I[343,["$2","$3","$4","$5","$18","$19","$1a"],"GuideView"]
-22:"ViewportBoundary"
+1c:I[26441,["$2","$3","$4","$5"],"OutletBoundary"]
+1d:"$Sreact.suspense"
+20:"ViewportBoundary"
+21:I[26441,["$2","$3","$4","$5"],"$20"]
+22:"MetadataBoundary"
 23:I[26441,["$2","$3","$4","$5"],"$22"]
-24:"MetadataBoundary"
-25:I[26441,["$2","$3","$4","$5"],"$24"]
-26:"$Sreact.suspense"
 :HL["/stellas-demo/_next/static/chunks/1-g1bichyt2uf.css","style"]
 :HL["/stellas-demo/_next/static/chunks/07_lr4c19xzp3.css","style"]
 f:X
 12:X
 12:C
-1c:T1ab9,<div class="guide-callout">
-
-<p><b>PDF-гайд для телефона:</b> <a href="https://drive.google.com/open?id=1MswuY7jyFXe4SVN5JQConQ8uFN8EUfrX" target="_blank" rel="noopener noreferrer">weil · da · obwohl, скачать PDF</a></p>
-</div>
-
-<div class="guide-media"><a href="https://gemini.google.com/share/ce06765cbf6d" target="_blank" rel="noopener noreferrer">Разбор в чате Gemini</a></div>
-
-<h2><b>1. Союзы „weil“ и „da“</b></h2>
-<div class="guide-table" tabindex="0" role="region" aria-label="Таблица"><table> <tr> <td> <b>Союз</b> </td> <td> <b>Перевод</b> </td> <td> <b>Когда используется?</b> </td> <td> <b>Пример</b> </td> </tr> <tr> <td> <b>weil</b> </td> <td> потому что </td> <td> Причина <b>новая</b> для собеседника. </td> <td> <b>Ich bleibe zu Hause, weil ich krank bin.</b>Я остаюсь дома, потому что болен. </td> </tr> <tr> <td> <b>da</b> </td> <td> так как </td> <td> Причина уже <b>известна</b> или логически очевидна. </td> <td> <b>Da ich krank bin, bleibe ich zu Hause.</b>Так как я болен, я остаюсь дома. </td> </tr> </table></div>
-
-<p><b>Разница между weil и da:</b></p>
-<ul>
-<li><b>„weil“ чаще используется в разговорной речи.</b></li>
-<li><b>„da“ обычно стоит в начале предложения и встречается в письменной речи.</b></li>
-</ul>
-<p><b>Примеры:</b></p>
-<p><b>Ich kann nicht kommen, weil ich arbeiten muss.</b></p>
-<p><b>Da ich arbeiten muss, kann ich nicht kommen.</b></p>
-<hr>
-<h2><b>2. Порядок слов</b></h2>
-<p>В придаточных предложениях с <b>weil/da</b> <b>глагол стоит в конце</b>.</p>
-<div class="guide-table" tabindex="0" role="region" aria-label="Таблица"><table> <tr> <td> <b>Структура</b> </td> <td> <b>Пример</b> </td> </tr> <tr> <td> Главное + , + weil/da + Подлежащее + Дополнение + <b>Глагол в конце</b> </td> <td> <b>Ich bleibe zu Hause, weil ich krank bin.</b> </td> </tr> <tr> <td> Da + Подлежащее + Дополнение + Глагол в конце, + Главное </td> <td> <b>Da es regnet, nehmen wir einen Regenschirm.</b> </td> </tr> </table></div>
-
-<hr>
-<h2><b>3. Придаточные с „weil“ в разговорной речи</b></h2>
-<p>В неформальном разговоре немцы <b>часто используют „weil“ без подчинённого порядка слов</b>, но это считается <b>грамматически неправильным</b>.</p>
-<p><b>Говорят:</b></p>
-<p>✗ <b>Ich bleibe zu Hause, weil ich bin krank.</b></p>
-<p><b>Правильно:</b></p>
-<p><b>Ich bleibe zu Hause, weil ich krank bin.</b></p>
-<hr>
-<h2><b>4. Союз „obwohl“ (хотя)</b></h2>
-<p><b>„Obwohl“</b> – союз противопоставления. В отличие от „weil“, он не объясняет причину, а подчёркивает неожиданность или контраст между двумя событиями.</p>
-<div class="guide-table" tabindex="0" role="region" aria-label="Таблица"><table> <tr> <td> <b>Союз</b> </td> <td> <b>Перевод</b> </td> <td> <b>Пример</b> </td> </tr> <tr> <td> <b>obwohl</b> </td> <td> хотя, несмотря на то что </td> <td> <b>Ich gehe ins Kino, obwohl ich müde bin.</b>(Я иду в кино, хотя устал.) </td> </tr> </table></div>
-
-<p><b>Порядок слов:</b></p>
-<p>В предложении с <b>„obwohl“</b> глагол <b>всегда стоит в конце</b>:</p>
-<p><b>Er arbeitet viel, obwohl er krank ist.</b></p>
-<p><b>Ich bin gekommen, obwohl ich keine Zeit hatte.</b></p>
-<hr>
-<h2><b>5. Сравнение weil, da и obwohl</b></h2>
-<div class="guide-table" tabindex="0" role="region" aria-label="Таблица"><table> <tr> <td> <b>Союз</b> </td> <td> <b>Перевод</b> </td> <td> <b>Где стоит в предложении?</b> </td> <td> <b>Зачем используется?</b> </td> </tr> <tr> <td> <b>weil</b> </td> <td> потому что </td> <td> После главного </td> <td> <b>Причина неизвестна</b> </td> </tr> <tr> <td> <b>da</b> </td> <td> так как </td> <td> В начале предложения </td> <td> <b>Причина известна</b> </td> </tr> <tr> <td> <b>obwohl</b> </td> <td> хотя, несмотря на </td> <td> В начале или после главного </td> <td> <b>Противопоставление</b> </td> </tr> </table></div>
-
-<p><b>Примеры:</b></p>
-<p><b>Ich bleibe zu Hause, weil ich müde bin.</b> (<i>новая причина для собеседника</i>)</p>
-<p><b>Da ich müde bin, bleibe ich zu Hause.</b> (<i>причина уже известна</i>)</p>
-<p><b>Ich gehe ins Kino, obwohl ich müde bin.</b> (<i>контраст – я устал, но всё равно иду в кино</i>)</p>
-<hr>
-<h2><b>6. Итог</b></h2>
-<p><b>weil</b> – причина <b>неизвестна</b>, разговорный стиль.</p>
-<p><b>da</b> – причина <b>уже известна</b>, официально.</p>
-<p><b>obwohl</b> – контраст, несмотря на что-то.</p>
-<p><b>Глагол всегда в конце!</b></p>
-<p>Теперь никакой путаницы!</p>
-<h3>Видео</h3>
-<div class="guide-media"><a href="https://www.youtube.com/watch?v=T3QdoxddycM" target="_blank" rel="noopener noreferrer">Смотреть видео на YouTube</a></div>
-
-<h3><b>Упражнение</b></h3>
-<p>Вставь правильный союз: <b>weil</b>, <b>da</b> или <b>obwohl</b>.</p>
-<ol>
-<li>Ich nehme einen Regenschirm, ___ es regnet.</li>
-<li>___ ich krank bin, bleibe ich zu Hause.</li>
-<li>Er geht joggen, ___ er müde ist.</li>
-<li>Wir bleiben im Büro, ___ wir noch viel Arbeit haben.</li>
-<li>___ es schon spät ist, fahren wir jetzt nach Hause.</li>
-<li>Ich esse kein Eis, ___ ich Halsschmerzen habe.</li>
-<li>Sie geht spazieren, ___ es kalt ist.</li>
-<li>___ ich keine Zeit habe, kann ich nicht kommen.</li>
-<li>Er fährt nicht zur Arbeit, ___ sein Auto kaputt ist.</li>
-<li>Ich gehe ins Kino, ___ ich den Film schon gesehen habe.</li>
-</ol>
-<hr>
-<h3><b>Ответы</b></h3><details><summary>Показать ответы</summary>
-<ol>
-<li>weil</li>
-<li>Da</li>
-<li>obwohl</li>
-<li>weil</li>
-<li>Da</li>
-<li>weil</li>
-<li>obwohl</li>
-<li>Da</li>
-<li>weil</li>
-<li>obwohl</li>
-</ol>
-</details>17:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[["$","$L1b",null,{"id":"g-066","guide":{"title":"Придаточные с weil, da, obwohl","kind":"grammar","level":"B1","html":"$1c","materials":[],"meta":"Недели 4–6"},"next":{"title":"Придаточные предложения времени","href":"/guide/view/g-067"}}],["$L1d","$L1e","$L1f"],"$L20"]}],"p":"$@21","v":null,"s":"$f"}}]]
+17:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[["$","$L1b",null,{"id":"g-066","guide":{"title":"Придаточные с weil, da, obwohl","kind":"grammar","level":"B1","url":"https://stellasdeutsch-dev.github.io/stellas-guides/weil-da-obwohl/lesson/","materials":[],"meta":"Недели 4–6"},"next":{"title":"Придаточные предложения времени","href":"/guide/view/g-067"}}],[["$","script","script-0",{"src":"/stellas-demo/_next/static/chunks/0ze9xb2t81h2h.js","async":true}],["$","script","script-1",{"src":"/stellas-demo/_next/static/chunks/0fw9jbqk9x4lr.js","async":true}],["$","script","script-2",{"src":"/stellas-demo/_next/static/chunks/2_-62zhylf8_r.js","async":true}]],["$","$L1c",null,{"children":["$","$1d",null,{"name":"Next.MetadataOutlet","children":"$@1e"}]}]]}],"p":"$@1f","v":null,"s":"$f"}}]]
 15:[["children",{"s":{"n":"id","t":"d","k":"g-066","s":[]},"h":96,"d":{"r":["$","$1","c",{"children":[null,["$","$L8",null,{"parallelRouterKey":"children","template":["$","$Lb",null,{}]}]]}],"p":"$@16","v":"$12","s":"$f"},"c":"$Q17"}]]
 13:[["children",{"s":"view","h":96,"d":{"r":["$","$1","c",{"children":[null,["$","$L8",null,{"parallelRouterKey":"children","template":["$","$Lb",null,{}]}]]}],"p":"$@14","v":"$12","s":"$f"},"c":"$Q15"}]]
 10:[["children",{"s":"guide","h":96,"d":{"r":["$","$1","c",{"children":[null,["$","$L8",null,{"parallelRouterKey":"children","template":["$","$Lb",null,{}]}]]}],"p":"$@11","v":"$12","s":"$f"},"c":"$Q13"}]]
-0:{"t":{"t":{"s":"","h":80,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/stellas-demo/_next/static/chunks/1-g1bichyt2uf.css","precedence":"next"}],["$","link","1",{"rel":"stylesheet","href":"/stellas-demo/_next/static/chunks/07_lr4c19xzp3.css","precedence":"next"}],["$","script","script-0",{"src":"/stellas-demo/_next/static/chunks/441en-bm2hag7.js","async":true}],["$","script","script-1",{"src":"/stellas-demo/_next/static/chunks/0qzywfngz-fsl.js","async":true}],["$","script","script-2",{"src":"/stellas-demo/_next/static/chunks/0gnxo17ouvyhl.js","async":true}],["$","script","script-3",{"src":"/stellas-demo/_next/static/chunks/1ecujyrwpuozb.js","async":true}]],["$","html",null,{"lang":"ru","data-brand":"stellas","children":["$","body",null,{"children":[["$","$L6",null,{}],["$","$L7",null,{"children":["$","$L8",null,{"parallelRouterKey":"children","error":"$a","errorStyles":[],"errorScripts":[["$","script","script-0",{"src":"/stellas-demo/_next/static/chunks/3zs1iga1tih_5.js","async":true}]],"template":["$","$Lb",null,{}],"notFound":[["$","div",null,{"className":"relative flex min-h-dvh flex-col items-center justify-center gap-16 px-16 py-24","children":[["$","div",null,{"aria-hidden":true,"className":"fixed inset-0 -z-10 bg-(image:--gradient-app)"}],["$","main",null,{"className":"flex w-full max-w-(--grid-narrow) flex-col gap-16","children":[["$","div",null,{"className":"flex flex-wrap items-center justify-between gap-12","children":[["$","span",null,{"className":"flex items-center gap-12","children":[["$","span",null,{"aria-hidden":true,"className":"flex size-[30px] shrink-0 items-center justify-center rounded-sm bg-accent text-small-strong text-on-accent","children":"S"}],["$","span",null,{"className":"text-body-strong","children":"Stellas"}]]}],null]}],["$","section",null,{"className":"flex min-w-0 flex-col gap-12 rounded-lg p-20 md:p-24 bg-surface shadow-[inset_0_0_0_1px_var(--border-card)]","children":[["$","div",null,{"className":"flex flex-col gap-8","children":["$undefined",["$","h1",null,{"className":"text-h1","children":"Такой страницы нет"}],false,["$","p",null,{"className":"card-description text-body text-secondary","children":"Возможно, ссылка устарела."}]]}],["$","$Lc",null,{"href":"/plan","className":"inline-flex h-[46px] items-center justify-center gap-8 rounded-button text-center text-body-strong transition-[color,background-color,scale] active:scale-[0.97] btn-primary bg-accent px-20 text-on-accent hover:bg-accent-hover w-full","children":["$undefined","К плану"]}]]}]]}]]}],[]]}]}],["$","$Ld",null,{}]]}]}]]}],"p":"$@e","v":null,"s":"$f"},"c":"$Q10"},"h":{"r":["$","$1","h",{"children":[null,["$","$L23",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1, viewport-fit=cover"}]]}],["$","$L25",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$26",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Придаточные с weil, da, obwohl, B1 · Stellas"}],["$","meta","1",{"name":"description","content":"Придаточные с weil, da, obwohl: разбор темы уровня B1 с примерами и проверкой. Немецкий для русскоязычных."}],["$","meta","2",{"name":"robots","content":"noindex, nofollow"}],["$","link","3",{"rel":"canonical","href":"https://stellasdeutsch-dev.github.io/stellas-demo/guide/view/g-066/"}],["$","meta","4",{"property":"og:title","content":"Придаточные с weil, da, obwohl, B1 · Stellas"}],["$","meta","5",{"property":"og:description","content":"Придаточные с weil, da, obwohl: разбор темы уровня B1 с примерами и проверкой. Немецкий для русскоязычных."}],["$","meta","6",{"property":"og:url","content":"https://stellasdeutsch-dev.github.io/stellas-demo/guide/view/g-066/"}],["$","meta","7",{"property":"og:image","content":"https://stellasdeutsch-dev.github.io/stellas-demo/og.png"}],["$","meta","8",{"property":"og:image:width","content":"1200"}],["$","meta","9",{"property":"og:image:height","content":"630"}],["$","meta","10",{"property":"og:image:alt","content":"Stellas"}],["$","meta","11",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","12",{"name":"twitter:title","content":"Придаточные с weil, da, obwohl, B1 · Stellas"}],["$","meta","13",{"name":"twitter:description","content":"Придаточные с weil, da, obwohl: разбор темы уровня B1 с примерами и проверкой. Немецкий для русскоязычных."}],"$L27","$L28","$L29","$L2a","$L2b","$L2c","$L2d"]}]}],null]}],null]}],"p":"$@2e","v":null,"s":"$f"}},"a":"$@2f","u":"$@30","b":"2mFw7GLoQcn6nN4eLVKc-"}
-31:I[26441,["$2","$3","$4","$5"],"OutletBoundary"]
-33:I[5634,["$2","$3","$4","$5"],"IconMark"]
-1d:["$","script","script-0",{"src":"/stellas-demo/_next/static/chunks/0ze9xb2t81h2h.js","async":true}]
-1e:["$","script","script-1",{"src":"/stellas-demo/_next/static/chunks/0fw9jbqk9x4lr.js","async":true}]
-1f:["$","script","script-2",{"src":"/stellas-demo/_next/static/chunks/2_-62zhylf8_r.js","async":true}]
-20:["$","$L31",null,{"children":["$","$26",null,{"name":"Next.MetadataOutlet","children":"$@32"}]}]
-27:["$","meta","14",{"name":"twitter:image","content":"https://stellasdeutsch-dev.github.io/stellas-demo/og.png"}]
-28:["$","meta","15",{"name":"twitter:image:alt","content":"Stellas"}]
-29:["$","meta","16",{"name":"twitter:image:width","content":"1200"}]
-2a:["$","meta","17",{"name":"twitter:image:height","content":"630"}]
-2b:["$","link","18",{"rel":"icon","href":"/stellas-demo/icon.svg"}]
-2c:["$","link","19",{"rel":"apple-touch-icon","href":"/stellas-demo/apple-touch-icon.png"}]
-2d:["$","$L33","20",{}]
+0:{"t":{"t":{"s":"","h":80,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/stellas-demo/_next/static/chunks/1-g1bichyt2uf.css","precedence":"next"}],["$","link","1",{"rel":"stylesheet","href":"/stellas-demo/_next/static/chunks/07_lr4c19xzp3.css","precedence":"next"}],["$","script","script-0",{"src":"/stellas-demo/_next/static/chunks/441en-bm2hag7.js","async":true}],["$","script","script-1",{"src":"/stellas-demo/_next/static/chunks/06ex9qc-wn_ce.js","async":true}],["$","script","script-2",{"src":"/stellas-demo/_next/static/chunks/0gnxo17ouvyhl.js","async":true}],["$","script","script-3",{"src":"/stellas-demo/_next/static/chunks/1ecujyrwpuozb.js","async":true}]],["$","html",null,{"lang":"ru","data-brand":"stellas","children":["$","body",null,{"children":[["$","$L6",null,{}],["$","$L7",null,{"children":["$","$L8",null,{"parallelRouterKey":"children","error":"$a","errorStyles":[],"errorScripts":[["$","script","script-0",{"src":"/stellas-demo/_next/static/chunks/3zs1iga1tih_5.js","async":true}]],"template":["$","$Lb",null,{}],"notFound":[["$","div",null,{"className":"relative flex min-h-dvh flex-col items-center justify-center gap-16 px-16 py-24","children":[["$","div",null,{"aria-hidden":true,"className":"fixed inset-0 -z-10 bg-(image:--gradient-app)"}],["$","main",null,{"className":"flex w-full max-w-(--grid-narrow) flex-col gap-16","children":[["$","div",null,{"className":"flex flex-wrap items-center justify-between gap-12","children":[["$","span",null,{"className":"flex items-center gap-12","children":[["$","span",null,{"aria-hidden":true,"className":"flex size-[30px] shrink-0 items-center justify-center rounded-sm bg-accent text-small-strong text-on-accent","children":"S"}],["$","span",null,{"className":"text-body-strong","children":"Stellas"}]]}],null]}],["$","section",null,{"className":"flex min-w-0 flex-col gap-12 rounded-lg p-20 md:p-24 bg-surface shadow-[inset_0_0_0_1px_var(--border-card)]","children":[["$","div",null,{"className":"flex flex-col gap-8","children":["$undefined",["$","h1",null,{"className":"text-h1","children":"Такой страницы нет"}],false,["$","p",null,{"className":"card-description text-body text-secondary","children":"Возможно, ссылка устарела."}]]}],["$","$Lc",null,{"href":"/plan","className":"inline-flex h-[46px] items-center justify-center gap-8 rounded-button text-center text-body-strong transition-[color,background-color,scale] active:scale-[0.97] btn-primary bg-accent px-20 text-on-accent hover:bg-accent-hover w-full","children":["$undefined","К плану"]}]]}]]}]]}],[]]}]}],["$","$Ld",null,{}]]}]}]]}],"p":"$@e","v":null,"s":"$f"},"c":"$Q10"},"h":{"r":["$","$1","h",{"children":[null,["$","$L21",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1, viewport-fit=cover"}]]}],["$","$L23",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$1d",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Придаточные с weil, da, obwohl, B1 · Stellas"}],["$","meta","1",{"name":"description","content":"Придаточные с weil, da, obwohl: разбор темы уровня B1 с примерами и проверкой. Немецкий для русскоязычных."}],["$","meta","2",{"name":"robots","content":"noindex, nofollow"}],["$","link","3",{"rel":"canonical","href":"https://stellasdeutsch-dev.github.io/stellas-demo/guide/view/g-066/"}],["$","meta","4",{"property":"og:title","content":"Придаточные с weil, da, obwohl, B1 · Stellas"}],["$","meta","5",{"property":"og:description","content":"Придаточные с weil, da, obwohl: разбор темы уровня B1 с примерами и проверкой. Немецкий для русскоязычных."}],["$","meta","6",{"property":"og:url","content":"https://stellasdeutsch-dev.github.io/stellas-demo/guide/view/g-066/"}],["$","meta","7",{"property":"og:image","content":"https://stellasdeutsch-dev.github.io/stellas-demo/og.png"}],["$","meta","8",{"property":"og:image:width","content":"1200"}],["$","meta","9",{"property":"og:image:height","content":"630"}],["$","meta","10",{"property":"og:image:alt","content":"Stellas"}],["$","meta","11",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","12",{"name":"twitter:title","content":"Придаточные с weil, da, obwohl, B1 · Stellas"}],["$","meta","13",{"name":"twitter:description","content":"Придаточные с weil, da, obwohl: разбор темы уровня B1 с примерами и проверкой. Немецкий для русскоязычных."}],"$L24","$L25","$L26","$L27","$L28","$L29","$L2a"]}]}],null]}],null]}],"p":"$@2b","v":null,"s":"$f"}},"a":"$@2c","u":"$@2d","b":"C2k7MrHGYwQvv-15KlCst"}
+2e:I[5634,["$2","$3","$4","$5"],"IconMark"]
+1e:null
+24:["$","meta","14",{"name":"twitter:image","content":"https://stellasdeutsch-dev.github.io/stellas-demo/og.png"}]
+25:["$","meta","15",{"name":"twitter:image:alt","content":"Stellas"}]
+26:["$","meta","16",{"name":"twitter:image:width","content":"1200"}]
+27:["$","meta","17",{"name":"twitter:image:height","content":"630"}]
+28:["$","link","18",{"rel":"icon","href":"/stellas-demo/icon.svg"}]
+29:["$","link","19",{"rel":"apple-touch-icon","href":"/stellas-demo/apple-touch-icon.png"}]
+2a:["$","$L2e","20",{}]
 f:300
-32:null
-30:true
+2d:true
 f:C
-2f:0
+2c:0
 16:"$undefined"
 14:"$undefined"
 11:"$undefined"
 e:"$undefined"
-2e:"$undefined"
-21:"$undefined"
+2b:"$undefined"
+1f:"$undefined"

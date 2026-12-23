@@ -1,6 +1,6 @@
 1:"$Sreact.fragment"
 2:"/stellas-demo/_next/static/chunks/441en-bm2hag7.js"
-3:"/stellas-demo/_next/static/chunks/0qzywfngz-fsl.js"
+3:"/stellas-demo/_next/static/chunks/06ex9qc-wn_ce.js"
 4:"/stellas-demo/_next/static/chunks/0gnxo17ouvyhl.js"
 5:"/stellas-demo/_next/static/chunks/1ecujyrwpuozb.js"
 6:I[32818,["$2","$3","$4","$5"],"TimeTracker"]
@@ -15,168 +15,38 @@ d:I[45844,["$2","$3","$4","$5"],"SiteSearch"]
 19:"/stellas-demo/_next/static/chunks/0fw9jbqk9x4lr.js"
 1a:"/stellas-demo/_next/static/chunks/2_-62zhylf8_r.js"
 1b:I[343,["$2","$3","$4","$5","$18","$19","$1a"],"GuideView"]
-22:"ViewportBoundary"
+1c:I[26441,["$2","$3","$4","$5"],"OutletBoundary"]
+1d:"$Sreact.suspense"
+20:"ViewportBoundary"
+21:I[26441,["$2","$3","$4","$5"],"$20"]
+22:"MetadataBoundary"
 23:I[26441,["$2","$3","$4","$5"],"$22"]
-24:"MetadataBoundary"
-25:I[26441,["$2","$3","$4","$5"],"$24"]
-26:"$Sreact.suspense"
 :HL["/stellas-demo/_next/static/chunks/1-g1bichyt2uf.css","style"]
 :HL["/stellas-demo/_next/static/chunks/07_lr4c19xzp3.css","style"]
 f:X
 12:X
 12:C
-1c:T236c,<div class="guide-callout">
-
-<p><b>Короткий гайд в PDF:</b> <a href="https://drive.google.com/file/d/1DNEn_23DmZNvvTiQaBxpuKj2BiB940jF/view" target="_blank" rel="noopener noreferrer">N-Deklination - открыть</a></p>
-</div>
-
-<div class="guide-media"><a href="https://gemini.google.com/share/370c20270a68" target="_blank" rel="noopener noreferrer">Разбор в чате Gemini</a></div>
-
-<p><b>Склонение существительных в немецком языке: n-Deklination</b></p>
-<p>В немецком языке существует особая группа существительных, которые во всех падежах, кроме именительного (Nominativ), получают окончание <b>-(e)n</b>. Это явление называется <b>n-Deklination (слабое склонение)</b>.</p>
-<hr>
-<h2><b>1. Основные правила n-Deklination</b></h2>
-<p>Все существительные <b>n-Deklination</b> относятся к <b>мужскому роду</b>, за исключением <b>das Herz</b>.<br> В <b>единственном числе</b> во всех падежах, кроме Nominativ, добавляется окончание <b>-(e)n</b>.<br> В <b>Genitiv</b> единственного числа у некоторых слов также добавляется <b>-s</b>.<br> Во <b>множественном числе</b> эти существительные <b>не получают умлаут</b>.</p>
-<p><b>Пример склонения существительного der Mensch (человек):</b></p>
-<div class="guide-table" tabindex="0" role="region" aria-label="Таблица"><table> <tr> <td> Число </td> <td> Падеж </td> <td> Определенный артикль </td> <td> Неопределенный артикль </td> </tr> <tr> <td> <b>Единственное число</b> </td> <td></td> <td></td> <td></td> </tr> <tr> <td> Nominativ </td> <td> der Mensch </td> <td> ein Mensch </td> <td></td> </tr> <tr> <td> Akkusativ </td> <td> den Menschen </td> <td> einen Menschen </td> <td></td> </tr> <tr> <td> Dativ </td> <td> dem Menschen </td> <td> einem Menschen </td> <td></td> </tr> <tr> <td> Genitiv </td> <td> des Menschen </td> <td> eines Menschen </td> <td></td> </tr> <tr> <td> <b>Множественное число</b> </td> <td></td> <td></td> <td></td> </tr> <tr> <td> Nominativ </td> <td> die Menschen </td> <td> - Menschen </td> <td></td> </tr> <tr> <td> Akkusativ </td> <td> die Menschen </td> <td> - Menschen </td> <td></td> </tr> <tr> <td> Dativ </td> <td> den Menschen </td> <td> - Menschen </td> <td></td> </tr> <tr> <td> Genitiv </td> <td> der Menschen </td> <td> - Menschen </td> <td></td> </tr> </table></div>
-
-<hr>
-<h3><b>2. Список существительных, относящихся к n-Deklination</b></h3>
-<h3><b>1. Существительные с окончанием -e (включая названия профессий, животных и национальностей):</b></h3>
-<ul>
-<li><b>der Affe</b> (обезьяна) – des Affen</li>
-<li><b>der Bote</b> (курьер) – des Boten</li>
-<li><b>der Hase</b> (заяц) – des Hasen</li>
-<li><b>der Kollege</b> (коллега) – des Kollegen</li>
-<li><b>der Kunde</b> (клиент) – des Kunden</li>
-<li><b>der Junge</b> (мальчик) – des Jungen</li>
-<li><b>der Zeuge</b> (свидетель) – des Zeugen</li>
-</ul>
-<h3><b>2. Существительные с окончаниями -and, -ant, -ent:</b></h3>
-<ul>
-<li><b>der Student</b> (студент) – des Studenten</li>
-<li><b>der Elefant</b> (слон) – des Elefanten</li>
-<li><b>der Präsident</b> (президент) – des Präsidenten</li>
-<li><b>der Musikant</b> (музыкант) – des Musikanten</li>
-</ul>
-<h3><b>3. Существительные с окончанием -ist:</b></h3>
-<ul>
-<li><b>der Journalist</b> (журналист) – des Journalisten</li>
-<li><b>der Polizist</b> (полицейский) – des Polizisten</li>
-<li><b>der Sozialist</b> (социалист) – des Sozialisten</li>
-</ul>
-<h3><b>4. Заимствованные слова из греческого языка:</b></h3>
-<ul>
-<li><b>der Biologe</b> (биолог) – des Biologen</li>
-<li><b>der Demokrat</b> (демократ) – des Demokraten</li>
-<li><b>der Philosoph</b> (философ) – des Philosophen</li>
-<li><b>der Architekt</b> (архитектор) – des Architekten</li>
-</ul>
-<h3><b>5. Существительные-исключения, не подпадающие под основные категории:</b></h3>
-<ul>
-<li><b>der Bär</b> (медведь) – des Bären</li>
-<li><b>der Bauer</b> (крестьянин) – des Bauern</li>
-<li><b>der Fürst</b> (князь) – des Fürsten</li>
-<li><b>der Held</b> (герой) – des Helden</li>
-<li><b>der Herr</b> (господин) – des Herrn (Pl. die Herren)</li>
-<li><b>der Mensch</b> (человек) – des Menschen</li>
-<li><b>der Nachbar</b> (сосед) – des Nachbarn</li>
-<li><b>der Soldat</b> (солдат) – des Soldaten</li>
-</ul>
-<hr>
-<h3><b>3. Существительные-исключения</b></h3>
-<p>Некоторые существительные в <b>Genitiv единственного числа</b> получают <b>два окончания одновременно: -(e)n + -s</b>.</p>
-<div class="guide-table" tabindex="0" role="region" aria-label="Таблица"><table> <tr> <td> Слово </td> <td> Nominativ </td> <td> Genitiv </td> </tr> <tr> <td> der Buchstabe (буква) </td> <td> der Buchstabe </td> <td> des Buchstabens </td> </tr> <tr> <td> der Gedanke (мысль) </td> <td> der Gedanke </td> <td> des Gedankens </td> </tr> <tr> <td> der Name (имя) </td> <td> der Name </td> <td> des Namens </td> </tr> <tr> <td> der Friede(n) (мир) </td> <td> der Friede </td> <td> des Friedens </td> </tr> <tr> <td> der Wille (воля) </td> <td> der Wille </td> <td> des Willens </td> </tr> <tr> <td> das Herz (сердце) </td> <td> das Herz </td> <td> des Herzens </td> </tr> </table></div>
-
-<hr>
-<h3><b>4. Как выучить n-Deklination?</b></h3>
-<p><b>Запомнить, что все слова мужского рода с окончанием -e относятся к n-Deklination.</b><br> <b>Обратить внимание на слова с окончаниями -ant, -ent, -ist, -oge, -nom, -soph и их склонение.</b><br> <b>Выучить наиболее часто используемые слова, такие как der Nachbar, der Hase, der Student.</b><br> <b>Практиковаться: склонять слова и проверять, где нужно добавить окончание -(e)n.</b><br> <b>Читать и слушать примеры в контексте, чтобы “почувствовать” правильное склонение.</b></p>
-<hr>
-<p>Теперь ты знаешь всё про <b>n-Deklination</b>! Запомни основные правила, и твой немецкий станет еще увереннее.</p>
-<h3>Видео</h3>
-<div class="guide-media"><a href="https://www.youtube.com/watch?v=JkxckTIBAOk" target="_blank" rel="noopener noreferrer">Смотреть видео на YouTube</a></div>
-
-<h3><b>Упражнение</b></h3>
-<p>Просклоняй данные существительные в <b>Akkusativ</b>, <b>Dativ</b> и <b>Genitiv</b> (единственное число). Добавь правильное окончание по правилу <b>n-Deklination</b>.</p>
-<ol>
-<li>der Student</li>
-<li>der Name</li>
-<li>der Junge</li>
-<li>der Nachbar</li>
-<li>der Polizist</li>
-<li>der Präsident</li>
-<li>der Elefant</li>
-</ol>
-<hr>
-<h3><b>Ответы</b></h3><details><summary>Показать ответы</summary>
-<p><b>der Student</b></p>
-<ul>
-<li>Akkusativ: den <b>Studenten</b></li>
-<li>Dativ: dem <b>Studenten</b></li>
-<li>Genitiv: des <b>Studenten</b></li>
-</ul>
-<p><b>der Name</b></p>
-<ul>
-<li>Akkusativ: den <b>Namen</b></li>
-<li>Dativ: dem <b>Namen</b></li>
-<li>Genitiv: des <b>Namens</b></li>
-</ul>
-<p><b>der Junge</b></p>
-<ul>
-<li>Akkusativ: den <b>Jungen</b></li>
-<li>Dativ: dem <b>Jungen</b></li>
-<li>Genitiv: des <b>Jungen</b></li>
-</ul>
-<p><b>der Nachbar</b></p>
-<ul>
-<li>Akkusativ: den <b>Nachbarn</b></li>
-<li>Dativ: dem <b>Nachbarn</b></li>
-<li>Genitiv: des <b>Nachbarn</b></li>
-</ul>
-<p><b>der Polizist</b></p>
-<ul>
-<li>Akkusativ: den <b>Polizisten</b></li>
-<li>Dativ: dem <b>Polizisten</b></li>
-<li>Genitiv: des <b>Polizisten</b></li>
-</ul>
-<p><b>der Präsident</b></p>
-<ul>
-<li>Akkusativ: den <b>Präsidenten</b></li>
-<li>Dativ: dem <b>Präsidenten</b></li>
-<li>Genitiv: des <b>Präsidenten</b></li>
-</ul>
-<p><b>der Elefant</b></p>
-<ul>
-<li>Akkusativ: den <b>Elefanten</b></li>
-<li>Dativ: dem <b>Elefanten</b></li>
-<li>Genitiv: des <b>Elefanten</b></li>
-</ul>
-</details>17:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[["$","$L1b",null,{"id":"g-079","guide":{"title":"Слабое склонение существительных","kind":"grammar","level":"B1","html":"$1c","materials":[],"meta":"Недели 10–12"},"next":{"title":"Родительный падеж Genitiv","href":"/guide/view/g-080"}}],["$L1d","$L1e","$L1f"],"$L20"]}],"p":"$@21","v":null,"s":"$f"}}]]
+17:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[["$","$L1b",null,{"id":"g-079","guide":{"title":"Слабое склонение существительных","kind":"grammar","level":"B1","url":"https://stellasdeutsch-dev.github.io/stellas-guides/n-deklination/lesson/","materials":[],"meta":"Недели 10–12"},"next":{"title":"Родительный падеж Genitiv","href":"/guide/view/g-080"}}],[["$","script","script-0",{"src":"/stellas-demo/_next/static/chunks/0ze9xb2t81h2h.js","async":true}],["$","script","script-1",{"src":"/stellas-demo/_next/static/chunks/0fw9jbqk9x4lr.js","async":true}],["$","script","script-2",{"src":"/stellas-demo/_next/static/chunks/2_-62zhylf8_r.js","async":true}]],["$","$L1c",null,{"children":["$","$1d",null,{"name":"Next.MetadataOutlet","children":"$@1e"}]}]]}],"p":"$@1f","v":null,"s":"$f"}}]]
 15:[["children",{"s":{"n":"id","t":"d","k":"g-079","s":[]},"h":96,"d":{"r":["$","$1","c",{"children":[null,["$","$L8",null,{"parallelRouterKey":"children","template":["$","$Lb",null,{}]}]]}],"p":"$@16","v":"$12","s":"$f"},"c":"$Q17"}]]
 13:[["children",{"s":"view","h":96,"d":{"r":["$","$1","c",{"children":[null,["$","$L8",null,{"parallelRouterKey":"children","template":["$","$Lb",null,{}]}]]}],"p":"$@14","v":"$12","s":"$f"},"c":"$Q15"}]]
 10:[["children",{"s":"guide","h":96,"d":{"r":["$","$1","c",{"children":[null,["$","$L8",null,{"parallelRouterKey":"children","template":["$","$Lb",null,{}]}]]}],"p":"$@11","v":"$12","s":"$f"},"c":"$Q13"}]]
-0:{"t":{"t":{"s":"","h":80,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/stellas-demo/_next/static/chunks/1-g1bichyt2uf.css","precedence":"next"}],["$","link","1",{"rel":"stylesheet","href":"/stellas-demo/_next/static/chunks/07_lr4c19xzp3.css","precedence":"next"}],["$","script","script-0",{"src":"/stellas-demo/_next/static/chunks/441en-bm2hag7.js","async":true}],["$","script","script-1",{"src":"/stellas-demo/_next/static/chunks/0qzywfngz-fsl.js","async":true}],["$","script","script-2",{"src":"/stellas-demo/_next/static/chunks/0gnxo17ouvyhl.js","async":true}],["$","script","script-3",{"src":"/stellas-demo/_next/static/chunks/1ecujyrwpuozb.js","async":true}]],["$","html",null,{"lang":"ru","data-brand":"stellas","children":["$","body",null,{"children":[["$","$L6",null,{}],["$","$L7",null,{"children":["$","$L8",null,{"parallelRouterKey":"children","error":"$a","errorStyles":[],"errorScripts":[["$","script","script-0",{"src":"/stellas-demo/_next/static/chunks/3zs1iga1tih_5.js","async":true}]],"template":["$","$Lb",null,{}],"notFound":[["$","div",null,{"className":"relative flex min-h-dvh flex-col items-center justify-center gap-16 px-16 py-24","children":[["$","div",null,{"aria-hidden":true,"className":"fixed inset-0 -z-10 bg-(image:--gradient-app)"}],["$","main",null,{"className":"flex w-full max-w-(--grid-narrow) flex-col gap-16","children":[["$","div",null,{"className":"flex flex-wrap items-center justify-between gap-12","children":[["$","span",null,{"className":"flex items-center gap-12","children":[["$","span",null,{"aria-hidden":true,"className":"flex size-[30px] shrink-0 items-center justify-center rounded-sm bg-accent text-small-strong text-on-accent","children":"S"}],["$","span",null,{"className":"text-body-strong","children":"Stellas"}]]}],null]}],["$","section",null,{"className":"flex min-w-0 flex-col gap-12 rounded-lg p-20 md:p-24 bg-surface shadow-[inset_0_0_0_1px_var(--border-card)]","children":[["$","div",null,{"className":"flex flex-col gap-8","children":["$undefined",["$","h1",null,{"className":"text-h1","children":"Такой страницы нет"}],false,["$","p",null,{"className":"card-description text-body text-secondary","children":"Возможно, ссылка устарела."}]]}],["$","$Lc",null,{"href":"/plan","className":"inline-flex h-[46px] items-center justify-center gap-8 rounded-button text-center text-body-strong transition-[color,background-color,scale] active:scale-[0.97] btn-primary bg-accent px-20 text-on-accent hover:bg-accent-hover w-full","children":["$undefined","К плану"]}]]}]]}]]}],[]]}]}],["$","$Ld",null,{}]]}]}]]}],"p":"$@e","v":null,"s":"$f"},"c":"$Q10"},"h":{"r":["$","$1","h",{"children":[null,["$","$L23",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1, viewport-fit=cover"}]]}],["$","$L25",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$26",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Слабое склонение существительных, B1 · Stellas"}],["$","meta","1",{"name":"description","content":"Слабое склонение существительных: разбор темы уровня B1 с примерами и проверкой. Немецкий для русскоязычных."}],["$","meta","2",{"name":"robots","content":"noindex, nofollow"}],["$","link","3",{"rel":"canonical","href":"https://stellasdeutsch-dev.github.io/stellas-demo/guide/view/g-079/"}],["$","meta","4",{"property":"og:title","content":"Слабое склонение существительных, B1 · Stellas"}],["$","meta","5",{"property":"og:description","content":"Слабое склонение существительных: разбор темы уровня B1 с примерами и проверкой. Немецкий для русскоязычных."}],["$","meta","6",{"property":"og:url","content":"https://stellasdeutsch-dev.github.io/stellas-demo/guide/view/g-079/"}],["$","meta","7",{"property":"og:image","content":"https://stellasdeutsch-dev.github.io/stellas-demo/og.png"}],["$","meta","8",{"property":"og:image:width","content":"1200"}],["$","meta","9",{"property":"og:image:height","content":"630"}],["$","meta","10",{"property":"og:image:alt","content":"Stellas"}],["$","meta","11",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","12",{"name":"twitter:title","content":"Слабое склонение существительных, B1 · Stellas"}],["$","meta","13",{"name":"twitter:description","content":"Слабое склонение существительных: разбор темы уровня B1 с примерами и проверкой. Немецкий для русскоязычных."}],"$L27","$L28","$L29","$L2a","$L2b","$L2c","$L2d"]}]}],null]}],null]}],"p":"$@2e","v":null,"s":"$f"}},"a":"$@2f","u":"$@30","b":"2mFw7GLoQcn6nN4eLVKc-"}
-31:I[26441,["$2","$3","$4","$5"],"OutletBoundary"]
-33:I[5634,["$2","$3","$4","$5"],"IconMark"]
-1d:["$","script","script-0",{"src":"/stellas-demo/_next/static/chunks/0ze9xb2t81h2h.js","async":true}]
-1e:["$","script","script-1",{"src":"/stellas-demo/_next/static/chunks/0fw9jbqk9x4lr.js","async":true}]
-1f:["$","script","script-2",{"src":"/stellas-demo/_next/static/chunks/2_-62zhylf8_r.js","async":true}]
-20:["$","$L31",null,{"children":["$","$26",null,{"name":"Next.MetadataOutlet","children":"$@32"}]}]
-27:["$","meta","14",{"name":"twitter:image","content":"https://stellasdeutsch-dev.github.io/stellas-demo/og.png"}]
-28:["$","meta","15",{"name":"twitter:image:alt","content":"Stellas"}]
-29:["$","meta","16",{"name":"twitter:image:width","content":"1200"}]
-2a:["$","meta","17",{"name":"twitter:image:height","content":"630"}]
-2b:["$","link","18",{"rel":"icon","href":"/stellas-demo/icon.svg"}]
-2c:["$","link","19",{"rel":"apple-touch-icon","href":"/stellas-demo/apple-touch-icon.png"}]
-2d:["$","$L33","20",{}]
+0:{"t":{"t":{"s":"","h":80,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/stellas-demo/_next/static/chunks/1-g1bichyt2uf.css","precedence":"next"}],["$","link","1",{"rel":"stylesheet","href":"/stellas-demo/_next/static/chunks/07_lr4c19xzp3.css","precedence":"next"}],["$","script","script-0",{"src":"/stellas-demo/_next/static/chunks/441en-bm2hag7.js","async":true}],["$","script","script-1",{"src":"/stellas-demo/_next/static/chunks/06ex9qc-wn_ce.js","async":true}],["$","script","script-2",{"src":"/stellas-demo/_next/static/chunks/0gnxo17ouvyhl.js","async":true}],["$","script","script-3",{"src":"/stellas-demo/_next/static/chunks/1ecujyrwpuozb.js","async":true}]],["$","html",null,{"lang":"ru","data-brand":"stellas","children":["$","body",null,{"children":[["$","$L6",null,{}],["$","$L7",null,{"children":["$","$L8",null,{"parallelRouterKey":"children","error":"$a","errorStyles":[],"errorScripts":[["$","script","script-0",{"src":"/stellas-demo/_next/static/chunks/3zs1iga1tih_5.js","async":true}]],"template":["$","$Lb",null,{}],"notFound":[["$","div",null,{"className":"relative flex min-h-dvh flex-col items-center justify-center gap-16 px-16 py-24","children":[["$","div",null,{"aria-hidden":true,"className":"fixed inset-0 -z-10 bg-(image:--gradient-app)"}],["$","main",null,{"className":"flex w-full max-w-(--grid-narrow) flex-col gap-16","children":[["$","div",null,{"className":"flex flex-wrap items-center justify-between gap-12","children":[["$","span",null,{"className":"flex items-center gap-12","children":[["$","span",null,{"aria-hidden":true,"className":"flex size-[30px] shrink-0 items-center justify-center rounded-sm bg-accent text-small-strong text-on-accent","children":"S"}],["$","span",null,{"className":"text-body-strong","children":"Stellas"}]]}],null]}],["$","section",null,{"className":"flex min-w-0 flex-col gap-12 rounded-lg p-20 md:p-24 bg-surface shadow-[inset_0_0_0_1px_var(--border-card)]","children":[["$","div",null,{"className":"flex flex-col gap-8","children":["$undefined",["$","h1",null,{"className":"text-h1","children":"Такой страницы нет"}],false,["$","p",null,{"className":"card-description text-body text-secondary","children":"Возможно, ссылка устарела."}]]}],["$","$Lc",null,{"href":"/plan","className":"inline-flex h-[46px] items-center justify-center gap-8 rounded-button text-center text-body-strong transition-[color,background-color,scale] active:scale-[0.97] btn-primary bg-accent px-20 text-on-accent hover:bg-accent-hover w-full","children":["$undefined","К плану"]}]]}]]}]]}],[]]}]}],["$","$Ld",null,{}]]}]}]]}],"p":"$@e","v":null,"s":"$f"},"c":"$Q10"},"h":{"r":["$","$1","h",{"children":[null,["$","$L21",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1, viewport-fit=cover"}]]}],["$","$L23",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$1d",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Слабое склонение существительных, B1 · Stellas"}],["$","meta","1",{"name":"description","content":"Слабое склонение существительных: разбор темы уровня B1 с примерами и проверкой. Немецкий для русскоязычных."}],["$","meta","2",{"name":"robots","content":"noindex, nofollow"}],["$","link","3",{"rel":"canonical","href":"https://stellasdeutsch-dev.github.io/stellas-demo/guide/view/g-079/"}],["$","meta","4",{"property":"og:title","content":"Слабое склонение существительных, B1 · Stellas"}],["$","meta","5",{"property":"og:description","content":"Слабое склонение существительных: разбор темы уровня B1 с примерами и проверкой. Немецкий для русскоязычных."}],["$","meta","6",{"property":"og:url","content":"https://stellasdeutsch-dev.github.io/stellas-demo/guide/view/g-079/"}],["$","meta","7",{"property":"og:image","content":"https://stellasdeutsch-dev.github.io/stellas-demo/og.png"}],["$","meta","8",{"property":"og:image:width","content":"1200"}],["$","meta","9",{"property":"og:image:height","content":"630"}],["$","meta","10",{"property":"og:image:alt","content":"Stellas"}],["$","meta","11",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","12",{"name":"twitter:title","content":"Слабое склонение существительных, B1 · Stellas"}],["$","meta","13",{"name":"twitter:description","content":"Слабое склонение существительных: разбор темы уровня B1 с примерами и проверкой. Немецкий для русскоязычных."}],"$L24","$L25","$L26","$L27","$L28","$L29","$L2a"]}]}],null]}],null]}],"p":"$@2b","v":null,"s":"$f"}},"a":"$@2c","u":"$@2d","b":"C2k7MrHGYwQvv-15KlCst"}
+2e:I[5634,["$2","$3","$4","$5"],"IconMark"]
+1e:null
+24:["$","meta","14",{"name":"twitter:image","content":"https://stellasdeutsch-dev.github.io/stellas-demo/og.png"}]
+25:["$","meta","15",{"name":"twitter:image:alt","content":"Stellas"}]
+26:["$","meta","16",{"name":"twitter:image:width","content":"1200"}]
+27:["$","meta","17",{"name":"twitter:image:height","content":"630"}]
+28:["$","link","18",{"rel":"icon","href":"/stellas-demo/icon.svg"}]
+29:["$","link","19",{"rel":"apple-touch-icon","href":"/stellas-demo/apple-touch-icon.png"}]
+2a:["$","$L2e","20",{}]
 f:300
-32:null
-30:true
+2d:true
 f:C
-2f:0
+2c:0
 16:"$undefined"
 14:"$undefined"
 11:"$undefined"
 e:"$undefined"
-2e:"$undefined"
-21:"$undefined"
+2b:"$undefined"
+1f:"$undefined"
