@@ -1,8 +1,8 @@
 1:"$Sreact.fragment"
-2:"/stellas-demo/_next/static/chunks/01_795soxd_62.js"
-3:"/stellas-demo/_next/static/chunks/1z3kf6rvh31-y.js"
-4:"/stellas-demo/_next/static/chunks/3opnmx6myt6d_.js"
-5:"/stellas-demo/_next/static/chunks/44yjwb-r5m_p4.js"
+2:"/stellas-demo/_next/static/chunks/441en-bm2hag7.js"
+3:"/stellas-demo/_next/static/chunks/0qzywfngz-fsl.js"
+4:"/stellas-demo/_next/static/chunks/0gnxo17ouvyhl.js"
+5:"/stellas-demo/_next/static/chunks/1ecujyrwpuozb.js"
 6:I[32818,["$2","$3","$4","$5"],"TimeTracker"]
 7:I[47168,["$2","$3","$4","$5"],"LiveProvider"]
 8:I[77511,["$2","$3","$4","$5"],"default"]
@@ -11,9 +11,9 @@ a:I[58298,["$2","$3","$4","$5","$9"],"default"]
 b:I[82787,["$2","$3","$4","$5"],"default"]
 c:I[64482,["$2","$3","$4","$5"],""]
 d:I[45844,["$2","$3","$4","$5"],"SiteSearch"]
-18:"/stellas-demo/_next/static/chunks/10whc6571vs1u.js"
-19:"/stellas-demo/_next/static/chunks/1ia-xk5q4kmim.js"
-1a:"/stellas-demo/_next/static/chunks/18xzczm6sju71.js"
+18:"/stellas-demo/_next/static/chunks/0ze9xb2t81h2h.js"
+19:"/stellas-demo/_next/static/chunks/0fw9jbqk9x4lr.js"
+1a:"/stellas-demo/_next/static/chunks/2_-62zhylf8_r.js"
 1b:I[343,["$2","$3","$4","$5","$18","$19","$1a"],"GuideView"]
 22:"ViewportBoundary"
 23:I[26441,["$2","$3","$4","$5"],"$22"]
@@ -21,22 +21,20 @@ d:I[45844,["$2","$3","$4","$5"],"SiteSearch"]
 25:I[26441,["$2","$3","$4","$5"],"$24"]
 26:"$Sreact.suspense"
 :HL["/stellas-demo/_next/static/chunks/1-g1bichyt2uf.css","style"]
-:HL["/stellas-demo/_next/static/chunks/2h1v57pmg80rl.css","style"]
+:HL["/stellas-demo/_next/static/chunks/07_lr4c19xzp3.css","style"]
 f:X
 12:X
 12:C
-1c:T2903,<div class="guide-media"><a href="https://gemini.google.com/share/2850530747ec" target="_blank" rel="noopener noreferrer">Разбор в чате Gemini</a></div>
-
-
+1c:T2948,<div class="guide-media"><a href="https://gemini.google.com/share/2850530747ec" target="_blank" rel="noopener noreferrer">Разбор в чате Gemini</a></div>
 
 <hr>
-<p>😶 <b>Nein, nicht или kein? Как разобраться в немецком отрицании и не запутаться?</b></p>
-<p>Звучит просто: сказал «нет» – и все понятно. Но в немецком языке отрицание — это целая система со своими правилами. Сегодня разберем, когда использовать <b>nein</b>, <b>nicht</b>, <b>kein</b> и какие еще способы отрицания помогут сделать речь более выразительной.</p>
+<p><b>Nein, nicht или kein? Как разобраться в немецком отрицании и не запутаться?</b></p>
+<p>Звучит просто: сказал “нет” – и все понятно. Но в немецком языке отрицание это целая система со своими правилами. Сегодня разберем, когда использовать <b>nein</b>, <b>nicht</b>, <b>kein</b> и какие еще способы отрицания помогут сделать речь более выразительной.</p>
 <hr>
 <h2><b>Основные способы отрицания</b></h2>
-<p>В немецком языке есть три главных варианта:</p>
+<p>В немецком языке есть три главных варианта:</p>
 <h3>
-✅ <b>Nein</b> 
+<b>Nein</b>
 </h3>
 
 <p>используется отдельно для ответа на вопросы.</p>
@@ -45,18 +43,18 @@ f:X
 <li><i>Hast du heute Zeit?</i> – <i>Nein, aber morgen.</i> (У тебя есть время? Нет, но завтра.)</li>
 </ul>
 <h3>
-✅ <b>Nicht</b> 
+<b>Nicht</b>
 </h3>
 
-<p>означает «не» и применяется, когда отрицаем глаголы, прилагательные или существительные с определённым артиклем:</p>
+<p>означает “не” и применяется, когда отрицаем глаголы, прилагательные или существительные с определённым артиклем:</p>
 <ul>
 <li><i>Ich rauche nicht.</i> – Я не курю.</li>
 <li><i>Er ist nicht klug.</i> – Он не умный.</li>
 <li><i>Das ist nicht sein Haus.</i> – Это не его дом.</li>
 </ul>
-<h3>✅ <b>Kein</b></h3>
+<h3><b>Kein</b></h3>
 <p>
- «никакой, ни одного». Используется с существительными без артикля или с неопределённым артиклем:
+ “никакой, ни одного”. Используется с существительными без артикля или с неопределённым артиклем:
 </p>
 
 <ul>
@@ -65,70 +63,62 @@ f:X
 <li><i>Das sind keine Tische, sondern Stühle.</i> – Это не столы, а стулья.</li>
 </ul>
 <p><b>Важно!</b> Kein изменяется по падежам:</p>
-<div class="guide-table"><table> <tr> <td> Падеж </td> <td> Мужской </td> <td> Средний </td> <td> Женский </td> <td> Множественное число </td> </tr> <tr> <td> Nominativ </td> <td> kein </td> <td> kein </td> <td> keine </td> <td> keine </td> </tr> <tr> <td> Genitiv </td> <td> keines </td> <td> keines </td> <td> keiner </td> <td> keiner </td> </tr> <tr> <td> Dativ </td> <td> keinem </td> <td> keinem </td> <td> keiner </td> <td> keinen </td> </tr> <tr> <td> Akkusativ </td> <td> keinen </td> <td> kein </td> <td> keine </td> <td> keine </td> </tr> </table></div>
-
-
+<div class="guide-table" tabindex="0" role="region" aria-label="Таблица"><table> <tr> <td> Падеж </td> <td> Мужской </td> <td> Средний </td> <td> Женский </td> <td> Множественное число </td> </tr> <tr> <td> Nominativ </td> <td> kein </td> <td> kein </td> <td> keine </td> <td> keine </td> </tr> <tr> <td> Genitiv </td> <td> keines </td> <td> keines </td> <td> keiner </td> <td> keiner </td> </tr> <tr> <td> Dativ </td> <td> keinem </td> <td> keinem </td> <td> keiner </td> <td> keinen </td> </tr> <tr> <td> Akkusativ </td> <td> keinen </td> <td> kein </td> <td> keine </td> <td> keine </td> </tr> </table></div>
 
 <hr>
-<h3><b>Где ставить «nicht» в предложении?</b></h3>
+<h3><b>Где ставить “nicht” в предложении?</b></h3>
 <p>Положение <b>nicht</b> в предложении зависит от того, что именно мы отрицаем:</p>
-<div class="guide-table"><table> <tr> <td> Отрицаемый элемент </td> <td> Место «nicht» в предложении </td> <td> Пример </td> </tr> <tr> <td> Глагол (в простом времени) </td> <td> В конце предложения </td> <td> <i>Ich rauche nicht.</i> (Я не курю.) </td> </tr> <tr> <td> Глагол (в сложных временах) </td> <td> Перед смысловым глаголом </td> <td> <i>Ich habe das Auto nicht gekauft.</i> (Я не купил машину.) </td> </tr> <tr> <td> Прилагательное </td> <td> Перед прилагательным </td> <td> <i>Er ist nicht klug.</i> (Он не умный.) </td> </tr> <tr> <td> Существительное с определенным артиклем </td> <td> Перед артиклем </td> <td> <i>Das ist nicht die Brille.</i> (Это не те очки.) </td> </tr> <tr> <td> Наречие </td> <td> Перед наречием </td> <td> <i>Ich reise nicht gern.</i> (Я путешествую неохотно.) </td> </tr> <tr> <td> Обстоятельства времени и места </td> <td> Перед предлогом </td> <td> <i>Ich komme nicht um 12 Uhr.</i> (Я не приду в 12 часов.) </td> </tr> </table></div>
+<div class="guide-table" tabindex="0" role="region" aria-label="Таблица"><table> <tr> <td> Отрицаемый элемент </td> <td> Место “nicht” в предложении </td> <td> Пример </td> </tr> <tr> <td> Глагол (в простом времени) </td> <td> В конце предложения </td> <td> <i>Ich rauche nicht.</i> (Я не курю.) </td> </tr> <tr> <td> Глагол (в сложных временах) </td> <td> Перед смысловым глаголом </td> <td> <i>Ich habe das Auto nicht gekauft.</i> (Я не купил машину.) </td> </tr> <tr> <td> Прилагательное </td> <td> Перед прилагательным </td> <td> <i>Er ist nicht klug.</i> (Он не умный.) </td> </tr> <tr> <td> Существительное с определенным артиклем </td> <td> Перед артиклем </td> <td> <i>Das ist nicht die Brille.</i> (Это не те очки.) </td> </tr> <tr> <td> Наречие </td> <td> Перед наречием </td> <td> <i>Ich reise nicht gern.</i> (Я путешествую неохотно.) </td> </tr> <tr> <td> Обстоятельства времени и места </td> <td> Перед предлогом </td> <td> <i>Ich komme nicht um 12 Uhr.</i> (Я не приду в 12 часов.) </td> </tr> </table></div>
 
-
-
-<p>📌 <b>Разные позиции «nicht» могут менять смысл:</b></p>
+<p><b>Разные позиции “nicht” могут менять смысл:</b></p>
 <ul>
 <li><i>Ich kaufe dein Auto nicht morgen.</i> – Я не куплю твою машину именно завтра.</li>
 <li><i>Ich kaufe nicht dein Auto.</i> – Я не куплю именно твою машину.</li>
 </ul>
 <hr>
 <h3><b>Двойное отрицание: возможно ли?</b></h3>
-<p>В отличие от русского языка, в немецком <b>двойное отрицание не усиливает отрицание</b>. Однако, если используется отрицательная приставка, оно может изменять смысл:</p>
+<p>В отличие от русского языка, в немецком <b>двойное отрицание не усиливает отрицание</b>. Однако, если используется отрицательная приставка, оно может изменять смысл:</p>
 <ul>
 <li><i>Er ist nicht unkreativ.</i> – Он не некреативный (то есть, он креативный).</li>
 <li><i>Ich habe kein Interesse, nicht pünktlich zu kommen.</i> – У меня нет интереса приходить невовремя (то есть, я приду вовремя).</li>
 </ul>
 <hr>
 <h3><b>Другие способы отрицания</b></h3>
-<p>🚀 <b>Хочешь звучать, как носитель? Используй и другие варианты отрицания!</b></p>
-<h3>✅ <b>Отрицательные местоимения и наречия:</b></h3>
+<p><b>Хочешь звучать, как носитель? Используй и другие варианты отрицания!</b></p>
+<h3><b>Отрицательные местоимения и наречия:</b></h3>
 <ul>
 <li><i>nichts</i> – ничего (<i>Ich habe nichts gesagt.</i> – Я ничего не сказал.)</li>
 <li><i>nie / niemals</i> – никогда (<i>Ich habe das nie gemacht.</i> – Я этого никогда не делал.)</li>
 <li><i>niemand</i> – никто (<i>Niemand hat mir geholfen.</i> – Никто мне не помог.)</li>
 <li><i>nirgendwo</i> – нигде (<i>Ich habe es nirgendwo gefunden.</i> – Я нигде этого не нашел.)</li>
 </ul>
-<h3>✅ <b>Конструкции с weder… noch (ни… ни):</b></h3>
+<h3><b>Конструкции с weder… noch (ни… ни):</b></h3>
 <ul>
 <li><i>Sie hat weder Arbeit noch Geld.</i> – У нее нет ни работы, ни денег.</li>
 <li><i>Ich gehe zur Arbeit, ohne zu frühstücken.</i> – Я иду на работу, не позавтракав.</li>
 </ul>
-<h3>✅ <b>Приставки с отрицанием:</b></h3>
+<h3><b>Приставки с отрицанием:</b></h3>
 <ul>
 <li><i>un-</i> (unfreundlich – недружелюбный)</li>
 <li><i>miss-</i> (missverstehen – неправильно понять)</li>
 <li><i>in-</i> (ineffektiv – неэффективный)</li>
 </ul>
-<h3>✅ <b>Суффиксы с отрицанием:</b></h3>
+<h3><b>Суффиксы с отрицанием:</b></h3>
 <ul>
 <li><i>frei</i> (akzentfrei – без акцента)</li>
 <li><i>los</i> (erfolglos – безуспешный)</li>
 </ul>
-<h3>✅ <b>Глаголы-отрицания:</b></h3>
+<h3><b>Глаголы-отрицания:</b></h3>
 <ul>
 <li><i>vermeiden</i> – избегать (<i>Er vermeidet Konflikte.</i> – Он избегает конфликтов.)</li>
 <li><i>verbieten</i> – запрещать (<i>Sie verbieten hier Spiele.</i> – Они запрещают здесь игры.)</li>
 </ul>
 <hr>
 <h3><b>Заключение:</b></h3>
-<p>🔥 <b>Фиксируем ключевые моменты!</b></p>
-<p>✅ <b>Nein</b> используется для кратких ответов.<br>✅ <b>Nicht</b> отрицает глаголы, прилагательные и существительные с определенным артиклем.<br>✅ <b>Kein</b> отрицает существительные без артикля или с неопределенным артиклем.<br>✅ <b>Положение «nicht» зависит от того, что именно отрицается.</b><br>✅ <b>Есть много других способов отрицания: наречия, конструкции, приставки и глаголы.</b></p>
+<p><b>Фиксируем ключевые моменты!</b></p>
+<p><b>Nein</b> используется для кратких ответов.<br> <b>Nicht</b> отрицает глаголы, прилагательные и существительные с определенным артиклем.<br> <b>Kein</b> отрицает существительные без артикля или с неопределенным артиклем.<br> <b>Положение “nicht” зависит от того, что именно отрицается.</b><br> <b>Есть много других способов отрицания: наречия, конструкции, приставки и глаголы.</b></p>
 <h3>Видео</h3>
 <div class="guide-media"><a href="https://youtu.be/G-9W28BgO4Y?si=YQ1OEBMQb8YlIrr9" target="_blank" rel="noopener noreferrer">Смотреть видео на YouTube</a></div>
-
-
-
-
 
 <h3><b>Упражнение: вставь правильное отрицание</b></h3>
 <p>Выбери из списка: <b>nein, nicht, kein, nichts, nie, niemand, nirgendwo, weder… noch</b></p>
@@ -148,27 +138,27 @@ f:X
 <hr>
 <h3><b>Ответы и объяснения</b></h3><details><summary>Показать ответы</summary>
 <ol>
-<li><b>nein</b> – короткий ответ на вопрос: «Нет, я устал».</li>
-<li><b>keine</b> – отрицание существительного без артикля: «У меня нет времени».</li>
-<li><b>nicht</b> – отрицание существительного с определённым артиклем/местоимением: «Это не моя сумка».</li>
-<li><b>weder… noch</b> – конструкция «ни… ни»: «У него нет ни денег, ни работы».</li>
-<li><b>nichts</b> – отрицательное местоимение: «Я ничего не слышал».</li>
-<li><b>niemand</b> – отрицательное местоимение: «Здесь никого нет».</li>
-<li><b>nie</b> – отрицательное наречие: «Мы этого никогда не делали».</li>
-<li><b>niemand</b> – отрицательное местоимение: «Никто мне не помог».</li>
-<li><b>nie</b> – отрицательное наречие: «Я её никогда не встречал».</li>
-<li><b>kein</b> – отрицание существительного без артикля: «У нас нет кофе дома».</li>
+<li><b>nein</b> – короткий ответ на вопрос: “Нет, я устал”.</li>
+<li><b>keine</b> – отрицание существительного без артикля: “У меня нет времени”.</li>
+<li><b>nicht</b> – отрицание существительного с определённым артиклем/местоимением: “Это не моя сумка”.</li>
+<li><b>weder… noch</b> – конструкция “ни… ни”: “У него нет ни денег, ни работы”.</li>
+<li><b>nichts</b> – отрицательное местоимение: “Я ничего не слышал”.</li>
+<li><b>niemand</b> – отрицательное местоимение: “Здесь никого нет”.</li>
+<li><b>nie</b> – отрицательное наречие: “Мы этого никогда не делали”.</li>
+<li><b>niemand</b> – отрицательное местоимение: “Никто мне не помог”.</li>
+<li><b>nie</b> – отрицательное наречие: “Я её никогда не встречал”.</li>
+<li><b>kein</b> – отрицание существительного без артикля: “У нас нет кофе дома”.</li>
 </ol>
-</details>17:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[["$","$L1b",null,{"id":"g-093","guide":{"title":"Отрицание в немецком языке","kind":"grammar","level":"B1","html":"$1c","materials":[],"meta":"Недели 16–18"}}],["$L1d","$L1e","$L1f"],"$L20"]}],"p":"$@21","v":null,"s":"$f"}}]]
+</details>17:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[["$","$L1b",null,{"id":"g-093","guide":{"title":"Отрицание в немецком языке","kind":"grammar","level":"B1","html":"$1c","materials":[],"meta":"Недели 16–18"},"next":{"title":"Предлоги: времени, места, причины","href":"/guide/view/g-094"}}],["$L1d","$L1e","$L1f"],"$L20"]}],"p":"$@21","v":null,"s":"$f"}}]]
 15:[["children",{"s":{"n":"id","t":"d","k":"g-093","s":[]},"h":96,"d":{"r":["$","$1","c",{"children":[null,["$","$L8",null,{"parallelRouterKey":"children","template":["$","$Lb",null,{}]}]]}],"p":"$@16","v":"$12","s":"$f"},"c":"$Q17"}]]
 13:[["children",{"s":"view","h":96,"d":{"r":["$","$1","c",{"children":[null,["$","$L8",null,{"parallelRouterKey":"children","template":["$","$Lb",null,{}]}]]}],"p":"$@14","v":"$12","s":"$f"},"c":"$Q15"}]]
 10:[["children",{"s":"guide","h":96,"d":{"r":["$","$1","c",{"children":[null,["$","$L8",null,{"parallelRouterKey":"children","template":["$","$Lb",null,{}]}]]}],"p":"$@11","v":"$12","s":"$f"},"c":"$Q13"}]]
-0:{"t":{"t":{"s":"","h":80,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/stellas-demo/_next/static/chunks/1-g1bichyt2uf.css","precedence":"next"}],["$","link","1",{"rel":"stylesheet","href":"/stellas-demo/_next/static/chunks/2h1v57pmg80rl.css","precedence":"next"}],["$","script","script-0",{"src":"/stellas-demo/_next/static/chunks/01_795soxd_62.js","async":true}],["$","script","script-1",{"src":"/stellas-demo/_next/static/chunks/1z3kf6rvh31-y.js","async":true}],["$","script","script-2",{"src":"/stellas-demo/_next/static/chunks/3opnmx6myt6d_.js","async":true}],["$","script","script-3",{"src":"/stellas-demo/_next/static/chunks/44yjwb-r5m_p4.js","async":true}]],["$","html",null,{"lang":"ru","data-brand":"stellas","children":["$","body",null,{"children":[["$","$L6",null,{}],["$","$L7",null,{"children":["$","$L8",null,{"parallelRouterKey":"children","error":"$a","errorStyles":[],"errorScripts":[["$","script","script-0",{"src":"/stellas-demo/_next/static/chunks/3zs1iga1tih_5.js","async":true}]],"template":["$","$Lb",null,{}],"notFound":[["$","div",null,{"className":"relative flex min-h-dvh flex-col items-center justify-center gap-16 px-16 py-24","children":[["$","div",null,{"aria-hidden":true,"className":"fixed inset-0 -z-10 bg-(image:--gradient-app)"}],["$","main",null,{"className":"flex w-full max-w-(--grid-narrow) flex-col gap-16","children":[["$","div",null,{"className":"flex flex-wrap items-center justify-between gap-12","children":[["$","span",null,{"className":"flex items-center gap-12","children":[["$","span",null,{"aria-hidden":true,"className":"flex size-[30px] shrink-0 items-center justify-center rounded-sm bg-accent text-small-strong text-on-accent","children":"S"}],["$","span",null,{"className":"text-body-strong","children":"Stellas"}]]}],null]}],["$","section",null,{"className":"flex min-w-0 flex-col gap-12 rounded-lg p-20 md:p-24 bg-surface shadow-[inset_0_0_0_1px_var(--border-card)]","children":[["$","div",null,{"className":"flex flex-col gap-8","children":["$undefined",["$","h1",null,{"className":"text-h1","children":"Такой страницы нет"}],false,["$","p",null,{"className":"card-description text-body text-secondary","children":"Возможно, ссылка устарела."}]]}],["$","$Lc",null,{"href":"/plan","className":"inline-flex h-[46px] items-center justify-center gap-8 rounded-button text-center text-body-strong transition-[color,background-color,scale] active:scale-[0.97] btn-primary bg-accent px-20 text-on-accent hover:bg-accent-hover w-full","children":["$undefined","К плану"]}]]}]]}]]}],[]]}]}],["$","$Ld",null,{}]]}]}]]}],"p":"$@e","v":null,"s":"$f"},"c":"$Q10"},"h":{"r":["$","$1","h",{"children":[null,["$","$L23",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1, viewport-fit=cover"}]]}],["$","$L25",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$26",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Отрицание в немецком языке, B1 · Stellas"}],["$","meta","1",{"name":"description","content":"Отрицание в немецком языке: разбор темы уровня B1 с примерами и проверкой. Немецкий для русскоязычных."}],["$","meta","2",{"name":"robots","content":"noindex, nofollow"}],["$","link","3",{"rel":"canonical","href":"https://stellasdeutsch-dev.github.io/stellas-demo/guide/view/g-093/"}],["$","meta","4",{"property":"og:title","content":"Отрицание в немецком языке, B1 · Stellas"}],["$","meta","5",{"property":"og:description","content":"Отрицание в немецком языке: разбор темы уровня B1 с примерами и проверкой. Немецкий для русскоязычных."}],["$","meta","6",{"property":"og:url","content":"https://stellasdeutsch-dev.github.io/stellas-demo/guide/view/g-093/"}],["$","meta","7",{"property":"og:image","content":"https://stellasdeutsch-dev.github.io/stellas-demo/og.png"}],["$","meta","8",{"property":"og:image:width","content":"1200"}],["$","meta","9",{"property":"og:image:height","content":"630"}],["$","meta","10",{"property":"og:image:alt","content":"Stellas"}],["$","meta","11",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","12",{"name":"twitter:title","content":"Отрицание в немецком языке, B1 · Stellas"}],["$","meta","13",{"name":"twitter:description","content":"Отрицание в немецком языке: разбор темы уровня B1 с примерами и проверкой. Немецкий для русскоязычных."}],"$L27","$L28","$L29","$L2a","$L2b","$L2c","$L2d"]}]}],null]}],null]}],"p":"$@2e","v":null,"s":"$f"}},"a":"$@2f","u":"$@30","b":"O3UoYSt4Cok-hs8TSqFBY"}
+0:{"t":{"t":{"s":"","h":80,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/stellas-demo/_next/static/chunks/1-g1bichyt2uf.css","precedence":"next"}],["$","link","1",{"rel":"stylesheet","href":"/stellas-demo/_next/static/chunks/07_lr4c19xzp3.css","precedence":"next"}],["$","script","script-0",{"src":"/stellas-demo/_next/static/chunks/441en-bm2hag7.js","async":true}],["$","script","script-1",{"src":"/stellas-demo/_next/static/chunks/0qzywfngz-fsl.js","async":true}],["$","script","script-2",{"src":"/stellas-demo/_next/static/chunks/0gnxo17ouvyhl.js","async":true}],["$","script","script-3",{"src":"/stellas-demo/_next/static/chunks/1ecujyrwpuozb.js","async":true}]],["$","html",null,{"lang":"ru","data-brand":"stellas","children":["$","body",null,{"children":[["$","$L6",null,{}],["$","$L7",null,{"children":["$","$L8",null,{"parallelRouterKey":"children","error":"$a","errorStyles":[],"errorScripts":[["$","script","script-0",{"src":"/stellas-demo/_next/static/chunks/3zs1iga1tih_5.js","async":true}]],"template":["$","$Lb",null,{}],"notFound":[["$","div",null,{"className":"relative flex min-h-dvh flex-col items-center justify-center gap-16 px-16 py-24","children":[["$","div",null,{"aria-hidden":true,"className":"fixed inset-0 -z-10 bg-(image:--gradient-app)"}],["$","main",null,{"className":"flex w-full max-w-(--grid-narrow) flex-col gap-16","children":[["$","div",null,{"className":"flex flex-wrap items-center justify-between gap-12","children":[["$","span",null,{"className":"flex items-center gap-12","children":[["$","span",null,{"aria-hidden":true,"className":"flex size-[30px] shrink-0 items-center justify-center rounded-sm bg-accent text-small-strong text-on-accent","children":"S"}],["$","span",null,{"className":"text-body-strong","children":"Stellas"}]]}],null]}],["$","section",null,{"className":"flex min-w-0 flex-col gap-12 rounded-lg p-20 md:p-24 bg-surface shadow-[inset_0_0_0_1px_var(--border-card)]","children":[["$","div",null,{"className":"flex flex-col gap-8","children":["$undefined",["$","h1",null,{"className":"text-h1","children":"Такой страницы нет"}],false,["$","p",null,{"className":"card-description text-body text-secondary","children":"Возможно, ссылка устарела."}]]}],["$","$Lc",null,{"href":"/plan","className":"inline-flex h-[46px] items-center justify-center gap-8 rounded-button text-center text-body-strong transition-[color,background-color,scale] active:scale-[0.97] btn-primary bg-accent px-20 text-on-accent hover:bg-accent-hover w-full","children":["$undefined","К плану"]}]]}]]}]]}],[]]}]}],["$","$Ld",null,{}]]}]}]]}],"p":"$@e","v":null,"s":"$f"},"c":"$Q10"},"h":{"r":["$","$1","h",{"children":[null,["$","$L23",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1, viewport-fit=cover"}]]}],["$","$L25",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$26",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Отрицание в немецком языке, B1 · Stellas"}],["$","meta","1",{"name":"description","content":"Отрицание в немецком языке: разбор темы уровня B1 с примерами и проверкой. Немецкий для русскоязычных."}],["$","meta","2",{"name":"robots","content":"noindex, nofollow"}],["$","link","3",{"rel":"canonical","href":"https://stellasdeutsch-dev.github.io/stellas-demo/guide/view/g-093/"}],["$","meta","4",{"property":"og:title","content":"Отрицание в немецком языке, B1 · Stellas"}],["$","meta","5",{"property":"og:description","content":"Отрицание в немецком языке: разбор темы уровня B1 с примерами и проверкой. Немецкий для русскоязычных."}],["$","meta","6",{"property":"og:url","content":"https://stellasdeutsch-dev.github.io/stellas-demo/guide/view/g-093/"}],["$","meta","7",{"property":"og:image","content":"https://stellasdeutsch-dev.github.io/stellas-demo/og.png"}],["$","meta","8",{"property":"og:image:width","content":"1200"}],["$","meta","9",{"property":"og:image:height","content":"630"}],["$","meta","10",{"property":"og:image:alt","content":"Stellas"}],["$","meta","11",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","12",{"name":"twitter:title","content":"Отрицание в немецком языке, B1 · Stellas"}],["$","meta","13",{"name":"twitter:description","content":"Отрицание в немецком языке: разбор темы уровня B1 с примерами и проверкой. Немецкий для русскоязычных."}],"$L27","$L28","$L29","$L2a","$L2b","$L2c","$L2d"]}]}],null]}],null]}],"p":"$@2e","v":null,"s":"$f"}},"a":"$@2f","u":"$@30","b":"2mFw7GLoQcn6nN4eLVKc-"}
 31:I[26441,["$2","$3","$4","$5"],"OutletBoundary"]
 33:I[5634,["$2","$3","$4","$5"],"IconMark"]
-1d:["$","script","script-0",{"src":"/stellas-demo/_next/static/chunks/10whc6571vs1u.js","async":true}]
-1e:["$","script","script-1",{"src":"/stellas-demo/_next/static/chunks/1ia-xk5q4kmim.js","async":true}]
-1f:["$","script","script-2",{"src":"/stellas-demo/_next/static/chunks/18xzczm6sju71.js","async":true}]
+1d:["$","script","script-0",{"src":"/stellas-demo/_next/static/chunks/0ze9xb2t81h2h.js","async":true}]
+1e:["$","script","script-1",{"src":"/stellas-demo/_next/static/chunks/0fw9jbqk9x4lr.js","async":true}]
+1f:["$","script","script-2",{"src":"/stellas-demo/_next/static/chunks/2_-62zhylf8_r.js","async":true}]
 20:["$","$L31",null,{"children":["$","$26",null,{"name":"Next.MetadataOutlet","children":"$@32"}]}]
 27:["$","meta","14",{"name":"twitter:image","content":"https://stellasdeutsch-dev.github.io/stellas-demo/og.png"}]
 28:["$","meta","15",{"name":"twitter:image:alt","content":"Stellas"}]

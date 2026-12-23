@@ -1,8 +1,8 @@
 1:"$Sreact.fragment"
-2:"/stellas-demo/_next/static/chunks/01_795soxd_62.js"
-3:"/stellas-demo/_next/static/chunks/1z3kf6rvh31-y.js"
-4:"/stellas-demo/_next/static/chunks/3opnmx6myt6d_.js"
-5:"/stellas-demo/_next/static/chunks/44yjwb-r5m_p4.js"
+2:"/stellas-demo/_next/static/chunks/441en-bm2hag7.js"
+3:"/stellas-demo/_next/static/chunks/0qzywfngz-fsl.js"
+4:"/stellas-demo/_next/static/chunks/0gnxo17ouvyhl.js"
+5:"/stellas-demo/_next/static/chunks/1ecujyrwpuozb.js"
 6:I[32818,["$2","$3","$4","$5"],"TimeTracker"]
 7:I[47168,["$2","$3","$4","$5"],"LiveProvider"]
 8:I[77511,["$2","$3","$4","$5"],"default"]
@@ -20,154 +20,21 @@ d:I[45844,["$2","$3","$4","$5"],"SiteSearch"]
 1d:"/stellas-demo/_next/static/chunks/2_k8b0b3vhuty.js"
 1e:I[63491,["$2","$3","$4","$5","$1d"],"default"]
 :HL["/stellas-demo/_next/static/chunks/1-g1bichyt2uf.css","style"]
-:HL["/stellas-demo/_next/static/chunks/2h1v57pmg80rl.css","style"]
+:HL["/stellas-demo/_next/static/chunks/07_lr4c19xzp3.css","style"]
 :HC["/",""]
 f:X
-12:[["children",{"s":"__PAGE__","h":512,"d":{"r":["$","$1","c",{"children":["$L13",[["$","script","script-0",{"src":"/stellas-demo/_next/static/chunks/10whc6571vs1u.js","async":true,"nonce":"$undefined"}],["$","script","script-1",{"src":"/stellas-demo/_next/static/chunks/1ia-xk5q4kmim.js","async":true,"nonce":"$undefined"}],["$","script","script-2",{"src":"/stellas-demo/_next/static/chunks/18xzczm6sju71.js","async":true,"nonce":"$undefined"}]],["$","$L14",null,{"children":["$","$15",null,{"name":"Next.MetadataOutlet","children":"$@16"}]}]]}],"p":false,"v":null}}]]
+12:[["children",{"s":"__PAGE__","h":512,"d":{"r":["$","$1","c",{"children":["$L13",[["$","script","script-0",{"src":"/stellas-demo/_next/static/chunks/0ze9xb2t81h2h.js","async":true,"nonce":"$undefined"}],["$","script","script-1",{"src":"/stellas-demo/_next/static/chunks/0fw9jbqk9x4lr.js","async":true,"nonce":"$undefined"}],["$","script","script-2",{"src":"/stellas-demo/_next/static/chunks/2_-62zhylf8_r.js","async":true,"nonce":"$undefined"}]],["$","$L14",null,{"children":["$","$15",null,{"name":"Next.MetadataOutlet","children":"$@16"}]}]]}],"p":false,"v":null}}]]
 11:[["children",{"s":{"n":"id","t":"d","k":"g-125","s":[]},"h":512,"d":{"r":["$","$1","c",{"children":[null,["$","$L8",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$Lb",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":"$f"},"c":"$Q12"}]]
 10:[["children",{"s":"view","h":512,"d":{"r":["$","$1","c",{"children":[null,["$","$L8",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$Lb",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":"$f"},"c":"$Q11"}]]
 e:[["children",{"s":"guide","h":512,"d":{"r":["$","$1","c",{"children":[null,["$","$L8",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$Lb",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":"$f"},"c":"$Q10"}]]
-0:{"P":null,"c":["","guide","view","g-125",""],"q":"","i":false,"t":{"t":{"s":"","h":528,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/stellas-demo/_next/static/chunks/1-g1bichyt2uf.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","link","1",{"rel":"stylesheet","href":"/stellas-demo/_next/static/chunks/2h1v57pmg80rl.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","script","script-0",{"src":"/stellas-demo/_next/static/chunks/01_795soxd_62.js","async":true,"nonce":"$undefined"}],["$","script","script-1",{"src":"/stellas-demo/_next/static/chunks/1z3kf6rvh31-y.js","async":true,"nonce":"$undefined"}],["$","script","script-2",{"src":"/stellas-demo/_next/static/chunks/3opnmx6myt6d_.js","async":true,"nonce":"$undefined"}],["$","script","script-3",{"src":"/stellas-demo/_next/static/chunks/44yjwb-r5m_p4.js","async":true,"nonce":"$undefined"}]],["$","html",null,{"lang":"ru","data-brand":"stellas","children":["$","body",null,{"children":[["$","$L6",null,{}],["$","$L7",null,{"children":["$","$L8",null,{"parallelRouterKey":"children","error":"$a","errorStyles":[],"errorScripts":[["$","script","script-0",{"src":"/stellas-demo/_next/static/chunks/3zs1iga1tih_5.js","async":true,"nonce":"$undefined"}]],"template":["$","$Lb",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[["$","div",null,{"className":"relative flex min-h-dvh flex-col items-center justify-center gap-16 px-16 py-24","children":[["$","div",null,{"aria-hidden":true,"className":"fixed inset-0 -z-10 bg-(image:--gradient-app)"}],["$","main",null,{"className":"flex w-full max-w-(--grid-narrow) flex-col gap-16","children":[["$","div",null,{"className":"flex flex-wrap items-center justify-between gap-12","children":[["$","span",null,{"className":"flex items-center gap-12","children":[["$","span",null,{"aria-hidden":true,"className":"flex size-[30px] shrink-0 items-center justify-center rounded-sm bg-accent text-small-strong text-on-accent","children":"S"}],["$","span",null,{"className":"text-body-strong","children":"Stellas"}]]}],null]}],["$","section",null,{"className":"flex min-w-0 flex-col gap-12 rounded-lg p-20 md:p-24 bg-surface shadow-[inset_0_0_0_1px_var(--border-card)]","children":[["$","div",null,{"className":"flex flex-col gap-8","children":["$undefined",["$","h1",null,{"className":"text-h1","children":"Такой страницы нет"}],false,["$","p",null,{"className":"card-description text-body text-secondary","children":"Возможно, ссылка устарела."}]]}],["$","$Lc",null,{"href":"/plan","className":"inline-flex h-[46px] items-center justify-center gap-8 rounded-button text-center text-body-strong transition-[color,background-color,scale] active:scale-[0.97] btn-primary bg-accent px-20 text-on-accent hover:bg-accent-hover w-full","children":["$undefined","К плану"]}]]}]]}]]}],[]],"forbidden":"$undefined","unauthorized":"$undefined"}]}],["$","$Ld",null,{}]]}]}]]}],"p":false,"v":null},"c":"$Qe"},"h":{"r":["$","$1","h",{"children":[null,["$","$L18",null,{"children":"$L19"}],["$","$L1b",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$15",null,{"name":"Next.Metadata","children":"$L1c"}]}],null]}],null]}],"p":false,"v":null}},"m":"$undefined","G":["$1e",[["$","link","0",{"rel":"stylesheet","href":"/stellas-demo/_next/static/chunks/1-g1bichyt2uf.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","link","1",{"rel":"stylesheet","href":"/stellas-demo/_next/static/chunks/2h1v57pmg80rl.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]]],"S":true,"r":"$undefined","s":"$undefined","a":"$undefined","l":"$undefined","p":"$undefined","d":"$undefined","b":"O3UoYSt4Cok-hs8TSqFBY"}
-1f:"/stellas-demo/_next/static/chunks/10whc6571vs1u.js"
-20:"/stellas-demo/_next/static/chunks/1ia-xk5q4kmim.js"
-21:"/stellas-demo/_next/static/chunks/18xzczm6sju71.js"
+0:{"P":null,"c":["","guide","view","g-125",""],"q":"","i":false,"t":{"t":{"s":"","h":528,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/stellas-demo/_next/static/chunks/1-g1bichyt2uf.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","link","1",{"rel":"stylesheet","href":"/stellas-demo/_next/static/chunks/07_lr4c19xzp3.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","script","script-0",{"src":"/stellas-demo/_next/static/chunks/441en-bm2hag7.js","async":true,"nonce":"$undefined"}],["$","script","script-1",{"src":"/stellas-demo/_next/static/chunks/0qzywfngz-fsl.js","async":true,"nonce":"$undefined"}],["$","script","script-2",{"src":"/stellas-demo/_next/static/chunks/0gnxo17ouvyhl.js","async":true,"nonce":"$undefined"}],["$","script","script-3",{"src":"/stellas-demo/_next/static/chunks/1ecujyrwpuozb.js","async":true,"nonce":"$undefined"}]],["$","html",null,{"lang":"ru","data-brand":"stellas","children":["$","body",null,{"children":[["$","$L6",null,{}],["$","$L7",null,{"children":["$","$L8",null,{"parallelRouterKey":"children","error":"$a","errorStyles":[],"errorScripts":[["$","script","script-0",{"src":"/stellas-demo/_next/static/chunks/3zs1iga1tih_5.js","async":true,"nonce":"$undefined"}]],"template":["$","$Lb",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[["$","div",null,{"className":"relative flex min-h-dvh flex-col items-center justify-center gap-16 px-16 py-24","children":[["$","div",null,{"aria-hidden":true,"className":"fixed inset-0 -z-10 bg-(image:--gradient-app)"}],["$","main",null,{"className":"flex w-full max-w-(--grid-narrow) flex-col gap-16","children":[["$","div",null,{"className":"flex flex-wrap items-center justify-between gap-12","children":[["$","span",null,{"className":"flex items-center gap-12","children":[["$","span",null,{"aria-hidden":true,"className":"flex size-[30px] shrink-0 items-center justify-center rounded-sm bg-accent text-small-strong text-on-accent","children":"S"}],["$","span",null,{"className":"text-body-strong","children":"Stellas"}]]}],null]}],["$","section",null,{"className":"flex min-w-0 flex-col gap-12 rounded-lg p-20 md:p-24 bg-surface shadow-[inset_0_0_0_1px_var(--border-card)]","children":[["$","div",null,{"className":"flex flex-col gap-8","children":["$undefined",["$","h1",null,{"className":"text-h1","children":"Такой страницы нет"}],false,["$","p",null,{"className":"card-description text-body text-secondary","children":"Возможно, ссылка устарела."}]]}],["$","$Lc",null,{"href":"/plan","className":"inline-flex h-[46px] items-center justify-center gap-8 rounded-button text-center text-body-strong transition-[color,background-color,scale] active:scale-[0.97] btn-primary bg-accent px-20 text-on-accent hover:bg-accent-hover w-full","children":["$undefined","К плану"]}]]}]]}]]}],[]],"forbidden":"$undefined","unauthorized":"$undefined"}]}],["$","$Ld",null,{}]]}]}]]}],"p":false,"v":null},"c":"$Qe"},"h":{"r":["$","$1","h",{"children":[null,["$","$L18",null,{"children":"$L19"}],["$","$L1b",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$15",null,{"name":"Next.Metadata","children":"$L1c"}]}],null]}],null]}],"p":false,"v":null}},"m":"$undefined","G":["$1e",[["$","link","0",{"rel":"stylesheet","href":"/stellas-demo/_next/static/chunks/1-g1bichyt2uf.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","link","1",{"rel":"stylesheet","href":"/stellas-demo/_next/static/chunks/07_lr4c19xzp3.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]]],"S":true,"r":"$undefined","s":"$undefined","a":"$undefined","l":"$undefined","p":"$undefined","d":"$undefined","b":"2mFw7GLoQcn6nN4eLVKc-"}
+1f:"/stellas-demo/_next/static/chunks/0ze9xb2t81h2h.js"
+20:"/stellas-demo/_next/static/chunks/0fw9jbqk9x4lr.js"
+21:"/stellas-demo/_next/static/chunks/2_-62zhylf8_r.js"
 22:I[343,["$2","$3","$4","$5","$1f","$20","$21"],"GuideView"]
 f:C
-23:T1e37,<div class="guide-media"><a href="https://gemini.google.com/share/e6190b30492a" target="_blank" rel="noopener noreferrer">Разбор в чате Gemini</a></div>
-
-
-
-<hr>
-<h2>Введение</h2>
-<p>Придаточные предложения времени (Temporalsätze) помогают выражать точную последовательность действий или одновременность событий. Они отвечают на вопросы: Wann? (Когда?), Seit wann? (С каких пор?), Wie lange? (Как долго?), Bis wann? (До каких пор?) и Wie oft? (Как часто?).</p>
-<hr>
-<h3>Союзы временных предложений</h3>
-<p>Наиболее важные союзы временных предложений:</p>
-<ul>
-<li><b>als</b> — когда (однократное действие в прошлом)</li>
-<li><b>wenn</b> — когда (повторяющееся действие)</li>
-<li><b>während</b> — в то время как, пока</li>
-<li><b>solange</b> — пока (действия продолжаются одновременно)</li>
-<li><b>nachdem</b> — после того как</li>
-<li><b>bevor/ehe</b> — прежде чем, перед тем как</li>
-<li><b>sobald</b> — как только</li>
-<li><b>seit/seitdem</b> — с тех пор как</li>
-<li><b>bis</b> — до тех пор пока</li>
-</ul>
-<hr>
-<h3>als vs. wenn</h3>
-<ul>
-<li><b>als</b> употребляется только для <b>однократного действия в прошлом</b>:</li>
-</ul>
-<p>🇩🇪 <i>Es war noch früh, als wir losgingen.</i></p>
-<p>🇷🇺 Было еще рано, когда мы отправились в путь.</p>
-<ul>
-<li><b>wenn</b> употребляется для <b>повторяющихся действий</b>:</li>
-</ul>
-<p>🇩🇪 <i>Wenn ich nach Hause komme, rufe ich dich an.</i></p>
-<p>🇷🇺 Когда я прихожу домой, я звоню тебе.</p>
-<hr>
-<h3>während vs. solange</h3>
-<ul>
-<li><b>während</b> подчёркивает <b>одновременность</b>:</li>
-</ul>
-<p>🇩🇪 <i>Während ich schlief, las er ein Buch.</i></p>
-<p>🇷🇺 Пока я спал, он читал книгу.</p>
-<ul>
-<li><b>solange</b> подчёркивает, что <b>действия заканчиваются одновременно</b>:</li>
-</ul>
-<p>🇩🇪 <i>Solange es regnete, blieben wir im Haus.</i></p>
-<p>🇷🇺 Пока шел дождь, мы оставались дома.</p>
-<hr>
-<h3>nachdem</h3>
-<p>Союз <b>nachdem</b> показывает, что <b>действие придаточного предложения произошло раньше действия главного</b>:</p>
-<ul>
-<li>Прошедшее время (Plusquamperfekt + Präteritum):</li>
-</ul>
-<p>🇩🇪 <i>Nachdem ich gegessen hatte, ging ich spazieren.</i></p>
-<p>🇷🇺 После того как я поел, я пошёл гулять.</p>
-<ul>
-<li>Настоящее или будущее время (Perfekt + Präsens/Futur):</li>
-</ul>
-<p>🇩🇪 <i>Nachdem ich gegessen habe, gehe ich spazieren.</i></p>
-<p>🇷🇺 После того как я поем, я пойду гулять.</p>
-<hr>
-<h3>bevor/ehe</h3>
-<p>Союзы <b>bevor</b> и <b>ehe</b> означают, что <b>действие главного предложения происходит перед действием придаточного</b>:</p>
-<p>🇩🇪 <i>Bevor ich schlafe, putze ich meine Zähne.</i></p>
-<p>🇷🇺 Перед тем как лечь спать, я чищу зубы.</p>
-<hr>
-<h3>sobald</h3>
-<p>Союз <b>sobald</b> указывает, что <b>одно действие немедленно следует за другим</b>:</p>
-<p>🇩🇪 <i>Sobald ich fertig bin, rufe ich dich an.</i></p>
-<p>🇷🇺 Как только я закончу, я позвоню тебе.</p>
-<hr>
-<h3>seit(dem)</h3>
-<ul>
-<li>Показывает, что действие началось в прошлом и продолжается до сих пор:</li>
-</ul>
-<p>🇩🇪 <i>Seitdem ich in Deutschland wohne, spreche ich täglich Deutsch.</i></p>
-<p>🇷🇺 С тех пор как я живу в Германии, я ежедневно говорю по-немецки.</p>
-<hr>
-<h3>bis</h3>
-<p>Обозначает <b>конечную точку действия</b>:</p>
-<p>🇩🇪 <i>Ich warte hier, bis du zurückkommst.</i></p>
-<p>🇷🇺 Я буду ждать здесь, пока ты не вернёшься.</p>
-<hr>
-<h3>🌟 Обрати внимание!</h3>
-<p>В придаточных предложениях <b>глагол всегда стоит на последнем месте</b>. Если придаточное предложение стоит перед главным, то <b>главное начинается с глагола</b>:</p>
-<p>🇩🇪 <i>Nachdem ich das Buch gelesen hatte, diskutierte ich es mit Freunden.</i></p>
-<p>🇷🇺 После того как я прочитал книгу, я обсудил её с друзьями.</p>
-<hr>
-<h3>Видео</h3>
-<div class="guide-media"><a href="https://www.youtube.com/watch?v=lVmTQbJkn0o" target="_blank" rel="noopener noreferrer">Смотреть видео на YouTube</a></div>
-
-
-
-
-
-<h3>Упражнение</h3>
-<p>Вставь правильный союз времени (<b>als, wenn, während, solange, nachdem, bevor, sobald, seit/seitdem, bis</b>).</p>
-<ol>
-<li>Ich rufe dich an, ___ ich nach Hause komme.</li>
-<li>___ ich ein Kind war, spielte ich jeden Tag draußen.</li>
-<li>Wir blieben im Café, ___ es regnete.</li>
-<li>___ ich die Prüfung bestanden hatte, feierte ich mit meinen Freunden.</li>
-<li>Ich putze meine Zähne, ___ ich ins Bett gehe.</li>
-<li>___ du fertig bist, gehen wir ins Kino.</li>
-<li>Ich warte hier, ___ du zurückkommst.</li>
-<li>___ ich in Berlin wohne, treffe ich viele neue Leute.</li>
-</ol>
-<hr>
-<h3>✅ Ответы + объяснения</h3><details><summary>Показать ответы</summary>
-<ol>
-<li><b>wenn</b> → Ich rufe dich an, <b>wenn</b> ich nach Hause komme.<p>
-👉 Повторяющееся действие (каждый раз, когда).
-</p></li>
-<li><b>als</b> → <b>Als</b> ich ein Kind war, spielte ich jeden Tag draußen.<p>
-👉 Однократное действие/период в прошлом.
-</p></li>
-<li><b>solange</b> → Wir blieben im Café, <b>solange</b> es regnete.<p>
-👉 Два действия происходят параллельно и заканчиваются вместе.
-</p></li>
-<li><b>nachdem</b> → <b>Nachdem</b> ich die Prüfung bestanden hatte, feierte ich mit meinen Freunden.<p>
-👉 Одно действие (сдать экзамен) произошло раньше другого (праздновать).
-</p></li>
-<li><b>bevor</b> → Ich putze meine Zähne, <b>bevor</b> ich ins Bett gehe.<p>
-👉 Одно действие (почистить зубы) происходит раньше.
-</p></li>
-<li><b>sobald</b> → <b>Sobald</b> du fertig bist, gehen wir ins Kino.<p>
-👉 Одно действие немедленно следует за другим.
-</p></li>
-<li><b>bis</b> → Ich warte hier, <b>bis</b> du zurückkommst.<p>
-👉 Действие длится до определённого момента.
-</p></li>
-<li><b>seit/seitdem</b> → <b>Seitdem</b> ich in Berlin wohne, treffe ich viele neue Leute.<p>
-👉 Действие началось в прошлом и длится до сих пор.
-</p></li>
-</ol>
-</details>13:["$","$L22",null,{"id":"g-125","guide":{"title":"Временные связи","kind":"grammar","level":"B2","html":"$23","materials":[],"meta":"Недели 38–42"}}]
+13:["$","$L22",null,{"id":"g-125","guide":{"title":"Временные связи","kind":"grammar","level":"B2","url":"https://stellasdeutsch-dev.github.io/stellas-guides/b2-temporal/lesson/","materials":[],"meta":"Недели 38–42"},"next":{"title":"Уступительные связи","href":"/guide/view/g-126"}}]
 19:[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1, viewport-fit=cover"}]]
-24:I[5634,["$2","$3","$4","$5"],"IconMark"]
+23:I[5634,["$2","$3","$4","$5"],"IconMark"]
 16:null
-1c:[["$","title","0",{"children":"Временные связи, B2 · Stellas"}],["$","meta","1",{"name":"description","content":"Временные связи: разбор темы уровня B2 с примерами и проверкой. Немецкий для русскоязычных."}],["$","meta","2",{"name":"robots","content":"noindex, nofollow"}],["$","link","3",{"rel":"canonical","href":"https://stellasdeutsch-dev.github.io/stellas-demo/guide/view/g-125/"}],["$","meta","4",{"property":"og:title","content":"Временные связи, B2 · Stellas"}],["$","meta","5",{"property":"og:description","content":"Временные связи: разбор темы уровня B2 с примерами и проверкой. Немецкий для русскоязычных."}],["$","meta","6",{"property":"og:url","content":"https://stellasdeutsch-dev.github.io/stellas-demo/guide/view/g-125/"}],["$","meta","7",{"property":"og:image","content":"https://stellasdeutsch-dev.github.io/stellas-demo/og.png"}],["$","meta","8",{"property":"og:image:width","content":"1200"}],["$","meta","9",{"property":"og:image:height","content":"630"}],["$","meta","10",{"property":"og:image:alt","content":"Stellas"}],["$","meta","11",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","12",{"name":"twitter:title","content":"Временные связи, B2 · Stellas"}],["$","meta","13",{"name":"twitter:description","content":"Временные связи: разбор темы уровня B2 с примерами и проверкой. Немецкий для русскоязычных."}],["$","meta","14",{"name":"twitter:image","content":"https://stellasdeutsch-dev.github.io/stellas-demo/og.png"}],["$","meta","15",{"name":"twitter:image:alt","content":"Stellas"}],["$","meta","16",{"name":"twitter:image:width","content":"1200"}],["$","meta","17",{"name":"twitter:image:height","content":"630"}],["$","link","18",{"rel":"icon","href":"/stellas-demo/icon.svg"}],["$","link","19",{"rel":"apple-touch-icon","href":"/stellas-demo/apple-touch-icon.png"}],["$","$L24","20",{}]]
+1c:[["$","title","0",{"children":"Временные связи, B2 · Stellas"}],["$","meta","1",{"name":"description","content":"Временные связи: разбор темы уровня B2 с примерами и проверкой. Немецкий для русскоязычных."}],["$","meta","2",{"name":"robots","content":"noindex, nofollow"}],["$","link","3",{"rel":"canonical","href":"https://stellasdeutsch-dev.github.io/stellas-demo/guide/view/g-125/"}],["$","meta","4",{"property":"og:title","content":"Временные связи, B2 · Stellas"}],["$","meta","5",{"property":"og:description","content":"Временные связи: разбор темы уровня B2 с примерами и проверкой. Немецкий для русскоязычных."}],["$","meta","6",{"property":"og:url","content":"https://stellasdeutsch-dev.github.io/stellas-demo/guide/view/g-125/"}],["$","meta","7",{"property":"og:image","content":"https://stellasdeutsch-dev.github.io/stellas-demo/og.png"}],["$","meta","8",{"property":"og:image:width","content":"1200"}],["$","meta","9",{"property":"og:image:height","content":"630"}],["$","meta","10",{"property":"og:image:alt","content":"Stellas"}],["$","meta","11",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","12",{"name":"twitter:title","content":"Временные связи, B2 · Stellas"}],["$","meta","13",{"name":"twitter:description","content":"Временные связи: разбор темы уровня B2 с примерами и проверкой. Немецкий для русскоязычных."}],["$","meta","14",{"name":"twitter:image","content":"https://stellasdeutsch-dev.github.io/stellas-demo/og.png"}],["$","meta","15",{"name":"twitter:image:alt","content":"Stellas"}],["$","meta","16",{"name":"twitter:image:width","content":"1200"}],["$","meta","17",{"name":"twitter:image:height","content":"630"}],["$","link","18",{"rel":"icon","href":"/stellas-demo/icon.svg"}],["$","link","19",{"rel":"apple-touch-icon","href":"/stellas-demo/apple-touch-icon.png"}],["$","$L23","20",{}]]

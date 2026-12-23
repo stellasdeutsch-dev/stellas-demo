@@ -1,8 +1,8 @@
 1:"$Sreact.fragment"
-2:"/stellas-demo/_next/static/chunks/01_795soxd_62.js"
-3:"/stellas-demo/_next/static/chunks/1z3kf6rvh31-y.js"
-4:"/stellas-demo/_next/static/chunks/3opnmx6myt6d_.js"
-5:"/stellas-demo/_next/static/chunks/44yjwb-r5m_p4.js"
+2:"/stellas-demo/_next/static/chunks/441en-bm2hag7.js"
+3:"/stellas-demo/_next/static/chunks/0qzywfngz-fsl.js"
+4:"/stellas-demo/_next/static/chunks/0gnxo17ouvyhl.js"
+5:"/stellas-demo/_next/static/chunks/1ecujyrwpuozb.js"
 6:I[32818,["$2","$3","$4","$5"],"TimeTracker"]
 7:I[47168,["$2","$3","$4","$5"],"LiveProvider"]
 8:I[77511,["$2","$3","$4","$5"],"default"]
@@ -20,99 +20,21 @@ d:I[45844,["$2","$3","$4","$5"],"SiteSearch"]
 1d:"/stellas-demo/_next/static/chunks/2_k8b0b3vhuty.js"
 1e:I[63491,["$2","$3","$4","$5","$1d"],"default"]
 :HL["/stellas-demo/_next/static/chunks/1-g1bichyt2uf.css","style"]
-:HL["/stellas-demo/_next/static/chunks/2h1v57pmg80rl.css","style"]
+:HL["/stellas-demo/_next/static/chunks/07_lr4c19xzp3.css","style"]
 :HC["/",""]
 f:X
-12:[["children",{"s":"__PAGE__","h":512,"d":{"r":["$","$1","c",{"children":["$L13",[["$","script","script-0",{"src":"/stellas-demo/_next/static/chunks/10whc6571vs1u.js","async":true,"nonce":"$undefined"}],["$","script","script-1",{"src":"/stellas-demo/_next/static/chunks/1ia-xk5q4kmim.js","async":true,"nonce":"$undefined"}],["$","script","script-2",{"src":"/stellas-demo/_next/static/chunks/18xzczm6sju71.js","async":true,"nonce":"$undefined"}]],["$","$L14",null,{"children":["$","$15",null,{"name":"Next.MetadataOutlet","children":"$@16"}]}]]}],"p":false,"v":null}}]]
+12:[["children",{"s":"__PAGE__","h":512,"d":{"r":["$","$1","c",{"children":["$L13",[["$","script","script-0",{"src":"/stellas-demo/_next/static/chunks/0ze9xb2t81h2h.js","async":true,"nonce":"$undefined"}],["$","script","script-1",{"src":"/stellas-demo/_next/static/chunks/0fw9jbqk9x4lr.js","async":true,"nonce":"$undefined"}],["$","script","script-2",{"src":"/stellas-demo/_next/static/chunks/2_-62zhylf8_r.js","async":true,"nonce":"$undefined"}]],["$","$L14",null,{"children":["$","$15",null,{"name":"Next.MetadataOutlet","children":"$@16"}]}]]}],"p":false,"v":null}}]]
 11:[["children",{"s":{"n":"id","t":"d","k":"g-069","s":[]},"h":512,"d":{"r":["$","$1","c",{"children":[null,["$","$L8",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$Lb",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":"$f"},"c":"$Q12"}]]
 10:[["children",{"s":"view","h":512,"d":{"r":["$","$1","c",{"children":[null,["$","$L8",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$Lb",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":"$f"},"c":"$Q11"}]]
 e:[["children",{"s":"guide","h":512,"d":{"r":["$","$1","c",{"children":[null,["$","$L8",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$Lb",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":"$f"},"c":"$Q10"}]]
-0:{"P":null,"c":["","guide","view","g-069",""],"q":"","i":false,"t":{"t":{"s":"","h":528,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/stellas-demo/_next/static/chunks/1-g1bichyt2uf.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","link","1",{"rel":"stylesheet","href":"/stellas-demo/_next/static/chunks/2h1v57pmg80rl.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","script","script-0",{"src":"/stellas-demo/_next/static/chunks/01_795soxd_62.js","async":true,"nonce":"$undefined"}],["$","script","script-1",{"src":"/stellas-demo/_next/static/chunks/1z3kf6rvh31-y.js","async":true,"nonce":"$undefined"}],["$","script","script-2",{"src":"/stellas-demo/_next/static/chunks/3opnmx6myt6d_.js","async":true,"nonce":"$undefined"}],["$","script","script-3",{"src":"/stellas-demo/_next/static/chunks/44yjwb-r5m_p4.js","async":true,"nonce":"$undefined"}]],["$","html",null,{"lang":"ru","data-brand":"stellas","children":["$","body",null,{"children":[["$","$L6",null,{}],["$","$L7",null,{"children":["$","$L8",null,{"parallelRouterKey":"children","error":"$a","errorStyles":[],"errorScripts":[["$","script","script-0",{"src":"/stellas-demo/_next/static/chunks/3zs1iga1tih_5.js","async":true,"nonce":"$undefined"}]],"template":["$","$Lb",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[["$","div",null,{"className":"relative flex min-h-dvh flex-col items-center justify-center gap-16 px-16 py-24","children":[["$","div",null,{"aria-hidden":true,"className":"fixed inset-0 -z-10 bg-(image:--gradient-app)"}],["$","main",null,{"className":"flex w-full max-w-(--grid-narrow) flex-col gap-16","children":[["$","div",null,{"className":"flex flex-wrap items-center justify-between gap-12","children":[["$","span",null,{"className":"flex items-center gap-12","children":[["$","span",null,{"aria-hidden":true,"className":"flex size-[30px] shrink-0 items-center justify-center rounded-sm bg-accent text-small-strong text-on-accent","children":"S"}],["$","span",null,{"className":"text-body-strong","children":"Stellas"}]]}],null]}],["$","section",null,{"className":"flex min-w-0 flex-col gap-12 rounded-lg p-20 md:p-24 bg-surface shadow-[inset_0_0_0_1px_var(--border-card)]","children":[["$","div",null,{"className":"flex flex-col gap-8","children":["$undefined",["$","h1",null,{"className":"text-h1","children":"Такой страницы нет"}],false,["$","p",null,{"className":"card-description text-body text-secondary","children":"Возможно, ссылка устарела."}]]}],["$","$Lc",null,{"href":"/plan","className":"inline-flex h-[46px] items-center justify-center gap-8 rounded-button text-center text-body-strong transition-[color,background-color,scale] active:scale-[0.97] btn-primary bg-accent px-20 text-on-accent hover:bg-accent-hover w-full","children":["$undefined","К плану"]}]]}]]}]]}],[]],"forbidden":"$undefined","unauthorized":"$undefined"}]}],["$","$Ld",null,{}]]}]}]]}],"p":false,"v":null},"c":"$Qe"},"h":{"r":["$","$1","h",{"children":[null,["$","$L18",null,{"children":"$L19"}],["$","$L1b",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$15",null,{"name":"Next.Metadata","children":"$L1c"}]}],null]}],null]}],"p":false,"v":null}},"m":"$undefined","G":["$1e",[["$","link","0",{"rel":"stylesheet","href":"/stellas-demo/_next/static/chunks/1-g1bichyt2uf.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","link","1",{"rel":"stylesheet","href":"/stellas-demo/_next/static/chunks/2h1v57pmg80rl.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]]],"S":true,"r":"$undefined","s":"$undefined","a":"$undefined","l":"$undefined","p":"$undefined","d":"$undefined","b":"O3UoYSt4Cok-hs8TSqFBY"}
-1f:"/stellas-demo/_next/static/chunks/10whc6571vs1u.js"
-20:"/stellas-demo/_next/static/chunks/1ia-xk5q4kmim.js"
-21:"/stellas-demo/_next/static/chunks/18xzczm6sju71.js"
+0:{"P":null,"c":["","guide","view","g-069",""],"q":"","i":false,"t":{"t":{"s":"","h":528,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/stellas-demo/_next/static/chunks/1-g1bichyt2uf.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","link","1",{"rel":"stylesheet","href":"/stellas-demo/_next/static/chunks/07_lr4c19xzp3.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","script","script-0",{"src":"/stellas-demo/_next/static/chunks/441en-bm2hag7.js","async":true,"nonce":"$undefined"}],["$","script","script-1",{"src":"/stellas-demo/_next/static/chunks/0qzywfngz-fsl.js","async":true,"nonce":"$undefined"}],["$","script","script-2",{"src":"/stellas-demo/_next/static/chunks/0gnxo17ouvyhl.js","async":true,"nonce":"$undefined"}],["$","script","script-3",{"src":"/stellas-demo/_next/static/chunks/1ecujyrwpuozb.js","async":true,"nonce":"$undefined"}]],["$","html",null,{"lang":"ru","data-brand":"stellas","children":["$","body",null,{"children":[["$","$L6",null,{}],["$","$L7",null,{"children":["$","$L8",null,{"parallelRouterKey":"children","error":"$a","errorStyles":[],"errorScripts":[["$","script","script-0",{"src":"/stellas-demo/_next/static/chunks/3zs1iga1tih_5.js","async":true,"nonce":"$undefined"}]],"template":["$","$Lb",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[["$","div",null,{"className":"relative flex min-h-dvh flex-col items-center justify-center gap-16 px-16 py-24","children":[["$","div",null,{"aria-hidden":true,"className":"fixed inset-0 -z-10 bg-(image:--gradient-app)"}],["$","main",null,{"className":"flex w-full max-w-(--grid-narrow) flex-col gap-16","children":[["$","div",null,{"className":"flex flex-wrap items-center justify-between gap-12","children":[["$","span",null,{"className":"flex items-center gap-12","children":[["$","span",null,{"aria-hidden":true,"className":"flex size-[30px] shrink-0 items-center justify-center rounded-sm bg-accent text-small-strong text-on-accent","children":"S"}],["$","span",null,{"className":"text-body-strong","children":"Stellas"}]]}],null]}],["$","section",null,{"className":"flex min-w-0 flex-col gap-12 rounded-lg p-20 md:p-24 bg-surface shadow-[inset_0_0_0_1px_var(--border-card)]","children":[["$","div",null,{"className":"flex flex-col gap-8","children":["$undefined",["$","h1",null,{"className":"text-h1","children":"Такой страницы нет"}],false,["$","p",null,{"className":"card-description text-body text-secondary","children":"Возможно, ссылка устарела."}]]}],["$","$Lc",null,{"href":"/plan","className":"inline-flex h-[46px] items-center justify-center gap-8 rounded-button text-center text-body-strong transition-[color,background-color,scale] active:scale-[0.97] btn-primary bg-accent px-20 text-on-accent hover:bg-accent-hover w-full","children":["$undefined","К плану"]}]]}]]}]]}],[]],"forbidden":"$undefined","unauthorized":"$undefined"}]}],["$","$Ld",null,{}]]}]}]]}],"p":false,"v":null},"c":"$Qe"},"h":{"r":["$","$1","h",{"children":[null,["$","$L18",null,{"children":"$L19"}],["$","$L1b",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$15",null,{"name":"Next.Metadata","children":"$L1c"}]}],null]}],null]}],"p":false,"v":null}},"m":"$undefined","G":["$1e",[["$","link","0",{"rel":"stylesheet","href":"/stellas-demo/_next/static/chunks/1-g1bichyt2uf.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","link","1",{"rel":"stylesheet","href":"/stellas-demo/_next/static/chunks/07_lr4c19xzp3.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]]],"S":true,"r":"$undefined","s":"$undefined","a":"$undefined","l":"$undefined","p":"$undefined","d":"$undefined","b":"2mFw7GLoQcn6nN4eLVKc-"}
+1f:"/stellas-demo/_next/static/chunks/0ze9xb2t81h2h.js"
+20:"/stellas-demo/_next/static/chunks/0fw9jbqk9x4lr.js"
+21:"/stellas-demo/_next/static/chunks/2_-62zhylf8_r.js"
 22:I[343,["$2","$3","$4","$5","$1f","$20","$21"],"GuideView"]
 f:C
-23:T1075,<div class="guide-callout">
-
-
-<p><b>PDF-гайд для телефона:</b> <a href="https://drive.google.com/open?id=1a89hRGgi7Sc7cinvX5zf0wGVI4DR1tld" target="_blank" rel="noopener noreferrer">damit · um…zu — скачать PDF</a></p>
-</div>
-
-
-
-
-
-<div class="guide-media"><a href="https://gemini.google.com/share/f27c3abdeb8d" target="_blank" rel="noopener noreferrer">Разбор в чате Gemini</a></div>
-
-
-
-<h2><b>Um… zu или damit? Как выразить цель по-немецки</b></h2>
-<p>В немецком языке цель можно выразить с помощью <b>um… zu + Infinitiv</b> или <b>damit</b>. Оба варианта переводятся как <i>«для того, чтобы»</i>, но используются по-разному.</p>
-<h3><b>1. Um… zu + Infinitiv</b></h3>
-<p>Используется, если <b>субъект в главном и придаточном предложении один и тот же</b>.</p>
-<p>📌 <b>Примеры:</b></p>
-<ul>
-<li><b>Ich lerne Deutsch, um in Deutschland zu arbeiten.</b><i>(Я учу немецкий, чтобы работать в Германии.)</i></li>
-<li><b>Er fährt nach Hause, um sich auszuruhen.</b><i>(Он едет домой, чтобы отдохнуть.)</i></li>
-</ul>
-<p><b>❗ Важное правило:</b> Инфинитив с <i>zu</i> всегда стоит в конце.</p>
-<h3><b>2. Damit</b></h3>
-<p>Используется, если <b>субъекты в главном и придаточном предложении разные</b>.</p>
-<p>📌 <b>Примеры:</b></p>
-<ul>
-<li><b>Ich kaufe ein Buch, damit meine Schwester es lesen kann.</b><i>(Я покупаю книгу, чтобы моя сестра могла её прочитать.)</i></li>
-<li><b>Sie übt viel, damit sie die Prüfung besteht.</b><i>(Она много тренируется, чтобы сдать экзамен.)</i></li>
-</ul>
-<p><b>❗ Важное правило:</b> В придаточном с <i>damit</i> глагол <b>всегда стоит в конце</b>.</p>
-<h3><b>3. Исключения: schicken и senden</b></h3>
-<p>С глаголами <b>schicken (посылать)</b> и <b>senden (отправлять)</b> употребляется <b>um… zu</b>, даже если субъекты разные:</p>
-<p>📌 <b>Пример:</b></p>
-<ul>
-<li><b>Die Mutter schickt ihren Sohn zur Post, um das Paket abzuholen.</b><i>(Мама отправила сына на почту, чтобы он забрал посылку.)</i></li>
-</ul>
-<h3><b>4. Итог</b></h3>
-<p>✅ <b>Um… zu</b> – если субъект один.</p>
-<p>✅ <b>Damit</b> – если субъекты разные.</p>
-<p>✅ <b>Глаголы schicken/senden</b> – исключение, всегда с <b>um… zu</b>.</p>
-<p>Теперь ты точно не перепутаешь! 🚀</p>
-<h3>Видео</h3>
-<div class="guide-media"><a href="https://www.youtube.com/watch?v=cvGjpXnZlC0" target="_blank" rel="noopener noreferrer">Смотреть видео на YouTube</a></div>
-
-
-
-
-
-<h3><b>Упражнение: Um... zu или Damit?</b></h3>
-<p>Выбери правильный вариант: <b>um… zu</b> или <b>damit</b>.</p>
-<ol>
-<li>Ich lerne viel, ___ die Prüfung zu bestehen.</li>
-<li>Er kauft ein Geschenk, ___ seine Freundin sich freut.</li>
-<li>Wir gehen ins Fitnessstudio, ___ fit zu bleiben.</li>
-<li>Sie ruft ihren Bruder an, ___ er ihr hilft.</li>
-<li>Du solltest früher schlafen gehen, ___ du morgen nicht müde bist.</li>
-<li>Ich spare Geld, ___ mir ein neues Handy zu kaufen.</li>
-<li>Er erklärt die Aufgabe langsam, ___ alle sie verstehen.</li>
-<li>Wir fahren nach Deutschland, ___ unser Deutsch zu verbessern.</li>
-<li>Sie schreibt es auf, ___ sie es nicht vergisst.</li>
-<li>Ich bringe das Buch zurück, ___ du es lesen kannst.</li>
-</ol>
-<hr>
-<h3><b>Ответы</b></h3><details><summary>Показать ответы</summary>
-<ol>
-<li>um</li>
-<li>damit</li>
-<li>um</li>
-<li>damit</li>
-<li>damit</li>
-<li>um</li>
-<li>damit</li>
-<li>um</li>
-<li>um</li>
-<li>damit</li>
-</ol>
-</details>13:["$","$L22",null,{"id":"g-069","guide":{"title":"Предложения с damit и um...zu","kind":"grammar","level":"B1","html":"$23","materials":[],"meta":"Недели 4–6"}}]
+13:["$","$L22",null,{"id":"g-069","guide":{"title":"Предложения с damit и um...zu","kind":"grammar","level":"B1","url":"https://stellasdeutsch-dev.github.io/stellas-guides/damit-um-zu/lesson/","materials":[],"meta":"Недели 4–6"},"next":{"title":"Косвенные вопросы с ob","href":"/guide/view/g-070"}}]
 19:[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1, viewport-fit=cover"}]]
-24:I[5634,["$2","$3","$4","$5"],"IconMark"]
+23:I[5634,["$2","$3","$4","$5"],"IconMark"]
 16:null
-1c:[["$","title","0",{"children":"Предложения с damit и um...zu, B1 · Stellas"}],["$","meta","1",{"name":"description","content":"Предложения с damit и um...zu: разбор темы уровня B1 с примерами и проверкой. Немецкий для русскоязычных."}],["$","meta","2",{"name":"robots","content":"noindex, nofollow"}],["$","link","3",{"rel":"canonical","href":"https://stellasdeutsch-dev.github.io/stellas-demo/guide/view/g-069/"}],["$","meta","4",{"property":"og:title","content":"Предложения с damit и um...zu, B1 · Stellas"}],["$","meta","5",{"property":"og:description","content":"Предложения с damit и um...zu: разбор темы уровня B1 с примерами и проверкой. Немецкий для русскоязычных."}],["$","meta","6",{"property":"og:url","content":"https://stellasdeutsch-dev.github.io/stellas-demo/guide/view/g-069/"}],["$","meta","7",{"property":"og:image","content":"https://stellasdeutsch-dev.github.io/stellas-demo/og.png"}],["$","meta","8",{"property":"og:image:width","content":"1200"}],["$","meta","9",{"property":"og:image:height","content":"630"}],["$","meta","10",{"property":"og:image:alt","content":"Stellas"}],["$","meta","11",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","12",{"name":"twitter:title","content":"Предложения с damit и um...zu, B1 · Stellas"}],["$","meta","13",{"name":"twitter:description","content":"Предложения с damit и um...zu: разбор темы уровня B1 с примерами и проверкой. Немецкий для русскоязычных."}],["$","meta","14",{"name":"twitter:image","content":"https://stellasdeutsch-dev.github.io/stellas-demo/og.png"}],["$","meta","15",{"name":"twitter:image:alt","content":"Stellas"}],["$","meta","16",{"name":"twitter:image:width","content":"1200"}],["$","meta","17",{"name":"twitter:image:height","content":"630"}],["$","link","18",{"rel":"icon","href":"/stellas-demo/icon.svg"}],["$","link","19",{"rel":"apple-touch-icon","href":"/stellas-demo/apple-touch-icon.png"}],["$","$L24","20",{}]]
+1c:[["$","title","0",{"children":"Предложения с damit и um...zu, B1 · Stellas"}],["$","meta","1",{"name":"description","content":"Предложения с damit и um...zu: разбор темы уровня B1 с примерами и проверкой. Немецкий для русскоязычных."}],["$","meta","2",{"name":"robots","content":"noindex, nofollow"}],["$","link","3",{"rel":"canonical","href":"https://stellasdeutsch-dev.github.io/stellas-demo/guide/view/g-069/"}],["$","meta","4",{"property":"og:title","content":"Предложения с damit и um...zu, B1 · Stellas"}],["$","meta","5",{"property":"og:description","content":"Предложения с damit и um...zu: разбор темы уровня B1 с примерами и проверкой. Немецкий для русскоязычных."}],["$","meta","6",{"property":"og:url","content":"https://stellasdeutsch-dev.github.io/stellas-demo/guide/view/g-069/"}],["$","meta","7",{"property":"og:image","content":"https://stellasdeutsch-dev.github.io/stellas-demo/og.png"}],["$","meta","8",{"property":"og:image:width","content":"1200"}],["$","meta","9",{"property":"og:image:height","content":"630"}],["$","meta","10",{"property":"og:image:alt","content":"Stellas"}],["$","meta","11",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","12",{"name":"twitter:title","content":"Предложения с damit и um...zu, B1 · Stellas"}],["$","meta","13",{"name":"twitter:description","content":"Предложения с damit и um...zu: разбор темы уровня B1 с примерами и проверкой. Немецкий для русскоязычных."}],["$","meta","14",{"name":"twitter:image","content":"https://stellasdeutsch-dev.github.io/stellas-demo/og.png"}],["$","meta","15",{"name":"twitter:image:alt","content":"Stellas"}],["$","meta","16",{"name":"twitter:image:width","content":"1200"}],["$","meta","17",{"name":"twitter:image:height","content":"630"}],["$","link","18",{"rel":"icon","href":"/stellas-demo/icon.svg"}],["$","link","19",{"rel":"apple-touch-icon","href":"/stellas-demo/apple-touch-icon.png"}],["$","$L23","20",{}]]

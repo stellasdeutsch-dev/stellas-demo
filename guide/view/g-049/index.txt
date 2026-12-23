@@ -1,8 +1,8 @@
 1:"$Sreact.fragment"
-2:"/stellas-demo/_next/static/chunks/01_795soxd_62.js"
-3:"/stellas-demo/_next/static/chunks/1z3kf6rvh31-y.js"
-4:"/stellas-demo/_next/static/chunks/3opnmx6myt6d_.js"
-5:"/stellas-demo/_next/static/chunks/44yjwb-r5m_p4.js"
+2:"/stellas-demo/_next/static/chunks/441en-bm2hag7.js"
+3:"/stellas-demo/_next/static/chunks/0qzywfngz-fsl.js"
+4:"/stellas-demo/_next/static/chunks/0gnxo17ouvyhl.js"
+5:"/stellas-demo/_next/static/chunks/1ecujyrwpuozb.js"
 6:I[32818,["$2","$3","$4","$5"],"TimeTracker"]
 7:I[47168,["$2","$3","$4","$5"],"LiveProvider"]
 8:I[77511,["$2","$3","$4","$5"],"default"]
@@ -20,50 +20,36 @@ d:I[45844,["$2","$3","$4","$5"],"SiteSearch"]
 1d:"/stellas-demo/_next/static/chunks/2_k8b0b3vhuty.js"
 1e:I[63491,["$2","$3","$4","$5","$1d"],"default"]
 :HL["/stellas-demo/_next/static/chunks/1-g1bichyt2uf.css","style"]
-:HL["/stellas-demo/_next/static/chunks/2h1v57pmg80rl.css","style"]
+:HL["/stellas-demo/_next/static/chunks/07_lr4c19xzp3.css","style"]
 :HC["/",""]
 f:X
-12:[["children",{"s":"__PAGE__","h":512,"d":{"r":["$","$1","c",{"children":["$L13",[["$","script","script-0",{"src":"/stellas-demo/_next/static/chunks/10whc6571vs1u.js","async":true,"nonce":"$undefined"}],["$","script","script-1",{"src":"/stellas-demo/_next/static/chunks/1ia-xk5q4kmim.js","async":true,"nonce":"$undefined"}],["$","script","script-2",{"src":"/stellas-demo/_next/static/chunks/18xzczm6sju71.js","async":true,"nonce":"$undefined"}]],["$","$L14",null,{"children":["$","$15",null,{"name":"Next.MetadataOutlet","children":"$@16"}]}]]}],"p":false,"v":null}}]]
+12:[["children",{"s":"__PAGE__","h":512,"d":{"r":["$","$1","c",{"children":["$L13",[["$","script","script-0",{"src":"/stellas-demo/_next/static/chunks/0ze9xb2t81h2h.js","async":true,"nonce":"$undefined"}],["$","script","script-1",{"src":"/stellas-demo/_next/static/chunks/0fw9jbqk9x4lr.js","async":true,"nonce":"$undefined"}],["$","script","script-2",{"src":"/stellas-demo/_next/static/chunks/2_-62zhylf8_r.js","async":true,"nonce":"$undefined"}]],["$","$L14",null,{"children":["$","$15",null,{"name":"Next.MetadataOutlet","children":"$@16"}]}]]}],"p":false,"v":null}}]]
 11:[["children",{"s":{"n":"id","t":"d","k":"g-049","s":[]},"h":512,"d":{"r":["$","$1","c",{"children":[null,["$","$L8",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$Lb",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":"$f"},"c":"$Q12"}]]
 10:[["children",{"s":"view","h":512,"d":{"r":["$","$1","c",{"children":[null,["$","$L8",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$Lb",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":"$f"},"c":"$Q11"}]]
 e:[["children",{"s":"guide","h":512,"d":{"r":["$","$1","c",{"children":[null,["$","$L8",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$Lb",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":"$f"},"c":"$Q10"}]]
-0:{"P":null,"c":["","guide","view","g-049",""],"q":"","i":false,"t":{"t":{"s":"","h":528,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/stellas-demo/_next/static/chunks/1-g1bichyt2uf.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","link","1",{"rel":"stylesheet","href":"/stellas-demo/_next/static/chunks/2h1v57pmg80rl.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","script","script-0",{"src":"/stellas-demo/_next/static/chunks/01_795soxd_62.js","async":true,"nonce":"$undefined"}],["$","script","script-1",{"src":"/stellas-demo/_next/static/chunks/1z3kf6rvh31-y.js","async":true,"nonce":"$undefined"}],["$","script","script-2",{"src":"/stellas-demo/_next/static/chunks/3opnmx6myt6d_.js","async":true,"nonce":"$undefined"}],["$","script","script-3",{"src":"/stellas-demo/_next/static/chunks/44yjwb-r5m_p4.js","async":true,"nonce":"$undefined"}]],["$","html",null,{"lang":"ru","data-brand":"stellas","children":["$","body",null,{"children":[["$","$L6",null,{}],["$","$L7",null,{"children":["$","$L8",null,{"parallelRouterKey":"children","error":"$a","errorStyles":[],"errorScripts":[["$","script","script-0",{"src":"/stellas-demo/_next/static/chunks/3zs1iga1tih_5.js","async":true,"nonce":"$undefined"}]],"template":["$","$Lb",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[["$","div",null,{"className":"relative flex min-h-dvh flex-col items-center justify-center gap-16 px-16 py-24","children":[["$","div",null,{"aria-hidden":true,"className":"fixed inset-0 -z-10 bg-(image:--gradient-app)"}],["$","main",null,{"className":"flex w-full max-w-(--grid-narrow) flex-col gap-16","children":[["$","div",null,{"className":"flex flex-wrap items-center justify-between gap-12","children":[["$","span",null,{"className":"flex items-center gap-12","children":[["$","span",null,{"aria-hidden":true,"className":"flex size-[30px] shrink-0 items-center justify-center rounded-sm bg-accent text-small-strong text-on-accent","children":"S"}],["$","span",null,{"className":"text-body-strong","children":"Stellas"}]]}],null]}],["$","section",null,{"className":"flex min-w-0 flex-col gap-12 rounded-lg p-20 md:p-24 bg-surface shadow-[inset_0_0_0_1px_var(--border-card)]","children":[["$","div",null,{"className":"flex flex-col gap-8","children":["$undefined",["$","h1",null,{"className":"text-h1","children":"Такой страницы нет"}],false,["$","p",null,{"className":"card-description text-body text-secondary","children":"Возможно, ссылка устарела."}]]}],["$","$Lc",null,{"href":"/plan","className":"inline-flex h-[46px] items-center justify-center gap-8 rounded-button text-center text-body-strong transition-[color,background-color,scale] active:scale-[0.97] btn-primary bg-accent px-20 text-on-accent hover:bg-accent-hover w-full","children":["$undefined","К плану"]}]]}]]}]]}],[]],"forbidden":"$undefined","unauthorized":"$undefined"}]}],["$","$Ld",null,{}]]}]}]]}],"p":false,"v":null},"c":"$Qe"},"h":{"r":["$","$1","h",{"children":[null,["$","$L18",null,{"children":"$L19"}],["$","$L1b",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$15",null,{"name":"Next.Metadata","children":"$L1c"}]}],null]}],null]}],"p":false,"v":null}},"m":"$undefined","G":["$1e",[["$","link","0",{"rel":"stylesheet","href":"/stellas-demo/_next/static/chunks/1-g1bichyt2uf.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","link","1",{"rel":"stylesheet","href":"/stellas-demo/_next/static/chunks/2h1v57pmg80rl.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]]],"S":true,"r":"$undefined","s":"$undefined","a":"$undefined","l":"$undefined","p":"$undefined","d":"$undefined","b":"O3UoYSt4Cok-hs8TSqFBY"}
-1f:"/stellas-demo/_next/static/chunks/10whc6571vs1u.js"
-20:"/stellas-demo/_next/static/chunks/1ia-xk5q4kmim.js"
-21:"/stellas-demo/_next/static/chunks/18xzczm6sju71.js"
+0:{"P":null,"c":["","guide","view","g-049",""],"q":"","i":false,"t":{"t":{"s":"","h":528,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/stellas-demo/_next/static/chunks/1-g1bichyt2uf.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","link","1",{"rel":"stylesheet","href":"/stellas-demo/_next/static/chunks/07_lr4c19xzp3.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","script","script-0",{"src":"/stellas-demo/_next/static/chunks/441en-bm2hag7.js","async":true,"nonce":"$undefined"}],["$","script","script-1",{"src":"/stellas-demo/_next/static/chunks/0qzywfngz-fsl.js","async":true,"nonce":"$undefined"}],["$","script","script-2",{"src":"/stellas-demo/_next/static/chunks/0gnxo17ouvyhl.js","async":true,"nonce":"$undefined"}],["$","script","script-3",{"src":"/stellas-demo/_next/static/chunks/1ecujyrwpuozb.js","async":true,"nonce":"$undefined"}]],["$","html",null,{"lang":"ru","data-brand":"stellas","children":["$","body",null,{"children":[["$","$L6",null,{}],["$","$L7",null,{"children":["$","$L8",null,{"parallelRouterKey":"children","error":"$a","errorStyles":[],"errorScripts":[["$","script","script-0",{"src":"/stellas-demo/_next/static/chunks/3zs1iga1tih_5.js","async":true,"nonce":"$undefined"}]],"template":["$","$Lb",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[["$","div",null,{"className":"relative flex min-h-dvh flex-col items-center justify-center gap-16 px-16 py-24","children":[["$","div",null,{"aria-hidden":true,"className":"fixed inset-0 -z-10 bg-(image:--gradient-app)"}],["$","main",null,{"className":"flex w-full max-w-(--grid-narrow) flex-col gap-16","children":[["$","div",null,{"className":"flex flex-wrap items-center justify-between gap-12","children":[["$","span",null,{"className":"flex items-center gap-12","children":[["$","span",null,{"aria-hidden":true,"className":"flex size-[30px] shrink-0 items-center justify-center rounded-sm bg-accent text-small-strong text-on-accent","children":"S"}],["$","span",null,{"className":"text-body-strong","children":"Stellas"}]]}],null]}],["$","section",null,{"className":"flex min-w-0 flex-col gap-12 rounded-lg p-20 md:p-24 bg-surface shadow-[inset_0_0_0_1px_var(--border-card)]","children":[["$","div",null,{"className":"flex flex-col gap-8","children":["$undefined",["$","h1",null,{"className":"text-h1","children":"Такой страницы нет"}],false,["$","p",null,{"className":"card-description text-body text-secondary","children":"Возможно, ссылка устарела."}]]}],["$","$Lc",null,{"href":"/plan","className":"inline-flex h-[46px] items-center justify-center gap-8 rounded-button text-center text-body-strong transition-[color,background-color,scale] active:scale-[0.97] btn-primary bg-accent px-20 text-on-accent hover:bg-accent-hover w-full","children":["$undefined","К плану"]}]]}]]}]]}],[]],"forbidden":"$undefined","unauthorized":"$undefined"}]}],["$","$Ld",null,{}]]}]}]]}],"p":false,"v":null},"c":"$Qe"},"h":{"r":["$","$1","h",{"children":[null,["$","$L18",null,{"children":"$L19"}],["$","$L1b",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$15",null,{"name":"Next.Metadata","children":"$L1c"}]}],null]}],null]}],"p":false,"v":null}},"m":"$undefined","G":["$1e",[["$","link","0",{"rel":"stylesheet","href":"/stellas-demo/_next/static/chunks/1-g1bichyt2uf.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","link","1",{"rel":"stylesheet","href":"/stellas-demo/_next/static/chunks/07_lr4c19xzp3.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]]],"S":true,"r":"$undefined","s":"$undefined","a":"$undefined","l":"$undefined","p":"$undefined","d":"$undefined","b":"2mFw7GLoQcn6nN4eLVKc-"}
+1f:"/stellas-demo/_next/static/chunks/0ze9xb2t81h2h.js"
+20:"/stellas-demo/_next/static/chunks/0fw9jbqk9x4lr.js"
+21:"/stellas-demo/_next/static/chunks/2_-62zhylf8_r.js"
 22:I[343,["$2","$3","$4","$5","$1f","$20","$21"],"GuideView"]
 f:C
-23:T33e5,<div class="guide-media"><a href="https://gemini.google.com/share/8592e78e461b" target="_blank" rel="noopener noreferrer">Разбор в чате Gemini</a></div>
+23:T338e,<div class="guide-media"><a href="https://gemini.google.com/share/8592e78e461b" target="_blank" rel="noopener noreferrer">Разбор в чате Gemini</a></div>
 
-
-
-
-
-<div class="guide-callout">
-
-
-<p>Stellas - онлайн курсы немецкого языка</p>
-</div>
-
-
-
-<p>Устали говорить, как немецкий робот? Союзы в немецком языке помогут добавить выразительности и разнообразия в вашу речь и письменные тексты. Они позволяют связать предложения между собой, делая их более живыми. Вместо сухих высказываний вроде: <i>«Ich spreche Deutsch. Deutsche Grammatik ist sehr schwer.»</i> (<i>«Я говорю по-немецки. Немецкая грамматика очень сложная.»</i>) — вы сможете объединить их в одно плавное предложение.</p>
-<p>В этом гайде мы разберем, зачем нужны союзы и как их использовать в повседневной речи.</p>
+<p>Устали говорить, как немецкий робот? Союзы в немецком языке помогут добавить выразительности и разнообразия в вашу речь и письменные тексты. Они позволяют связать предложения между собой, делая их более живыми. Вместо сухих высказываний вроде: <i>“Ich spreche Deutsch. Deutsche Grammatik ist sehr schwer.”</i> (<i>“Я говорю по-немецки. Немецкая грамматика очень сложная.”</i>): вы сможете объединить их в одно плавное предложение.</p>
+<p>В этом гайде мы разберем, зачем нужны союзы и как их использовать в повседневной речи.</p>
 <hr>
 <h2><b>Как использовать союзы в немецком языке?</b></h2>
 <p>Без союзов многие предложения звучали бы скучно.</p>
 <p>Союзы используются для соединения двух предложений, фраз или частей предложения, чтобы сделать их более понятными. Некоторые распространенные немецкие союзы: <i>sondern</i>, <i>wenn</i>, <i>als</i>, <i>weil</i>, <i>und</i> и <i>oder</i>.</p>
 <p>Пример:</p>
 <ul>
-<li><b>Два предложения без союза:</b><i>Ich ging ins Kino. Ich liebe es, neue Filme zu schauen.</i><br>(<i>Я пошел в кино. Я люблю смотреть новые фильмы.</i>)</li>
-<li><b>Одно предложение с союзом:</b><i>Ich ging ins Kino, weil ich es liebe, neue Filme zu schauen.</i><br>(<i>Я пошел в кино, потому что люблю смотреть новые фильмы.</i>)</li>
+<li><b>Два предложения без союза:</b><i>Ich ging ins Kino. Ich liebe es, neue Filme zu schauen.</i><br>(<i>Я пошел в кино. Я люблю смотреть новые фильмы.</i>)</li>
+<li><b>Одно предложение с союзом:</b><i>Ich ging ins Kino, weil ich es liebe, neue Filme zu schauen.</i><br>(<i>Я пошел в кино, потому что люблю смотреть новые фильмы.</i>)</li>
 </ul>
-<p><b>Хорошая новость:</b> союзы не склоняются в немецком языке. Это значит, что они не зависят от рода, числа или падежа. Меньше правил — проще учить! 😊</p>
+<p><b>Хорошая новость:</b> союзы не склоняются в немецком языке. Это значит, что они не зависят от рода, числа или падежа. Меньше правил - проще учить!</p>
 <hr>
 <h3><b>Список немецких союзов</b></h3>
-<div class="guide-table"><table> <tr> <td> <b>Немецкий союз</b> </td> <td> <b>Перевод на русский</b> </td> </tr> <tr> <td> <b>und</b> </td> <td> и </td> </tr> <tr> <td> <b>oder</b> </td> <td> или </td> </tr> <tr> <td> <b>aber</b> </td> <td> но </td> </tr> <tr> <td> <b>denn</b> </td> <td> потому что </td> </tr> <tr> <td> <b>weil</b> </td> <td> потому что </td> </tr> <tr> <td> <b>obwohl</b> </td> <td> хотя </td> </tr> <tr> <td> <b>wenn</b> </td> <td> если/когда </td> </tr> <tr> <td> <b>als</b> </td> <td> когда/как </td> </tr> <tr> <td> <b>nachdem</b> </td> <td> после того как </td> </tr> <tr> <td> <b>bevor</b> </td> <td> прежде чем/до того как </td> </tr> <tr> <td> <b>solange</b> </td> <td> пока/до тех пор, пока </td> </tr> <tr> <td> <b>damit</b> </td> <td> чтобы </td> </tr> <tr> <td> <b>falls</b> </td> <td> в случае, если </td> </tr> <tr> <td> <b>während</b> </td> <td> пока/во время </td> </tr> <tr> <td> <b>seit</b> </td> <td> с тех пор как/с момента </td> </tr> <tr> <td> <b>bis</b> </td> <td> до/пока </td> </tr> <tr> <td> <b>da</b> </td> <td> так как/поскольку/поэтому </td> </tr> <tr> <td> <b>entweder…oder</b> </td> <td> либо…либо </td> </tr> <tr> <td> <b>weder…noch</b> </td> <td> ни…ни </td> </tr> </table></div>
-
-
+<div class="guide-table" tabindex="0" role="region" aria-label="Таблица"><table> <tr> <td> <b>Немецкий союз</b> </td> <td> <b>Перевод на русский</b> </td> </tr> <tr> <td> <b>und</b> </td> <td> и </td> </tr> <tr> <td> <b>oder</b> </td> <td> или </td> </tr> <tr> <td> <b>aber</b> </td> <td> но </td> </tr> <tr> <td> <b>denn</b> </td> <td> потому что </td> </tr> <tr> <td> <b>weil</b> </td> <td> потому что </td> </tr> <tr> <td> <b>obwohl</b> </td> <td> хотя </td> </tr> <tr> <td> <b>wenn</b> </td> <td> если/когда </td> </tr> <tr> <td> <b>als</b> </td> <td> когда/как </td> </tr> <tr> <td> <b>nachdem</b> </td> <td> после того как </td> </tr> <tr> <td> <b>bevor</b> </td> <td> прежде чем/до того как </td> </tr> <tr> <td> <b>solange</b> </td> <td> пока/до тех пор, пока </td> </tr> <tr> <td> <b>damit</b> </td> <td> чтобы </td> </tr> <tr> <td> <b>falls</b> </td> <td> в случае, если </td> </tr> <tr> <td> <b>während</b> </td> <td> пока/во время </td> </tr> <tr> <td> <b>seit</b> </td> <td> с тех пор как/с момента </td> </tr> <tr> <td> <b>bis</b> </td> <td> до/пока </td> </tr> <tr> <td> <b>da</b> </td> <td> так как/поскольку </td> </tr> <tr> <td> <b>entweder…oder</b> </td> <td> либо…либо </td> </tr> <tr> <td> <b>weder…noch</b> </td> <td> ни…ни </td> </tr> </table></div>
 
 <hr>
 <h3><b>Сочинительные союзы</b></h3>
@@ -74,15 +60,15 @@ f:C
 
 <ul>
 <li><i>Ich bin zuhause und mache Hausaufgaben.</i></li>
-<li>(<i>Я дома и делаю домашние задания.</i>)</p></li>
+<li>(<i>Я дома и делаю домашние задания.</i>)</p></li>
 </ul>
-<p>Если подлежащее (<i>ich</i>) в обоих частях предложения одинаковое, его можно не повторять во второй части. То же самое касается идентичных глаголов.</p>
+<p>Если подлежащее (<i>ich</i>) в обеих частях предложения одинаковое, его можно не повторять во второй части. То же самое касается идентичных глаголов.</p>
 <p>
 Вы можете сказать так:
 
 <ul>
 <li><i>Ich bin gerade unterwegs und ich bin nicht zuhause.</i></li>
-<li>(<i>Я сейчас в дороге, и я не дома.</i>)</p></li>
+<li>(<i>Я сейчас в дороге, и я не дома.</i>)</p></li>
 </ul>
 <p>
 Или сократить:
@@ -95,7 +81,7 @@ f:C
 
 <ul>
 <li><i>Ich bin zuhause, da ich Hausaufgaben machen und lernen muss.</i></li>
-<li>(<i>Я дома, потому что мне нужно делать домашнюю работу и учиться.</i>)</p></li>
+<li>(<i>Я дома, потому что мне нужно делать домашнюю работу и учиться.</i>)</p></li>
 </ul>
 <hr>
 <h3><b>Подчинительные союзы</b></h3>
@@ -104,11 +90,8 @@ f:C
 <p>Так как придаточное предложение вводится подчинительным союзом, союз всегда стоит перед самим предложением. В отличие от сочинительных союзов, подчинительные союзы меняют структуру предложения, которая становится следующей:</p>
 <div class="guide-callout">
 
-
 <h2><b>союз + подлежащее + остальная часть предложения + сказуемое</b></h2>
 </div>
-
-
 
 <p>
 Пример:
@@ -119,7 +102,7 @@ f:C
 </ul>
 <hr>
 <h3><b>Разница между </b><i><b>dass</b></i><b> и </b><i><b>das</b></i></h3>
-<p>Грамматика немецкого языка может быть довольно запутанной из-за множества исключений. Использование союзов — тема, которая может вызвать трудности даже у носителей языка и продвинутых учащихся.</p>
+<p>Грамматика немецкого языка может быть довольно запутанной из-за множества исключений. Использование союзов: тема, которая может вызвать трудности даже у носителей языка и продвинутых учащихся.</p>
 <p>Особенно сложно бывает различить подчинительный союз <i>dass</i> и относительное местоимение <i>das</i>, которое используется для введения относительных придаточных предложений.</p>
 <p><b>Относительные местоимения</b> (<i>der, die, das</i>) используются для описания людей, животных и предметов. Например:</p>
 <p><i>Die Katze, die auf dem Baum sitzt, gehört meinem Nachbarn.</i></p>
@@ -135,13 +118,9 @@ f:C
 <li><b>Сочинительные союзы</b> в основном соединяют главные предложения, не влияя на их структуру.</li>
 <li><b>Подчинительные союзы</b>, напротив, изменяют структуру придаточного предложения, которое они вводят.</li>
 </ul>
-<p>Теперь вы вооружены знаниями, чтобы использовать союзы и создавать более естественные и выразительные предложения на немецком языке! 😊</p>
+<p>Теперь вы вооружены знаниями, чтобы использовать союзы и создавать более естественные и выразительные предложения на немецком языке!</p>
 <h3>Видео</h3>
 <div class="guide-media"><a href="https://youtu.be/V1JF9PH-csM?si=kf3Fda_3JSYQ--zP" target="_blank" rel="noopener noreferrer">Смотреть видео на YouTube</a></div>
-
-
-
-
 
 <h3>Упражнение: Соедините предложения с правильными союзами</h3>
 <p>Выберите подходящий союз (<b>und, oder, aber, denn, weil, obwohl, wenn, als, nachdem, bevor, solange, damit, falls, während, seit, bis, da, entweder…oder, weder…noch</b>) и составьте одно предложение.</p>
@@ -178,7 +157,7 @@ f:C
 </ul>
 </li>
 <li><b>Obwohl ich müde war, habe ich meine Hausaufgaben gemacht.</b><ul>
-<li><i>Объяснение:</i> Подчинительный союз <b>obwohl</b> выражает уступку → глагол в конце придаточного предложения, главный предложение после запятой.</li>
+<li><i>Объяснение:</i> Подчинительный союз <b>obwohl</b> выражает уступку → глагол в конце придаточного предложения, главное предложение после запятой.</li>
 </ul>
 </li>
 <li><b>Entweder du kommst oder du bleibst zu Hause.</b><ul>
@@ -186,7 +165,7 @@ f:C
 </ul>
 </li>
 </ol>
-</details>13:["$","$L22",null,{"id":"g-049","guide":{"title":"Союзы в немецком языке","kind":"grammar","level":"A2","html":"$23","materials":[],"meta":"Недели 19–21"}}]
+</details>13:["$","$L22",null,{"id":"g-049","guide":{"title":"Союзы в немецком языке","kind":"grammar","level":"A2","html":"$23","materials":[],"meta":"Недели 19–21"},"next":{"title":"Союзы: дополнение","href":"/guide/view/g-050"}}]
 19:[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1, viewport-fit=cover"}]]
 24:I[5634,["$2","$3","$4","$5"],"IconMark"]
 16:null

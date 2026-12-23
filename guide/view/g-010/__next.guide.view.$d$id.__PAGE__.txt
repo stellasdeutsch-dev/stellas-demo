@@ -1,8 +1,8 @@
 1:"$Sreact.fragment"
-2:"/stellas-demo/_next/static/chunks/01_795soxd_62.js"
-3:"/stellas-demo/_next/static/chunks/1z3kf6rvh31-y.js"
-4:"/stellas-demo/_next/static/chunks/3opnmx6myt6d_.js"
-5:"/stellas-demo/_next/static/chunks/44yjwb-r5m_p4.js"
+2:"/stellas-demo/_next/static/chunks/441en-bm2hag7.js"
+3:"/stellas-demo/_next/static/chunks/0qzywfngz-fsl.js"
+4:"/stellas-demo/_next/static/chunks/0gnxo17ouvyhl.js"
+5:"/stellas-demo/_next/static/chunks/1ecujyrwpuozb.js"
 6:I[32818,["$2","$3","$4","$5"],"TimeTracker"]
 7:I[47168,["$2","$3","$4","$5"],"LiveProvider"]
 8:I[77511,["$2","$3","$4","$5"],"default"]
@@ -11,9 +11,9 @@ a:I[58298,["$2","$3","$4","$5","$9"],"default"]
 b:I[82787,["$2","$3","$4","$5"],"default"]
 c:I[64482,["$2","$3","$4","$5"],""]
 d:I[45844,["$2","$3","$4","$5"],"SiteSearch"]
-18:"/stellas-demo/_next/static/chunks/10whc6571vs1u.js"
-19:"/stellas-demo/_next/static/chunks/1ia-xk5q4kmim.js"
-1a:"/stellas-demo/_next/static/chunks/18xzczm6sju71.js"
+18:"/stellas-demo/_next/static/chunks/0ze9xb2t81h2h.js"
+19:"/stellas-demo/_next/static/chunks/0fw9jbqk9x4lr.js"
+1a:"/stellas-demo/_next/static/chunks/2_-62zhylf8_r.js"
 1b:I[343,["$2","$3","$4","$5","$18","$19","$1a"],"GuideView"]
 22:"ViewportBoundary"
 23:I[26441,["$2","$3","$4","$5"],"$22"]
@@ -21,25 +21,13 @@ d:I[45844,["$2","$3","$4","$5"],"SiteSearch"]
 25:I[26441,["$2","$3","$4","$5"],"$24"]
 26:"$Sreact.suspense"
 :HL["/stellas-demo/_next/static/chunks/1-g1bichyt2uf.css","style"]
-:HL["/stellas-demo/_next/static/chunks/2h1v57pmg80rl.css","style"]
+:HL["/stellas-demo/_next/static/chunks/07_lr4c19xzp3.css","style"]
 f:X
 12:X
 12:C
-1c:T4817,<h2>Артикли в немецком языке</h2><div class="guide-media"><a href="https://gemini.google.com/share/0499a8d372d5" target="_blank" rel="noopener noreferrer">Разбор в чате Gemini</a></div>
+1c:T46f3,<h2>Артикли в немецком языке</h2><div class="guide-media"><a href="https://gemini.google.com/share/0499a8d372d5" target="_blank" rel="noopener noreferrer">Разбор в чате Gemini</a></div>
 
-
-
-
-
-<div class="guide-callout">
-
-
-<p>Stellas - онлайн курсы немецкого</p>
-</div>
-
-
-
-<p>В немецком языке не бывает просто &quot;стола&quot; или &quot;дерева&quot;. Это либо <i>ein Tisch</i> (какой-то стол), либо <i>der Tisch</i> (тот самый стол). Вот почему артикли — это неотъемлемая часть языка, и их правильное использование требует понимания и практики.</p>
+<p>В немецком языке не бывает просто &quot;стола&quot; или &quot;дерева&quot;. Это либо <i>ein Tisch</i> (какой-то стол), либо <i>der Tisch</i> (тот самый стол). Вот почему артикли это неотъемлемая часть языка, и их правильное использование требует понимания и практики.</p>
 <hr>
 <h2><b>Виды артиклей в немецком языке</b></h2>
 <ol>
@@ -56,88 +44,84 @@ f:X
 <hr>
 <h2><b>Склонение артиклей</b></h2>
 <h3>Определённые артикли:</h3>
-<div class="guide-table"><table> <tr> <td> <b>Род</b> </td> <td> <b>Nominativ</b> </td> <td> <b>Akkusativ</b> </td> <td> <b>Dativ</b> </td> <td> <b>Genitiv</b> </td> </tr> <tr> <td> Мужской (<b>m</b>) </td> <td> der </td> <td> den </td> <td> dem </td> <td> des </td> </tr> <tr> <td> Средний (<b>n</b>) </td> <td> das </td> <td> das </td> <td> dem </td> <td> des </td> </tr> <tr> <td> Женский (<b>f</b>) </td> <td> die </td> <td> die </td> <td> der </td> <td> der </td> </tr> <tr> <td> Множественное число </td> <td> die </td> <td> die </td> <td> den </td> <td> der </td> </tr> </table></div>
-
-
+<div class="guide-table" tabindex="0" role="region" aria-label="Таблица"><table> <tr> <td> <b>Род</b> </td> <td> <b>Nominativ</b> </td> <td> <b>Akkusativ</b> </td> <td> <b>Dativ</b> </td> <td> <b>Genitiv</b> </td> </tr> <tr> <td> Мужской (<b>m</b>) </td> <td> der </td> <td> den </td> <td> dem </td> <td> des </td> </tr> <tr> <td> Средний (<b>n</b>) </td> <td> das </td> <td> das </td> <td> dem </td> <td> des </td> </tr> <tr> <td> Женский (<b>f</b>) </td> <td> die </td> <td> die </td> <td> der </td> <td> der </td> </tr> <tr> <td> Множественное число </td> <td> die </td> <td> die </td> <td> den </td> <td> der </td> </tr> </table></div>
 
 <h3>Неопределённые артикли:</h3>
-<div class="guide-table"><table> <tr> <td> <b>Род</b> </td> <td> <b>Nominativ</b> </td> <td> <b>Akkusativ</b> </td> <td> <b>Dativ</b> </td> <td> <b>Genitiv</b> </td> </tr> <tr> <td> Мужской (<b>m</b>) </td> <td> ein </td> <td> einen </td> <td> einem </td> <td> eines </td> </tr> <tr> <td> Средний (<b>n</b>) </td> <td> ein </td> <td> ein </td> <td> einem </td> <td> eines </td> </tr> <tr> <td> Женский (<b>f</b>) </td> <td> eine </td> <td> eine </td> <td> einer </td> <td> einer </td> </tr> <tr> <td> Множественное число </td> <td> — </td> <td> — </td> <td> — </td> <td> — </td> </tr> </table></div>
-
-
+<div class="guide-table" tabindex="0" role="region" aria-label="Таблица"><table> <tr> <td> <b>Род</b> </td> <td> <b>Nominativ</b> </td> <td> <b>Akkusativ</b> </td> <td> <b>Dativ</b> </td> <td> <b>Genitiv</b> </td> </tr> <tr> <td> Мужской (<b>m</b>) </td> <td> ein </td> <td> einen </td> <td> einem </td> <td> eines </td> </tr> <tr> <td> Средний (<b>n</b>) </td> <td> ein </td> <td> ein </td> <td> einem </td> <td> eines </td> </tr> <tr> <td> Женский (<b>f</b>) </td> <td> eine </td> <td> eine </td> <td> einer </td> <td> einer </td> </tr> <tr> <td> Множественное число </td> <td> - </td> <td> - </td> <td> - </td> <td> - </td> </tr> </table></div>
 
 <hr>
 <h3><b>Когда использовать определённый или неопределённый артикль?</b></h3>
-<h3><b>1️⃣ Определённый артикль (der, die, das):</b></h3>
+<h3><b>1. Определённый артикль (der, die, das):</b></h3>
 <p>Используется, когда:</p>
 <ul>
 <li>Предмет уже известен или упоминался ранее:<p>
-<i>Ich habe ein Buch. Das Buch ist interessant.</i> — У меня есть книга. Эта книга интересная.
+<i>Ich habe ein Buch. Das Buch ist interessant.</i> У меня есть книга. Эта книга интересная.
 </p></li>
 <li>Речь идёт о чём-то конкретном или уникальном:<p>
-<i>Die Sonne scheint.</i> — Солнце светит.
+<i>Die Sonne scheint.</i> Солнце светит.
 </p></li>
 <li>При указании на совокупность или обобщение:<p>
-<i>Der Mensch ist, was er isst.</i> — Человек — это то, что он ест.
+<i>Der Mensch ist, was er isst.</i> Человек это то, что он ест.
 </p></li>
 </ul>
 <hr>
-<h3><b>2️⃣ Неопределённый артикль (ein, eine):</b></h3>
+<h3><b>2. Неопределённый артикль (ein, eine):</b></h3>
 <p>Используется, когда:</p>
 <ul>
 <li>Предмет упоминается впервые:<p>
-<i>Ich habe eine Idee!</i> — У меня есть идея!
+<i>Ich habe eine Idee!</i> У меня есть идея!
 </p></li>
-<li>В значении &quot;один из&quot;:<p>
-<i>Ich kenne ein gutes Restaurant.</i> — Я знаю один хороший ресторан.
+<li>В значении &quot;один из&quot;:<p>
+<i>Ich kenne ein gutes Restaurant.</i> Я знаю один хороший ресторан.
 </p></li>
-<li>С глаголами <i>haben, brauchen, es gibt</i>:<p>
-<i>Es gibt ein Problem.</i> — Есть одна проблема.
+<li>С глаголами <i>haben, brauchen, es gibt</i>:<p>
+<i>Es gibt ein Problem.</i> Есть одна проблема.
 </p>
 
 <p>
-<i>Wir brauchen eine Lösung.</i> — Нам нужно решение.
+<i>Wir brauchen eine Lösung.</i> Нам нужно решение.
 </p></li>
-<li>В сравнениях с союзом <b>wie</b> (как):<p>
-<i>Er ist stark wie ein Löwe.</i> — Он силён, как лев.
+<li>В сравнениях с союзом <b>wie</b> (как):<p>
+<i>Er ist stark wie ein Löwe.</i> Он силён, как лев.
 </p></li>
 </ul>
 <hr>
 <h3><b>Когда артикль не нужен?</b></h3>
 <ol>
 <li><b>Род занятий, профессии, национальности:</b><p>
-<i>Ich bin Lehrer.</i> — Я учитель.
+<i>Ich bin Lehrer.</i> Я учитель.
 </p>
 
 <p>
-<i>Sie arbeitet als Ärztin.</i> — Она работает врачом.
+<i>Sie arbeitet als Ärztin.</i> Она работает врачом.
 </p></li>
 <li><b>Чувства, вещества, материалы, абстрактные понятия:</b><p>
-<i>Ich habe Hunger.</i> — Я голоден.
+<i>Ich habe Hunger.</i> Я голоден.
 </p>
 
 <p>
-<i>Die Tasche ist aus Leder.</i> — Сумка из кожи.
+<i>Die Tasche ist aus Leder.</i> Сумка из кожи.
 </p></li>
 <li><b>Обобщения и не поддающиеся исчислению понятия:</b><p>
-<i>Die Deutschen trinken Bier.</i> — Немцы пьют пиво.
+<i>Die Deutschen trinken Bier.</i> Немцы пьют пиво.
 </p>
 
 <p>
-<i>Jeder Mensch braucht Liebe.</i> — Каждому человеку нужна любовь.
+<i>Jeder Mensch braucht Liebe.</i> Каждому человеку нужна любовь.
 </p></li>
 <li><b>Газетные заголовки, команды, телеграммы:</b><p>
-<i>Hände hoch!</i> — Руки вверх!
+<i>Hände hoch!</i> Руки вверх!
 </p>
 
 <p>
-<i>Haus zu verkaufen.</i> — Продаётся дом.
+<i>Haus zu verkaufen.</i> Продаётся дом.
 </p></li>
 <li><b>Названия времён суток и дней недели:</b><p>
-<i>Es ist Abend.</i> — Вечер.
+<i>Es ist Abend.</i> Вечер.
 </p>
 
 <p>
-<i>Heute ist Mittwoch.</i> — Сегодня среда.
+<i>Heute ist Mittwoch.</i> Сегодня среда.
 </p></li>
 </ol>
 <hr>
@@ -149,7 +133,7 @@ f:X
 </p>
 
 <p>
-<i>Auf Klaus ist Verlass.</i> — На Клауса можно положиться.
+<i>Auf Klaus ist Verlass.</i> На Клауса можно положиться.
 </p>
 
 <p>
@@ -157,7 +141,7 @@ f:X
 </p>
 
 <p>
-<i>Weißt du, wo der Klaus ist?</i> — Ты знаешь, где этот Клаус?
+<i>Weißt du, wo der Klaus ist?</i> Ты знаешь, где этот Клаус?
 </p></li>
 <li><p><b>Названия стран и городов:</b></p>
 <p>
@@ -165,11 +149,11 @@ f:X
 </p>
 
 <p>
-<i>Ich fliege nach Österreich.</i> — Я лечу в Австрию.
+<i>Ich fliege nach Österreich.</i> Я лечу в Австрию.
 </p>
 
 <p>
-Но есть исключения:
+Но есть исключения:
 </p>
 
 <ul>
@@ -177,54 +161,46 @@ f:X
 <li>Мужской род: <i>der Iran, der Sudan</i>.</li>
 </ul>
 <p>
-С определением или прилагательным артикль добавляется:
+С определением или прилагательным артикль добавляется:
 </p>
 
 <p>
-<i>das schöne Paris</i> — прекрасный Париж.
+<i>das schöne Paris</i> - прекрасный Париж.
 </p></li>
 </ol>
 <hr>
 <h3><b>Полезные примеры</b></h3>
 <ol>
 <li><b>Определённый артикль:</b><p>
-<i>Die Katze schläft.</i> — Эта кошка спит.
+<i>Die Katze schläft.</i> Эта кошка спит.
 </p>
 
 <p>
-<i>Der Tisch ist kaputt.</i> — Этот стол сломан.
+<i>Der Tisch ist kaputt.</i> Этот стол сломан.
 </p></li>
 <li><b>Неопределённый артикль:</b><p>
-<i>Ich sehe eine Katze.</i> — Я вижу кошку.
+<i>Ich sehe eine Katze.</i> Я вижу кошку.
 </p>
 
 <p>
-<i>Da steht ein Mann.</i> — Там стоит мужчина.
+<i>Da steht ein Mann.</i> Там стоит мужчина.
 </p></li>
 <li><b>Без артикля:</b><p>
-<i>Ich bin Student.</i> — Я студент.
+<i>Ich bin Student.</i> Я студент.
 </p>
 
 <p>
-<i>Die Tasche ist aus Stoff.</i> — Сумка из ткани.
+<i>Die Tasche ist aus Stoff.</i> Сумка из ткани.
 </p></li>
 </ol>
 <hr>
 <h3><b>Совет для изучающих</b></h3>
-<p>Для освоения артиклей повторяйте таблицы ежедневно, проговаривайте примеры вслух и составляйте свои предложения. А главное — не бойтесь делать ошибки, потому что практикой вы доведёте использование артиклей до автоматизма!</p>
+<p>Для освоения артиклей повторяйте таблицы ежедневно, проговаривайте примеры вслух и составляйте свои предложения. А главное, не бойтесь делать ошибки, потому что практикой вы доведёте использование артиклей до автоматизма!</p>
 <h3>Видео</h3>
 <div class="guide-media"><a href="https://www.youtube.com/watch?v=1-W5W8R3WV0" target="_blank" rel="noopener noreferrer">Смотреть видео на YouTube</a></div>
 
-
-
-
-
 <h3>Упражнения</h3>
 <div class="guide-media"><a href="https://talkpal.ai/ru/grammar_exercises/artikel-%D1%83%D0%BF%D1%80%D0%B0%D0%B6%D0%BD%D0%B5%D0%BD%D0%B8%D1%8F-%D0%B4%D0%BB%D1%8F-%D0%BD%D0%B5%D0%BC%D0%B5%D1%86%D0%BA%D0%BE%D0%B9-%D0%B3%D1%80%D0%B0%D0%BC%D0%BC%D0%B0%D1%82%D0%B8%D0%BA%D0%B8/" target="_blank" rel="noopener noreferrer">talkpal.ai</a></div>
-
-
-
-
 
 <h2>Упражнение: Определи артикль</h2>
 <p>Вставь правильный артикль (определённый, неопределённый или нулевой) в пропуски:</p>
@@ -243,26 +219,18 @@ f:X
 <hr>
 <h3>Ответы:</h3><details><summary>Показать ответы</summary>
 <ol>
-<li><b>einen</b> — Мужской, Akkusativ, неопределённый, потому что «видеть кого? что?» — Hund.</li>
-<li><b>Die</b> — Женский, Nominativ, определённый, солнце уникальное, уже известное.</li>
-<li><b>eine</b> — Женский, Nominativ, неопределённый, идея упоминается впервые.</li>
-<li><b>—</b> (нулевой) — кофе неисчисляемый, без артикля.</li>
-<li><b>—</b> (нулевой) — профессия, артикль не нужен.</li>
-<li><b>ein, ein</b> — оба неопределённые, предметы упоминаются впервые.</li>
-<li><b>die</b> — Женский, название страны с артиклем.</li>
-<li><b>Die</b> — Женский, Nominativ, определённый, кошка конкретная.</li>
-<li><b>einem</b> — Мужской, Dativ, сравнение с Löwe, употребляется неопределённый артикль.</li>
-<li><b>ein</b> — Средний, Nominativ, неопределённый, одно из множества проблем, упоминается впервые.</li>
+<li><b>einen</b> - Мужской, Akkusativ, неопределённый, потому что “видеть кого? что?” - Hund.</li>
+<li><b>Die</b> - Женский, Nominativ, определённый, солнце уникальное, уже известное.</li>
+<li><b>eine</b> - Женский, Nominativ, неопределённый, идея упоминается впервые.</li>
+<li><b>-</b> (нулевой): кофе неисчисляемый, без артикля.</li>
+<li><b>-</b> (нулевой): профессия, артикль не нужен.</li>
+<li><b>ein, ein</b> - оба неопределённые, предметы упоминаются впервые.</li>
+<li><b>die</b> - Женский, название страны с артиклем.</li>
+<li><b>Die</b> - Женский, Nominativ, определённый, кошка конкретная.</li>
+<li><b>einem</b> - Мужской, Dativ, сравнение с Löwe, употребляется неопределённый артикль.</li>
+<li><b>ein</b> - Средний, Nominativ, неопределённый, одна из множества проблем, упоминается впервые.</li>
 </ol>
-</details><hr><h2>Артикли в немецком языке - Больше</h2><div class="guide-callout">
-
-
-<p>Stellas - онлайн курсы немецкого</p>
-</div>
-
-
-
-<p>В немецком языке не бывает просто &quot;стола&quot; или &quot;дерева&quot;. Это либо <i>ein Tisch</i> (какой-то стол), либо <i>der Tisch</i> (тот самый стол). Вот почему артикли — это неотъемлемая часть языка, и их правильное использование требует понимания и практики.</p>
+</details><hr><h2>Артикли в немецком языке - Больше</h2><p>В немецком языке не бывает просто &quot;стола&quot; или &quot;дерева&quot;. Это либо <i>ein Tisch</i> (какой-то стол), либо <i>der Tisch</i> (тот самый стол). Вот почему артикли это неотъемлемая часть языка, и их правильное использование требует понимания и практики.</p>
 <hr>
 <h2><b>Виды артиклей в немецком языке</b></h2>
 <ol>
@@ -279,88 +247,84 @@ f:X
 <hr>
 <h2><b>Склонение артиклей</b></h2>
 <h3>Определённые артикли:</h3>
-<div class="guide-table"><table> <tr> <td> <b>Род</b> </td> <td> <b>Nominativ</b> </td> <td> <b>Akkusativ</b> </td> <td> <b>Dativ</b> </td> <td> <b>Genitiv</b> </td> </tr> <tr> <td> Мужской (<b>m</b>) </td> <td> der </td> <td> den </td> <td> dem </td> <td> des </td> </tr> <tr> <td> Средний (<b>n</b>) </td> <td> das </td> <td> das </td> <td> dem </td> <td> des </td> </tr> <tr> <td> Женский (<b>f</b>) </td> <td> die </td> <td> die </td> <td> der </td> <td> der </td> </tr> <tr> <td> Множественное число </td> <td> die </td> <td> die </td> <td> den </td> <td> der </td> </tr> </table></div>
-
-
+<div class="guide-table" tabindex="0" role="region" aria-label="Таблица"><table> <tr> <td> <b>Род</b> </td> <td> <b>Nominativ</b> </td> <td> <b>Akkusativ</b> </td> <td> <b>Dativ</b> </td> <td> <b>Genitiv</b> </td> </tr> <tr> <td> Мужской (<b>m</b>) </td> <td> der </td> <td> den </td> <td> dem </td> <td> des </td> </tr> <tr> <td> Средний (<b>n</b>) </td> <td> das </td> <td> das </td> <td> dem </td> <td> des </td> </tr> <tr> <td> Женский (<b>f</b>) </td> <td> die </td> <td> die </td> <td> der </td> <td> der </td> </tr> <tr> <td> Множественное число </td> <td> die </td> <td> die </td> <td> den </td> <td> der </td> </tr> </table></div>
 
 <h3>Неопределённые артикли:</h3>
-<div class="guide-table"><table> <tr> <td> <b>Род</b> </td> <td> <b>Nominativ</b> </td> <td> <b>Akkusativ</b> </td> <td> <b>Dativ</b> </td> <td> <b>Genitiv</b> </td> </tr> <tr> <td> Мужской (<b>m</b>) </td> <td> ein </td> <td> einen </td> <td> einem </td> <td> eines </td> </tr> <tr> <td> Средний (<b>n</b>) </td> <td> ein </td> <td> ein </td> <td> einem </td> <td> eines </td> </tr> <tr> <td> Женский (<b>f</b>) </td> <td> eine </td> <td> eine </td> <td> einer </td> <td> einer </td> </tr> <tr> <td> Множественное число </td> <td> — </td> <td> — </td> <td> — </td> <td> — </td> </tr> </table></div>
-
-
+<div class="guide-table" tabindex="0" role="region" aria-label="Таблица"><table> <tr> <td> <b>Род</b> </td> <td> <b>Nominativ</b> </td> <td> <b>Akkusativ</b> </td> <td> <b>Dativ</b> </td> <td> <b>Genitiv</b> </td> </tr> <tr> <td> Мужской (<b>m</b>) </td> <td> ein </td> <td> einen </td> <td> einem </td> <td> eines </td> </tr> <tr> <td> Средний (<b>n</b>) </td> <td> ein </td> <td> ein </td> <td> einem </td> <td> eines </td> </tr> <tr> <td> Женский (<b>f</b>) </td> <td> eine </td> <td> eine </td> <td> einer </td> <td> einer </td> </tr> <tr> <td> Множественное число </td> <td> - </td> <td> - </td> <td> - </td> <td> - </td> </tr> </table></div>
 
 <hr>
 <h3><b>Когда использовать определённый или неопределённый артикль?</b></h3>
-<h3><b>1️⃣ Определённый артикль (der, die, das):</b></h3>
+<h3><b>1. Определённый артикль (der, die, das):</b></h3>
 <p>Используется, когда:</p>
 <ul>
 <li>Предмет уже известен или упоминался ранее:<p>
-<i>Ich habe ein Buch. Das Buch ist interessant.</i> — У меня есть книга. Эта книга интересная.
+<i>Ich habe ein Buch. Das Buch ist interessant.</i> У меня есть книга. Эта книга интересная.
 </p></li>
 <li>Речь идёт о чём-то конкретном или уникальном:<p>
-<i>Die Sonne scheint.</i> — Солнце светит.
+<i>Die Sonne scheint.</i> Солнце светит.
 </p></li>
 <li>При указании на совокупность или обобщение:<p>
-<i>Der Mensch ist, was er isst.</i> — Человек — это то, что он ест.
+<i>Der Mensch ist, was er isst.</i> Человек это то, что он ест.
 </p></li>
 </ul>
 <hr>
-<h3><b>2️⃣ Неопределённый артикль (ein, eine):</b></h3>
+<h3><b>2. Неопределённый артикль (ein, eine):</b></h3>
 <p>Используется, когда:</p>
 <ul>
 <li>Предмет упоминается впервые:<p>
-<i>Ich habe eine Idee!</i> — У меня есть идея!
+<i>Ich habe eine Idee!</i> У меня есть идея!
 </p></li>
-<li>В значении &quot;один из&quot;:<p>
-<i>Ich kenne ein gutes Restaurant.</i> — Я знаю один хороший ресторан.
+<li>В значении &quot;один из&quot;:<p>
+<i>Ich kenne ein gutes Restaurant.</i> Я знаю один хороший ресторан.
 </p></li>
-<li>С глаголами <i>haben, brauchen, es gibt</i>:<p>
-<i>Es gibt ein Problem.</i> — Есть одна проблема.
+<li>С глаголами <i>haben, brauchen, es gibt</i>:<p>
+<i>Es gibt ein Problem.</i> Есть одна проблема.
 </p>
 
 <p>
-<i>Wir brauchen eine Lösung.</i> — Нам нужно решение.
+<i>Wir brauchen eine Lösung.</i> Нам нужно решение.
 </p></li>
-<li>В сравнениях с союзом <b>wie</b> (как):<p>
-<i>Er ist stark wie ein Löwe.</i> — Он силён, как лев.
+<li>В сравнениях с союзом <b>wie</b> (как):<p>
+<i>Er ist stark wie ein Löwe.</i> Он силён, как лев.
 </p></li>
 </ul>
 <hr>
 <h3><b>Когда артикль не нужен?</b></h3>
 <ol>
 <li><b>Род занятий, профессии, национальности:</b><p>
-<i>Ich bin Lehrer.</i> — Я учитель.
+<i>Ich bin Lehrer.</i> Я учитель.
 </p>
 
 <p>
-<i>Sie arbeitet als Ärztin.</i> — Она работает врачом.
+<i>Sie arbeitet als Ärztin.</i> Она работает врачом.
 </p></li>
 <li><b>Чувства, вещества, материалы, абстрактные понятия:</b><p>
-<i>Ich habe Hunger.</i> — Я голоден.
+<i>Ich habe Hunger.</i> Я голоден.
 </p>
 
 <p>
-<i>Die Tasche ist aus Leder.</i> — Сумка из кожи.
+<i>Die Tasche ist aus Leder.</i> Сумка из кожи.
 </p></li>
 <li><b>Обобщения и не поддающиеся исчислению понятия:</b><p>
-<i>Die Deutschen trinken Bier.</i> — Немцы пьют пиво.
+<i>Die Deutschen trinken Bier.</i> Немцы пьют пиво.
 </p>
 
 <p>
-<i>Jeder Mensch braucht Liebe.</i> — Каждому человеку нужна любовь.
+<i>Jeder Mensch braucht Liebe.</i> Каждому человеку нужна любовь.
 </p></li>
 <li><b>Газетные заголовки, команды, телеграммы:</b><p>
-<i>Hände hoch!</i> — Руки вверх!
+<i>Hände hoch!</i> Руки вверх!
 </p>
 
 <p>
-<i>Haus zu verkaufen.</i> — Продаётся дом.
+<i>Haus zu verkaufen.</i> Продаётся дом.
 </p></li>
 <li><b>Названия времён суток и дней недели:</b><p>
-<i>Es ist Abend.</i> — Вечер.
+<i>Es ist Abend.</i> Вечер.
 </p>
 
 <p>
-<i>Heute ist Mittwoch.</i> — Сегодня среда.
+<i>Heute ist Mittwoch.</i> Сегодня среда.
 </p></li>
 </ol>
 <hr>
@@ -372,7 +336,7 @@ f:X
 </p>
 
 <p>
-<i>Auf Klaus ist Verlass.</i> — На Клауса можно положиться.
+<i>Auf Klaus ist Verlass.</i> На Клауса можно положиться.
 </p>
 
 <p>
@@ -380,7 +344,7 @@ f:X
 </p>
 
 <p>
-<i>Weißt du, wo der Klaus ist?</i> — Ты знаешь, где этот Клаус?
+<i>Weißt du, wo der Klaus ist?</i> Ты знаешь, где этот Клаус?
 </p></li>
 <li><p><b>Названия стран и городов:</b></p>
 <p>
@@ -388,11 +352,11 @@ f:X
 </p>
 
 <p>
-<i>Ich fliege nach Österreich.</i> — Я лечу в Австрию.
+<i>Ich fliege nach Österreich.</i> Я лечу в Австрию.
 </p>
 
 <p>
-Но есть исключения:
+Но есть исключения:
 </p>
 
 <ul>
@@ -400,50 +364,50 @@ f:X
 <li>Мужской род: <i>der Iran, der Sudan</i>.</li>
 </ul>
 <p>
-С определением или прилагательным артикль добавляется:
+С определением или прилагательным артикль добавляется:
 </p>
 
 <p>
-<i>das schöne Paris</i> — прекрасный Париж.
+<i>das schöne Paris</i> - прекрасный Париж.
 </p></li>
 </ol>
 <hr>
 <h3><b>Полезные примеры</b></h3>
 <ol>
 <li><b>Определённый артикль:</b><p>
-<i>Die Katze schläft.</i> — Эта кошка спит.
+<i>Die Katze schläft.</i> Эта кошка спит.
 </p>
 
 <p>
-<i>Der Tisch ist kaputt.</i> — Этот стол сломан.
+<i>Der Tisch ist kaputt.</i> Этот стол сломан.
 </p></li>
 <li><b>Неопределённый артикль:</b><p>
-<i>Ich sehe eine Katze.</i> — Я вижу кошку.
+<i>Ich sehe eine Katze.</i> Я вижу кошку.
 </p>
 
 <p>
-<i>Da steht ein Mann.</i> — Там стоит мужчина.
+<i>Da steht ein Mann.</i> Там стоит мужчина.
 </p></li>
 <li><b>Без артикля:</b><p>
-<i>Ich bin Student.</i> — Я студент.
+<i>Ich bin Student.</i> Я студент.
 </p>
 
 <p>
-<i>Die Tasche ist aus Stoff.</i> — Сумка из ткани.
+<i>Die Tasche ist aus Stoff.</i> Сумка из ткани.
 </p></li>
 </ol>
 <hr>
 <h3><b>Совет для изучающих</b></h3>
-<p>Для освоения артиклей повторяйте таблицы ежедневно, проговаривайте примеры вслух и составляйте свои предложения. А главное — не бойтесь делать ошибки, потому что практикой вы доведёте использование артиклей до автоматизма!</p>17:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[["$","$L1b",null,{"id":"g-010","guide":{"title":"Артикли в немецком языке","kind":"grammar","level":"A1","html":"$1c","materials":[],"meta":"Недели 3–4"}}],["$L1d","$L1e","$L1f"],"$L20"]}],"p":"$@21","v":null,"s":"$f"}}]]
+<p>Для освоения артиклей повторяйте таблицы ежедневно, проговаривайте примеры вслух и составляйте свои предложения. А главное, не бойтесь делать ошибки, потому что практикой вы доведёте использование артиклей до автоматизма!</p>17:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[["$","$L1b",null,{"id":"g-010","guide":{"title":"Артикли в немецком языке","kind":"grammar","level":"A1","html":"$1c","materials":[],"meta":"Недели 3–4"},"next":{"title":"Определённые артикли","href":"/guide/view/g-011"}}],["$L1d","$L1e","$L1f"],"$L20"]}],"p":"$@21","v":null,"s":"$f"}}]]
 15:[["children",{"s":{"n":"id","t":"d","k":"g-010","s":[]},"h":96,"d":{"r":["$","$1","c",{"children":[null,["$","$L8",null,{"parallelRouterKey":"children","template":["$","$Lb",null,{}]}]]}],"p":"$@16","v":"$12","s":"$f"},"c":"$Q17"}]]
 13:[["children",{"s":"view","h":96,"d":{"r":["$","$1","c",{"children":[null,["$","$L8",null,{"parallelRouterKey":"children","template":["$","$Lb",null,{}]}]]}],"p":"$@14","v":"$12","s":"$f"},"c":"$Q15"}]]
 10:[["children",{"s":"guide","h":96,"d":{"r":["$","$1","c",{"children":[null,["$","$L8",null,{"parallelRouterKey":"children","template":["$","$Lb",null,{}]}]]}],"p":"$@11","v":"$12","s":"$f"},"c":"$Q13"}]]
-0:{"t":{"t":{"s":"","h":80,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/stellas-demo/_next/static/chunks/1-g1bichyt2uf.css","precedence":"next"}],["$","link","1",{"rel":"stylesheet","href":"/stellas-demo/_next/static/chunks/2h1v57pmg80rl.css","precedence":"next"}],["$","script","script-0",{"src":"/stellas-demo/_next/static/chunks/01_795soxd_62.js","async":true}],["$","script","script-1",{"src":"/stellas-demo/_next/static/chunks/1z3kf6rvh31-y.js","async":true}],["$","script","script-2",{"src":"/stellas-demo/_next/static/chunks/3opnmx6myt6d_.js","async":true}],["$","script","script-3",{"src":"/stellas-demo/_next/static/chunks/44yjwb-r5m_p4.js","async":true}]],["$","html",null,{"lang":"ru","data-brand":"stellas","children":["$","body",null,{"children":[["$","$L6",null,{}],["$","$L7",null,{"children":["$","$L8",null,{"parallelRouterKey":"children","error":"$a","errorStyles":[],"errorScripts":[["$","script","script-0",{"src":"/stellas-demo/_next/static/chunks/3zs1iga1tih_5.js","async":true}]],"template":["$","$Lb",null,{}],"notFound":[["$","div",null,{"className":"relative flex min-h-dvh flex-col items-center justify-center gap-16 px-16 py-24","children":[["$","div",null,{"aria-hidden":true,"className":"fixed inset-0 -z-10 bg-(image:--gradient-app)"}],["$","main",null,{"className":"flex w-full max-w-(--grid-narrow) flex-col gap-16","children":[["$","div",null,{"className":"flex flex-wrap items-center justify-between gap-12","children":[["$","span",null,{"className":"flex items-center gap-12","children":[["$","span",null,{"aria-hidden":true,"className":"flex size-[30px] shrink-0 items-center justify-center rounded-sm bg-accent text-small-strong text-on-accent","children":"S"}],["$","span",null,{"className":"text-body-strong","children":"Stellas"}]]}],null]}],["$","section",null,{"className":"flex min-w-0 flex-col gap-12 rounded-lg p-20 md:p-24 bg-surface shadow-[inset_0_0_0_1px_var(--border-card)]","children":[["$","div",null,{"className":"flex flex-col gap-8","children":["$undefined",["$","h1",null,{"className":"text-h1","children":"Такой страницы нет"}],false,["$","p",null,{"className":"card-description text-body text-secondary","children":"Возможно, ссылка устарела."}]]}],["$","$Lc",null,{"href":"/plan","className":"inline-flex h-[46px] items-center justify-center gap-8 rounded-button text-center text-body-strong transition-[color,background-color,scale] active:scale-[0.97] btn-primary bg-accent px-20 text-on-accent hover:bg-accent-hover w-full","children":["$undefined","К плану"]}]]}]]}]]}],[]]}]}],["$","$Ld",null,{}]]}]}]]}],"p":"$@e","v":null,"s":"$f"},"c":"$Q10"},"h":{"r":["$","$1","h",{"children":[null,["$","$L23",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1, viewport-fit=cover"}]]}],["$","$L25",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$26",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Артикли в немецком языке, A1 · Stellas"}],["$","meta","1",{"name":"description","content":"Артикли в немецком языке: разбор темы уровня A1 с примерами и проверкой. Немецкий для русскоязычных."}],["$","meta","2",{"name":"robots","content":"noindex, nofollow"}],["$","link","3",{"rel":"canonical","href":"https://stellasdeutsch-dev.github.io/stellas-demo/guide/view/g-010/"}],["$","meta","4",{"property":"og:title","content":"Артикли в немецком языке, A1 · Stellas"}],["$","meta","5",{"property":"og:description","content":"Артикли в немецком языке: разбор темы уровня A1 с примерами и проверкой. Немецкий для русскоязычных."}],["$","meta","6",{"property":"og:url","content":"https://stellasdeutsch-dev.github.io/stellas-demo/guide/view/g-010/"}],["$","meta","7",{"property":"og:image","content":"https://stellasdeutsch-dev.github.io/stellas-demo/og.png"}],["$","meta","8",{"property":"og:image:width","content":"1200"}],["$","meta","9",{"property":"og:image:height","content":"630"}],["$","meta","10",{"property":"og:image:alt","content":"Stellas"}],["$","meta","11",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","12",{"name":"twitter:title","content":"Артикли в немецком языке, A1 · Stellas"}],["$","meta","13",{"name":"twitter:description","content":"Артикли в немецком языке: разбор темы уровня A1 с примерами и проверкой. Немецкий для русскоязычных."}],"$L27","$L28","$L29","$L2a","$L2b","$L2c","$L2d"]}]}],null]}],null]}],"p":"$@2e","v":null,"s":"$f"}},"a":"$@2f","u":"$@30","b":"O3UoYSt4Cok-hs8TSqFBY"}
+0:{"t":{"t":{"s":"","h":80,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/stellas-demo/_next/static/chunks/1-g1bichyt2uf.css","precedence":"next"}],["$","link","1",{"rel":"stylesheet","href":"/stellas-demo/_next/static/chunks/07_lr4c19xzp3.css","precedence":"next"}],["$","script","script-0",{"src":"/stellas-demo/_next/static/chunks/441en-bm2hag7.js","async":true}],["$","script","script-1",{"src":"/stellas-demo/_next/static/chunks/0qzywfngz-fsl.js","async":true}],["$","script","script-2",{"src":"/stellas-demo/_next/static/chunks/0gnxo17ouvyhl.js","async":true}],["$","script","script-3",{"src":"/stellas-demo/_next/static/chunks/1ecujyrwpuozb.js","async":true}]],["$","html",null,{"lang":"ru","data-brand":"stellas","children":["$","body",null,{"children":[["$","$L6",null,{}],["$","$L7",null,{"children":["$","$L8",null,{"parallelRouterKey":"children","error":"$a","errorStyles":[],"errorScripts":[["$","script","script-0",{"src":"/stellas-demo/_next/static/chunks/3zs1iga1tih_5.js","async":true}]],"template":["$","$Lb",null,{}],"notFound":[["$","div",null,{"className":"relative flex min-h-dvh flex-col items-center justify-center gap-16 px-16 py-24","children":[["$","div",null,{"aria-hidden":true,"className":"fixed inset-0 -z-10 bg-(image:--gradient-app)"}],["$","main",null,{"className":"flex w-full max-w-(--grid-narrow) flex-col gap-16","children":[["$","div",null,{"className":"flex flex-wrap items-center justify-between gap-12","children":[["$","span",null,{"className":"flex items-center gap-12","children":[["$","span",null,{"aria-hidden":true,"className":"flex size-[30px] shrink-0 items-center justify-center rounded-sm bg-accent text-small-strong text-on-accent","children":"S"}],["$","span",null,{"className":"text-body-strong","children":"Stellas"}]]}],null]}],["$","section",null,{"className":"flex min-w-0 flex-col gap-12 rounded-lg p-20 md:p-24 bg-surface shadow-[inset_0_0_0_1px_var(--border-card)]","children":[["$","div",null,{"className":"flex flex-col gap-8","children":["$undefined",["$","h1",null,{"className":"text-h1","children":"Такой страницы нет"}],false,["$","p",null,{"className":"card-description text-body text-secondary","children":"Возможно, ссылка устарела."}]]}],["$","$Lc",null,{"href":"/plan","className":"inline-flex h-[46px] items-center justify-center gap-8 rounded-button text-center text-body-strong transition-[color,background-color,scale] active:scale-[0.97] btn-primary bg-accent px-20 text-on-accent hover:bg-accent-hover w-full","children":["$undefined","К плану"]}]]}]]}]]}],[]]}]}],["$","$Ld",null,{}]]}]}]]}],"p":"$@e","v":null,"s":"$f"},"c":"$Q10"},"h":{"r":["$","$1","h",{"children":[null,["$","$L23",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1, viewport-fit=cover"}]]}],["$","$L25",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$26",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Артикли в немецком языке, A1 · Stellas"}],["$","meta","1",{"name":"description","content":"Артикли в немецком языке: разбор темы уровня A1 с примерами и проверкой. Немецкий для русскоязычных."}],["$","meta","2",{"name":"robots","content":"noindex, nofollow"}],["$","link","3",{"rel":"canonical","href":"https://stellasdeutsch-dev.github.io/stellas-demo/guide/view/g-010/"}],["$","meta","4",{"property":"og:title","content":"Артикли в немецком языке, A1 · Stellas"}],["$","meta","5",{"property":"og:description","content":"Артикли в немецком языке: разбор темы уровня A1 с примерами и проверкой. Немецкий для русскоязычных."}],["$","meta","6",{"property":"og:url","content":"https://stellasdeutsch-dev.github.io/stellas-demo/guide/view/g-010/"}],["$","meta","7",{"property":"og:image","content":"https://stellasdeutsch-dev.github.io/stellas-demo/og.png"}],["$","meta","8",{"property":"og:image:width","content":"1200"}],["$","meta","9",{"property":"og:image:height","content":"630"}],["$","meta","10",{"property":"og:image:alt","content":"Stellas"}],["$","meta","11",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","12",{"name":"twitter:title","content":"Артикли в немецком языке, A1 · Stellas"}],["$","meta","13",{"name":"twitter:description","content":"Артикли в немецком языке: разбор темы уровня A1 с примерами и проверкой. Немецкий для русскоязычных."}],"$L27","$L28","$L29","$L2a","$L2b","$L2c","$L2d"]}]}],null]}],null]}],"p":"$@2e","v":null,"s":"$f"}},"a":"$@2f","u":"$@30","b":"2mFw7GLoQcn6nN4eLVKc-"}
 31:I[26441,["$2","$3","$4","$5"],"OutletBoundary"]
 33:I[5634,["$2","$3","$4","$5"],"IconMark"]
-1d:["$","script","script-0",{"src":"/stellas-demo/_next/static/chunks/10whc6571vs1u.js","async":true}]
-1e:["$","script","script-1",{"src":"/stellas-demo/_next/static/chunks/1ia-xk5q4kmim.js","async":true}]
-1f:["$","script","script-2",{"src":"/stellas-demo/_next/static/chunks/18xzczm6sju71.js","async":true}]
+1d:["$","script","script-0",{"src":"/stellas-demo/_next/static/chunks/0ze9xb2t81h2h.js","async":true}]
+1e:["$","script","script-1",{"src":"/stellas-demo/_next/static/chunks/0fw9jbqk9x4lr.js","async":true}]
+1f:["$","script","script-2",{"src":"/stellas-demo/_next/static/chunks/2_-62zhylf8_r.js","async":true}]
 20:["$","$L31",null,{"children":["$","$26",null,{"name":"Next.MetadataOutlet","children":"$@32"}]}]
 27:["$","meta","14",{"name":"twitter:image","content":"https://stellasdeutsch-dev.github.io/stellas-demo/og.png"}]
 28:["$","meta","15",{"name":"twitter:image:alt","content":"Stellas"}]

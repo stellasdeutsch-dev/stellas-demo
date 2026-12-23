@@ -1,8 +1,8 @@
 1:"$Sreact.fragment"
-2:"/stellas-demo/_next/static/chunks/01_795soxd_62.js"
-3:"/stellas-demo/_next/static/chunks/1z3kf6rvh31-y.js"
-4:"/stellas-demo/_next/static/chunks/3opnmx6myt6d_.js"
-5:"/stellas-demo/_next/static/chunks/44yjwb-r5m_p4.js"
+2:"/stellas-demo/_next/static/chunks/441en-bm2hag7.js"
+3:"/stellas-demo/_next/static/chunks/0qzywfngz-fsl.js"
+4:"/stellas-demo/_next/static/chunks/0gnxo17ouvyhl.js"
+5:"/stellas-demo/_next/static/chunks/1ecujyrwpuozb.js"
 6:I[32818,["$2","$3","$4","$5"],"TimeTracker"]
 7:I[47168,["$2","$3","$4","$5"],"LiveProvider"]
 8:I[77511,["$2","$3","$4","$5"],"default"]
@@ -20,123 +20,21 @@ d:I[45844,["$2","$3","$4","$5"],"SiteSearch"]
 1d:"/stellas-demo/_next/static/chunks/2_k8b0b3vhuty.js"
 1e:I[63491,["$2","$3","$4","$5","$1d"],"default"]
 :HL["/stellas-demo/_next/static/chunks/1-g1bichyt2uf.css","style"]
-:HL["/stellas-demo/_next/static/chunks/2h1v57pmg80rl.css","style"]
+:HL["/stellas-demo/_next/static/chunks/07_lr4c19xzp3.css","style"]
 :HC["/",""]
 f:X
-12:[["children",{"s":"__PAGE__","h":512,"d":{"r":["$","$1","c",{"children":["$L13",[["$","script","script-0",{"src":"/stellas-demo/_next/static/chunks/10whc6571vs1u.js","async":true,"nonce":"$undefined"}],["$","script","script-1",{"src":"/stellas-demo/_next/static/chunks/1ia-xk5q4kmim.js","async":true,"nonce":"$undefined"}],["$","script","script-2",{"src":"/stellas-demo/_next/static/chunks/18xzczm6sju71.js","async":true,"nonce":"$undefined"}]],["$","$L14",null,{"children":["$","$15",null,{"name":"Next.MetadataOutlet","children":"$@16"}]}]]}],"p":false,"v":null}}]]
+12:[["children",{"s":"__PAGE__","h":512,"d":{"r":["$","$1","c",{"children":["$L13",[["$","script","script-0",{"src":"/stellas-demo/_next/static/chunks/0ze9xb2t81h2h.js","async":true,"nonce":"$undefined"}],["$","script","script-1",{"src":"/stellas-demo/_next/static/chunks/0fw9jbqk9x4lr.js","async":true,"nonce":"$undefined"}],["$","script","script-2",{"src":"/stellas-demo/_next/static/chunks/2_-62zhylf8_r.js","async":true,"nonce":"$undefined"}]],["$","$L14",null,{"children":["$","$15",null,{"name":"Next.MetadataOutlet","children":"$@16"}]}]]}],"p":false,"v":null}}]]
 11:[["children",{"s":{"n":"id","t":"d","k":"g-085","s":[]},"h":512,"d":{"r":["$","$1","c",{"children":[null,["$","$L8",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$Lb",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":"$f"},"c":"$Q12"}]]
 10:[["children",{"s":"view","h":512,"d":{"r":["$","$1","c",{"children":[null,["$","$L8",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$Lb",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":"$f"},"c":"$Q11"}]]
 e:[["children",{"s":"guide","h":512,"d":{"r":["$","$1","c",{"children":[null,["$","$L8",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$Lb",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":"$f"},"c":"$Q10"}]]
-0:{"P":null,"c":["","guide","view","g-085",""],"q":"","i":false,"t":{"t":{"s":"","h":528,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/stellas-demo/_next/static/chunks/1-g1bichyt2uf.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","link","1",{"rel":"stylesheet","href":"/stellas-demo/_next/static/chunks/2h1v57pmg80rl.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","script","script-0",{"src":"/stellas-demo/_next/static/chunks/01_795soxd_62.js","async":true,"nonce":"$undefined"}],["$","script","script-1",{"src":"/stellas-demo/_next/static/chunks/1z3kf6rvh31-y.js","async":true,"nonce":"$undefined"}],["$","script","script-2",{"src":"/stellas-demo/_next/static/chunks/3opnmx6myt6d_.js","async":true,"nonce":"$undefined"}],["$","script","script-3",{"src":"/stellas-demo/_next/static/chunks/44yjwb-r5m_p4.js","async":true,"nonce":"$undefined"}]],["$","html",null,{"lang":"ru","data-brand":"stellas","children":["$","body",null,{"children":[["$","$L6",null,{}],["$","$L7",null,{"children":["$","$L8",null,{"parallelRouterKey":"children","error":"$a","errorStyles":[],"errorScripts":[["$","script","script-0",{"src":"/stellas-demo/_next/static/chunks/3zs1iga1tih_5.js","async":true,"nonce":"$undefined"}]],"template":["$","$Lb",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[["$","div",null,{"className":"relative flex min-h-dvh flex-col items-center justify-center gap-16 px-16 py-24","children":[["$","div",null,{"aria-hidden":true,"className":"fixed inset-0 -z-10 bg-(image:--gradient-app)"}],["$","main",null,{"className":"flex w-full max-w-(--grid-narrow) flex-col gap-16","children":[["$","div",null,{"className":"flex flex-wrap items-center justify-between gap-12","children":[["$","span",null,{"className":"flex items-center gap-12","children":[["$","span",null,{"aria-hidden":true,"className":"flex size-[30px] shrink-0 items-center justify-center rounded-sm bg-accent text-small-strong text-on-accent","children":"S"}],["$","span",null,{"className":"text-body-strong","children":"Stellas"}]]}],null]}],["$","section",null,{"className":"flex min-w-0 flex-col gap-12 rounded-lg p-20 md:p-24 bg-surface shadow-[inset_0_0_0_1px_var(--border-card)]","children":[["$","div",null,{"className":"flex flex-col gap-8","children":["$undefined",["$","h1",null,{"className":"text-h1","children":"Такой страницы нет"}],false,["$","p",null,{"className":"card-description text-body text-secondary","children":"Возможно, ссылка устарела."}]]}],["$","$Lc",null,{"href":"/plan","className":"inline-flex h-[46px] items-center justify-center gap-8 rounded-button text-center text-body-strong transition-[color,background-color,scale] active:scale-[0.97] btn-primary bg-accent px-20 text-on-accent hover:bg-accent-hover w-full","children":["$undefined","К плану"]}]]}]]}]]}],[]],"forbidden":"$undefined","unauthorized":"$undefined"}]}],["$","$Ld",null,{}]]}]}]]}],"p":false,"v":null},"c":"$Qe"},"h":{"r":["$","$1","h",{"children":[null,["$","$L18",null,{"children":"$L19"}],["$","$L1b",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$15",null,{"name":"Next.Metadata","children":"$L1c"}]}],null]}],null]}],"p":false,"v":null}},"m":"$undefined","G":["$1e",[["$","link","0",{"rel":"stylesheet","href":"/stellas-demo/_next/static/chunks/1-g1bichyt2uf.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","link","1",{"rel":"stylesheet","href":"/stellas-demo/_next/static/chunks/2h1v57pmg80rl.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]]],"S":true,"r":"$undefined","s":"$undefined","a":"$undefined","l":"$undefined","p":"$undefined","d":"$undefined","b":"O3UoYSt4Cok-hs8TSqFBY"}
-1f:"/stellas-demo/_next/static/chunks/10whc6571vs1u.js"
-20:"/stellas-demo/_next/static/chunks/1ia-xk5q4kmim.js"
-21:"/stellas-demo/_next/static/chunks/18xzczm6sju71.js"
+0:{"P":null,"c":["","guide","view","g-085",""],"q":"","i":false,"t":{"t":{"s":"","h":528,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/stellas-demo/_next/static/chunks/1-g1bichyt2uf.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","link","1",{"rel":"stylesheet","href":"/stellas-demo/_next/static/chunks/07_lr4c19xzp3.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","script","script-0",{"src":"/stellas-demo/_next/static/chunks/441en-bm2hag7.js","async":true,"nonce":"$undefined"}],["$","script","script-1",{"src":"/stellas-demo/_next/static/chunks/0qzywfngz-fsl.js","async":true,"nonce":"$undefined"}],["$","script","script-2",{"src":"/stellas-demo/_next/static/chunks/0gnxo17ouvyhl.js","async":true,"nonce":"$undefined"}],["$","script","script-3",{"src":"/stellas-demo/_next/static/chunks/1ecujyrwpuozb.js","async":true,"nonce":"$undefined"}]],["$","html",null,{"lang":"ru","data-brand":"stellas","children":["$","body",null,{"children":[["$","$L6",null,{}],["$","$L7",null,{"children":["$","$L8",null,{"parallelRouterKey":"children","error":"$a","errorStyles":[],"errorScripts":[["$","script","script-0",{"src":"/stellas-demo/_next/static/chunks/3zs1iga1tih_5.js","async":true,"nonce":"$undefined"}]],"template":["$","$Lb",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[["$","div",null,{"className":"relative flex min-h-dvh flex-col items-center justify-center gap-16 px-16 py-24","children":[["$","div",null,{"aria-hidden":true,"className":"fixed inset-0 -z-10 bg-(image:--gradient-app)"}],["$","main",null,{"className":"flex w-full max-w-(--grid-narrow) flex-col gap-16","children":[["$","div",null,{"className":"flex flex-wrap items-center justify-between gap-12","children":[["$","span",null,{"className":"flex items-center gap-12","children":[["$","span",null,{"aria-hidden":true,"className":"flex size-[30px] shrink-0 items-center justify-center rounded-sm bg-accent text-small-strong text-on-accent","children":"S"}],["$","span",null,{"className":"text-body-strong","children":"Stellas"}]]}],null]}],["$","section",null,{"className":"flex min-w-0 flex-col gap-12 rounded-lg p-20 md:p-24 bg-surface shadow-[inset_0_0_0_1px_var(--border-card)]","children":[["$","div",null,{"className":"flex flex-col gap-8","children":["$undefined",["$","h1",null,{"className":"text-h1","children":"Такой страницы нет"}],false,["$","p",null,{"className":"card-description text-body text-secondary","children":"Возможно, ссылка устарела."}]]}],["$","$Lc",null,{"href":"/plan","className":"inline-flex h-[46px] items-center justify-center gap-8 rounded-button text-center text-body-strong transition-[color,background-color,scale] active:scale-[0.97] btn-primary bg-accent px-20 text-on-accent hover:bg-accent-hover w-full","children":["$undefined","К плану"]}]]}]]}]]}],[]],"forbidden":"$undefined","unauthorized":"$undefined"}]}],["$","$Ld",null,{}]]}]}]]}],"p":false,"v":null},"c":"$Qe"},"h":{"r":["$","$1","h",{"children":[null,["$","$L18",null,{"children":"$L19"}],["$","$L1b",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$15",null,{"name":"Next.Metadata","children":"$L1c"}]}],null]}],null]}],"p":false,"v":null}},"m":"$undefined","G":["$1e",[["$","link","0",{"rel":"stylesheet","href":"/stellas-demo/_next/static/chunks/1-g1bichyt2uf.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","link","1",{"rel":"stylesheet","href":"/stellas-demo/_next/static/chunks/07_lr4c19xzp3.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]]],"S":true,"r":"$undefined","s":"$undefined","a":"$undefined","l":"$undefined","p":"$undefined","d":"$undefined","b":"2mFw7GLoQcn6nN4eLVKc-"}
+1f:"/stellas-demo/_next/static/chunks/0ze9xb2t81h2h.js"
+20:"/stellas-demo/_next/static/chunks/0fw9jbqk9x4lr.js"
+21:"/stellas-demo/_next/static/chunks/2_-62zhylf8_r.js"
 22:I[343,["$2","$3","$4","$5","$1f","$20","$21"],"GuideView"]
 f:C
-23:T2797,<div class="guide-callout">
-
-
-<p><b>PDF-гайд для телефона:</b> <a href="https://drive.google.com/open?id=1BjGp3s8S3qJgNYkoRIG1HzHz8xq3Rmzp" target="_blank" rel="noopener noreferrer">indem · ohne · anstatt — скачать PDF</a></p>
-</div>
-
-
-
-
-
-<div class="guide-media"><a href="https://gemini.google.com/share/031c4b3f8df3" target="_blank" rel="noopener noreferrer">Разбор в чате Gemini</a></div>
-
-
-
-<p>Когда начинаешь учить немецкий, кажется, что всё просто: подлежащее, сказуемое, всё логично. Но потом появляются <b>&quot;um…zu&quot;, &quot;anstatt…zu&quot;, &quot;ohne…zu&quot;</b>, а вместе с ними — их друзья <b>&quot;damit&quot;, &quot;anstatt dass&quot;, &quot;ohne dass&quot;</b>. И тут начинается настоящий грамматический аттракцион.<br><br>Вроде бы всё понятно: <b>„чтобы“, „вместо того чтобы“, „без того чтобы“</b>. Но когда нужно это использовать в реальной речи, начинается грамматический хаос.</p>
-<hr>
-<h2><b>1. Инфинитивные обороты (если подлежащее одно и то же)</b></h2>
-<p>Если действие в главном и придаточном предложениях выполняет <b>один и тот же субъект</b>, используется <b>um…zu, (an)statt…zu, ohne…zu</b>.</p>
-<h3><b>Как образуется?</b></h3>
-<p>✅ <b>um / (an)statt / ohne</b> + <b>zu</b> + <b>инфинитив</b></p>
-<div class="guide-table"><table> <tr> <td> Конструкция </td> <td> Значение </td> <td> Пример </td> </tr> <tr> <td> <b>um…zu</b> </td> <td> <b>чтобы (цель)</b> </td> <td> <b>Ich arbeite viel, um Geld zu verdienen.</b> (<i>Я много работаю, чтобы зарабатывать деньги.</i>) </td> </tr> <tr> <td> <b>(an)statt…zu</b> </td> <td> <b>вместо того чтобы</b> </td> <td> <b>Er arbeitet zu Hause, anstatt ins Büro zu gehen.</b> (<i>Он работает дома, вместо того чтобы ходить в офис.</i>) </td> </tr> <tr> <td> <b>ohne…zu</b> </td> <td> <b>без того чтобы</b> </td> <td> <b>Er geht, ohne Tschüss zu sagen.</b> (<i>Он уходит, не говоря «пока».</i>) </td> </tr> </table></div>
-
-
-
-<p>📌 <b>Важно:</b> Глагол всегда <b>в инфинитиве</b> (не спрягается), а перед ним стоит <b>zu</b>.</p>
-<hr>
-<h3><b>2. Придаточные предложения (если подлежащее разное)</b></h3>
-<p>Если в главном и придаточном предложениях <b>разные подлежащие</b>, то инфинитивная конструкция не подойдёт – здесь уже нужны <b>damit, (an)statt dass, ohne dass</b>.</p>
-<h3><b>Как образуется?</b></h3>
-<p>✅ <b>damit / (an)statt dass / ohne dass</b> + <b>полное предложение</b> (с подлежащим и спрягаемым глаголом).</p>
-<div class="guide-table"><table> <tr> <td> Конструкция </td> <td> Значение </td> <td> Пример </td> </tr> <tr> <td> <b>damit</b> </td> <td> <b>чтобы (для другого лица)</b> </td> <td> <b>Er arbeitet viel, damit sein Chef zufrieden ist.</b> (<i>Он много работает, чтобы его шеф был доволен.</i>) </td> </tr> <tr> <td> <b>(an)statt dass</b> </td> <td> <b>вместо того чтобы (разные подлежащие)</b> </td> <td> <b>Ich helfe meinem Freund, anstatt dass er alles selbst macht.</b> (<i>Я помогаю другу, вместо того чтобы он делал всё сам.</i>) </td> </tr> <tr> <td> <b>ohne dass</b> </td> <td> <b>без того чтобы (разные подлежащие)</b> </td> <td> <b>Er geht, ohne dass ich ihn gesehen habe.</b> (<i>Он ушёл, не дав мне его увидеть.</i>) </td> </tr> </table></div>
-
-
-
-<p>📌 <b>Важно:</b> В этих конструкциях глагол в придаточном предложении <b>спрягается</b>, потому что вторая часть содержит <b>другое подлежащее</b>.</p>
-<hr>
-<h3><b>3. Как быстро запомнить?</b></h3>
-<div class="guide-table"><table> <tr> <td> ❓ Вопрос </td> <td> ✅ Как говорить? </td> </tr> <tr> <td> <b>Один и тот же человек выполняет оба действия?</b> </td> <td> Используем <b>um…zu / (an)statt…zu / ohne…zu</b> </td> </tr> <tr> <td> <b>Разные люди выполняют действия?</b> </td> <td> Используем <b>damit / (an)statt dass / ohne dass</b> </td> </tr> <tr> <td> <b>Можно ли заменить „um…zu“ на „damit“?</b> </td> <td> Если смысл остаётся, значит подлежащее <b>одно и то же</b>. Если нет – значит <b>разное</b>. </td> </tr> <tr> <td> <b>Есть „zu“?</b> </td> <td> Нет второго подлежащего. </td> </tr> <tr> <td> <b>Есть „dass“?</b> </td> <td> Второе подлежащее <b>обязательно</b>. </td> </tr> </table></div>
-
-
-
-<hr>
-<h3><b>4. Примеры сравнений в парах</b></h3>
-<div class="guide-table"><table> <tr> <td> Инфинитивный оборот (<b>одно подлежащее</b>) </td> <td> Придаточное предложение (<b>разные подлежащие</b>) </td> </tr> <tr> <td> <b>Ich arbeite viel, um Geld zu verdienen.</b> (<i>Я много работаю, чтобы зарабатывать деньги.</i>) </td> <td> <b>Ich arbeite viel, damit ich Geld verdiene.</b> (<i>Я много работаю, чтобы я зарабатывал деньги.</i>) </td> </tr> <tr> <td> <b>Er arbeitet zu Hause, anstatt ins Büro zu gehen.</b> (<i>Он работает дома, вместо того чтобы ходить в офис.</i>) </td> <td> <b>Er arbeitet zu Hause, anstatt dass er ins Büro geht.</b> (<i>Он работает дома, вместо того чтобы он ходил в офис.</i>) </td> </tr> <tr> <td> <b>Er geht, ohne Tschüss zu sagen.</b> (<i>Он уходит, не говоря «пока».</i>) </td> <td> <b>Er geht, ohne dass er Tschüss sagt.</b> (<i>Он уходит, без того чтобы он сказал «пока».</i>) </td> </tr> </table></div>
-
-
-
-<hr>
-<h3><b>5. Итог</b></h3>
-<p>✅ <b>„um…zu“ → „damit“</b> (если подлежащие разные).</p>
-<p>✅ <b>„(an)statt…zu“ → „(an)statt dass“</b> (если подлежащие разные).</p>
-<p>✅ <b>„ohne…zu“ → „ohne dass“</b> (если подлежащие разные).</p>
-<p>✅ <b>Если предложение звучит сложно – скорее всего, можно сказать проще.</b></p>
-<p>Немецкий язык, как всегда, любит порядок и точность. Главное – не бояться использовать эти конструкции в речи. Потому что <b>если не практиковать их</b>, то они будут выглядеть как сложная грамматическая теория, а не что-то, что реально можно сказать в разговоре. 🚀</p>
-<h3>Видео</h3>
-<div class="guide-media"><a href="https://www.youtube.com/watch?v=NtPHEkKLkVM" target="_blank" rel="noopener noreferrer">Смотреть видео на YouTube</a></div>
-
-
-
-
-
-<h3><b>Упражнение</b></h3>
-<div class="guide-media"><a href="https://de.islcollective.com/deutsch-daf-arbeitsblatter/grammatik-praxis/allgemeine-grammatikuebungen/modalsatze/ubungen-zu-denkonjunktinen-ohne-dass-ohne-zu-anstatt-dass-anstatt-zu/157579" target="_blank" rel="noopener noreferrer">de.islcollective.com</a></div>
-
-
-
-
-
-<div class="guide-media"><a href="https://easy-deutsch.de/satzbau/nebensatz/infinitivkonstruktionen/" target="_blank" rel="noopener noreferrer">easy-deutsch.de</a></div>
-
-
-
-
-
-<h3><b>Упражнение</b></h3>
-<p>Перепиши предложения, используя правильную конструкцию (<b>um…zu</b>, <b>damit</b>, <b>(an)statt…zu</b>, <b>(an)statt dass</b>, <b>ohne…zu</b>, <b>ohne dass</b>).</p>
-<ol>
-<li>Sie lernt Deutsch. Sie will in Deutschland studieren.</li>
-<li>Er fährt mit dem Fahrrad zur Arbeit. Er fährt nicht mit dem Auto.</li>
-<li>Er ging weg. Er sagte kein Wort.</li>
-<li>Ich schreibe es auf. Ich möchte es nicht vergessen.</li>
-<li>Ich helfe dir. Du musst das nicht allein machen.</li>
-<li>Er verließ das Haus. Niemand bemerkte es.</li>
-<li>Ich bleibe zu Hause. Ich gehe nicht ins Kino.</li>
-<li>Er spart Geld. Er möchte ein Auto kaufen.</li>
-<li>Ich erkläre es dir. Du verstehst es besser.</li>
-<li>Sie geht einkaufen. Sie kauft kein Brot.</li>
-</ol>
-<hr>
-<h3><b>Ответы</b></h3><details><summary>Показать ответы</summary>
-<ol>
-<li>Sie lernt Deutsch, <b>um in Deutschland zu studieren</b>.</li>
-<li>Er fährt mit dem Fahrrad zur Arbeit, <b>anstatt mit dem Auto zu fahren</b>.</li>
-<li>Er ging weg, <b>ohne ein Wort zu sagen</b>.</li>
-<li>Ich schreibe es auf, <b>um es nicht zu vergessen</b>.</li>
-<li>Ich helfe dir, <b>damit du das nicht allein machen musst</b>.</li>
-<li>Er verließ das Haus, <b>ohne dass es jemand bemerkte</b>.</li>
-<li>Ich bleibe zu Hause, <b>anstatt ins Kino zu gehen</b>.</li>
-<li>Er spart Geld, <b>um ein Auto zu kaufen</b>.</li>
-<li>Ich erkläre es dir, <b>damit du es besser verstehst</b>.</li>
-<li>Sie geht einkaufen, <b>ohne Brot zu kaufen</b>.</li>
-</ol>
-</details>13:["$","$L22",null,{"id":"g-085","guide":{"title":"Союзы indem, ohne dass, anstatt zu","kind":"grammar","level":"B1","html":"$23","materials":[],"meta":"Недели 13–15"}}]
+13:["$","$L22",null,{"id":"g-085","guide":{"title":"Союзы indem, ohne dass, anstatt zu","kind":"grammar","level":"B1","url":"https://stellasdeutsch-dev.github.io/stellas-guides/indem-ohne-anstatt/lesson/","materials":[],"meta":"Недели 13–15"},"next":{"title":"Двойные союзы","href":"/guide/view/g-086"}}]
 19:[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1, viewport-fit=cover"}]]
-24:I[5634,["$2","$3","$4","$5"],"IconMark"]
+23:I[5634,["$2","$3","$4","$5"],"IconMark"]
 16:null
-1c:[["$","title","0",{"children":"Союзы indem, ohne dass, anstatt zu, B1 · Stellas"}],["$","meta","1",{"name":"description","content":"Союзы indem, ohne dass, anstatt zu: разбор темы уровня B1 с примерами и проверкой. Немецкий для русскоязычных."}],["$","meta","2",{"name":"robots","content":"noindex, nofollow"}],["$","link","3",{"rel":"canonical","href":"https://stellasdeutsch-dev.github.io/stellas-demo/guide/view/g-085/"}],["$","meta","4",{"property":"og:title","content":"Союзы indem, ohne dass, anstatt zu, B1 · Stellas"}],["$","meta","5",{"property":"og:description","content":"Союзы indem, ohne dass, anstatt zu: разбор темы уровня B1 с примерами и проверкой. Немецкий для русскоязычных."}],["$","meta","6",{"property":"og:url","content":"https://stellasdeutsch-dev.github.io/stellas-demo/guide/view/g-085/"}],["$","meta","7",{"property":"og:image","content":"https://stellasdeutsch-dev.github.io/stellas-demo/og.png"}],["$","meta","8",{"property":"og:image:width","content":"1200"}],["$","meta","9",{"property":"og:image:height","content":"630"}],["$","meta","10",{"property":"og:image:alt","content":"Stellas"}],["$","meta","11",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","12",{"name":"twitter:title","content":"Союзы indem, ohne dass, anstatt zu, B1 · Stellas"}],["$","meta","13",{"name":"twitter:description","content":"Союзы indem, ohne dass, anstatt zu: разбор темы уровня B1 с примерами и проверкой. Немецкий для русскоязычных."}],["$","meta","14",{"name":"twitter:image","content":"https://stellasdeutsch-dev.github.io/stellas-demo/og.png"}],["$","meta","15",{"name":"twitter:image:alt","content":"Stellas"}],["$","meta","16",{"name":"twitter:image:width","content":"1200"}],["$","meta","17",{"name":"twitter:image:height","content":"630"}],["$","link","18",{"rel":"icon","href":"/stellas-demo/icon.svg"}],["$","link","19",{"rel":"apple-touch-icon","href":"/stellas-demo/apple-touch-icon.png"}],["$","$L24","20",{}]]
+1c:[["$","title","0",{"children":"Союзы indem, ohne dass, anstatt zu, B1 · Stellas"}],["$","meta","1",{"name":"description","content":"Союзы indem, ohne dass, anstatt zu: разбор темы уровня B1 с примерами и проверкой. Немецкий для русскоязычных."}],["$","meta","2",{"name":"robots","content":"noindex, nofollow"}],["$","link","3",{"rel":"canonical","href":"https://stellasdeutsch-dev.github.io/stellas-demo/guide/view/g-085/"}],["$","meta","4",{"property":"og:title","content":"Союзы indem, ohne dass, anstatt zu, B1 · Stellas"}],["$","meta","5",{"property":"og:description","content":"Союзы indem, ohne dass, anstatt zu: разбор темы уровня B1 с примерами и проверкой. Немецкий для русскоязычных."}],["$","meta","6",{"property":"og:url","content":"https://stellasdeutsch-dev.github.io/stellas-demo/guide/view/g-085/"}],["$","meta","7",{"property":"og:image","content":"https://stellasdeutsch-dev.github.io/stellas-demo/og.png"}],["$","meta","8",{"property":"og:image:width","content":"1200"}],["$","meta","9",{"property":"og:image:height","content":"630"}],["$","meta","10",{"property":"og:image:alt","content":"Stellas"}],["$","meta","11",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","12",{"name":"twitter:title","content":"Союзы indem, ohne dass, anstatt zu, B1 · Stellas"}],["$","meta","13",{"name":"twitter:description","content":"Союзы indem, ohne dass, anstatt zu: разбор темы уровня B1 с примерами и проверкой. Немецкий для русскоязычных."}],["$","meta","14",{"name":"twitter:image","content":"https://stellasdeutsch-dev.github.io/stellas-demo/og.png"}],["$","meta","15",{"name":"twitter:image:alt","content":"Stellas"}],["$","meta","16",{"name":"twitter:image:width","content":"1200"}],["$","meta","17",{"name":"twitter:image:height","content":"630"}],["$","link","18",{"rel":"icon","href":"/stellas-demo/icon.svg"}],["$","link","19",{"rel":"apple-touch-icon","href":"/stellas-demo/apple-touch-icon.png"}],["$","$L23","20",{}]]

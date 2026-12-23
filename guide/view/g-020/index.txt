@@ -1,8 +1,8 @@
 1:"$Sreact.fragment"
-2:"/stellas-demo/_next/static/chunks/01_795soxd_62.js"
-3:"/stellas-demo/_next/static/chunks/1z3kf6rvh31-y.js"
-4:"/stellas-demo/_next/static/chunks/3opnmx6myt6d_.js"
-5:"/stellas-demo/_next/static/chunks/44yjwb-r5m_p4.js"
+2:"/stellas-demo/_next/static/chunks/441en-bm2hag7.js"
+3:"/stellas-demo/_next/static/chunks/0qzywfngz-fsl.js"
+4:"/stellas-demo/_next/static/chunks/0gnxo17ouvyhl.js"
+5:"/stellas-demo/_next/static/chunks/1ecujyrwpuozb.js"
 6:I[32818,["$2","$3","$4","$5"],"TimeTracker"]
 7:I[47168,["$2","$3","$4","$5"],"LiveProvider"]
 8:I[77511,["$2","$3","$4","$5"],"default"]
@@ -20,58 +20,50 @@ d:I[45844,["$2","$3","$4","$5"],"SiteSearch"]
 1d:"/stellas-demo/_next/static/chunks/2_k8b0b3vhuty.js"
 1e:I[63491,["$2","$3","$4","$5","$1d"],"default"]
 :HL["/stellas-demo/_next/static/chunks/1-g1bichyt2uf.css","style"]
-:HL["/stellas-demo/_next/static/chunks/2h1v57pmg80rl.css","style"]
+:HL["/stellas-demo/_next/static/chunks/07_lr4c19xzp3.css","style"]
 :HC["/",""]
 f:X
-12:[["children",{"s":"__PAGE__","h":512,"d":{"r":["$","$1","c",{"children":["$L13",[["$","script","script-0",{"src":"/stellas-demo/_next/static/chunks/10whc6571vs1u.js","async":true,"nonce":"$undefined"}],["$","script","script-1",{"src":"/stellas-demo/_next/static/chunks/1ia-xk5q4kmim.js","async":true,"nonce":"$undefined"}],["$","script","script-2",{"src":"/stellas-demo/_next/static/chunks/18xzczm6sju71.js","async":true,"nonce":"$undefined"}]],["$","$L14",null,{"children":["$","$15",null,{"name":"Next.MetadataOutlet","children":"$@16"}]}]]}],"p":false,"v":null}}]]
+12:[["children",{"s":"__PAGE__","h":512,"d":{"r":["$","$1","c",{"children":["$L13",[["$","script","script-0",{"src":"/stellas-demo/_next/static/chunks/0ze9xb2t81h2h.js","async":true,"nonce":"$undefined"}],["$","script","script-1",{"src":"/stellas-demo/_next/static/chunks/0fw9jbqk9x4lr.js","async":true,"nonce":"$undefined"}],["$","script","script-2",{"src":"/stellas-demo/_next/static/chunks/2_-62zhylf8_r.js","async":true,"nonce":"$undefined"}]],["$","$L14",null,{"children":["$","$15",null,{"name":"Next.MetadataOutlet","children":"$@16"}]}]]}],"p":false,"v":null}}]]
 11:[["children",{"s":{"n":"id","t":"d","k":"g-020","s":[]},"h":512,"d":{"r":["$","$1","c",{"children":[null,["$","$L8",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$Lb",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":"$f"},"c":"$Q12"}]]
 10:[["children",{"s":"view","h":512,"d":{"r":["$","$1","c",{"children":[null,["$","$L8",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$Lb",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":"$f"},"c":"$Q11"}]]
 e:[["children",{"s":"guide","h":512,"d":{"r":["$","$1","c",{"children":[null,["$","$L8",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$Lb",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":"$f"},"c":"$Q10"}]]
-0:{"P":null,"c":["","guide","view","g-020",""],"q":"","i":false,"t":{"t":{"s":"","h":528,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/stellas-demo/_next/static/chunks/1-g1bichyt2uf.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","link","1",{"rel":"stylesheet","href":"/stellas-demo/_next/static/chunks/2h1v57pmg80rl.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","script","script-0",{"src":"/stellas-demo/_next/static/chunks/01_795soxd_62.js","async":true,"nonce":"$undefined"}],["$","script","script-1",{"src":"/stellas-demo/_next/static/chunks/1z3kf6rvh31-y.js","async":true,"nonce":"$undefined"}],["$","script","script-2",{"src":"/stellas-demo/_next/static/chunks/3opnmx6myt6d_.js","async":true,"nonce":"$undefined"}],["$","script","script-3",{"src":"/stellas-demo/_next/static/chunks/44yjwb-r5m_p4.js","async":true,"nonce":"$undefined"}]],["$","html",null,{"lang":"ru","data-brand":"stellas","children":["$","body",null,{"children":[["$","$L6",null,{}],["$","$L7",null,{"children":["$","$L8",null,{"parallelRouterKey":"children","error":"$a","errorStyles":[],"errorScripts":[["$","script","script-0",{"src":"/stellas-demo/_next/static/chunks/3zs1iga1tih_5.js","async":true,"nonce":"$undefined"}]],"template":["$","$Lb",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[["$","div",null,{"className":"relative flex min-h-dvh flex-col items-center justify-center gap-16 px-16 py-24","children":[["$","div",null,{"aria-hidden":true,"className":"fixed inset-0 -z-10 bg-(image:--gradient-app)"}],["$","main",null,{"className":"flex w-full max-w-(--grid-narrow) flex-col gap-16","children":[["$","div",null,{"className":"flex flex-wrap items-center justify-between gap-12","children":[["$","span",null,{"className":"flex items-center gap-12","children":[["$","span",null,{"aria-hidden":true,"className":"flex size-[30px] shrink-0 items-center justify-center rounded-sm bg-accent text-small-strong text-on-accent","children":"S"}],["$","span",null,{"className":"text-body-strong","children":"Stellas"}]]}],null]}],["$","section",null,{"className":"flex min-w-0 flex-col gap-12 rounded-lg p-20 md:p-24 bg-surface shadow-[inset_0_0_0_1px_var(--border-card)]","children":[["$","div",null,{"className":"flex flex-col gap-8","children":["$undefined",["$","h1",null,{"className":"text-h1","children":"Такой страницы нет"}],false,["$","p",null,{"className":"card-description text-body text-secondary","children":"Возможно, ссылка устарела."}]]}],["$","$Lc",null,{"href":"/plan","className":"inline-flex h-[46px] items-center justify-center gap-8 rounded-button text-center text-body-strong transition-[color,background-color,scale] active:scale-[0.97] btn-primary bg-accent px-20 text-on-accent hover:bg-accent-hover w-full","children":["$undefined","К плану"]}]]}]]}]]}],[]],"forbidden":"$undefined","unauthorized":"$undefined"}]}],["$","$Ld",null,{}]]}]}]]}],"p":false,"v":null},"c":"$Qe"},"h":{"r":["$","$1","h",{"children":[null,["$","$L18",null,{"children":"$L19"}],["$","$L1b",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$15",null,{"name":"Next.Metadata","children":"$L1c"}]}],null]}],null]}],"p":false,"v":null}},"m":"$undefined","G":["$1e",[["$","link","0",{"rel":"stylesheet","href":"/stellas-demo/_next/static/chunks/1-g1bichyt2uf.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","link","1",{"rel":"stylesheet","href":"/stellas-demo/_next/static/chunks/2h1v57pmg80rl.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]]],"S":true,"r":"$undefined","s":"$undefined","a":"$undefined","l":"$undefined","p":"$undefined","d":"$undefined","b":"O3UoYSt4Cok-hs8TSqFBY"}
-1f:"/stellas-demo/_next/static/chunks/10whc6571vs1u.js"
-20:"/stellas-demo/_next/static/chunks/1ia-xk5q4kmim.js"
-21:"/stellas-demo/_next/static/chunks/18xzczm6sju71.js"
+0:{"P":null,"c":["","guide","view","g-020",""],"q":"","i":false,"t":{"t":{"s":"","h":528,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/stellas-demo/_next/static/chunks/1-g1bichyt2uf.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","link","1",{"rel":"stylesheet","href":"/stellas-demo/_next/static/chunks/07_lr4c19xzp3.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","script","script-0",{"src":"/stellas-demo/_next/static/chunks/441en-bm2hag7.js","async":true,"nonce":"$undefined"}],["$","script","script-1",{"src":"/stellas-demo/_next/static/chunks/0qzywfngz-fsl.js","async":true,"nonce":"$undefined"}],["$","script","script-2",{"src":"/stellas-demo/_next/static/chunks/0gnxo17ouvyhl.js","async":true,"nonce":"$undefined"}],["$","script","script-3",{"src":"/stellas-demo/_next/static/chunks/1ecujyrwpuozb.js","async":true,"nonce":"$undefined"}]],["$","html",null,{"lang":"ru","data-brand":"stellas","children":["$","body",null,{"children":[["$","$L6",null,{}],["$","$L7",null,{"children":["$","$L8",null,{"parallelRouterKey":"children","error":"$a","errorStyles":[],"errorScripts":[["$","script","script-0",{"src":"/stellas-demo/_next/static/chunks/3zs1iga1tih_5.js","async":true,"nonce":"$undefined"}]],"template":["$","$Lb",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[["$","div",null,{"className":"relative flex min-h-dvh flex-col items-center justify-center gap-16 px-16 py-24","children":[["$","div",null,{"aria-hidden":true,"className":"fixed inset-0 -z-10 bg-(image:--gradient-app)"}],["$","main",null,{"className":"flex w-full max-w-(--grid-narrow) flex-col gap-16","children":[["$","div",null,{"className":"flex flex-wrap items-center justify-between gap-12","children":[["$","span",null,{"className":"flex items-center gap-12","children":[["$","span",null,{"aria-hidden":true,"className":"flex size-[30px] shrink-0 items-center justify-center rounded-sm bg-accent text-small-strong text-on-accent","children":"S"}],["$","span",null,{"className":"text-body-strong","children":"Stellas"}]]}],null]}],["$","section",null,{"className":"flex min-w-0 flex-col gap-12 rounded-lg p-20 md:p-24 bg-surface shadow-[inset_0_0_0_1px_var(--border-card)]","children":[["$","div",null,{"className":"flex flex-col gap-8","children":["$undefined",["$","h1",null,{"className":"text-h1","children":"Такой страницы нет"}],false,["$","p",null,{"className":"card-description text-body text-secondary","children":"Возможно, ссылка устарела."}]]}],["$","$Lc",null,{"href":"/plan","className":"inline-flex h-[46px] items-center justify-center gap-8 rounded-button text-center text-body-strong transition-[color,background-color,scale] active:scale-[0.97] btn-primary bg-accent px-20 text-on-accent hover:bg-accent-hover w-full","children":["$undefined","К плану"]}]]}]]}]]}],[]],"forbidden":"$undefined","unauthorized":"$undefined"}]}],["$","$Ld",null,{}]]}]}]]}],"p":false,"v":null},"c":"$Qe"},"h":{"r":["$","$1","h",{"children":[null,["$","$L18",null,{"children":"$L19"}],["$","$L1b",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$15",null,{"name":"Next.Metadata","children":"$L1c"}]}],null]}],null]}],"p":false,"v":null}},"m":"$undefined","G":["$1e",[["$","link","0",{"rel":"stylesheet","href":"/stellas-demo/_next/static/chunks/1-g1bichyt2uf.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","link","1",{"rel":"stylesheet","href":"/stellas-demo/_next/static/chunks/07_lr4c19xzp3.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]]],"S":true,"r":"$undefined","s":"$undefined","a":"$undefined","l":"$undefined","p":"$undefined","d":"$undefined","b":"2mFw7GLoQcn6nN4eLVKc-"}
+1f:"/stellas-demo/_next/static/chunks/0ze9xb2t81h2h.js"
+20:"/stellas-demo/_next/static/chunks/0fw9jbqk9x4lr.js"
+21:"/stellas-demo/_next/static/chunks/2_-62zhylf8_r.js"
 22:I[343,["$2","$3","$4","$5","$1f","$20","$21"],"GuideView"]
 f:C
-23:T1d4c,<div class="guide-callout">
-
-
-<p>Stellas - онлайн курсы немецкого</p>
-</div>
-
-
-
-<p>Немецкий язык требует чёткого порядка слов в предложении. Давай разбираться!</p>
+23:T1c67,<p>Немецкий язык требует чёткого порядка слов в предложении. Давай разбираться!</p>
 <hr>
 <h2><b>1. Базовое правило</b></h2>
-<p>В <b>простом повествовательном предложении</b> глагол всегда стоит на <b>втором месте</b>.</p>
+<p>В <b>простом повествовательном предложении</b> глагол всегда стоит на <b>втором месте</b>.</p>
 <p>Пример:</p>
 <ul>
-<li><b>Ich gehe in den Park.</b> — Я иду в парк.</li>
+<li><b>Ich gehe in den Park.</b> Я иду в парк.</li>
 </ul>
 <p><b>Разбор:</b></p>
 <ul>
-<li><b>Ich</b> (подлежащее) — 1 место.</li>
-<li><b>gehe</b> (глагол) — 2 место.</li>
-<li><b>in den Park</b> (остальные члены предложения) — 3 и далее.</li>
+<li><b>Ich</b> (подлежащее) - 1 место.</li>
+<li><b>gehe</b> (глагол) - 2 место.</li>
+<li><b>in den Park</b> (остальные члены предложения): 3 и далее.</li>
 </ul>
 <hr>
 <h3><b>2. Составное сказуемое</b></h3>
 <p>Если в предложении <b>два глагола</b>, второй уходит в конец.</p>
 <p>Примеры:</p>
 <ul>
-<li><b>Er ruft seine Schwester an.</b> — Он звонит своей сестре.<ul>
-<li><b>rufen</b> — глагол с отделяемой приставкой (<b>an</b> уходит в конец).</li>
+<li><b>Er ruft seine Schwester an.</b> Он звонит своей сестре.<ul>
+<li><b>rufen</b> - глагол с отделяемой приставкой (<b>an</b> уходит в конец).</li>
 </ul>
 </li>
-<li><b>Wir haben gestern Deutsch gelernt.</b> — Мы вчера учили немецкий.<ul>
-<li><b>haben</b> — вспомогательный глагол (2 место).</li>
-<li><b>gelernt</b> (Partizip II) — в конце.</li>
+<li><b>Wir haben gestern Deutsch gelernt.</b> Мы вчера учили немецкий.<ul>
+<li><b>haben</b> - вспомогательный глагол (2 место).</li>
+<li><b>gelernt</b> (Partizip II) - в конце.</li>
 </ul>
 </li>
-<li><b>Ich gehe morgen tanzen.</b> — Завтра я пойду танцевать.<ul>
+<li><b>Ich gehe morgen tanzen.</b> Завтра я пойду танцевать.<ul>
 <li><b>gehen</b> (2 место).</li>
-<li><b>tanzen</b> (инфинитив) — в конце.</li>
+<li><b>tanzen</b> (инфинитив) - в конце.</li>
 </ul>
 </li>
 </ul>
@@ -80,58 +72,46 @@ f:C
 <p>После союзов <b>aber, denn, und, sondern, oder</b> сохраняется прямой порядок слов.</p>
 <p>Примеры:</p>
 <ul>
-<li><b>Ich lerne Deutsch, und ich spreche mit Freunden.</b> — Я учу немецкий, и я разговариваю с друзьями.</li>
-<li><b>Er kommt nicht, denn er ist krank.</b> — Он не придёт, потому что он болеет.</li>
+<li><b>Ich lerne Deutsch, und ich spreche mit Freunden.</b> Я учу немецкий, и я разговариваю с друзьями.</li>
+<li><b>Er kommt nicht, denn er ist krank.</b> Он не придёт, потому что он болеет.</li>
 </ul>
 <hr>
 <h3><b>4. Инверсия (обратный порядок слов)</b></h3>
 <p>Если предложение начинается не с подлежащего, <b>оно смещается на третье место</b>.</p>
 <p>Примеры:</p>
 <ul>
-<li><b>Heute gehe ich ins Kino.</b> — Сегодня я иду в кино.<ul>
+<li><b>Heute gehe ich ins Kino.</b> Сегодня я иду в кино.<ul>
 <li><b>Сегодня</b> стоит первым, поэтому <b>ich</b> уходит на третье место.</li>
 </ul>
 </li>
-<li><b>Zum Glück hat er das Problem gelöst.</b> — К счастью, он решил проблему.</li>
+<li><b>Zum Glück hat er das Problem gelöst.</b> К счастью, он решил проблему.</li>
 </ul>
 <hr>
 <h3><b>5. Ошибки в порядке слов</b></h3>
 <p>Давай исправим предложения:</p>
-<p>1️⃣ <b>Wir am Samstag treffen uns mit unseren Eltern.</b><br>✅ <b>Wir treffen uns am Samstag mit unseren Eltern.</b></p>
-<p>2️⃣ <b>Sie spielt Klavier und ein Lied singt.</b><br>✅ <b>Sie spielt Klavier und singt ein Lied.</b></p>
-<p>3️⃣ <b>Ich gehe einkaufen heute Abend.</b><br>✅ <b>Ich gehe heute Abend einkaufen.</b></p>
-<p>4️⃣ <b>Er ankommt um 15 Uhr.</b><br>✅ <b>Er kommt um 15 Uhr an.</b></p>
-<p>5️⃣ <b>Sie hat gelesen ein interessantes Buch.</b><br>✅ <b>Sie hat ein interessantes Buch gelesen.</b></p>
+<p>1. <b>Wir am Samstag treffen uns mit unseren Eltern.</b><br> <b>Wir treffen uns am Samstag mit unseren Eltern.</b></p>
+<p>2. <b>Sie spielt Klavier und ein Lied singt.</b><br> <b>Sie spielt Klavier und singt ein Lied.</b></p>
+<p>3. <b>Ich gehe einkaufen heute Abend.</b><br> <b>Ich gehe heute Abend einkaufen.</b></p>
+<p>4. <b>Er ankommt um 15 Uhr.</b><br> <b>Er kommt um 15 Uhr an.</b></p>
+<p>5. <b>Sie hat gelesen ein interessantes Buch.</b><br> <b>Sie hat ein interessantes Buch gelesen.</b></p>
 <hr>
 <h3><b>6. Порядок слов в сложных предложениях</b></h3>
-<p>В придаточных предложениях <b>глагол уходит в конец</b>:</p>
+<p>В придаточных предложениях <b>глагол уходит в конец</b>:</p>
 <ul>
-<li><b>Ich weiß, dass er Deutsch lernt.</b> — Я знаю, что он учит немецкий.</li>
-<li><b>Sie sagt, dass sie heute keine Zeit hat.</b> — Она говорит, что у неё сегодня нет времени.</li>
+<li><b>Ich weiß, dass er Deutsch lernt.</b> Я знаю, что он учит немецкий.</li>
+<li><b>Sie sagt, dass sie heute keine Zeit hat.</b> Она говорит, что у неё сегодня нет времени.</li>
 </ul>
 <hr>
 <h3><b>7. Итоги</b></h3>
-<p>✅ В простом предложении <b>глагол на втором месте</b>.<br>✅ Если есть два глагола — <b>второй в конец</b>.<br>✅ После союзов ADUSO <b>порядок слов не меняется</b>.<br>✅ <b>Инверсия</b>: если на первом месте обстоятельство, подлежащее уходит на третье место.<br>✅ В сложных предложениях <b>глагол в конец</b>.</p>
-<p>Теперь ты точно не запутаешься в порядке слов! 😉</p>
+<p>В простом предложении <b>глагол на втором месте</b>.<br> Если есть два глагола, <b>второй в конец</b>.<br> После союзов ADUSO <b>порядок слов не меняется</b>.<br> <b>Инверсия</b>: если на первом месте обстоятельство, подлежащее уходит на третье место.<br> В сложных предложениях <b>глагол в конец</b>.</p>
+<p>Теперь ты точно не запутаешься в порядке слов!</p>
 <h3>Видео</h3>
 <div class="guide-media"><a href="https://www.youtube.com/watch?v=H0HcisyQuOw" target="_blank" rel="noopener noreferrer">Смотреть видео на YouTube</a></div>
-
-
-
-
 
 <h3>Упражнения</h3>
 <div class="guide-media"><a href="https://ifu-institut.at/ru/online-lernen/grammatik/grammatikbungen-zu-dem-thema-1-a2" target="_blank" rel="noopener noreferrer">ifu-institut.at</a></div>
 
-
-
-
-
 <div class="guide-media"><a href="https://infourok.ru/pryamoy-i-obratniy-poryadok-slov-v-nemeckom-predlozhenii-voprositelnie-predlozheniya-uprazhneniya-dlya-samostoyatelnoy-raboti-1067640.html" target="_blank" rel="noopener noreferrer">infourok.ru</a></div>
-
-
-
-
 
 <h3>Упражнение: Исправь порядок слов</h3>
 <p>Поставьте глаголы на правильные позиции, соблюдая <b>прямой порядок слов</b> и правила ADUSO.</p>
@@ -169,7 +149,7 @@ f:C
 </ul>
 </li>
 </ol>
-</details>13:["$","$L22",null,{"id":"g-020","guide":{"title":"Прямой порядок слов","kind":"grammar","level":"A1","html":"$23","materials":[],"meta":"Недели 5–6"}}]
+</details>13:["$","$L22",null,{"id":"g-020","guide":{"title":"Прямой порядок слов","kind":"grammar","level":"A1","html":"$23","materials":[],"meta":"Недели 5–6"},"next":{"title":"Обратный порядок слов","href":"/guide/view/g-021"}}]
 19:[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1, viewport-fit=cover"}]]
 24:I[5634,["$2","$3","$4","$5"],"IconMark"]
 16:null

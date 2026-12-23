@@ -1,8 +1,8 @@
 1:"$Sreact.fragment"
-2:"/stellas-demo/_next/static/chunks/01_795soxd_62.js"
-3:"/stellas-demo/_next/static/chunks/1z3kf6rvh31-y.js"
-4:"/stellas-demo/_next/static/chunks/3opnmx6myt6d_.js"
-5:"/stellas-demo/_next/static/chunks/44yjwb-r5m_p4.js"
+2:"/stellas-demo/_next/static/chunks/441en-bm2hag7.js"
+3:"/stellas-demo/_next/static/chunks/0qzywfngz-fsl.js"
+4:"/stellas-demo/_next/static/chunks/0gnxo17ouvyhl.js"
+5:"/stellas-demo/_next/static/chunks/1ecujyrwpuozb.js"
 6:I[32818,["$2","$3","$4","$5"],"TimeTracker"]
 7:I[47168,["$2","$3","$4","$5"],"LiveProvider"]
 8:I[77511,["$2","$3","$4","$5"],"default"]
@@ -20,104 +20,21 @@ d:I[45844,["$2","$3","$4","$5"],"SiteSearch"]
 1d:"/stellas-demo/_next/static/chunks/2_k8b0b3vhuty.js"
 1e:I[63491,["$2","$3","$4","$5","$1d"],"default"]
 :HL["/stellas-demo/_next/static/chunks/1-g1bichyt2uf.css","style"]
-:HL["/stellas-demo/_next/static/chunks/2h1v57pmg80rl.css","style"]
+:HL["/stellas-demo/_next/static/chunks/07_lr4c19xzp3.css","style"]
 :HC["/",""]
 f:X
-12:[["children",{"s":"__PAGE__","h":512,"d":{"r":["$","$1","c",{"children":["$L13",[["$","script","script-0",{"src":"/stellas-demo/_next/static/chunks/10whc6571vs1u.js","async":true,"nonce":"$undefined"}],["$","script","script-1",{"src":"/stellas-demo/_next/static/chunks/1ia-xk5q4kmim.js","async":true,"nonce":"$undefined"}],["$","script","script-2",{"src":"/stellas-demo/_next/static/chunks/18xzczm6sju71.js","async":true,"nonce":"$undefined"}]],["$","$L14",null,{"children":["$","$15",null,{"name":"Next.MetadataOutlet","children":"$@16"}]}]]}],"p":false,"v":null}}]]
+12:[["children",{"s":"__PAGE__","h":512,"d":{"r":["$","$1","c",{"children":["$L13",[["$","script","script-0",{"src":"/stellas-demo/_next/static/chunks/0ze9xb2t81h2h.js","async":true,"nonce":"$undefined"}],["$","script","script-1",{"src":"/stellas-demo/_next/static/chunks/0fw9jbqk9x4lr.js","async":true,"nonce":"$undefined"}],["$","script","script-2",{"src":"/stellas-demo/_next/static/chunks/2_-62zhylf8_r.js","async":true,"nonce":"$undefined"}]],["$","$L14",null,{"children":["$","$15",null,{"name":"Next.MetadataOutlet","children":"$@16"}]}]]}],"p":false,"v":null}}]]
 11:[["children",{"s":{"n":"id","t":"d","k":"g-100","s":[]},"h":512,"d":{"r":["$","$1","c",{"children":[null,["$","$L8",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$Lb",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":"$f"},"c":"$Q12"}]]
 10:[["children",{"s":"view","h":512,"d":{"r":["$","$1","c",{"children":[null,["$","$L8",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$Lb",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":"$f"},"c":"$Q11"}]]
 e:[["children",{"s":"guide","h":512,"d":{"r":["$","$1","c",{"children":[null,["$","$L8",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$Lb",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":"$f"},"c":"$Q10"}]]
-0:{"P":null,"c":["","guide","view","g-100",""],"q":"","i":false,"t":{"t":{"s":"","h":528,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/stellas-demo/_next/static/chunks/1-g1bichyt2uf.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","link","1",{"rel":"stylesheet","href":"/stellas-demo/_next/static/chunks/2h1v57pmg80rl.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","script","script-0",{"src":"/stellas-demo/_next/static/chunks/01_795soxd_62.js","async":true,"nonce":"$undefined"}],["$","script","script-1",{"src":"/stellas-demo/_next/static/chunks/1z3kf6rvh31-y.js","async":true,"nonce":"$undefined"}],["$","script","script-2",{"src":"/stellas-demo/_next/static/chunks/3opnmx6myt6d_.js","async":true,"nonce":"$undefined"}],["$","script","script-3",{"src":"/stellas-demo/_next/static/chunks/44yjwb-r5m_p4.js","async":true,"nonce":"$undefined"}]],["$","html",null,{"lang":"ru","data-brand":"stellas","children":["$","body",null,{"children":[["$","$L6",null,{}],["$","$L7",null,{"children":["$","$L8",null,{"parallelRouterKey":"children","error":"$a","errorStyles":[],"errorScripts":[["$","script","script-0",{"src":"/stellas-demo/_next/static/chunks/3zs1iga1tih_5.js","async":true,"nonce":"$undefined"}]],"template":["$","$Lb",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[["$","div",null,{"className":"relative flex min-h-dvh flex-col items-center justify-center gap-16 px-16 py-24","children":[["$","div",null,{"aria-hidden":true,"className":"fixed inset-0 -z-10 bg-(image:--gradient-app)"}],["$","main",null,{"className":"flex w-full max-w-(--grid-narrow) flex-col gap-16","children":[["$","div",null,{"className":"flex flex-wrap items-center justify-between gap-12","children":[["$","span",null,{"className":"flex items-center gap-12","children":[["$","span",null,{"aria-hidden":true,"className":"flex size-[30px] shrink-0 items-center justify-center rounded-sm bg-accent text-small-strong text-on-accent","children":"S"}],["$","span",null,{"className":"text-body-strong","children":"Stellas"}]]}],null]}],["$","section",null,{"className":"flex min-w-0 flex-col gap-12 rounded-lg p-20 md:p-24 bg-surface shadow-[inset_0_0_0_1px_var(--border-card)]","children":[["$","div",null,{"className":"flex flex-col gap-8","children":["$undefined",["$","h1",null,{"className":"text-h1","children":"Такой страницы нет"}],false,["$","p",null,{"className":"card-description text-body text-secondary","children":"Возможно, ссылка устарела."}]]}],["$","$Lc",null,{"href":"/plan","className":"inline-flex h-[46px] items-center justify-center gap-8 rounded-button text-center text-body-strong transition-[color,background-color,scale] active:scale-[0.97] btn-primary bg-accent px-20 text-on-accent hover:bg-accent-hover w-full","children":["$undefined","К плану"]}]]}]]}]]}],[]],"forbidden":"$undefined","unauthorized":"$undefined"}]}],["$","$Ld",null,{}]]}]}]]}],"p":false,"v":null},"c":"$Qe"},"h":{"r":["$","$1","h",{"children":[null,["$","$L18",null,{"children":"$L19"}],["$","$L1b",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$15",null,{"name":"Next.Metadata","children":"$L1c"}]}],null]}],null]}],"p":false,"v":null}},"m":"$undefined","G":["$1e",[["$","link","0",{"rel":"stylesheet","href":"/stellas-demo/_next/static/chunks/1-g1bichyt2uf.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","link","1",{"rel":"stylesheet","href":"/stellas-demo/_next/static/chunks/2h1v57pmg80rl.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]]],"S":true,"r":"$undefined","s":"$undefined","a":"$undefined","l":"$undefined","p":"$undefined","d":"$undefined","b":"O3UoYSt4Cok-hs8TSqFBY"}
-1f:"/stellas-demo/_next/static/chunks/10whc6571vs1u.js"
-20:"/stellas-demo/_next/static/chunks/1ia-xk5q4kmim.js"
-21:"/stellas-demo/_next/static/chunks/18xzczm6sju71.js"
+0:{"P":null,"c":["","guide","view","g-100",""],"q":"","i":false,"t":{"t":{"s":"","h":528,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/stellas-demo/_next/static/chunks/1-g1bichyt2uf.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","link","1",{"rel":"stylesheet","href":"/stellas-demo/_next/static/chunks/07_lr4c19xzp3.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","script","script-0",{"src":"/stellas-demo/_next/static/chunks/441en-bm2hag7.js","async":true,"nonce":"$undefined"}],["$","script","script-1",{"src":"/stellas-demo/_next/static/chunks/0qzywfngz-fsl.js","async":true,"nonce":"$undefined"}],["$","script","script-2",{"src":"/stellas-demo/_next/static/chunks/0gnxo17ouvyhl.js","async":true,"nonce":"$undefined"}],["$","script","script-3",{"src":"/stellas-demo/_next/static/chunks/1ecujyrwpuozb.js","async":true,"nonce":"$undefined"}]],["$","html",null,{"lang":"ru","data-brand":"stellas","children":["$","body",null,{"children":[["$","$L6",null,{}],["$","$L7",null,{"children":["$","$L8",null,{"parallelRouterKey":"children","error":"$a","errorStyles":[],"errorScripts":[["$","script","script-0",{"src":"/stellas-demo/_next/static/chunks/3zs1iga1tih_5.js","async":true,"nonce":"$undefined"}]],"template":["$","$Lb",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[["$","div",null,{"className":"relative flex min-h-dvh flex-col items-center justify-center gap-16 px-16 py-24","children":[["$","div",null,{"aria-hidden":true,"className":"fixed inset-0 -z-10 bg-(image:--gradient-app)"}],["$","main",null,{"className":"flex w-full max-w-(--grid-narrow) flex-col gap-16","children":[["$","div",null,{"className":"flex flex-wrap items-center justify-between gap-12","children":[["$","span",null,{"className":"flex items-center gap-12","children":[["$","span",null,{"aria-hidden":true,"className":"flex size-[30px] shrink-0 items-center justify-center rounded-sm bg-accent text-small-strong text-on-accent","children":"S"}],["$","span",null,{"className":"text-body-strong","children":"Stellas"}]]}],null]}],["$","section",null,{"className":"flex min-w-0 flex-col gap-12 rounded-lg p-20 md:p-24 bg-surface shadow-[inset_0_0_0_1px_var(--border-card)]","children":[["$","div",null,{"className":"flex flex-col gap-8","children":["$undefined",["$","h1",null,{"className":"text-h1","children":"Такой страницы нет"}],false,["$","p",null,{"className":"card-description text-body text-secondary","children":"Возможно, ссылка устарела."}]]}],["$","$Lc",null,{"href":"/plan","className":"inline-flex h-[46px] items-center justify-center gap-8 rounded-button text-center text-body-strong transition-[color,background-color,scale] active:scale-[0.97] btn-primary bg-accent px-20 text-on-accent hover:bg-accent-hover w-full","children":["$undefined","К плану"]}]]}]]}]]}],[]],"forbidden":"$undefined","unauthorized":"$undefined"}]}],["$","$Ld",null,{}]]}]}]]}],"p":false,"v":null},"c":"$Qe"},"h":{"r":["$","$1","h",{"children":[null,["$","$L18",null,{"children":"$L19"}],["$","$L1b",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$15",null,{"name":"Next.Metadata","children":"$L1c"}]}],null]}],null]}],"p":false,"v":null}},"m":"$undefined","G":["$1e",[["$","link","0",{"rel":"stylesheet","href":"/stellas-demo/_next/static/chunks/1-g1bichyt2uf.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","link","1",{"rel":"stylesheet","href":"/stellas-demo/_next/static/chunks/07_lr4c19xzp3.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]]],"S":true,"r":"$undefined","s":"$undefined","a":"$undefined","l":"$undefined","p":"$undefined","d":"$undefined","b":"2mFw7GLoQcn6nN4eLVKc-"}
+1f:"/stellas-demo/_next/static/chunks/0ze9xb2t81h2h.js"
+20:"/stellas-demo/_next/static/chunks/0fw9jbqk9x4lr.js"
+21:"/stellas-demo/_next/static/chunks/2_-62zhylf8_r.js"
 22:I[343,["$2","$3","$4","$5","$1f","$20","$21"],"GuideView"]
 f:C
-23:T1b3c,<div class="guide-media"><a href="https://gemini.google.com/share/51dedde4d8d0" target="_blank" rel="noopener noreferrer">Разбор в чате Gemini</a></div>
-
-
-
-<hr>
-<h2>Что такое субъективные модальные глаголы?</h2>
-<p>Это модальные глаголы (müssen, dürfen, können, mögen и др.), которые выражают не фактические обстоятельства (должен, могу), а степень уверенности говорящего в происходящем.</p>
-<p>Например:</p>
-<ul>
-<li><b>Er muss im Büro sein.</b> — Он, должно быть, в офисе (мы почти уверены).</li>
-</ul>
-<hr>
-<h3>Градация уверенности в настоящем времени (Präsens)</h3>
-<p>Чётко распределим глаголы и их уверенность в таблице:</p>
-<div class="guide-table"><table> <tr> <td> Глагол / форма </td> <td> Уровень уверенности </td> <td> Пример </td> </tr> <tr> <td> <b>müssen</b> </td> <td> 95–100% </td> <td> Er muss jetzt im Büro sein. <i>(Он точно сейчас в офисе.)</i> </td> </tr> <tr> <td> <b>müsste</b> (Konjunktiv II от müssen) </td> <td> \~80% </td> <td> Er müsste jetzt im Büro sein. <i>(Он, должно быть, сейчас в офисе.)</i> </td> </tr> <tr> <td> <b>dürfte</b> (Konjunktiv II от dürfen) </td> <td> \~75% </td> <td> Er dürfte jetzt im Büro sein. <i>(Он, наверное, сейчас в офисе.)</i> </td> </tr> <tr> <td> <b>kann</b> </td> <td> \~50% </td> <td> Er kann jetzt im Büro sein. <i>(Он может быть сейчас в офисе.)</i> </td> </tr> <tr> <td> <b>könnte</b> (Konjunktiv II от können) </td> <td> \~40% </td> <td> Er könnte jetzt im Büro sein. <i>(Он мог бы сейчас быть в офисе.)</i> </td> </tr> <tr> <td> <b>mögen</b> </td> <td> \~30% </td> <td> Er mag jetzt im Büro sein. <i>(Может быть, он сейчас в офисе.)</i> </td> </tr> </table></div>
-
-
-
-<p>Аналоги этих глаголов через наречия:</p>
-<ul>
-<li><b>müssen</b> → sicherlich, bestimmt <i>(точно, наверняка)</i></li>
-<li><b>dürfte</b> → wahrscheinlich <i>(вероятно)</i></li>
-<li><b>kann/könnte</b> → vielleicht, möglicherweise <i>(возможно)</i></li>
-</ul>
-<hr>
-<h3>📌 Субъективные модальные глаголы в прошедшем времени (Perfekt)</h3>
-<p>Используем конструкцию:<br><b>Модальный глагол + смысловой глагол в Infinitiv Perfekt (Partizip II + haben/sein)</b></p>
-<div class="guide-table"><table> <tr> <td> Пример </td> <td> Перевод и степень уверенности </td> </tr> <tr> <td> Er muss im Büro gewesen sein. </td> <td> Он точно был в офисе (\~100%) </td> </tr> <tr> <td> Er müsste im Büro gewesen sein. </td> <td> Он, должно быть, был в офисе (\~80%) </td> </tr> <tr> <td> Er dürfte im Büro gewesen sein. </td> <td> Он, вероятно, был в офисе (\~75%) </td> </tr> <tr> <td> Er könnte im Büro gewesen sein. </td> <td> Он мог быть в офисе (\~40%) </td> </tr> <tr> <td> Er mag im Büro gewesen sein. </td> <td> Возможно, он был в офисе (\~30%) </td> </tr> </table></div>
-
-
-
-<hr>
-<h3>📌 Особенности глаголов <b>können + nur</b> и <b>können + nicht</b>:</h3>
-<ul>
-<li><b>Er kann jetzt nur im Büro sein.</b> <i>(Он может быть только в офисе = почти 100% уверенность)</i></li>
-<li><b>Er kann jetzt nicht im Büro sein.</b> <i>(Он сейчас не может быть в офисе = почти 100% уверенность в отрицании)</i></li>
-</ul>
-<hr>
-<h3>📌 Глаголы для передачи чужих слов: <b>sollen</b> и <b>wollen</b></h3>
-<p>Эти глаголы передают информацию с дистанцией и сомнением:</p>
-<ul>
-<li><b>sollen</b> — передача чужих слов (&quot;говорят, что…&quot;)</li>
-<li><b>wollen</b> — слова человека о себе (&quot;он утверждает, что якобы…&quot;)</li>
-</ul>
-<p>Примеры:</p>
-<ul>
-<li><b>Carlos soll nach Spanien fahren.</b> <i>(Говорят, Карлос едет в Испанию.)</i></li>
-<li><b>Maria will zu Hause bleiben.</b> <i>(Мария сама говорит, что останется дома.)</i></li>
-</ul>
-<hr>
-<h3>📌 Субъективные модальные глаголы и наречия — полезные замены:</h3>
-<div class="guide-table"><table> <tr> <td> Степень уверенности </td> <td> Модальный глагол </td> <td> Наречия-заменители </td> </tr> <tr> <td> \~95–100% </td> <td> müssen </td> <td> bestimmt, sicher, gewiss </td> </tr> <tr> <td> \~80% </td> <td> müsste </td> <td> sehr wahrscheinlich </td> </tr> <tr> <td> \~75% </td> <td> dürfte, werden </td> <td> wahrscheinlich </td> </tr> <tr> <td> \~50% </td> <td> kann </td> <td> vielleicht, möglicherweise </td> </tr> <tr> <td> \~30% </td> <td> mögen </td> <td> vielleicht </td> </tr> </table></div>
-
-
-
-<hr>
-<h3>📌 Итоговая конструкция предложений:</h3>
-<ul>
-<li><b>Настоящее:</b> модальный глагол + смысловой глагол в инфинитиве:<ul>
-<li>Er muss im Büro sein.</li>
-</ul>
-</li>
-<li><b>Прошедшее:</b> модальный глагол + Infinitiv Perfekt (Partizip II + haben/sein):<ul>
-<li>Er muss im Büro gewesen sein.</li>
-</ul>
-</li>
-</ul>
-<hr>
-<p><b>Короткий вывод:</b></p>
-<ul>
-<li>Субъективные модальные глаголы используются, чтобы выразить уверенность говорящего в действии.</li>
-<li>Каждый глагол соответствует чёткой степени уверенности.</li>
-<li>Их можно заменить подходящими наречиями (bestimmt, wahrscheinlich, vielleicht).</li>
-</ul>
-<p>Запоминайте этот гайд, держите под рукой таблицы и говорите по-немецки уверенно и естественно! 🚀🔥</p>
-<h3>Видео</h3>
-<div class="guide-media"><a href="https://www.youtube.com/watch?v=y0F6BjHPO5s" target="_blank" rel="noopener noreferrer">Смотреть видео на YouTube</a></div>
-
-
-
-
-
-<h3>Упражнение</h3>
-<div class="guide-media"><a href="https://ifu-institut.at/ru/online-lernen/grammatik/grammatikbungen-zu-dem-thema-21-a1" target="_blank" rel="noopener noreferrer">ifu-institut.at</a></div>13:["$","$L22",null,{"id":"g-100","guide":{"title":"Субъективное значение модальных глаголов","kind":"grammar","level":"B2","html":"$23","materials":[],"meta":"Недели 21–24"}}]
+13:["$","$L22",null,{"id":"g-100","guide":{"title":"Субъективное значение модальных глаголов","kind":"grammar","level":"B2","url":"https://stellasdeutsch-dev.github.io/stellas-guides/modalverben-subjektiv/lesson/","materials":[],"meta":"Недели 21–24"},"next":{"title":"Устойчивые глагольные конструкции","href":"/guide/view/g-101"}}]
 19:[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1, viewport-fit=cover"}]]
-24:I[5634,["$2","$3","$4","$5"],"IconMark"]
+23:I[5634,["$2","$3","$4","$5"],"IconMark"]
 16:null
-1c:[["$","title","0",{"children":"Субъективное значение модальных глаголов, B2 · Stellas"}],["$","meta","1",{"name":"description","content":"Субъективное значение модальных глаголов: разбор темы уровня B2 с примерами и проверкой. Немецкий для русскоязычных."}],["$","meta","2",{"name":"robots","content":"noindex, nofollow"}],["$","link","3",{"rel":"canonical","href":"https://stellasdeutsch-dev.github.io/stellas-demo/guide/view/g-100/"}],["$","meta","4",{"property":"og:title","content":"Субъективное значение модальных глаголов, B2 · Stellas"}],["$","meta","5",{"property":"og:description","content":"Субъективное значение модальных глаголов: разбор темы уровня B2 с примерами и проверкой. Немецкий для русскоязычных."}],["$","meta","6",{"property":"og:url","content":"https://stellasdeutsch-dev.github.io/stellas-demo/guide/view/g-100/"}],["$","meta","7",{"property":"og:image","content":"https://stellasdeutsch-dev.github.io/stellas-demo/og.png"}],["$","meta","8",{"property":"og:image:width","content":"1200"}],["$","meta","9",{"property":"og:image:height","content":"630"}],["$","meta","10",{"property":"og:image:alt","content":"Stellas"}],["$","meta","11",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","12",{"name":"twitter:title","content":"Субъективное значение модальных глаголов, B2 · Stellas"}],["$","meta","13",{"name":"twitter:description","content":"Субъективное значение модальных глаголов: разбор темы уровня B2 с примерами и проверкой. Немецкий для русскоязычных."}],["$","meta","14",{"name":"twitter:image","content":"https://stellasdeutsch-dev.github.io/stellas-demo/og.png"}],["$","meta","15",{"name":"twitter:image:alt","content":"Stellas"}],["$","meta","16",{"name":"twitter:image:width","content":"1200"}],["$","meta","17",{"name":"twitter:image:height","content":"630"}],["$","link","18",{"rel":"icon","href":"/stellas-demo/icon.svg"}],["$","link","19",{"rel":"apple-touch-icon","href":"/stellas-demo/apple-touch-icon.png"}],["$","$L24","20",{}]]
+1c:[["$","title","0",{"children":"Субъективное значение модальных глаголов, B2 · Stellas"}],["$","meta","1",{"name":"description","content":"Субъективное значение модальных глаголов: разбор темы уровня B2 с примерами и проверкой. Немецкий для русскоязычных."}],["$","meta","2",{"name":"robots","content":"noindex, nofollow"}],["$","link","3",{"rel":"canonical","href":"https://stellasdeutsch-dev.github.io/stellas-demo/guide/view/g-100/"}],["$","meta","4",{"property":"og:title","content":"Субъективное значение модальных глаголов, B2 · Stellas"}],["$","meta","5",{"property":"og:description","content":"Субъективное значение модальных глаголов: разбор темы уровня B2 с примерами и проверкой. Немецкий для русскоязычных."}],["$","meta","6",{"property":"og:url","content":"https://stellasdeutsch-dev.github.io/stellas-demo/guide/view/g-100/"}],["$","meta","7",{"property":"og:image","content":"https://stellasdeutsch-dev.github.io/stellas-demo/og.png"}],["$","meta","8",{"property":"og:image:width","content":"1200"}],["$","meta","9",{"property":"og:image:height","content":"630"}],["$","meta","10",{"property":"og:image:alt","content":"Stellas"}],["$","meta","11",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","12",{"name":"twitter:title","content":"Субъективное значение модальных глаголов, B2 · Stellas"}],["$","meta","13",{"name":"twitter:description","content":"Субъективное значение модальных глаголов: разбор темы уровня B2 с примерами и проверкой. Немецкий для русскоязычных."}],["$","meta","14",{"name":"twitter:image","content":"https://stellasdeutsch-dev.github.io/stellas-demo/og.png"}],["$","meta","15",{"name":"twitter:image:alt","content":"Stellas"}],["$","meta","16",{"name":"twitter:image:width","content":"1200"}],["$","meta","17",{"name":"twitter:image:height","content":"630"}],["$","link","18",{"rel":"icon","href":"/stellas-demo/icon.svg"}],["$","link","19",{"rel":"apple-touch-icon","href":"/stellas-demo/apple-touch-icon.png"}],["$","$L23","20",{}]]

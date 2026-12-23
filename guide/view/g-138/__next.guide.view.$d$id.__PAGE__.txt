@@ -1,8 +1,8 @@
 1:"$Sreact.fragment"
-2:"/stellas-demo/_next/static/chunks/01_795soxd_62.js"
-3:"/stellas-demo/_next/static/chunks/1z3kf6rvh31-y.js"
-4:"/stellas-demo/_next/static/chunks/3opnmx6myt6d_.js"
-5:"/stellas-demo/_next/static/chunks/44yjwb-r5m_p4.js"
+2:"/stellas-demo/_next/static/chunks/441en-bm2hag7.js"
+3:"/stellas-demo/_next/static/chunks/0qzywfngz-fsl.js"
+4:"/stellas-demo/_next/static/chunks/0gnxo17ouvyhl.js"
+5:"/stellas-demo/_next/static/chunks/1ecujyrwpuozb.js"
 6:I[32818,["$2","$3","$4","$5"],"TimeTracker"]
 7:I[47168,["$2","$3","$4","$5"],"LiveProvider"]
 8:I[77511,["$2","$3","$4","$5"],"default"]
@@ -11,194 +11,43 @@ a:I[58298,["$2","$3","$4","$5","$9"],"default"]
 b:I[82787,["$2","$3","$4","$5"],"default"]
 c:I[64482,["$2","$3","$4","$5"],""]
 d:I[45844,["$2","$3","$4","$5"],"SiteSearch"]
-18:"/stellas-demo/_next/static/chunks/10whc6571vs1u.js"
-19:"/stellas-demo/_next/static/chunks/1ia-xk5q4kmim.js"
-1a:"/stellas-demo/_next/static/chunks/18xzczm6sju71.js"
+18:"/stellas-demo/_next/static/chunks/0ze9xb2t81h2h.js"
+19:"/stellas-demo/_next/static/chunks/0fw9jbqk9x4lr.js"
+1a:"/stellas-demo/_next/static/chunks/2_-62zhylf8_r.js"
 1b:I[343,["$2","$3","$4","$5","$18","$19","$1a"],"GuideView"]
-22:"ViewportBoundary"
+1c:I[26441,["$2","$3","$4","$5"],"OutletBoundary"]
+1d:"$Sreact.suspense"
+20:"ViewportBoundary"
+21:I[26441,["$2","$3","$4","$5"],"$20"]
+22:"MetadataBoundary"
 23:I[26441,["$2","$3","$4","$5"],"$22"]
-24:"MetadataBoundary"
-25:I[26441,["$2","$3","$4","$5"],"$24"]
-26:"$Sreact.suspense"
 :HL["/stellas-demo/_next/static/chunks/1-g1bichyt2uf.css","style"]
-:HL["/stellas-demo/_next/static/chunks/2h1v57pmg80rl.css","style"]
+:HL["/stellas-demo/_next/static/chunks/07_lr4c19xzp3.css","style"]
 f:X
 12:X
 12:C
-1c:T1a1d,<div class="guide-media"><a href="https://gemini.google.com/share/02a2be5d1c42" target="_blank" rel="noopener noreferrer">Разбор в чате Gemini</a></div>
-
-
-
-<h2><b>Как склоняются прилагательные после “einige, mehrere, viele…” — без скучных правил, но с пониманием</b></h2>
-<p>Ты уже знаешь, что в немецком окончания прилагательных зависят от того, <b>что стоит перед ними</b>.</p>
-<p>А вот с <b>неопределёнными числительными</b> вроде <i>einige, mehrere, viele, wenige, zahlreiche, folgende, verschiedene</i> есть своя фишка:</p>
-<p>они играют роль «полу-артиклей» — что-то между словом и артиклем.</p>
-<hr>
-<h3><b>1️⃣ Главная идея</b></h3>
-<p>После таких слов прилагательные <b>склоняются как без артикля</b>.</p>
-<p>То есть прилагательное берёт на себя роль главного маркера рода, числа и падежа.</p>
-<p>По сути, <b>числительное не даёт тебе готовой информации о падеже, как der/die/das</b>, поэтому прилагательному приходится «работать в полную силу».</p>
-<hr>
-<h3><b>2️⃣ Таблица окончаний</b></h3>
-<div class="guide-table"><table>
-<thead>
-<tr>
-<th>Падеж</th>
-<th>Маск.</th>
-<th>Фем.</th>
-<th>Нейтр.</th>
-<th>Pl.</th>
-</tr>
-</thead>
-<tbody><tr>
-<td><b>Nom.</b></td>
-<td>mehrere <b>kleine</b> Männer</td>
-<td>mehrere <b>kleine</b> Frauen</td>
-<td>mehrere <b>kleine</b> Kinder</td>
-<td>mehrere <b>kleine</b> Menschen</td>
-</tr>
-<tr>
-<td><b>Gen.</b></td>
-<td>mehrerer <b>kleiner</b> Männer</td>
-<td>mehrerer <b>kleiner</b> Frauen</td>
-<td>mehrerer <b>kleiner</b> Kinder</td>
-<td>mehrerer <b>kleiner</b> Menschen</td>
-</tr>
-<tr>
-<td><b>Dat.</b></td>
-<td>mehreren <b>kleinen</b> Männern</td>
-<td>mehreren <b>kleinen</b> Frauen</td>
-<td>mehreren <b>kleinen</b> Kindern</td>
-<td>mehreren <b>kleinen</b> Menschen</td>
-</tr>
-<tr>
-<td><b>Akk.</b></td>
-<td>mehrere <b>kleine</b> Männer</td>
-<td>mehrere <b>kleine</b> Frauen</td>
-<td>mehrere <b>kleine</b> Kinder</td>
-<td>mehrere <b>kleine</b> Menschen</td>
-</tr>
-</tbody></table></div>
-<p>📌 В <b>Nominativ</b> и <b>Akkusativ</b> в муж. и нейтр. роде — <b>-e</b>, в остальном — почти всегда <b>-en</b>.</p>
-<hr>
-<h3><b>3️⃣ Частые слова, после которых это работает</b></h3>
-<ul>
-<li><b>einige</b> — несколько</li>
-<li><b>mehrere</b> — несколько, многие</li>
-<li><b>viele</b> — много</li>
-<li><b>wenige</b> — мало</li>
-<li><b>verschiedene</b> — разные</li>
-<li><b>zahlreiche</b> — многочисленные</li>
-<li><b>folgende</b> — следующие</li>
-</ul>
-<hr>
-<h3><b>4️⃣ Примеры из реальных фраз</b></h3>
-<ul>
-<li><b>Einige neue Ideen</b> helfen uns bei diesem Projekt.<p>
-<i>(Несколько новых идей помогут нам в этом проекте.)</i>
-</p></li>
-<li><b>Mehrere große Städte</b> liegen am Rhein.<p>
-<i>(Несколько крупных городов расположены на Рейне.)</i>
-</p></li>
-<li><b>Viele interessante Bücher</b> stehen im Regal.<p>
-<i>(Много интересных книг стоит на полке.)</i>
-</p></li>
-<li><b>Wenige gute Freunde</b> bleiben für immer.<p>
-<i>(Мало хороших друзей остаются навсегда.)</i>
-</p></li>
-<li><b>Folgende wichtige Punkte</b> müssen wir besprechen.<p>
-<i>(Следующие важные пункты мы должны обсудить.)</i>
-</p></li>
-</ul>
-<hr>
-<h3><b>5️⃣ Как запомнить</b></h3>
-<ul>
-<li>После этих слов <b>артикля нет</b> → прилагательное «отдувается» само.</li>
-<li>В большинстве случаев <b>e</b> в Nom./Akk. ед.ч. муж. и ср. рода, в остальном — <b>en</b>.</li>
-<li>Если сомневаешься — почти всегда <b>en</b> будет верным выбором.</li>
-</ul>
-<h3>Видео</h3>
-<div class="guide-media"><a href="https://www.youtube.com/live/KKXEzicMMoA?si=HeqZ5NZKiZQXXfOA" target="_blank" rel="noopener noreferrer">Смотреть видео на YouTube</a></div>
-
-
-
-
-
-<h3>Упражнение: Склонение прилагательных после неопределённых числительных</h3>
-<h3>Дополните предложения, правильно склоняя прилагательные в скобках.</h3>
-<ol>
-<li>Ich habe <b>mehrere (gut)</b> Freunde.</li>
-<li><b>Einige (neu)</b> Kollegen sind sehr motiviert.</li>
-<li>Wir haben <b>viele (spannend)</b> Projekte.</li>
-<li>Ich habe <b>wenige (frisch)</b> Blumen gekauft.</li>
-<li><b>Zahlreiche (klein)</b> Details wurden übersehen.</li>
-<li>Sie hat <b>verschiedene (alt)</b> Bücher gelesen.</li>
-<li>Er hat <b>einige (wichtig)</b> Fragen gestellt.</li>
-<li><b>Folgende (interessant)</b> Informationen sind relevant.</li>
-</ol>
-<hr>
-<h3>Ответы и объяснения</h3><details><summary>Показать ответы</summary>
-<ol>
-<li><b>gute</b><ul>
-<li><b>Объяснение:</b> <b>Mehrere</b> — Nominativ Plural. В этом случае окончание <b>e</b>.</li>
-</ul>
-</li>
-<li><b>neue</b><ul>
-<li><b>Объяснение:</b> <b>Einige</b> — Nominativ Plural. Окончание <b>e</b>.</li>
-</ul>
-</li>
-<li><b>spannende</b><ul>
-<li><b>Объяснение:</b> <b>Viele</b> — Nominativ Plural. Окончание <b>e</b>.</li>
-</ul>
-</li>
-<li><b>frische</b><ul>
-<li><b>Объяснение:</b> <b>Wenige</b> — Akkusativ Plural. Окончание <b>e</b>.</li>
-</ul>
-</li>
-<li><b>kleine</b><ul>
-<li><b>Объяснение:</b> <b>Zahlreiche</b> — Nominativ Plural. Окончание <b>e</b>.</li>
-</ul>
-</li>
-<li><b>alte</b><ul>
-<li><b>Объяснение:</b> <b>Verschiedene</b> — Akkusativ Plural. Окончание <b>e</b>.</li>
-</ul>
-</li>
-<li><b>wichtige</b><ul>
-<li><b>Объяснение:</b> <b>Einige</b> — Akkusativ Plural. Окончание <b>e</b>.</li>
-</ul>
-</li>
-<li><b>interessante</b><ul>
-<li><b>Объяснение:</b> <b>Folgende</b> — Nominativ Plural. Окончание <b>e</b>.</li>
-</ul>
-</li>
-</ol>
-</details>17:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[["$","$L1b",null,{"id":"g-138","guide":{"title":"Окончания прилагательных после неопределённых числительных","kind":"grammar","level":"C1","html":"$1c","materials":[],"meta":"Недели 50–54"}}],["$L1d","$L1e","$L1f"],"$L20"]}],"p":"$@21","v":null,"s":"$f"}}]]
+17:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[["$","$L1b",null,{"id":"g-138","guide":{"title":"Окончания прилагательных после неопределённых числительных","kind":"grammar","level":"C1","url":"https://stellasdeutsch-dev.github.io/stellas-guides/c1-adj-zahlwoerter/lesson/","materials":[],"meta":"Недели 50–54"},"next":{"title":"Окончания прилагательных после определённых слов","href":"/guide/view/g-139"}}],[["$","script","script-0",{"src":"/stellas-demo/_next/static/chunks/0ze9xb2t81h2h.js","async":true}],["$","script","script-1",{"src":"/stellas-demo/_next/static/chunks/0fw9jbqk9x4lr.js","async":true}],["$","script","script-2",{"src":"/stellas-demo/_next/static/chunks/2_-62zhylf8_r.js","async":true}]],["$","$L1c",null,{"children":["$","$1d",null,{"name":"Next.MetadataOutlet","children":"$@1e"}]}]]}],"p":"$@1f","v":null,"s":"$f"}}]]
 15:[["children",{"s":{"n":"id","t":"d","k":"g-138","s":[]},"h":96,"d":{"r":["$","$1","c",{"children":[null,["$","$L8",null,{"parallelRouterKey":"children","template":["$","$Lb",null,{}]}]]}],"p":"$@16","v":"$12","s":"$f"},"c":"$Q17"}]]
 13:[["children",{"s":"view","h":96,"d":{"r":["$","$1","c",{"children":[null,["$","$L8",null,{"parallelRouterKey":"children","template":["$","$Lb",null,{}]}]]}],"p":"$@14","v":"$12","s":"$f"},"c":"$Q15"}]]
 10:[["children",{"s":"guide","h":96,"d":{"r":["$","$1","c",{"children":[null,["$","$L8",null,{"parallelRouterKey":"children","template":["$","$Lb",null,{}]}]]}],"p":"$@11","v":"$12","s":"$f"},"c":"$Q13"}]]
-0:{"t":{"t":{"s":"","h":80,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/stellas-demo/_next/static/chunks/1-g1bichyt2uf.css","precedence":"next"}],["$","link","1",{"rel":"stylesheet","href":"/stellas-demo/_next/static/chunks/2h1v57pmg80rl.css","precedence":"next"}],["$","script","script-0",{"src":"/stellas-demo/_next/static/chunks/01_795soxd_62.js","async":true}],["$","script","script-1",{"src":"/stellas-demo/_next/static/chunks/1z3kf6rvh31-y.js","async":true}],["$","script","script-2",{"src":"/stellas-demo/_next/static/chunks/3opnmx6myt6d_.js","async":true}],["$","script","script-3",{"src":"/stellas-demo/_next/static/chunks/44yjwb-r5m_p4.js","async":true}]],["$","html",null,{"lang":"ru","data-brand":"stellas","children":["$","body",null,{"children":[["$","$L6",null,{}],["$","$L7",null,{"children":["$","$L8",null,{"parallelRouterKey":"children","error":"$a","errorStyles":[],"errorScripts":[["$","script","script-0",{"src":"/stellas-demo/_next/static/chunks/3zs1iga1tih_5.js","async":true}]],"template":["$","$Lb",null,{}],"notFound":[["$","div",null,{"className":"relative flex min-h-dvh flex-col items-center justify-center gap-16 px-16 py-24","children":[["$","div",null,{"aria-hidden":true,"className":"fixed inset-0 -z-10 bg-(image:--gradient-app)"}],["$","main",null,{"className":"flex w-full max-w-(--grid-narrow) flex-col gap-16","children":[["$","div",null,{"className":"flex flex-wrap items-center justify-between gap-12","children":[["$","span",null,{"className":"flex items-center gap-12","children":[["$","span",null,{"aria-hidden":true,"className":"flex size-[30px] shrink-0 items-center justify-center rounded-sm bg-accent text-small-strong text-on-accent","children":"S"}],["$","span",null,{"className":"text-body-strong","children":"Stellas"}]]}],null]}],["$","section",null,{"className":"flex min-w-0 flex-col gap-12 rounded-lg p-20 md:p-24 bg-surface shadow-[inset_0_0_0_1px_var(--border-card)]","children":[["$","div",null,{"className":"flex flex-col gap-8","children":["$undefined",["$","h1",null,{"className":"text-h1","children":"Такой страницы нет"}],false,["$","p",null,{"className":"card-description text-body text-secondary","children":"Возможно, ссылка устарела."}]]}],["$","$Lc",null,{"href":"/plan","className":"inline-flex h-[46px] items-center justify-center gap-8 rounded-button text-center text-body-strong transition-[color,background-color,scale] active:scale-[0.97] btn-primary bg-accent px-20 text-on-accent hover:bg-accent-hover w-full","children":["$undefined","К плану"]}]]}]]}]]}],[]]}]}],["$","$Ld",null,{}]]}]}]]}],"p":"$@e","v":null,"s":"$f"},"c":"$Q10"},"h":{"r":["$","$1","h",{"children":[null,["$","$L23",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1, viewport-fit=cover"}]]}],["$","$L25",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$26",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Окончания прилагательных после неопределённых числительных, C1 · Stellas"}],["$","meta","1",{"name":"description","content":"Окончания прилагательных после неопределённых числительных: разбор темы уровня C1 с примерами и проверкой. Немецкий для русскоязычных."}],["$","meta","2",{"name":"robots","content":"noindex, nofollow"}],["$","link","3",{"rel":"canonical","href":"https://stellasdeutsch-dev.github.io/stellas-demo/guide/view/g-138/"}],["$","meta","4",{"property":"og:title","content":"Окончания прилагательных после неопределённых числительных, C1 · Stellas"}],["$","meta","5",{"property":"og:description","content":"Окончания прилагательных после неопределённых числительных: разбор темы уровня C1 с примерами и проверкой. Немецкий для русскоязычных."}],["$","meta","6",{"property":"og:url","content":"https://stellasdeutsch-dev.github.io/stellas-demo/guide/view/g-138/"}],["$","meta","7",{"property":"og:image","content":"https://stellasdeutsch-dev.github.io/stellas-demo/og.png"}],["$","meta","8",{"property":"og:image:width","content":"1200"}],["$","meta","9",{"property":"og:image:height","content":"630"}],["$","meta","10",{"property":"og:image:alt","content":"Stellas"}],["$","meta","11",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","12",{"name":"twitter:title","content":"Окончания прилагательных после неопределённых числительных, C1 · Stellas"}],"$L27","$L28","$L29","$L2a","$L2b","$L2c","$L2d","$L2e"]}]}],null]}],null]}],"p":"$@2f","v":null,"s":"$f"}},"a":"$@30","u":"$@31","b":"O3UoYSt4Cok-hs8TSqFBY"}
-32:I[26441,["$2","$3","$4","$5"],"OutletBoundary"]
-34:I[5634,["$2","$3","$4","$5"],"IconMark"]
-1d:["$","script","script-0",{"src":"/stellas-demo/_next/static/chunks/10whc6571vs1u.js","async":true}]
-1e:["$","script","script-1",{"src":"/stellas-demo/_next/static/chunks/1ia-xk5q4kmim.js","async":true}]
-1f:["$","script","script-2",{"src":"/stellas-demo/_next/static/chunks/18xzczm6sju71.js","async":true}]
-20:["$","$L32",null,{"children":["$","$26",null,{"name":"Next.MetadataOutlet","children":"$@33"}]}]
-27:["$","meta","13",{"name":"twitter:description","content":"Окончания прилагательных после неопределённых числительных: разбор темы уровня C1 с примерами и проверкой. Немецкий для русскоязычных."}]
-28:["$","meta","14",{"name":"twitter:image","content":"https://stellasdeutsch-dev.github.io/stellas-demo/og.png"}]
-29:["$","meta","15",{"name":"twitter:image:alt","content":"Stellas"}]
-2a:["$","meta","16",{"name":"twitter:image:width","content":"1200"}]
-2b:["$","meta","17",{"name":"twitter:image:height","content":"630"}]
-2c:["$","link","18",{"rel":"icon","href":"/stellas-demo/icon.svg"}]
-2d:["$","link","19",{"rel":"apple-touch-icon","href":"/stellas-demo/apple-touch-icon.png"}]
-2e:["$","$L34","20",{}]
+0:{"t":{"t":{"s":"","h":80,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/stellas-demo/_next/static/chunks/1-g1bichyt2uf.css","precedence":"next"}],["$","link","1",{"rel":"stylesheet","href":"/stellas-demo/_next/static/chunks/07_lr4c19xzp3.css","precedence":"next"}],["$","script","script-0",{"src":"/stellas-demo/_next/static/chunks/441en-bm2hag7.js","async":true}],["$","script","script-1",{"src":"/stellas-demo/_next/static/chunks/0qzywfngz-fsl.js","async":true}],["$","script","script-2",{"src":"/stellas-demo/_next/static/chunks/0gnxo17ouvyhl.js","async":true}],["$","script","script-3",{"src":"/stellas-demo/_next/static/chunks/1ecujyrwpuozb.js","async":true}]],["$","html",null,{"lang":"ru","data-brand":"stellas","children":["$","body",null,{"children":[["$","$L6",null,{}],["$","$L7",null,{"children":["$","$L8",null,{"parallelRouterKey":"children","error":"$a","errorStyles":[],"errorScripts":[["$","script","script-0",{"src":"/stellas-demo/_next/static/chunks/3zs1iga1tih_5.js","async":true}]],"template":["$","$Lb",null,{}],"notFound":[["$","div",null,{"className":"relative flex min-h-dvh flex-col items-center justify-center gap-16 px-16 py-24","children":[["$","div",null,{"aria-hidden":true,"className":"fixed inset-0 -z-10 bg-(image:--gradient-app)"}],["$","main",null,{"className":"flex w-full max-w-(--grid-narrow) flex-col gap-16","children":[["$","div",null,{"className":"flex flex-wrap items-center justify-between gap-12","children":[["$","span",null,{"className":"flex items-center gap-12","children":[["$","span",null,{"aria-hidden":true,"className":"flex size-[30px] shrink-0 items-center justify-center rounded-sm bg-accent text-small-strong text-on-accent","children":"S"}],["$","span",null,{"className":"text-body-strong","children":"Stellas"}]]}],null]}],["$","section",null,{"className":"flex min-w-0 flex-col gap-12 rounded-lg p-20 md:p-24 bg-surface shadow-[inset_0_0_0_1px_var(--border-card)]","children":[["$","div",null,{"className":"flex flex-col gap-8","children":["$undefined",["$","h1",null,{"className":"text-h1","children":"Такой страницы нет"}],false,["$","p",null,{"className":"card-description text-body text-secondary","children":"Возможно, ссылка устарела."}]]}],["$","$Lc",null,{"href":"/plan","className":"inline-flex h-[46px] items-center justify-center gap-8 rounded-button text-center text-body-strong transition-[color,background-color,scale] active:scale-[0.97] btn-primary bg-accent px-20 text-on-accent hover:bg-accent-hover w-full","children":["$undefined","К плану"]}]]}]]}]]}],[]]}]}],["$","$Ld",null,{}]]}]}]]}],"p":"$@e","v":null,"s":"$f"},"c":"$Q10"},"h":{"r":["$","$1","h",{"children":[null,["$","$L21",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1, viewport-fit=cover"}]]}],["$","$L23",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$1d",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Окончания прилагательных после неопределённых числительных, C1 · Stellas"}],["$","meta","1",{"name":"description","content":"Окончания прилагательных после неопределённых числительных: разбор темы уровня C1 с примерами и проверкой. Немецкий для русскоязычных."}],["$","meta","2",{"name":"robots","content":"noindex, nofollow"}],["$","link","3",{"rel":"canonical","href":"https://stellasdeutsch-dev.github.io/stellas-demo/guide/view/g-138/"}],["$","meta","4",{"property":"og:title","content":"Окончания прилагательных после неопределённых числительных, C1 · Stellas"}],["$","meta","5",{"property":"og:description","content":"Окончания прилагательных после неопределённых числительных: разбор темы уровня C1 с примерами и проверкой. Немецкий для русскоязычных."}],["$","meta","6",{"property":"og:url","content":"https://stellasdeutsch-dev.github.io/stellas-demo/guide/view/g-138/"}],["$","meta","7",{"property":"og:image","content":"https://stellasdeutsch-dev.github.io/stellas-demo/og.png"}],["$","meta","8",{"property":"og:image:width","content":"1200"}],["$","meta","9",{"property":"og:image:height","content":"630"}],["$","meta","10",{"property":"og:image:alt","content":"Stellas"}],["$","meta","11",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","12",{"name":"twitter:title","content":"Окончания прилагательных после неопределённых числительных, C1 · Stellas"}],"$L24","$L25","$L26","$L27","$L28","$L29","$L2a","$L2b"]}]}],null]}],null]}],"p":"$@2c","v":null,"s":"$f"}},"a":"$@2d","u":"$@2e","b":"2mFw7GLoQcn6nN4eLVKc-"}
+2f:I[5634,["$2","$3","$4","$5"],"IconMark"]
+1e:null
+24:["$","meta","13",{"name":"twitter:description","content":"Окончания прилагательных после неопределённых числительных: разбор темы уровня C1 с примерами и проверкой. Немецкий для русскоязычных."}]
+25:["$","meta","14",{"name":"twitter:image","content":"https://stellasdeutsch-dev.github.io/stellas-demo/og.png"}]
+26:["$","meta","15",{"name":"twitter:image:alt","content":"Stellas"}]
+27:["$","meta","16",{"name":"twitter:image:width","content":"1200"}]
+28:["$","meta","17",{"name":"twitter:image:height","content":"630"}]
+29:["$","link","18",{"rel":"icon","href":"/stellas-demo/icon.svg"}]
+2a:["$","link","19",{"rel":"apple-touch-icon","href":"/stellas-demo/apple-touch-icon.png"}]
+2b:["$","$L2f","20",{}]
 f:300
-33:null
-31:true
+2e:true
 f:C
-30:0
+2d:0
 16:"$undefined"
 14:"$undefined"
 11:"$undefined"
 e:"$undefined"
-2f:"$undefined"
-21:"$undefined"
+2c:"$undefined"
+1f:"$undefined"

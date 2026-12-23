@@ -1,8 +1,8 @@
 1:"$Sreact.fragment"
-2:"/stellas-demo/_next/static/chunks/01_795soxd_62.js"
-3:"/stellas-demo/_next/static/chunks/1z3kf6rvh31-y.js"
-4:"/stellas-demo/_next/static/chunks/3opnmx6myt6d_.js"
-5:"/stellas-demo/_next/static/chunks/44yjwb-r5m_p4.js"
+2:"/stellas-demo/_next/static/chunks/441en-bm2hag7.js"
+3:"/stellas-demo/_next/static/chunks/0qzywfngz-fsl.js"
+4:"/stellas-demo/_next/static/chunks/0gnxo17ouvyhl.js"
+5:"/stellas-demo/_next/static/chunks/1ecujyrwpuozb.js"
 6:I[32818,["$2","$3","$4","$5"],"TimeTracker"]
 7:I[47168,["$2","$3","$4","$5"],"LiveProvider"]
 8:I[77511,["$2","$3","$4","$5"],"default"]
@@ -11,9 +11,9 @@ a:I[58298,["$2","$3","$4","$5","$9"],"default"]
 b:I[82787,["$2","$3","$4","$5"],"default"]
 c:I[64482,["$2","$3","$4","$5"],""]
 d:I[45844,["$2","$3","$4","$5"],"SiteSearch"]
-18:"/stellas-demo/_next/static/chunks/10whc6571vs1u.js"
-19:"/stellas-demo/_next/static/chunks/1ia-xk5q4kmim.js"
-1a:"/stellas-demo/_next/static/chunks/18xzczm6sju71.js"
+18:"/stellas-demo/_next/static/chunks/0ze9xb2t81h2h.js"
+19:"/stellas-demo/_next/static/chunks/0fw9jbqk9x4lr.js"
+1a:"/stellas-demo/_next/static/chunks/2_-62zhylf8_r.js"
 1b:I[343,["$2","$3","$4","$5","$18","$19","$1a"],"GuideView"]
 22:"ViewportBoundary"
 23:I[26441,["$2","$3","$4","$5"],"$22"]
@@ -21,54 +21,46 @@ d:I[45844,["$2","$3","$4","$5"],"SiteSearch"]
 25:I[26441,["$2","$3","$4","$5"],"$24"]
 26:"$Sreact.suspense"
 :HL["/stellas-demo/_next/static/chunks/1-g1bichyt2uf.css","style"]
-:HL["/stellas-demo/_next/static/chunks/2h1v57pmg80rl.css","style"]
+:HL["/stellas-demo/_next/static/chunks/07_lr4c19xzp3.css","style"]
 f:X
 12:X
 12:C
-1c:T1d7c,<div class="guide-media"><a href="https://gemini.google.com/share/e006ee10b02e" target="_blank" rel="noopener noreferrer">Разбор в чате Gemini</a></div>
-
-
+1c:T1d41,<div class="guide-media"><a href="https://gemini.google.com/share/e006ee10b02e" target="_blank" rel="noopener noreferrer">Разбор в чате Gemini</a></div>
 
 <hr>
 <h2><b>или как упаковать целую историю в одно прилагательное</b></h2>
-<p>В немецком можно втиснуть целое предложение прямо <b>перед существительным</b>.</p>
-<p>Вместо громоздкого «который…» у тебя получится элегантная конструкция — <b>Partizipialattribut</b>.</p>
+<p>В немецком можно втиснуть целое предложение прямо <b>перед существительным</b>.</p>
+<p>Вместо громоздкого “который…” у тебя получится элегантная конструкция - <b>Partizipialattribut</b>.</p>
 <p>Это и есть та самая магия: ты берёшь <b>Partizip I</b> или <b>Partizip II</b>, иногда приправляешь деталями (<i>erweitert</i>), и всё это красиво лепишь перед существительным.</p>
-<p>В итоге твой немецкий звучит как у газетчика или научного автора.</p>
+<p>В итоге твой немецкий звучит как у газетчика или научного автора.</p>
 <hr>
 <h3><b>1) Что это вообще такое</b></h3>
 <ul>
 <li><b>Partizipialattribut</b> = причастие (I или II) + определяемое существительное.</li>
 <li><b>Erweitertes Partizipialattribut</b> = причастие + дополнительные уточнения (время, место, обстоятельства).</li>
 </ul>
-<p>📌 <b>Чем длиннее — тем книжнее</b>. В повседневной речи чаще используют <b>Relativsatz</b> («который…»), но в текстах — это любимый приём.</p>
+<p><b>Чем длиннее, тем книжнее</b>. В повседневной речи чаще используют <b>Relativsatz</b> (“который…”), но в текстах это любимый приём.</p>
 <hr>
-<h3><b>2) Partizip I — действие в процессе</b></h3>
+<h3><b>2) Partizip I - действие в процессе</b></h3>
 <p>Образуется от инфинитива + <b>-d</b>.</p>
 <p>Передаёт активность и одновременность действия.</p>
 <p><b>Простое</b>:</p>
 <blockquote>
 
-
-<p>der lachende Mann — смеющийся мужчина</p>
-<p>die <b>singende</b> Frau — поющая женщина</p>
+<p>der lachende Mann - смеющийся мужчина</p>
+<p>die <b>singende</b> Frau - поющая женщина</p>
 </blockquote>
-
-
 
 <p><b>Расширенное</b>:</p>
 <blockquote>
 
-
-<p>der laut lachende Mann — громко смеющийся мужчина</p>
-<p>die <b>im Park singende</b> Frau — поющая в парке женщина</p>
+<p>der laut lachende Mann - громко смеющийся мужчина</p>
+<p>die <b>im Park singende</b> Frau - поющая в парке женщина</p>
 </blockquote>
 
-
-
-<p>💡 Добавляешь «украшения» (<i>wie? wo? wann?</i>) → получаешь расширенную конструкцию.</p>
+<p>Добавляешь “украшения” (<i>wie? wo? wann?</i>) → получаешь расширенную конструкцию.</p>
 <hr>
-<h3><b>3) Partizip II — результат или пассив</b></h3>
+<h3><b>3) Partizip II - результат или пассив</b></h3>
 <p>Образуется по правилам Perfekt:</p>
 <ul>
 <li>слабые: <b>ge-…-t</b> (<i>malen → gemalt</i>)</li>
@@ -78,57 +70,44 @@ f:X
 <p><b>Простое</b>:</p>
 <blockquote>
 
-
-<p>das gekaufte Auto — купленная машина</p>
-<p>die <b>geschlossene</b> Tür — закрытая дверь</p>
+<p>das gekaufte Auto - купленная машина</p>
+<p>die <b>geschlossene</b> Tür - закрытая дверь</p>
 </blockquote>
-
-
 
 <p><b>Расширенное</b>:</p>
 <blockquote>
 
-
-<p>das gestern gekaufte Auto — купленная вчера машина</p>
-<p>die <b>vor kurzem geschlossene</b> Tür — недавно закрытая дверь</p>
+<p>das gestern gekaufte Auto - купленная вчера машина</p>
+<p>die <b>vor kurzem geschlossene</b> Tür - недавно закрытая дверь</p>
 </blockquote>
-
-
 
 <hr>
 <h3><b>4) Сила расширенного варианта</b></h3>
-<p>С помощью расширенного причастного оборота можно упаковать целое предложение в компактную фразу.</p>
+<p>С помощью расширенного причастного оборота можно упаковать целое предложение в компактную фразу.</p>
 <p><b>Вместо</b>:</p>
 <blockquote>
-
 
 <p>Der Mitarbeiter, der von seinem Chef geschätzt wird, …</p>
 <p><b>Можно</b>:</p>
 <p>Der <b>von seinem Chef geschätzte</b> Mitarbeiter …</p>
 </blockquote>
 
-
-
 <p>Ещё примеры:</p>
 <ul>
-<li>die <b>im Wohnzimmer wartende</b> Katze — кошка, ждущая в гостиной</li>
-<li>das <b>in Berlin gebaute</b> Museum — музей, построенный в Берлине</li>
-<li>die <b>unter schweren Bedingungen aufgewachsene</b> Autorin — писательница, выросшая в тяжёлых условиях</li>
+<li>die <b>im Wohnzimmer wartende</b> Katze - кошка, ждущая в гостиной</li>
+<li>das <b>in Berlin gebaute</b> Museum - музей, построенный в Берлине</li>
+<li>die <b>unter schweren Bedingungen aufgewachsene</b> Autorin - писательница, выросшая в тяжёлых условиях</li>
 </ul>
 <hr>
 <h3><b>5) Лайфхак для запоминания</b></h3>
 <ol>
 <li><b>Определи тип действия</b>: процесс (<i>Partizip I</i>) или результат/пассив (<i>Partizip II</i>).</li>
 <li><b>Добавь детали</b>: время, место, способ действия.</li>
-<li><b>Деклинируй как прилагательное</b> — род, число, падеж должны совпадать с существительным.</li>
+<li><b>Деклинируй как прилагательное</b> - род, число, падеж должны совпадать с существительным.</li>
 <li>Если длинно и сложно → смело меняй на <b>Relativsatz</b> в устной речи.</li>
 </ol>
 <h3>Видео</h3>
 <div class="guide-media"><a href="https://youtu.be/DZP6fSRo2qU?si=myIzKcLcTTqszZJW" target="_blank" rel="noopener noreferrer">Смотреть видео на YouTube</a></div>
-
-
-
-
 
 <h3>Упражнение: Замените выделенные части предложений на Partizipialattribut (причастный оборот) и правильно склоните его.</h3>
 <ol>
@@ -172,16 +151,16 @@ f:X
 </ul>
 </li>
 </ol>
-</details>17:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[["$","$L1b",null,{"id":"g-141","guide":{"title":"Расширенные причастия как определение","kind":"grammar","level":"C1","html":"$1c","materials":[],"meta":"Недели 50–54"}}],["$L1d","$L1e","$L1f"],"$L20"]}],"p":"$@21","v":null,"s":"$f"}}]]
+</details>17:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[["$","$L1b",null,{"id":"g-141","guide":{"title":"Расширенные причастия как определение","kind":"grammar","level":"C1","html":"$1c","materials":[],"meta":"Недели 50–54"},"next":{"title":"Причастные обороты вместо придаточных","href":"/guide/view/g-142"}}],["$L1d","$L1e","$L1f"],"$L20"]}],"p":"$@21","v":null,"s":"$f"}}]]
 15:[["children",{"s":{"n":"id","t":"d","k":"g-141","s":[]},"h":96,"d":{"r":["$","$1","c",{"children":[null,["$","$L8",null,{"parallelRouterKey":"children","template":["$","$Lb",null,{}]}]]}],"p":"$@16","v":"$12","s":"$f"},"c":"$Q17"}]]
 13:[["children",{"s":"view","h":96,"d":{"r":["$","$1","c",{"children":[null,["$","$L8",null,{"parallelRouterKey":"children","template":["$","$Lb",null,{}]}]]}],"p":"$@14","v":"$12","s":"$f"},"c":"$Q15"}]]
 10:[["children",{"s":"guide","h":96,"d":{"r":["$","$1","c",{"children":[null,["$","$L8",null,{"parallelRouterKey":"children","template":["$","$Lb",null,{}]}]]}],"p":"$@11","v":"$12","s":"$f"},"c":"$Q13"}]]
-0:{"t":{"t":{"s":"","h":80,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/stellas-demo/_next/static/chunks/1-g1bichyt2uf.css","precedence":"next"}],["$","link","1",{"rel":"stylesheet","href":"/stellas-demo/_next/static/chunks/2h1v57pmg80rl.css","precedence":"next"}],["$","script","script-0",{"src":"/stellas-demo/_next/static/chunks/01_795soxd_62.js","async":true}],["$","script","script-1",{"src":"/stellas-demo/_next/static/chunks/1z3kf6rvh31-y.js","async":true}],["$","script","script-2",{"src":"/stellas-demo/_next/static/chunks/3opnmx6myt6d_.js","async":true}],["$","script","script-3",{"src":"/stellas-demo/_next/static/chunks/44yjwb-r5m_p4.js","async":true}]],["$","html",null,{"lang":"ru","data-brand":"stellas","children":["$","body",null,{"children":[["$","$L6",null,{}],["$","$L7",null,{"children":["$","$L8",null,{"parallelRouterKey":"children","error":"$a","errorStyles":[],"errorScripts":[["$","script","script-0",{"src":"/stellas-demo/_next/static/chunks/3zs1iga1tih_5.js","async":true}]],"template":["$","$Lb",null,{}],"notFound":[["$","div",null,{"className":"relative flex min-h-dvh flex-col items-center justify-center gap-16 px-16 py-24","children":[["$","div",null,{"aria-hidden":true,"className":"fixed inset-0 -z-10 bg-(image:--gradient-app)"}],["$","main",null,{"className":"flex w-full max-w-(--grid-narrow) flex-col gap-16","children":[["$","div",null,{"className":"flex flex-wrap items-center justify-between gap-12","children":[["$","span",null,{"className":"flex items-center gap-12","children":[["$","span",null,{"aria-hidden":true,"className":"flex size-[30px] shrink-0 items-center justify-center rounded-sm bg-accent text-small-strong text-on-accent","children":"S"}],["$","span",null,{"className":"text-body-strong","children":"Stellas"}]]}],null]}],["$","section",null,{"className":"flex min-w-0 flex-col gap-12 rounded-lg p-20 md:p-24 bg-surface shadow-[inset_0_0_0_1px_var(--border-card)]","children":[["$","div",null,{"className":"flex flex-col gap-8","children":["$undefined",["$","h1",null,{"className":"text-h1","children":"Такой страницы нет"}],false,["$","p",null,{"className":"card-description text-body text-secondary","children":"Возможно, ссылка устарела."}]]}],["$","$Lc",null,{"href":"/plan","className":"inline-flex h-[46px] items-center justify-center gap-8 rounded-button text-center text-body-strong transition-[color,background-color,scale] active:scale-[0.97] btn-primary bg-accent px-20 text-on-accent hover:bg-accent-hover w-full","children":["$undefined","К плану"]}]]}]]}]]}],[]]}]}],["$","$Ld",null,{}]]}]}]]}],"p":"$@e","v":null,"s":"$f"},"c":"$Q10"},"h":{"r":["$","$1","h",{"children":[null,["$","$L23",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1, viewport-fit=cover"}]]}],["$","$L25",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$26",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Расширенные причастия как определение, C1 · Stellas"}],["$","meta","1",{"name":"description","content":"Расширенные причастия как определение: разбор темы уровня C1 с примерами и проверкой. Немецкий для русскоязычных."}],["$","meta","2",{"name":"robots","content":"noindex, nofollow"}],["$","link","3",{"rel":"canonical","href":"https://stellasdeutsch-dev.github.io/stellas-demo/guide/view/g-141/"}],["$","meta","4",{"property":"og:title","content":"Расширенные причастия как определение, C1 · Stellas"}],["$","meta","5",{"property":"og:description","content":"Расширенные причастия как определение: разбор темы уровня C1 с примерами и проверкой. Немецкий для русскоязычных."}],["$","meta","6",{"property":"og:url","content":"https://stellasdeutsch-dev.github.io/stellas-demo/guide/view/g-141/"}],["$","meta","7",{"property":"og:image","content":"https://stellasdeutsch-dev.github.io/stellas-demo/og.png"}],["$","meta","8",{"property":"og:image:width","content":"1200"}],["$","meta","9",{"property":"og:image:height","content":"630"}],["$","meta","10",{"property":"og:image:alt","content":"Stellas"}],["$","meta","11",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","12",{"name":"twitter:title","content":"Расширенные причастия как определение, C1 · Stellas"}],["$","meta","13",{"name":"twitter:description","content":"Расширенные причастия как определение: разбор темы уровня C1 с примерами и проверкой. Немецкий для русскоязычных."}],"$L27","$L28","$L29","$L2a","$L2b","$L2c","$L2d"]}]}],null]}],null]}],"p":"$@2e","v":null,"s":"$f"}},"a":"$@2f","u":"$@30","b":"O3UoYSt4Cok-hs8TSqFBY"}
+0:{"t":{"t":{"s":"","h":80,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/stellas-demo/_next/static/chunks/1-g1bichyt2uf.css","precedence":"next"}],["$","link","1",{"rel":"stylesheet","href":"/stellas-demo/_next/static/chunks/07_lr4c19xzp3.css","precedence":"next"}],["$","script","script-0",{"src":"/stellas-demo/_next/static/chunks/441en-bm2hag7.js","async":true}],["$","script","script-1",{"src":"/stellas-demo/_next/static/chunks/0qzywfngz-fsl.js","async":true}],["$","script","script-2",{"src":"/stellas-demo/_next/static/chunks/0gnxo17ouvyhl.js","async":true}],["$","script","script-3",{"src":"/stellas-demo/_next/static/chunks/1ecujyrwpuozb.js","async":true}]],["$","html",null,{"lang":"ru","data-brand":"stellas","children":["$","body",null,{"children":[["$","$L6",null,{}],["$","$L7",null,{"children":["$","$L8",null,{"parallelRouterKey":"children","error":"$a","errorStyles":[],"errorScripts":[["$","script","script-0",{"src":"/stellas-demo/_next/static/chunks/3zs1iga1tih_5.js","async":true}]],"template":["$","$Lb",null,{}],"notFound":[["$","div",null,{"className":"relative flex min-h-dvh flex-col items-center justify-center gap-16 px-16 py-24","children":[["$","div",null,{"aria-hidden":true,"className":"fixed inset-0 -z-10 bg-(image:--gradient-app)"}],["$","main",null,{"className":"flex w-full max-w-(--grid-narrow) flex-col gap-16","children":[["$","div",null,{"className":"flex flex-wrap items-center justify-between gap-12","children":[["$","span",null,{"className":"flex items-center gap-12","children":[["$","span",null,{"aria-hidden":true,"className":"flex size-[30px] shrink-0 items-center justify-center rounded-sm bg-accent text-small-strong text-on-accent","children":"S"}],["$","span",null,{"className":"text-body-strong","children":"Stellas"}]]}],null]}],["$","section",null,{"className":"flex min-w-0 flex-col gap-12 rounded-lg p-20 md:p-24 bg-surface shadow-[inset_0_0_0_1px_var(--border-card)]","children":[["$","div",null,{"className":"flex flex-col gap-8","children":["$undefined",["$","h1",null,{"className":"text-h1","children":"Такой страницы нет"}],false,["$","p",null,{"className":"card-description text-body text-secondary","children":"Возможно, ссылка устарела."}]]}],["$","$Lc",null,{"href":"/plan","className":"inline-flex h-[46px] items-center justify-center gap-8 rounded-button text-center text-body-strong transition-[color,background-color,scale] active:scale-[0.97] btn-primary bg-accent px-20 text-on-accent hover:bg-accent-hover w-full","children":["$undefined","К плану"]}]]}]]}]]}],[]]}]}],["$","$Ld",null,{}]]}]}]]}],"p":"$@e","v":null,"s":"$f"},"c":"$Q10"},"h":{"r":["$","$1","h",{"children":[null,["$","$L23",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1, viewport-fit=cover"}]]}],["$","$L25",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$26",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Расширенные причастия как определение, C1 · Stellas"}],["$","meta","1",{"name":"description","content":"Расширенные причастия как определение: разбор темы уровня C1 с примерами и проверкой. Немецкий для русскоязычных."}],["$","meta","2",{"name":"robots","content":"noindex, nofollow"}],["$","link","3",{"rel":"canonical","href":"https://stellasdeutsch-dev.github.io/stellas-demo/guide/view/g-141/"}],["$","meta","4",{"property":"og:title","content":"Расширенные причастия как определение, C1 · Stellas"}],["$","meta","5",{"property":"og:description","content":"Расширенные причастия как определение: разбор темы уровня C1 с примерами и проверкой. Немецкий для русскоязычных."}],["$","meta","6",{"property":"og:url","content":"https://stellasdeutsch-dev.github.io/stellas-demo/guide/view/g-141/"}],["$","meta","7",{"property":"og:image","content":"https://stellasdeutsch-dev.github.io/stellas-demo/og.png"}],["$","meta","8",{"property":"og:image:width","content":"1200"}],["$","meta","9",{"property":"og:image:height","content":"630"}],["$","meta","10",{"property":"og:image:alt","content":"Stellas"}],["$","meta","11",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","12",{"name":"twitter:title","content":"Расширенные причастия как определение, C1 · Stellas"}],["$","meta","13",{"name":"twitter:description","content":"Расширенные причастия как определение: разбор темы уровня C1 с примерами и проверкой. Немецкий для русскоязычных."}],"$L27","$L28","$L29","$L2a","$L2b","$L2c","$L2d"]}]}],null]}],null]}],"p":"$@2e","v":null,"s":"$f"}},"a":"$@2f","u":"$@30","b":"2mFw7GLoQcn6nN4eLVKc-"}
 31:I[26441,["$2","$3","$4","$5"],"OutletBoundary"]
 33:I[5634,["$2","$3","$4","$5"],"IconMark"]
-1d:["$","script","script-0",{"src":"/stellas-demo/_next/static/chunks/10whc6571vs1u.js","async":true}]
-1e:["$","script","script-1",{"src":"/stellas-demo/_next/static/chunks/1ia-xk5q4kmim.js","async":true}]
-1f:["$","script","script-2",{"src":"/stellas-demo/_next/static/chunks/18xzczm6sju71.js","async":true}]
+1d:["$","script","script-0",{"src":"/stellas-demo/_next/static/chunks/0ze9xb2t81h2h.js","async":true}]
+1e:["$","script","script-1",{"src":"/stellas-demo/_next/static/chunks/0fw9jbqk9x4lr.js","async":true}]
+1f:["$","script","script-2",{"src":"/stellas-demo/_next/static/chunks/2_-62zhylf8_r.js","async":true}]
 20:["$","$L31",null,{"children":["$","$26",null,{"name":"Next.MetadataOutlet","children":"$@32"}]}]
 27:["$","meta","14",{"name":"twitter:image","content":"https://stellasdeutsch-dev.github.io/stellas-demo/og.png"}]
 28:["$","meta","15",{"name":"twitter:image:alt","content":"Stellas"}]

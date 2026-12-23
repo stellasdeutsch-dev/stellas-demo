@@ -1,8 +1,8 @@
 1:"$Sreact.fragment"
-2:"/stellas-demo/_next/static/chunks/01_795soxd_62.js"
-3:"/stellas-demo/_next/static/chunks/1z3kf6rvh31-y.js"
-4:"/stellas-demo/_next/static/chunks/3opnmx6myt6d_.js"
-5:"/stellas-demo/_next/static/chunks/44yjwb-r5m_p4.js"
+2:"/stellas-demo/_next/static/chunks/441en-bm2hag7.js"
+3:"/stellas-demo/_next/static/chunks/0qzywfngz-fsl.js"
+4:"/stellas-demo/_next/static/chunks/0gnxo17ouvyhl.js"
+5:"/stellas-demo/_next/static/chunks/1ecujyrwpuozb.js"
 6:I[32818,["$2","$3","$4","$5"],"TimeTracker"]
 7:I[47168,["$2","$3","$4","$5"],"LiveProvider"]
 8:I[77511,["$2","$3","$4","$5"],"default"]
@@ -11,138 +11,42 @@ a:I[58298,["$2","$3","$4","$5","$9"],"default"]
 b:I[82787,["$2","$3","$4","$5"],"default"]
 c:I[64482,["$2","$3","$4","$5"],""]
 d:I[45844,["$2","$3","$4","$5"],"SiteSearch"]
-18:"/stellas-demo/_next/static/chunks/10whc6571vs1u.js"
-19:"/stellas-demo/_next/static/chunks/1ia-xk5q4kmim.js"
-1a:"/stellas-demo/_next/static/chunks/18xzczm6sju71.js"
+18:"/stellas-demo/_next/static/chunks/0ze9xb2t81h2h.js"
+19:"/stellas-demo/_next/static/chunks/0fw9jbqk9x4lr.js"
+1a:"/stellas-demo/_next/static/chunks/2_-62zhylf8_r.js"
 1b:I[343,["$2","$3","$4","$5","$18","$19","$1a"],"GuideView"]
-22:"ViewportBoundary"
+1c:I[26441,["$2","$3","$4","$5"],"OutletBoundary"]
+1d:"$Sreact.suspense"
+20:"ViewportBoundary"
+21:I[26441,["$2","$3","$4","$5"],"$20"]
+22:"MetadataBoundary"
 23:I[26441,["$2","$3","$4","$5"],"$22"]
-24:"MetadataBoundary"
-25:I[26441,["$2","$3","$4","$5"],"$24"]
-26:"$Sreact.suspense"
 :HL["/stellas-demo/_next/static/chunks/1-g1bichyt2uf.css","style"]
-:HL["/stellas-demo/_next/static/chunks/2h1v57pmg80rl.css","style"]
+:HL["/stellas-demo/_next/static/chunks/07_lr4c19xzp3.css","style"]
 f:X
 12:X
 12:C
-1c:T1af3,<div class="guide-media"><a href="https://gemini.google.com/share/c9556f5a8d13" target="_blank" rel="noopener noreferrer">Разбор в чате Gemini</a></div>
-
-
-
-<p>Если вы думали, что немецкие существительные – это просто, то вы глубоко заблуждались! Встречайте новую грамматическую бомбу: <b>управляемые существительные</b>!</p>
-<p>Эти существительные требуют фиксированных предлогов и определённого падежа (чаще всего Dativ или Akkusativ). К счастью, многие из них образованы от глаголов и сохраняют их управление.</p>
-<hr>
-<h2>Что это за зверь такой – управляемые существительные?</h2>
-<p>Это существительные, которые зафиксировали за собой конкретный предлог и падеж. Чаще всего они образованы от глаголов:</p>
-<ul>
-<li><b>abhängen von + Dativ</b> (зависеть от) → <b>die Abhängigkeit von + Dativ</b> (зависимость от)</li>
-<li><b>teilnehmen an + Dativ</b> (участвовать в) → <b>die Teilnahme an + Dativ</b> (участие в)</li>
-</ul>
-<p>То есть, запомнив глагол, вы автоматически запоминаете и существительное!</p>
-<hr>
-<h3>Управляемые существительные с Dativ (дательным падежом)</h3>
-<p>Запоминаем сразу на конкретных примерах:</p>
-<ul>
-<li><b>das Bedürfnis nach + Dativ</b> – потребность в чём-то<p>
-<i>Das Bedürfnis nach Sicherheit ist stark.</i> (Потребность в безопасности велика.)
-</p></li>
-<li><b>die Vorstellung von + Dativ</b> – представление/мысль о чём-то<p>
-<i>Die Vorstellung von der Prüfung macht mich nervös.</i> (Мысль об экзамене нервирует меня.)
-</p></li>
-<li><b>die Suche nach + Dativ</b> – поиск чего-то<p>
-<i>Die Suche nach einer Wohnung ist schwierig.</i> (Поиск квартиры сложен.)
-</p></li>
-</ul>
-<p>Дополнительные примеры:</p>
-<ul>
-<li><b>Angst vor + Dativ</b> – страх перед чем-то</li>
-<li><b>Interesse an + Dativ</b> – интерес к чему-то</li>
-<li><b>Austausch mit + Dativ</b> – обмен с кем-то</li>
-<li><b>Fähigkeit zu + Dativ</b> – способность к чему-то</li>
-<li><b>Liebe zu + Dativ</b> – любовь к кому-то/чему-то</li>
-<li><b>Beziehung zu + Dativ</b> – отношение к кому-то/чему-то</li>
-<li><b>Erfahrung in + Dativ</b> – опыт в чём-то</li>
-<li><b>Unterstützung bei + Dativ</b> – поддержка в чём-то</li>
-<li><b>Bedarf an + Dativ</b> – потребность в чём-то</li>
-<li><b>Freude an + Dativ</b> – радость от чего-то</li>
-<li><b>Schutz vor + Dativ</b> – защита от чего-то</li>
-<li><b>Respekt vor + Dativ</b> – уважение к кому-то</li>
-<li><b>Zweifel an + Dativ</b> – сомнение в чём-то</li>
-</ul>
-<hr>
-<h3>📌 Управляемые существительные с Akkusativ (винительным падежом)</h3>
-<p>Здесь тоже всё ясно:</p>
-<ul>
-<li><b>die Erinnerung an + Akkusativ</b> – воспоминание о чём-то<p>
-<i>Ich habe eine schöne Erinnerung an diesen Tag.</i> (У меня прекрасное воспоминание об этом дне.)
-</p></li>
-<li><b>das Verständnis für + Akkusativ</b> – понимание чего-то<p>
-<i>Er hat kein Verständnis für die Probleme seiner Kinder.</i> (Он не понимает проблемы своих детей.)
-</p></li>
-</ul>
-<p>Дополнительные примеры:</p>
-<ul>
-<li><b>die Antwort auf + Akkusativ</b> – ответ на что-то</li>
-<li><b>die Bitte um + Akkusativ</b> – просьба о чём-то</li>
-<li><b>die Hoffnung auf + Akkusativ</b> – надежда на что-то</li>
-<li><b>die Vorbereitung auf/für + Akkusativ</b> – подготовка к чему-то</li>
-<li><b>die Verantwortung für + Akkusativ</b> – ответственность за что-то</li>
-<li><b>die Reaktion auf + Akkusativ</b> – реакция на что-то</li>
-<li><b>die Entscheidung für + Akkusativ</b> – решение в пользу чего-то</li>
-<li><b>die Lösung für + Akkusativ</b> – решение чего-то</li>
-<li><b>der Grund für + Akkusativ</b> – причина чего-то</li>
-<li><b>die Sorge um + Akkusativ</b> – беспокойство о чём-то</li>
-</ul>
-<hr>
-<h3>Почему так важно знать управляемые существительные?</h3>
-<p>✅ Вы избегаете распространённых ошибок.</p>
-<p>✅ Ваш немецкий звучит естественно и грамотно.</p>
-<p>✅ Вы гораздо проще и быстрее выражаете свои мысли, используя готовые языковые конструкции.</p>
-<hr>
-<h3>Как запоминать управляемые существительные легко?</h3>
-<ul>
-<li>Учите глагол и существительное одновременно.</li>
-<li>Практикуйте использование этих конструкций в предложениях.</li>
-<li>Создавайте свои собственные примеры для лучшего запоминания.</li>
-</ul>
-<hr>
-<p><b>Итог:</b></p>
-<p>Знание управляемых существительных – ваш прямой путь к грамотному и беглому немецкому языку. Используйте эту таблицу для регулярной тренировки и почувствуйте разницу уже через несколько дней!</p>
-<p>Запоминайте, практикуйте и становитесь увереннее в своём немецком каждый день! 🚀</p>
-<h3>Видео</h3>
-<div class="guide-media"><a href="https://www.youtube.com/watch?v=lS1uj0RGWG4" target="_blank" rel="noopener noreferrer">Смотреть видео на YouTube</a></div>
-
-
-
-
-
-<h3>Упражнение</h3>
-<div class="guide-media"><a href="https://linguatheka.com/ru/library/suschestvitelnye-s-upravleniem-v-nemetskom-yazyke" target="_blank" rel="noopener noreferrer">linguatheka.com</a></div>17:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[["$","$L1b",null,{"id":"g-108","guide":{"title":"Существительные с фиксированными предлогами","kind":"grammar","level":"B2","html":"$1c","materials":[],"meta":"Недели 29–32"}}],["$L1d","$L1e","$L1f"],"$L20"]}],"p":"$@21","v":null,"s":"$f"}}]]
+17:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[["$","$L1b",null,{"id":"g-108","guide":{"title":"Существительные с фиксированными предлогами","kind":"grammar","level":"B2","url":"https://stellasdeutsch-dev.github.io/stellas-guides/nomen-praepositionen/lesson/","materials":[],"meta":"Недели 29–32"},"next":{"title":"Устойчивые сочетания существительных с глаголами","href":"/guide/view/g-109"}}],[["$","script","script-0",{"src":"/stellas-demo/_next/static/chunks/0ze9xb2t81h2h.js","async":true}],["$","script","script-1",{"src":"/stellas-demo/_next/static/chunks/0fw9jbqk9x4lr.js","async":true}],["$","script","script-2",{"src":"/stellas-demo/_next/static/chunks/2_-62zhylf8_r.js","async":true}]],["$","$L1c",null,{"children":["$","$1d",null,{"name":"Next.MetadataOutlet","children":"$@1e"}]}]]}],"p":"$@1f","v":null,"s":"$f"}}]]
 15:[["children",{"s":{"n":"id","t":"d","k":"g-108","s":[]},"h":96,"d":{"r":["$","$1","c",{"children":[null,["$","$L8",null,{"parallelRouterKey":"children","template":["$","$Lb",null,{}]}]]}],"p":"$@16","v":"$12","s":"$f"},"c":"$Q17"}]]
 13:[["children",{"s":"view","h":96,"d":{"r":["$","$1","c",{"children":[null,["$","$L8",null,{"parallelRouterKey":"children","template":["$","$Lb",null,{}]}]]}],"p":"$@14","v":"$12","s":"$f"},"c":"$Q15"}]]
 10:[["children",{"s":"guide","h":96,"d":{"r":["$","$1","c",{"children":[null,["$","$L8",null,{"parallelRouterKey":"children","template":["$","$Lb",null,{}]}]]}],"p":"$@11","v":"$12","s":"$f"},"c":"$Q13"}]]
-0:{"t":{"t":{"s":"","h":80,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/stellas-demo/_next/static/chunks/1-g1bichyt2uf.css","precedence":"next"}],["$","link","1",{"rel":"stylesheet","href":"/stellas-demo/_next/static/chunks/2h1v57pmg80rl.css","precedence":"next"}],["$","script","script-0",{"src":"/stellas-demo/_next/static/chunks/01_795soxd_62.js","async":true}],["$","script","script-1",{"src":"/stellas-demo/_next/static/chunks/1z3kf6rvh31-y.js","async":true}],["$","script","script-2",{"src":"/stellas-demo/_next/static/chunks/3opnmx6myt6d_.js","async":true}],["$","script","script-3",{"src":"/stellas-demo/_next/static/chunks/44yjwb-r5m_p4.js","async":true}]],["$","html",null,{"lang":"ru","data-brand":"stellas","children":["$","body",null,{"children":[["$","$L6",null,{}],["$","$L7",null,{"children":["$","$L8",null,{"parallelRouterKey":"children","error":"$a","errorStyles":[],"errorScripts":[["$","script","script-0",{"src":"/stellas-demo/_next/static/chunks/3zs1iga1tih_5.js","async":true}]],"template":["$","$Lb",null,{}],"notFound":[["$","div",null,{"className":"relative flex min-h-dvh flex-col items-center justify-center gap-16 px-16 py-24","children":[["$","div",null,{"aria-hidden":true,"className":"fixed inset-0 -z-10 bg-(image:--gradient-app)"}],["$","main",null,{"className":"flex w-full max-w-(--grid-narrow) flex-col gap-16","children":[["$","div",null,{"className":"flex flex-wrap items-center justify-between gap-12","children":[["$","span",null,{"className":"flex items-center gap-12","children":[["$","span",null,{"aria-hidden":true,"className":"flex size-[30px] shrink-0 items-center justify-center rounded-sm bg-accent text-small-strong text-on-accent","children":"S"}],["$","span",null,{"className":"text-body-strong","children":"Stellas"}]]}],null]}],["$","section",null,{"className":"flex min-w-0 flex-col gap-12 rounded-lg p-20 md:p-24 bg-surface shadow-[inset_0_0_0_1px_var(--border-card)]","children":[["$","div",null,{"className":"flex flex-col gap-8","children":["$undefined",["$","h1",null,{"className":"text-h1","children":"Такой страницы нет"}],false,["$","p",null,{"className":"card-description text-body text-secondary","children":"Возможно, ссылка устарела."}]]}],["$","$Lc",null,{"href":"/plan","className":"inline-flex h-[46px] items-center justify-center gap-8 rounded-button text-center text-body-strong transition-[color,background-color,scale] active:scale-[0.97] btn-primary bg-accent px-20 text-on-accent hover:bg-accent-hover w-full","children":["$undefined","К плану"]}]]}]]}]]}],[]]}]}],["$","$Ld",null,{}]]}]}]]}],"p":"$@e","v":null,"s":"$f"},"c":"$Q10"},"h":{"r":["$","$1","h",{"children":[null,["$","$L23",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1, viewport-fit=cover"}]]}],["$","$L25",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$26",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Существительные с фиксированными предлогами, B2 · Stellas"}],["$","meta","1",{"name":"description","content":"Существительные с фиксированными предлогами: разбор темы уровня B2 с примерами и проверкой. Немецкий для русскоязычных."}],["$","meta","2",{"name":"robots","content":"noindex, nofollow"}],["$","link","3",{"rel":"canonical","href":"https://stellasdeutsch-dev.github.io/stellas-demo/guide/view/g-108/"}],["$","meta","4",{"property":"og:title","content":"Существительные с фиксированными предлогами, B2 · Stellas"}],["$","meta","5",{"property":"og:description","content":"Существительные с фиксированными предлогами: разбор темы уровня B2 с примерами и проверкой. Немецкий для русскоязычных."}],["$","meta","6",{"property":"og:url","content":"https://stellasdeutsch-dev.github.io/stellas-demo/guide/view/g-108/"}],["$","meta","7",{"property":"og:image","content":"https://stellasdeutsch-dev.github.io/stellas-demo/og.png"}],["$","meta","8",{"property":"og:image:width","content":"1200"}],["$","meta","9",{"property":"og:image:height","content":"630"}],["$","meta","10",{"property":"og:image:alt","content":"Stellas"}],["$","meta","11",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","12",{"name":"twitter:title","content":"Существительные с фиксированными предлогами, B2 · Stellas"}],["$","meta","13",{"name":"twitter:description","content":"Существительные с фиксированными предлогами: разбор темы уровня B2 с примерами и проверкой. Немецкий для русскоязычных."}],"$L27","$L28","$L29","$L2a","$L2b","$L2c","$L2d"]}]}],null]}],null]}],"p":"$@2e","v":null,"s":"$f"}},"a":"$@2f","u":"$@30","b":"O3UoYSt4Cok-hs8TSqFBY"}
-31:I[26441,["$2","$3","$4","$5"],"OutletBoundary"]
-33:I[5634,["$2","$3","$4","$5"],"IconMark"]
-1d:["$","script","script-0",{"src":"/stellas-demo/_next/static/chunks/10whc6571vs1u.js","async":true}]
-1e:["$","script","script-1",{"src":"/stellas-demo/_next/static/chunks/1ia-xk5q4kmim.js","async":true}]
-1f:["$","script","script-2",{"src":"/stellas-demo/_next/static/chunks/18xzczm6sju71.js","async":true}]
-20:["$","$L31",null,{"children":["$","$26",null,{"name":"Next.MetadataOutlet","children":"$@32"}]}]
-27:["$","meta","14",{"name":"twitter:image","content":"https://stellasdeutsch-dev.github.io/stellas-demo/og.png"}]
-28:["$","meta","15",{"name":"twitter:image:alt","content":"Stellas"}]
-29:["$","meta","16",{"name":"twitter:image:width","content":"1200"}]
-2a:["$","meta","17",{"name":"twitter:image:height","content":"630"}]
-2b:["$","link","18",{"rel":"icon","href":"/stellas-demo/icon.svg"}]
-2c:["$","link","19",{"rel":"apple-touch-icon","href":"/stellas-demo/apple-touch-icon.png"}]
-2d:["$","$L33","20",{}]
+0:{"t":{"t":{"s":"","h":80,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/stellas-demo/_next/static/chunks/1-g1bichyt2uf.css","precedence":"next"}],["$","link","1",{"rel":"stylesheet","href":"/stellas-demo/_next/static/chunks/07_lr4c19xzp3.css","precedence":"next"}],["$","script","script-0",{"src":"/stellas-demo/_next/static/chunks/441en-bm2hag7.js","async":true}],["$","script","script-1",{"src":"/stellas-demo/_next/static/chunks/0qzywfngz-fsl.js","async":true}],["$","script","script-2",{"src":"/stellas-demo/_next/static/chunks/0gnxo17ouvyhl.js","async":true}],["$","script","script-3",{"src":"/stellas-demo/_next/static/chunks/1ecujyrwpuozb.js","async":true}]],["$","html",null,{"lang":"ru","data-brand":"stellas","children":["$","body",null,{"children":[["$","$L6",null,{}],["$","$L7",null,{"children":["$","$L8",null,{"parallelRouterKey":"children","error":"$a","errorStyles":[],"errorScripts":[["$","script","script-0",{"src":"/stellas-demo/_next/static/chunks/3zs1iga1tih_5.js","async":true}]],"template":["$","$Lb",null,{}],"notFound":[["$","div",null,{"className":"relative flex min-h-dvh flex-col items-center justify-center gap-16 px-16 py-24","children":[["$","div",null,{"aria-hidden":true,"className":"fixed inset-0 -z-10 bg-(image:--gradient-app)"}],["$","main",null,{"className":"flex w-full max-w-(--grid-narrow) flex-col gap-16","children":[["$","div",null,{"className":"flex flex-wrap items-center justify-between gap-12","children":[["$","span",null,{"className":"flex items-center gap-12","children":[["$","span",null,{"aria-hidden":true,"className":"flex size-[30px] shrink-0 items-center justify-center rounded-sm bg-accent text-small-strong text-on-accent","children":"S"}],["$","span",null,{"className":"text-body-strong","children":"Stellas"}]]}],null]}],["$","section",null,{"className":"flex min-w-0 flex-col gap-12 rounded-lg p-20 md:p-24 bg-surface shadow-[inset_0_0_0_1px_var(--border-card)]","children":[["$","div",null,{"className":"flex flex-col gap-8","children":["$undefined",["$","h1",null,{"className":"text-h1","children":"Такой страницы нет"}],false,["$","p",null,{"className":"card-description text-body text-secondary","children":"Возможно, ссылка устарела."}]]}],["$","$Lc",null,{"href":"/plan","className":"inline-flex h-[46px] items-center justify-center gap-8 rounded-button text-center text-body-strong transition-[color,background-color,scale] active:scale-[0.97] btn-primary bg-accent px-20 text-on-accent hover:bg-accent-hover w-full","children":["$undefined","К плану"]}]]}]]}]]}],[]]}]}],["$","$Ld",null,{}]]}]}]]}],"p":"$@e","v":null,"s":"$f"},"c":"$Q10"},"h":{"r":["$","$1","h",{"children":[null,["$","$L21",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1, viewport-fit=cover"}]]}],["$","$L23",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$1d",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Существительные с фиксированными предлогами, B2 · Stellas"}],["$","meta","1",{"name":"description","content":"Существительные с фиксированными предлогами: разбор темы уровня B2 с примерами и проверкой. Немецкий для русскоязычных."}],["$","meta","2",{"name":"robots","content":"noindex, nofollow"}],["$","link","3",{"rel":"canonical","href":"https://stellasdeutsch-dev.github.io/stellas-demo/guide/view/g-108/"}],["$","meta","4",{"property":"og:title","content":"Существительные с фиксированными предлогами, B2 · Stellas"}],["$","meta","5",{"property":"og:description","content":"Существительные с фиксированными предлогами: разбор темы уровня B2 с примерами и проверкой. Немецкий для русскоязычных."}],["$","meta","6",{"property":"og:url","content":"https://stellasdeutsch-dev.github.io/stellas-demo/guide/view/g-108/"}],["$","meta","7",{"property":"og:image","content":"https://stellasdeutsch-dev.github.io/stellas-demo/og.png"}],["$","meta","8",{"property":"og:image:width","content":"1200"}],["$","meta","9",{"property":"og:image:height","content":"630"}],["$","meta","10",{"property":"og:image:alt","content":"Stellas"}],["$","meta","11",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","12",{"name":"twitter:title","content":"Существительные с фиксированными предлогами, B2 · Stellas"}],["$","meta","13",{"name":"twitter:description","content":"Существительные с фиксированными предлогами: разбор темы уровня B2 с примерами и проверкой. Немецкий для русскоязычных."}],"$L24","$L25","$L26","$L27","$L28","$L29","$L2a"]}]}],null]}],null]}],"p":"$@2b","v":null,"s":"$f"}},"a":"$@2c","u":"$@2d","b":"2mFw7GLoQcn6nN4eLVKc-"}
+2e:I[5634,["$2","$3","$4","$5"],"IconMark"]
+1e:null
+24:["$","meta","14",{"name":"twitter:image","content":"https://stellasdeutsch-dev.github.io/stellas-demo/og.png"}]
+25:["$","meta","15",{"name":"twitter:image:alt","content":"Stellas"}]
+26:["$","meta","16",{"name":"twitter:image:width","content":"1200"}]
+27:["$","meta","17",{"name":"twitter:image:height","content":"630"}]
+28:["$","link","18",{"rel":"icon","href":"/stellas-demo/icon.svg"}]
+29:["$","link","19",{"rel":"apple-touch-icon","href":"/stellas-demo/apple-touch-icon.png"}]
+2a:["$","$L2e","20",{}]
 f:300
-32:null
-30:true
+2d:true
 f:C
-2f:0
+2c:0
 16:"$undefined"
 14:"$undefined"
 11:"$undefined"
 e:"$undefined"
-2e:"$undefined"
-21:"$undefined"
+2b:"$undefined"
+1f:"$undefined"

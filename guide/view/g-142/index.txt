@@ -1,8 +1,8 @@
 1:"$Sreact.fragment"
-2:"/stellas-demo/_next/static/chunks/01_795soxd_62.js"
-3:"/stellas-demo/_next/static/chunks/1z3kf6rvh31-y.js"
-4:"/stellas-demo/_next/static/chunks/3opnmx6myt6d_.js"
-5:"/stellas-demo/_next/static/chunks/44yjwb-r5m_p4.js"
+2:"/stellas-demo/_next/static/chunks/441en-bm2hag7.js"
+3:"/stellas-demo/_next/static/chunks/0qzywfngz-fsl.js"
+4:"/stellas-demo/_next/static/chunks/0gnxo17ouvyhl.js"
+5:"/stellas-demo/_next/static/chunks/1ecujyrwpuozb.js"
 6:I[32818,["$2","$3","$4","$5"],"TimeTracker"]
 7:I[47168,["$2","$3","$4","$5"],"LiveProvider"]
 8:I[77511,["$2","$3","$4","$5"],"default"]
@@ -20,176 +20,21 @@ d:I[45844,["$2","$3","$4","$5"],"SiteSearch"]
 1d:"/stellas-demo/_next/static/chunks/2_k8b0b3vhuty.js"
 1e:I[63491,["$2","$3","$4","$5","$1d"],"default"]
 :HL["/stellas-demo/_next/static/chunks/1-g1bichyt2uf.css","style"]
-:HL["/stellas-demo/_next/static/chunks/2h1v57pmg80rl.css","style"]
+:HL["/stellas-demo/_next/static/chunks/07_lr4c19xzp3.css","style"]
 :HC["/",""]
 f:X
-12:[["children",{"s":"__PAGE__","h":512,"d":{"r":["$","$1","c",{"children":["$L13",[["$","script","script-0",{"src":"/stellas-demo/_next/static/chunks/10whc6571vs1u.js","async":true,"nonce":"$undefined"}],["$","script","script-1",{"src":"/stellas-demo/_next/static/chunks/1ia-xk5q4kmim.js","async":true,"nonce":"$undefined"}],["$","script","script-2",{"src":"/stellas-demo/_next/static/chunks/18xzczm6sju71.js","async":true,"nonce":"$undefined"}]],["$","$L14",null,{"children":["$","$15",null,{"name":"Next.MetadataOutlet","children":"$@16"}]}]]}],"p":false,"v":null}}]]
+12:[["children",{"s":"__PAGE__","h":512,"d":{"r":["$","$1","c",{"children":["$L13",[["$","script","script-0",{"src":"/stellas-demo/_next/static/chunks/0ze9xb2t81h2h.js","async":true,"nonce":"$undefined"}],["$","script","script-1",{"src":"/stellas-demo/_next/static/chunks/0fw9jbqk9x4lr.js","async":true,"nonce":"$undefined"}],["$","script","script-2",{"src":"/stellas-demo/_next/static/chunks/2_-62zhylf8_r.js","async":true,"nonce":"$undefined"}]],["$","$L14",null,{"children":["$","$15",null,{"name":"Next.MetadataOutlet","children":"$@16"}]}]]}],"p":false,"v":null}}]]
 11:[["children",{"s":{"n":"id","t":"d","k":"g-142","s":[]},"h":512,"d":{"r":["$","$1","c",{"children":[null,["$","$L8",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$Lb",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":"$f"},"c":"$Q12"}]]
 10:[["children",{"s":"view","h":512,"d":{"r":["$","$1","c",{"children":[null,["$","$L8",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$Lb",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":"$f"},"c":"$Q11"}]]
 e:[["children",{"s":"guide","h":512,"d":{"r":["$","$1","c",{"children":[null,["$","$L8",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$Lb",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":"$f"},"c":"$Q10"}]]
-0:{"P":null,"c":["","guide","view","g-142",""],"q":"","i":false,"t":{"t":{"s":"","h":528,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/stellas-demo/_next/static/chunks/1-g1bichyt2uf.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","link","1",{"rel":"stylesheet","href":"/stellas-demo/_next/static/chunks/2h1v57pmg80rl.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","script","script-0",{"src":"/stellas-demo/_next/static/chunks/01_795soxd_62.js","async":true,"nonce":"$undefined"}],["$","script","script-1",{"src":"/stellas-demo/_next/static/chunks/1z3kf6rvh31-y.js","async":true,"nonce":"$undefined"}],["$","script","script-2",{"src":"/stellas-demo/_next/static/chunks/3opnmx6myt6d_.js","async":true,"nonce":"$undefined"}],["$","script","script-3",{"src":"/stellas-demo/_next/static/chunks/44yjwb-r5m_p4.js","async":true,"nonce":"$undefined"}]],["$","html",null,{"lang":"ru","data-brand":"stellas","children":["$","body",null,{"children":[["$","$L6",null,{}],["$","$L7",null,{"children":["$","$L8",null,{"parallelRouterKey":"children","error":"$a","errorStyles":[],"errorScripts":[["$","script","script-0",{"src":"/stellas-demo/_next/static/chunks/3zs1iga1tih_5.js","async":true,"nonce":"$undefined"}]],"template":["$","$Lb",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[["$","div",null,{"className":"relative flex min-h-dvh flex-col items-center justify-center gap-16 px-16 py-24","children":[["$","div",null,{"aria-hidden":true,"className":"fixed inset-0 -z-10 bg-(image:--gradient-app)"}],["$","main",null,{"className":"flex w-full max-w-(--grid-narrow) flex-col gap-16","children":[["$","div",null,{"className":"flex flex-wrap items-center justify-between gap-12","children":[["$","span",null,{"className":"flex items-center gap-12","children":[["$","span",null,{"aria-hidden":true,"className":"flex size-[30px] shrink-0 items-center justify-center rounded-sm bg-accent text-small-strong text-on-accent","children":"S"}],["$","span",null,{"className":"text-body-strong","children":"Stellas"}]]}],null]}],["$","section",null,{"className":"flex min-w-0 flex-col gap-12 rounded-lg p-20 md:p-24 bg-surface shadow-[inset_0_0_0_1px_var(--border-card)]","children":[["$","div",null,{"className":"flex flex-col gap-8","children":["$undefined",["$","h1",null,{"className":"text-h1","children":"Такой страницы нет"}],false,["$","p",null,{"className":"card-description text-body text-secondary","children":"Возможно, ссылка устарела."}]]}],["$","$Lc",null,{"href":"/plan","className":"inline-flex h-[46px] items-center justify-center gap-8 rounded-button text-center text-body-strong transition-[color,background-color,scale] active:scale-[0.97] btn-primary bg-accent px-20 text-on-accent hover:bg-accent-hover w-full","children":["$undefined","К плану"]}]]}]]}]]}],[]],"forbidden":"$undefined","unauthorized":"$undefined"}]}],["$","$Ld",null,{}]]}]}]]}],"p":false,"v":null},"c":"$Qe"},"h":{"r":["$","$1","h",{"children":[null,["$","$L18",null,{"children":"$L19"}],["$","$L1b",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$15",null,{"name":"Next.Metadata","children":"$L1c"}]}],null]}],null]}],"p":false,"v":null}},"m":"$undefined","G":["$1e",[["$","link","0",{"rel":"stylesheet","href":"/stellas-demo/_next/static/chunks/1-g1bichyt2uf.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","link","1",{"rel":"stylesheet","href":"/stellas-demo/_next/static/chunks/2h1v57pmg80rl.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]]],"S":true,"r":"$undefined","s":"$undefined","a":"$undefined","l":"$undefined","p":"$undefined","d":"$undefined","b":"O3UoYSt4Cok-hs8TSqFBY"}
-1f:"/stellas-demo/_next/static/chunks/10whc6571vs1u.js"
-20:"/stellas-demo/_next/static/chunks/1ia-xk5q4kmim.js"
-21:"/stellas-demo/_next/static/chunks/18xzczm6sju71.js"
+0:{"P":null,"c":["","guide","view","g-142",""],"q":"","i":false,"t":{"t":{"s":"","h":528,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/stellas-demo/_next/static/chunks/1-g1bichyt2uf.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","link","1",{"rel":"stylesheet","href":"/stellas-demo/_next/static/chunks/07_lr4c19xzp3.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","script","script-0",{"src":"/stellas-demo/_next/static/chunks/441en-bm2hag7.js","async":true,"nonce":"$undefined"}],["$","script","script-1",{"src":"/stellas-demo/_next/static/chunks/0qzywfngz-fsl.js","async":true,"nonce":"$undefined"}],["$","script","script-2",{"src":"/stellas-demo/_next/static/chunks/0gnxo17ouvyhl.js","async":true,"nonce":"$undefined"}],["$","script","script-3",{"src":"/stellas-demo/_next/static/chunks/1ecujyrwpuozb.js","async":true,"nonce":"$undefined"}]],["$","html",null,{"lang":"ru","data-brand":"stellas","children":["$","body",null,{"children":[["$","$L6",null,{}],["$","$L7",null,{"children":["$","$L8",null,{"parallelRouterKey":"children","error":"$a","errorStyles":[],"errorScripts":[["$","script","script-0",{"src":"/stellas-demo/_next/static/chunks/3zs1iga1tih_5.js","async":true,"nonce":"$undefined"}]],"template":["$","$Lb",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[["$","div",null,{"className":"relative flex min-h-dvh flex-col items-center justify-center gap-16 px-16 py-24","children":[["$","div",null,{"aria-hidden":true,"className":"fixed inset-0 -z-10 bg-(image:--gradient-app)"}],["$","main",null,{"className":"flex w-full max-w-(--grid-narrow) flex-col gap-16","children":[["$","div",null,{"className":"flex flex-wrap items-center justify-between gap-12","children":[["$","span",null,{"className":"flex items-center gap-12","children":[["$","span",null,{"aria-hidden":true,"className":"flex size-[30px] shrink-0 items-center justify-center rounded-sm bg-accent text-small-strong text-on-accent","children":"S"}],["$","span",null,{"className":"text-body-strong","children":"Stellas"}]]}],null]}],["$","section",null,{"className":"flex min-w-0 flex-col gap-12 rounded-lg p-20 md:p-24 bg-surface shadow-[inset_0_0_0_1px_var(--border-card)]","children":[["$","div",null,{"className":"flex flex-col gap-8","children":["$undefined",["$","h1",null,{"className":"text-h1","children":"Такой страницы нет"}],false,["$","p",null,{"className":"card-description text-body text-secondary","children":"Возможно, ссылка устарела."}]]}],["$","$Lc",null,{"href":"/plan","className":"inline-flex h-[46px] items-center justify-center gap-8 rounded-button text-center text-body-strong transition-[color,background-color,scale] active:scale-[0.97] btn-primary bg-accent px-20 text-on-accent hover:bg-accent-hover w-full","children":["$undefined","К плану"]}]]}]]}]]}],[]],"forbidden":"$undefined","unauthorized":"$undefined"}]}],["$","$Ld",null,{}]]}]}]]}],"p":false,"v":null},"c":"$Qe"},"h":{"r":["$","$1","h",{"children":[null,["$","$L18",null,{"children":"$L19"}],["$","$L1b",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$15",null,{"name":"Next.Metadata","children":"$L1c"}]}],null]}],null]}],"p":false,"v":null}},"m":"$undefined","G":["$1e",[["$","link","0",{"rel":"stylesheet","href":"/stellas-demo/_next/static/chunks/1-g1bichyt2uf.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","link","1",{"rel":"stylesheet","href":"/stellas-demo/_next/static/chunks/07_lr4c19xzp3.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]]],"S":true,"r":"$undefined","s":"$undefined","a":"$undefined","l":"$undefined","p":"$undefined","d":"$undefined","b":"2mFw7GLoQcn6nN4eLVKc-"}
+1f:"/stellas-demo/_next/static/chunks/0ze9xb2t81h2h.js"
+20:"/stellas-demo/_next/static/chunks/0fw9jbqk9x4lr.js"
+21:"/stellas-demo/_next/static/chunks/2_-62zhylf8_r.js"
 22:I[343,["$2","$3","$4","$5","$1f","$20","$21"],"GuideView"]
 f:C
-23:T1d19,<div class="guide-media"><a href="https://gemini.google.com/share/af4995874829" target="_blank" rel="noopener noreferrer">Разбор в чате Gemini</a></div>
-
-
-
-<h2><b>Как убрать «который…» и сделать немецкий компактным</b></h2>
-<p>В немецком можно заменить длинный придаточный на <b>аккуратный причастный оборот</b>.</p>
-<p>Вместо громоздкого <i>Relativsatz</i> ты упаковываешь ту же информацию <b>перед существительным</b> с помощью <b>Partizip I</b> или <b>Partizip II</b>.</p>
-<p>Речь звучит <b>короче, книжнее, официальнее</b>.</p>
-<hr>
-<h3><b>Что это</b></h3>
-<ul>
-<li><b>Partizipialkonstruktion</b> — это причастие (<b>Partizip I</b> или <b>Partizip II</b>) + уточнения (дополнения, обстоятельства).</li>
-<li>Ставится <b>перед существительным</b>.</li>
-<li>Заменяет придаточный:<ul>
-<li><b>относительный</b> (<i>Relativsatz</i> — «который…»)</li>
-<li><b>временной</b> (<i>als, während…</i>)</li>
-<li><b>причинный</b> (<i>weil, da…</i>)</li>
-<li><b>условный</b> (<i>wenn…</i>)</li>
-</ul>
-</li>
-</ul>
-<hr>
-<h3><b>Partizip I</b> — действие в процессе</h3>
-<ul>
-<li>Образование: <b>Infinitiv + -d</b></li>
-<li>Значение: <i>Gleichzeitigkeit</i> — действие происходит <b>одновременно</b> с основным.</li>
-</ul>
-<p><b>Relativsatz</b>:</p>
-<blockquote>
-<p>Der Mann, der laut lachte, verließ den Raum.</p>
-</blockquote>
-<p><b>Partizipialkonstruktion</b>:</p>
-<blockquote>
-<p>Der laut lachende Mann verließ den Raum.</p>
-</blockquote>
-<hr>
-<h3><b>Partizip II</b> — результат / пассив</h3>
-<ul>
-<li>Образование: <b>как в Perfekt</b> (<i>ge-…-t / ge-…-en</i>).</li>
-<li>Значение: <i>Vorzeitigkeit</i> — действие <b>завершено</b> до момента основного.</li>
-</ul>
-<p><b>Relativsatz</b>:</p>
-<blockquote>
-<p>Die Frau, die vor zwei Tagen operiert wurde, erholt sich gut.</p>
-</blockquote>
-<p><b>Partizipialkonstruktion</b>:</p>
-<blockquote>
-<p>Die vor zwei Tagen operierte Frau erholt sich gut.</p>
-</blockquote>
-<hr>
-<h3><b>Расширенные конструкции</b></h3>
-<p>Добавляешь <b>место, время, причину</b> прямо в оборот.</p>
-<p><b>Было (Relativsatz)</b>:</p>
-<blockquote>
-<p>Das Haus, das in den 80er Jahren in Berlin gebaut wurde, steht leer.</p>
-</blockquote>
-<p><b>Стало (Partizipialkonstruktion)</b>:</p>
-<blockquote>
-<p>Das in den 80er Jahren in Berlin gebaute Haus steht leer.</p>
-</blockquote>
-<hr>
-<h3><b>Примеры по видам</b></h3>
-<div class="guide-table"><table>
-<thead>
-<tr>
-<th>Тип придаточного</th>
-<th>Relativsatz</th>
-<th>Partizipialkonstruktion</th>
-</tr>
-</thead>
-<tbody><tr>
-<td>Относительный</td>
-<td>Die Studenten, <b>die in München studieren</b>, …</td>
-<td>Die <b>in München studierenden</b> Studenten …</td>
-</tr>
-<tr>
-<td>Временной</td>
-<td>Er verließ das Haus, <b>während er telefonierte</b>.</td>
-<td>Er verließ das Haus, <b>telefonierend</b>.</td>
-</tr>
-<tr>
-<td>Причинный</td>
-<td>Das Mädchen, <b>weil es müde war</b>, …</td>
-<td>Das <b>vor Müdigkeit zitternde</b> Mädchen …</td>
-</tr>
-<tr>
-<td>Условный</td>
-<td>Jeder, <b>der regelmäßig trainiert</b>, …</td>
-<td>Jeder <b>regelmäßig trainierende</b> …</td>
-</tr>
-</tbody></table></div>
-<hr>
-<h3><b>Когда использовать</b></h3>
-<ul>
-<li>В письменной речи (газеты, научные статьи, репортажи)</li>
-<li>В официальных документах</li>
-<li>В разговоре — реже (лучше Relativsatz, чтобы звучать проще)</li>
-</ul>
-<hr>
-<h3>Коротко</h3>
-<ul>
-<li><b>Partizip I</b> — параллельное действие («одновременно»).</li>
-<li><b>Partizip II</b> — завершённое действие («уже произошло»).</li>
-<li>Если хочется звучать <b>короче и формальнее</b> → Partizipialkonstruktion.</li>
-<li>Если хочешь быть <b>понятным в разговоре</b> → Relativsatz.</li>
-</ul>
-<h3>Видео</h3>
-<div class="guide-media"><a href="https://youtu.be/V6tcwNGCeYk?si=K1TToUj1FpXpt_cp" target="_blank" rel="noopener noreferrer">Смотреть видео на YouTube</a></div>
-
-
-
-
-
-<h3>Упражнение: Замените выделенные части предложений причастными оборотами (Partizip I или Partizip II).</h3>
-<ol>
-<li>Das ist das Buch, <b>das in viele Sprachen übersetzt wurde.</b></li>
-<li>Die Studenten, <b>die in der Bibliothek lernen,</b> sind sehr fleißig.</li>
-<li>Die Frau, <b>die gerade in den Raum tritt,</b> ist unsere neue Chefin.</li>
-<li>Der Text, <b>den ich gestern gelesen habe,</b> war sehr kompliziert.</li>
-<li>Das Kind, <b>das laut weint,</b> hat sein Spielzeug verloren.</li>
-<li>Die Reparaturen, <b>die der Monteur durchgeführt hat,</b> waren erfolgreich.</li>
-<li>Die Menschen, <b>die im Park spazieren gehen,</b> genießen die Sonne.</li>
-</ol>
-<hr>
-<h3>Ответы и объяснения</h3><details><summary>Показать ответы</summary>
-<ol>
-<li><b>das in viele Sprachen übersetzte Buch</b><ul>
-<li><b>Объяснение:</b> Действие (<b>übersetzt wurde</b>) завершено, поэтому используется <b>Partizip II</b>.</li>
-</ul>
-</li>
-<li><b>die in der Bibliothek lernenden Studenten</b><ul>
-<li><b>Объяснение:</b> Действие (<b>lernen</b>) происходит одновременно с основным, поэтому используется <b>Partizip I</b>.</li>
-</ul>
-</li>
-<li><b>die gerade in den Raum tretende Frau</b><ul>
-<li><b>Объяснение:</b> Действие (<b>tritt</b>) происходит в процессе, поэтому используется <b>Partizip I</b>.</li>
-</ul>
-</li>
-<li><b>der gestern gelesene Text</b><ul>
-<li><b>Объяснение:</b> Действие (<b>gelesen habe</b>) завершено, поэтому используется <b>Partizip II</b>.</li>
-</ul>
-</li>
-<li><b>das laut weinende Kind</b><ul>
-<li><b>Объяснение:</b> Действие (<b>weint</b>) происходит одновременно, поэтому используется <b>Partizip I</b>.</li>
-</ul>
-</li>
-<li><b>die vom Monteur durchgeführten Reparaturen</b><ul>
-<li><b>Объяснение:</b> Действие (<b>durchgeführt hat</b>) завершено, поэтому используется <b>Partizip II</b>. Обратите внимание, что <b>durchgeführt hat</b> можно заменить на <b>vom Monteur durchgeführten</b>.</li>
-</ul>
-</li>
-<li><b>die im Park spazieren gehenden Menschen</b><ul>
-<li><b>Объяснение:</b> Действие (<b>spazieren gehen</b>) происходит в процессе, поэтому используется <b>Partizip I</b>.</li>
-</ul>
-</li>
-</ol>
-</details>13:["$","$L22",null,{"id":"g-142","guide":{"title":"Причастные обороты вместо придаточных","kind":"grammar","level":"C1","html":"$23","materials":[],"meta":"Недели 50–54"}}]
+13:["$","$L22",null,{"id":"g-142","guide":{"title":"Причастные обороты вместо придаточных","kind":"grammar","level":"C1","url":"https://stellasdeutsch-dev.github.io/stellas-guides/c1-partizip-statt-nebensatz/lesson/","materials":[],"meta":"Недели 50–54"},"next":{"title":"Verweiswörter: ссылочные слова","href":"/guide/view/g-143"}}]
 19:[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1, viewport-fit=cover"}]]
-24:I[5634,["$2","$3","$4","$5"],"IconMark"]
+23:I[5634,["$2","$3","$4","$5"],"IconMark"]
 16:null
-1c:[["$","title","0",{"children":"Причастные обороты вместо придаточных, C1 · Stellas"}],["$","meta","1",{"name":"description","content":"Причастные обороты вместо придаточных: разбор темы уровня C1 с примерами и проверкой. Немецкий для русскоязычных."}],["$","meta","2",{"name":"robots","content":"noindex, nofollow"}],["$","link","3",{"rel":"canonical","href":"https://stellasdeutsch-dev.github.io/stellas-demo/guide/view/g-142/"}],["$","meta","4",{"property":"og:title","content":"Причастные обороты вместо придаточных, C1 · Stellas"}],["$","meta","5",{"property":"og:description","content":"Причастные обороты вместо придаточных: разбор темы уровня C1 с примерами и проверкой. Немецкий для русскоязычных."}],["$","meta","6",{"property":"og:url","content":"https://stellasdeutsch-dev.github.io/stellas-demo/guide/view/g-142/"}],["$","meta","7",{"property":"og:image","content":"https://stellasdeutsch-dev.github.io/stellas-demo/og.png"}],["$","meta","8",{"property":"og:image:width","content":"1200"}],["$","meta","9",{"property":"og:image:height","content":"630"}],["$","meta","10",{"property":"og:image:alt","content":"Stellas"}],["$","meta","11",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","12",{"name":"twitter:title","content":"Причастные обороты вместо придаточных, C1 · Stellas"}],["$","meta","13",{"name":"twitter:description","content":"Причастные обороты вместо придаточных: разбор темы уровня C1 с примерами и проверкой. Немецкий для русскоязычных."}],["$","meta","14",{"name":"twitter:image","content":"https://stellasdeutsch-dev.github.io/stellas-demo/og.png"}],["$","meta","15",{"name":"twitter:image:alt","content":"Stellas"}],["$","meta","16",{"name":"twitter:image:width","content":"1200"}],["$","meta","17",{"name":"twitter:image:height","content":"630"}],["$","link","18",{"rel":"icon","href":"/stellas-demo/icon.svg"}],["$","link","19",{"rel":"apple-touch-icon","href":"/stellas-demo/apple-touch-icon.png"}],["$","$L24","20",{}]]
+1c:[["$","title","0",{"children":"Причастные обороты вместо придаточных, C1 · Stellas"}],["$","meta","1",{"name":"description","content":"Причастные обороты вместо придаточных: разбор темы уровня C1 с примерами и проверкой. Немецкий для русскоязычных."}],["$","meta","2",{"name":"robots","content":"noindex, nofollow"}],["$","link","3",{"rel":"canonical","href":"https://stellasdeutsch-dev.github.io/stellas-demo/guide/view/g-142/"}],["$","meta","4",{"property":"og:title","content":"Причастные обороты вместо придаточных, C1 · Stellas"}],["$","meta","5",{"property":"og:description","content":"Причастные обороты вместо придаточных: разбор темы уровня C1 с примерами и проверкой. Немецкий для русскоязычных."}],["$","meta","6",{"property":"og:url","content":"https://stellasdeutsch-dev.github.io/stellas-demo/guide/view/g-142/"}],["$","meta","7",{"property":"og:image","content":"https://stellasdeutsch-dev.github.io/stellas-demo/og.png"}],["$","meta","8",{"property":"og:image:width","content":"1200"}],["$","meta","9",{"property":"og:image:height","content":"630"}],["$","meta","10",{"property":"og:image:alt","content":"Stellas"}],["$","meta","11",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","12",{"name":"twitter:title","content":"Причастные обороты вместо придаточных, C1 · Stellas"}],["$","meta","13",{"name":"twitter:description","content":"Причастные обороты вместо придаточных: разбор темы уровня C1 с примерами и проверкой. Немецкий для русскоязычных."}],["$","meta","14",{"name":"twitter:image","content":"https://stellasdeutsch-dev.github.io/stellas-demo/og.png"}],["$","meta","15",{"name":"twitter:image:alt","content":"Stellas"}],["$","meta","16",{"name":"twitter:image:width","content":"1200"}],["$","meta","17",{"name":"twitter:image:height","content":"630"}],["$","link","18",{"rel":"icon","href":"/stellas-demo/icon.svg"}],["$","link","19",{"rel":"apple-touch-icon","href":"/stellas-demo/apple-touch-icon.png"}],["$","$L23","20",{}]]

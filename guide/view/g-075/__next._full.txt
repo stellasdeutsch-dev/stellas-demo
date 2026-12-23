@@ -1,8 +1,8 @@
 1:"$Sreact.fragment"
-2:"/stellas-demo/_next/static/chunks/01_795soxd_62.js"
-3:"/stellas-demo/_next/static/chunks/1z3kf6rvh31-y.js"
-4:"/stellas-demo/_next/static/chunks/3opnmx6myt6d_.js"
-5:"/stellas-demo/_next/static/chunks/44yjwb-r5m_p4.js"
+2:"/stellas-demo/_next/static/chunks/441en-bm2hag7.js"
+3:"/stellas-demo/_next/static/chunks/0qzywfngz-fsl.js"
+4:"/stellas-demo/_next/static/chunks/0gnxo17ouvyhl.js"
+5:"/stellas-demo/_next/static/chunks/1ecujyrwpuozb.js"
 6:I[32818,["$2","$3","$4","$5"],"TimeTracker"]
 7:I[47168,["$2","$3","$4","$5"],"LiveProvider"]
 8:I[77511,["$2","$3","$4","$5"],"default"]
@@ -20,112 +20,21 @@ d:I[45844,["$2","$3","$4","$5"],"SiteSearch"]
 1d:"/stellas-demo/_next/static/chunks/2_k8b0b3vhuty.js"
 1e:I[63491,["$2","$3","$4","$5","$1d"],"default"]
 :HL["/stellas-demo/_next/static/chunks/1-g1bichyt2uf.css","style"]
-:HL["/stellas-demo/_next/static/chunks/2h1v57pmg80rl.css","style"]
+:HL["/stellas-demo/_next/static/chunks/07_lr4c19xzp3.css","style"]
 :HC["/",""]
 f:X
-12:[["children",{"s":"__PAGE__","h":512,"d":{"r":["$","$1","c",{"children":["$L13",[["$","script","script-0",{"src":"/stellas-demo/_next/static/chunks/10whc6571vs1u.js","async":true,"nonce":"$undefined"}],["$","script","script-1",{"src":"/stellas-demo/_next/static/chunks/1ia-xk5q4kmim.js","async":true,"nonce":"$undefined"}],["$","script","script-2",{"src":"/stellas-demo/_next/static/chunks/18xzczm6sju71.js","async":true,"nonce":"$undefined"}]],["$","$L14",null,{"children":["$","$15",null,{"name":"Next.MetadataOutlet","children":"$@16"}]}]]}],"p":false,"v":null}}]]
+12:[["children",{"s":"__PAGE__","h":512,"d":{"r":["$","$1","c",{"children":["$L13",[["$","script","script-0",{"src":"/stellas-demo/_next/static/chunks/0ze9xb2t81h2h.js","async":true,"nonce":"$undefined"}],["$","script","script-1",{"src":"/stellas-demo/_next/static/chunks/0fw9jbqk9x4lr.js","async":true,"nonce":"$undefined"}],["$","script","script-2",{"src":"/stellas-demo/_next/static/chunks/2_-62zhylf8_r.js","async":true,"nonce":"$undefined"}]],["$","$L14",null,{"children":["$","$15",null,{"name":"Next.MetadataOutlet","children":"$@16"}]}]]}],"p":false,"v":null}}]]
 11:[["children",{"s":{"n":"id","t":"d","k":"g-075","s":[]},"h":512,"d":{"r":["$","$1","c",{"children":[null,["$","$L8",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$Lb",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":"$f"},"c":"$Q12"}]]
 10:[["children",{"s":"view","h":512,"d":{"r":["$","$1","c",{"children":[null,["$","$L8",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$Lb",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":"$f"},"c":"$Q11"}]]
 e:[["children",{"s":"guide","h":512,"d":{"r":["$","$1","c",{"children":[null,["$","$L8",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$Lb",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":"$f"},"c":"$Q10"}]]
-0:{"P":null,"c":["","guide","view","g-075",""],"q":"","i":false,"t":{"t":{"s":"","h":528,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/stellas-demo/_next/static/chunks/1-g1bichyt2uf.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","link","1",{"rel":"stylesheet","href":"/stellas-demo/_next/static/chunks/2h1v57pmg80rl.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","script","script-0",{"src":"/stellas-demo/_next/static/chunks/01_795soxd_62.js","async":true,"nonce":"$undefined"}],["$","script","script-1",{"src":"/stellas-demo/_next/static/chunks/1z3kf6rvh31-y.js","async":true,"nonce":"$undefined"}],["$","script","script-2",{"src":"/stellas-demo/_next/static/chunks/3opnmx6myt6d_.js","async":true,"nonce":"$undefined"}],["$","script","script-3",{"src":"/stellas-demo/_next/static/chunks/44yjwb-r5m_p4.js","async":true,"nonce":"$undefined"}]],["$","html",null,{"lang":"ru","data-brand":"stellas","children":["$","body",null,{"children":[["$","$L6",null,{}],["$","$L7",null,{"children":["$","$L8",null,{"parallelRouterKey":"children","error":"$a","errorStyles":[],"errorScripts":[["$","script","script-0",{"src":"/stellas-demo/_next/static/chunks/3zs1iga1tih_5.js","async":true,"nonce":"$undefined"}]],"template":["$","$Lb",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[["$","div",null,{"className":"relative flex min-h-dvh flex-col items-center justify-center gap-16 px-16 py-24","children":[["$","div",null,{"aria-hidden":true,"className":"fixed inset-0 -z-10 bg-(image:--gradient-app)"}],["$","main",null,{"className":"flex w-full max-w-(--grid-narrow) flex-col gap-16","children":[["$","div",null,{"className":"flex flex-wrap items-center justify-between gap-12","children":[["$","span",null,{"className":"flex items-center gap-12","children":[["$","span",null,{"aria-hidden":true,"className":"flex size-[30px] shrink-0 items-center justify-center rounded-sm bg-accent text-small-strong text-on-accent","children":"S"}],["$","span",null,{"className":"text-body-strong","children":"Stellas"}]]}],null]}],["$","section",null,{"className":"flex min-w-0 flex-col gap-12 rounded-lg p-20 md:p-24 bg-surface shadow-[inset_0_0_0_1px_var(--border-card)]","children":[["$","div",null,{"className":"flex flex-col gap-8","children":["$undefined",["$","h1",null,{"className":"text-h1","children":"Такой страницы нет"}],false,["$","p",null,{"className":"card-description text-body text-secondary","children":"Возможно, ссылка устарела."}]]}],["$","$Lc",null,{"href":"/plan","className":"inline-flex h-[46px] items-center justify-center gap-8 rounded-button text-center text-body-strong transition-[color,background-color,scale] active:scale-[0.97] btn-primary bg-accent px-20 text-on-accent hover:bg-accent-hover w-full","children":["$undefined","К плану"]}]]}]]}]]}],[]],"forbidden":"$undefined","unauthorized":"$undefined"}]}],["$","$Ld",null,{}]]}]}]]}],"p":false,"v":null},"c":"$Qe"},"h":{"r":["$","$1","h",{"children":[null,["$","$L18",null,{"children":"$L19"}],["$","$L1b",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$15",null,{"name":"Next.Metadata","children":"$L1c"}]}],null]}],null]}],"p":false,"v":null}},"m":"$undefined","G":["$1e",[["$","link","0",{"rel":"stylesheet","href":"/stellas-demo/_next/static/chunks/1-g1bichyt2uf.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","link","1",{"rel":"stylesheet","href":"/stellas-demo/_next/static/chunks/2h1v57pmg80rl.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]]],"S":true,"r":"$undefined","s":"$undefined","a":"$undefined","l":"$undefined","p":"$undefined","d":"$undefined","b":"O3UoYSt4Cok-hs8TSqFBY"}
-1f:"/stellas-demo/_next/static/chunks/10whc6571vs1u.js"
-20:"/stellas-demo/_next/static/chunks/1ia-xk5q4kmim.js"
-21:"/stellas-demo/_next/static/chunks/18xzczm6sju71.js"
+0:{"P":null,"c":["","guide","view","g-075",""],"q":"","i":false,"t":{"t":{"s":"","h":528,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/stellas-demo/_next/static/chunks/1-g1bichyt2uf.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","link","1",{"rel":"stylesheet","href":"/stellas-demo/_next/static/chunks/07_lr4c19xzp3.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","script","script-0",{"src":"/stellas-demo/_next/static/chunks/441en-bm2hag7.js","async":true,"nonce":"$undefined"}],["$","script","script-1",{"src":"/stellas-demo/_next/static/chunks/0qzywfngz-fsl.js","async":true,"nonce":"$undefined"}],["$","script","script-2",{"src":"/stellas-demo/_next/static/chunks/0gnxo17ouvyhl.js","async":true,"nonce":"$undefined"}],["$","script","script-3",{"src":"/stellas-demo/_next/static/chunks/1ecujyrwpuozb.js","async":true,"nonce":"$undefined"}]],["$","html",null,{"lang":"ru","data-brand":"stellas","children":["$","body",null,{"children":[["$","$L6",null,{}],["$","$L7",null,{"children":["$","$L8",null,{"parallelRouterKey":"children","error":"$a","errorStyles":[],"errorScripts":[["$","script","script-0",{"src":"/stellas-demo/_next/static/chunks/3zs1iga1tih_5.js","async":true,"nonce":"$undefined"}]],"template":["$","$Lb",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[["$","div",null,{"className":"relative flex min-h-dvh flex-col items-center justify-center gap-16 px-16 py-24","children":[["$","div",null,{"aria-hidden":true,"className":"fixed inset-0 -z-10 bg-(image:--gradient-app)"}],["$","main",null,{"className":"flex w-full max-w-(--grid-narrow) flex-col gap-16","children":[["$","div",null,{"className":"flex flex-wrap items-center justify-between gap-12","children":[["$","span",null,{"className":"flex items-center gap-12","children":[["$","span",null,{"aria-hidden":true,"className":"flex size-[30px] shrink-0 items-center justify-center rounded-sm bg-accent text-small-strong text-on-accent","children":"S"}],["$","span",null,{"className":"text-body-strong","children":"Stellas"}]]}],null]}],["$","section",null,{"className":"flex min-w-0 flex-col gap-12 rounded-lg p-20 md:p-24 bg-surface shadow-[inset_0_0_0_1px_var(--border-card)]","children":[["$","div",null,{"className":"flex flex-col gap-8","children":["$undefined",["$","h1",null,{"className":"text-h1","children":"Такой страницы нет"}],false,["$","p",null,{"className":"card-description text-body text-secondary","children":"Возможно, ссылка устарела."}]]}],["$","$Lc",null,{"href":"/plan","className":"inline-flex h-[46px] items-center justify-center gap-8 rounded-button text-center text-body-strong transition-[color,background-color,scale] active:scale-[0.97] btn-primary bg-accent px-20 text-on-accent hover:bg-accent-hover w-full","children":["$undefined","К плану"]}]]}]]}]]}],[]],"forbidden":"$undefined","unauthorized":"$undefined"}]}],["$","$Ld",null,{}]]}]}]]}],"p":false,"v":null},"c":"$Qe"},"h":{"r":["$","$1","h",{"children":[null,["$","$L18",null,{"children":"$L19"}],["$","$L1b",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$15",null,{"name":"Next.Metadata","children":"$L1c"}]}],null]}],null]}],"p":false,"v":null}},"m":"$undefined","G":["$1e",[["$","link","0",{"rel":"stylesheet","href":"/stellas-demo/_next/static/chunks/1-g1bichyt2uf.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","link","1",{"rel":"stylesheet","href":"/stellas-demo/_next/static/chunks/07_lr4c19xzp3.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]]],"S":true,"r":"$undefined","s":"$undefined","a":"$undefined","l":"$undefined","p":"$undefined","d":"$undefined","b":"2mFw7GLoQcn6nN4eLVKc-"}
+1f:"/stellas-demo/_next/static/chunks/0ze9xb2t81h2h.js"
+20:"/stellas-demo/_next/static/chunks/0fw9jbqk9x4lr.js"
+21:"/stellas-demo/_next/static/chunks/2_-62zhylf8_r.js"
 22:I[343,["$2","$3","$4","$5","$1f","$20","$21"],"GuideView"]
 f:C
-23:T2358,<div class="guide-media"><a href="https://gemini.google.com/share/7868b0c00cd2" target="_blank" rel="noopener noreferrer">Разбор в чате Gemini</a></div>
-
-
-
-<p>Кажется, что модальные глаголы – это просто: <b>„müssen“ – значит „должен“, „dürfen“ – значит „можно“</b>. Но потом появляются их формы <b>„musste/müsste“ и „durfte/dürfte“</b>, и тут уже приходится разбираться, потому что эти слова <b>могут обозначать не только прошлое, но и возможность, предположение и даже вежливость</b>.</p>
-<p>Итак, <b>musste ≠ müsste, а durfte ≠ dürfte</b> – давайте разберёмся, в чём разница.</p>
-<hr>
-<h2><b>1. Разница между „musste“ и „müsste“</b></h2>
-<h3><b>🔹 Musste (Präteritum от „müssen“) – „было необходимо“</b></h3>
-<p>Используется, когда в <b>прошлом</b> кто-то <b>должен был что-то сделать по необходимости или обязательству</b>.</p>
-<div class="guide-table"><table> <tr> <td> <b>Пример</b> </td> <td> <b>Перевод</b> </td> </tr> <tr> <td> <b>Ich musste gestern lange arbeiten.</b> </td> <td> <i>Вчера мне пришлось долго работать.</i> </td> </tr> <tr> <td> <b>Er musste früh aufstehen.</b> </td> <td> <i>Ему нужно было рано вставать.</i> </td> </tr> <tr> <td> <b>Wir mussten das Buch lesen.</b> </td> <td> <i>Мы должны были прочитать книгу.</i> </td> </tr> </table></div>
-
-
-
-<p>📌 <b>Musste</b> = <i>обязательство или необходимость в прошлом</i>.</p>
-<hr>
-<h3><b>🔹 Müsste (Konjunktiv II от „müssen“) – „должно быть“, „возможно, придётся“</b></h3>
-<p>Используется, когда мы <b>предполагаем необходимость или говорим о гипотетической ситуации в настоящем или будущем</b>.</p>
-<div class="guide-table"><table> <tr> <td> <b>Пример</b> </td> <td> <b>Перевод</b> </td> </tr> <tr> <td> <b>Ich müsste bald nach Hause gehen.</b> </td> <td> <i>Мне, возможно, скоро придётся идти домой.</i> </td> </tr> <tr> <td> <b>Wenn du mir hilfst, müsste ich nicht alles alleine machen.</b> </td> <td> <i>Если бы ты мне помог, мне не пришлось бы всё делать самому.</i> </td> </tr> <tr> <td> <b>Er müsste jetzt schon angekommen sein.</b> </td> <td> <i>Он, должно быть, уже приехал.</i> </td> </tr> </table></div>
-
-
-
-<p>📌 <b>Müsste</b> = <i>возможная необходимость, гипотетическая ситуация, вежливая рекомендация</i>.</p>
-<p>⚠ <b>Частая ошибка:</b></p>
-<p>🚫 <b>Ich müsste gestern arbeiten.</b> (<i>неправильно!</i>)</p>
-<p>✅ <b>Ich musste gestern arbeiten.</b> (<i>Я должен был работать вчера.</i>)</p>
-<hr>
-<h2><b>2. Разница между „durfte“ и „dürfte“</b></h2>
-<h3><b>Durfte (Präteritum от „dürfen“) – „имел разрешение“</b></h3>
-<p>Используется, когда <b>в прошлом что-то было разрешено или возможно</b>.</p>
-<div class="guide-table"><table> <tr> <td> <b>Пример</b> </td> <td> <b>Перевод</b> </td> </tr> <tr> <td> <b>Als Kind durfte ich nie lange aufbleiben.</b> </td> <td> <i>В детстве мне никогда не разрешали долго не спать.</i> </td> </tr> <tr> <td> <b>Er durfte alleine nach Hause gehen.</b> </td> <td> <i>Ему разрешили пойти домой одному.</i> </td> </tr> <tr> <td> <b>Wir durften den Zoo kostenlos besuchen.</b> </td> <td> <i>Нам разрешили бесплатно посетить зоопарк.</i> </td> </tr> </table></div>
-
-
-
-<p>📌 <b>Durfte</b> = <i>разрешение или запрет в прошлом</i>.</p>
-<hr>
-<h3><b>Dürfte (Konjunktiv II от „dürfen“) – „может быть разрешено“, „возможно“</b></h3>
-<p>Используется, когда мы <b>выражаем предположение, сомнение или вежливую просьбу</b>.</p>
-<div class="guide-table"><table> <tr> <td> <b>Пример</b> </td> <td> <b>Перевод</b> </td> </tr> <tr> <td> <b>Er dürfte schon zu Hause sein.</b> </td> <td> <i>Он, вероятно, уже дома.</i> </td> </tr> <tr> <td> <b>Ich dürfte meinen Schlüssel verloren haben.</b> </td> <td> <i>Я, возможно, потерял свой ключ.</i> </td> </tr> <tr> <td> <b>Dürfte ich bitte mal Ihr Telefon benutzen?</b> </td> <td> <i>Могу ли я воспользоваться вашим телефоном?</i> (вежливо) </td> </tr> </table></div>
-
-
-
-<p>📌 <b>Dürfte</b> = <i>вежливость, предположение, вероятность</i>.</p>
-<p>⚠ <b>Частая ошибка:</b></p>
-<p>🚫 <b>Ich dürfte gestern ins Kino gehen.</b> (<i>неправильно!</i>)</p>
-<p>✅ <b>Ich durfte gestern ins Kino gehen.</b> (<i>Мне разрешили пойти в кино вчера.</i>)</p>
-<hr>
-<h2><b>3. Главное различие в одной таблице</b></h2>
-<div class="guide-table"><table> <tr> <td> <b>Форма</b> </td> <td> <b>Время</b> </td> <td> <b>Значение</b> </td> <td> <b>Пример</b> </td> </tr> <tr> <td> <b>musste</b> </td> <td> Präteritum </td> <td> Было необходимо </td> <td> Ich musste früh aufstehen. (<i>Мне нужно было рано вставать.</i>) </td> </tr> <tr> <td> <b>müsste</b> </td> <td> Konjunktiv II </td> <td> Должно быть, возможно придётся </td> <td> Ich müsste bald nach Hause gehen. (<i>Мне, возможно, скоро придётся идти домой.</i>) </td> </tr> <tr> <td> <b>durfte</b> </td> <td> Präteritum </td> <td> Было разрешено </td> <td> Ich durfte gestern ins Kino gehen. (<i>Мне разрешили пойти в кино вчера.</i>) </td> </tr> <tr> <td> <b>dürfte</b> </td> <td> Konjunktiv II </td> <td> Возможно, вероятно, вежливость </td> <td> Er dürfte schon zu Hause sein. (<i>Он, вероятно, уже дома.</i>) </td> </tr> </table></div>
-
-
-
-<hr>
-<h2><b>4. Как быстро запомнить разницу?</b></h2>
-<p>📌 <b>Если речь о прошлом → musste / durfte</b> (<i>Я должен был / мне разрешили</i>)</p>
-<p>📌 <b>Если речь о предположениях, гипотетических ситуациях или вежливости → müsste / dürfte</b> (<i>Мне, возможно, придётся / Он, вероятно, уже дома / Могу ли я…?</i>)</p>
-<hr>
-<h3><b>5. Итог</b></h3>
-<p>✅ <b>Musste</b> → необходимость в прошлом (<i>Я должен был…</i>).</p>
-<p>✅ <b>Müsste</b> → гипотетическая необходимость, предположение (<i>Мне, возможно, придётся…</i>).</p>
-<p>✅ <b>Durfte</b> → разрешение в прошлом (<i>Мне разрешили…</i>).</p>
-<p>✅ <b>Dürfte</b> → предположение, вероятность, вежливая форма (<i>Он, вероятно, уже дома.</i>).</p>
-<p>Теперь, когда эти формы больше не кажутся одинаковыми, можно смело использовать их в речи! 🚀</p>
-<h3><b>Упражнение: Musste, Müsste, Durfte oder Dürfte?</b></h3>
-<p>Вставь правильную форму: <b>musste</b>, <b>müsste</b>, <b>durfte</b> или <b>dürfte</b>.</p>
-<ol>
-<li>Als Kind ___ ich immer früh ins Bett gehen.</li>
-<li>Er ___ jetzt schon angekommen sein.</li>
-<li>Ich ___ gestern viel arbeiten.</li>
-<li>___ ich Sie kurz sprechen?</li>
-<li>Wir ___ früher nie alleine reisen.</li>
-<li>Ich ___ heute eigentlich früher nach Hause gehen, aber ich habe noch viel zu tun.</li>
-<li>Er ___ gestern bis spät bleiben.</li>
-<li>Sie ___ ihre Hausaufgaben machen, sonst bekommt sie Ärger.</li>
-<li>Ich ___ meinen Schlüssel verloren haben.</li>
-<li>Du ___ gestern das Formular ausfüllen.</li>
-</ol>
-<hr>
-<h3><b>Ответы</b></h3><details><summary>Показать ответы</summary>
-<ol>
-<li>musste</li>
-<li>dürfte</li>
-<li>musste</li>
-<li>Dürfte</li>
-<li>durften</li>
-<li>müsste</li>
-<li>durfte</li>
-<li>müsste</li>
-<li>dürfte</li>
-<li>musstest</li>
-</ol>
-</details>13:["$","$L22",null,{"id":"g-075","guide":{"title":"musste и müsste, durfte и dürfte","kind":"grammar","level":"B1","html":"$23","materials":[],"meta":"Недели 7–9"}}]
+13:["$","$L22",null,{"id":"g-075","guide":{"title":"musste и müsste, durfte и dürfte","kind":"grammar","level":"B1","url":"https://stellasdeutsch-dev.github.io/stellas-guides/musste-muesste/lesson/","materials":[],"meta":"Недели 7–9"},"next":{"title":"Brauchen + zu или müssen","href":"/guide/view/g-076"}}]
 19:[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1, viewport-fit=cover"}]]
-24:I[5634,["$2","$3","$4","$5"],"IconMark"]
+23:I[5634,["$2","$3","$4","$5"],"IconMark"]
 16:null
-1c:[["$","title","0",{"children":"musste и müsste, durfte и dürfte, B1 · Stellas"}],["$","meta","1",{"name":"description","content":"musste и müsste, durfte и dürfte: разбор темы уровня B1 с примерами и проверкой. Немецкий для русскоязычных."}],["$","meta","2",{"name":"robots","content":"noindex, nofollow"}],["$","link","3",{"rel":"canonical","href":"https://stellasdeutsch-dev.github.io/stellas-demo/guide/view/g-075/"}],["$","meta","4",{"property":"og:title","content":"musste и müsste, durfte и dürfte, B1 · Stellas"}],["$","meta","5",{"property":"og:description","content":"musste и müsste, durfte и dürfte: разбор темы уровня B1 с примерами и проверкой. Немецкий для русскоязычных."}],["$","meta","6",{"property":"og:url","content":"https://stellasdeutsch-dev.github.io/stellas-demo/guide/view/g-075/"}],["$","meta","7",{"property":"og:image","content":"https://stellasdeutsch-dev.github.io/stellas-demo/og.png"}],["$","meta","8",{"property":"og:image:width","content":"1200"}],["$","meta","9",{"property":"og:image:height","content":"630"}],["$","meta","10",{"property":"og:image:alt","content":"Stellas"}],["$","meta","11",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","12",{"name":"twitter:title","content":"musste и müsste, durfte и dürfte, B1 · Stellas"}],["$","meta","13",{"name":"twitter:description","content":"musste и müsste, durfte и dürfte: разбор темы уровня B1 с примерами и проверкой. Немецкий для русскоязычных."}],["$","meta","14",{"name":"twitter:image","content":"https://stellasdeutsch-dev.github.io/stellas-demo/og.png"}],["$","meta","15",{"name":"twitter:image:alt","content":"Stellas"}],["$","meta","16",{"name":"twitter:image:width","content":"1200"}],["$","meta","17",{"name":"twitter:image:height","content":"630"}],["$","link","18",{"rel":"icon","href":"/stellas-demo/icon.svg"}],["$","link","19",{"rel":"apple-touch-icon","href":"/stellas-demo/apple-touch-icon.png"}],["$","$L24","20",{}]]
+1c:[["$","title","0",{"children":"musste и müsste, durfte и dürfte, B1 · Stellas"}],["$","meta","1",{"name":"description","content":"musste и müsste, durfte и dürfte: разбор темы уровня B1 с примерами и проверкой. Немецкий для русскоязычных."}],["$","meta","2",{"name":"robots","content":"noindex, nofollow"}],["$","link","3",{"rel":"canonical","href":"https://stellasdeutsch-dev.github.io/stellas-demo/guide/view/g-075/"}],["$","meta","4",{"property":"og:title","content":"musste и müsste, durfte и dürfte, B1 · Stellas"}],["$","meta","5",{"property":"og:description","content":"musste и müsste, durfte и dürfte: разбор темы уровня B1 с примерами и проверкой. Немецкий для русскоязычных."}],["$","meta","6",{"property":"og:url","content":"https://stellasdeutsch-dev.github.io/stellas-demo/guide/view/g-075/"}],["$","meta","7",{"property":"og:image","content":"https://stellasdeutsch-dev.github.io/stellas-demo/og.png"}],["$","meta","8",{"property":"og:image:width","content":"1200"}],["$","meta","9",{"property":"og:image:height","content":"630"}],["$","meta","10",{"property":"og:image:alt","content":"Stellas"}],["$","meta","11",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","12",{"name":"twitter:title","content":"musste и müsste, durfte и dürfte, B1 · Stellas"}],["$","meta","13",{"name":"twitter:description","content":"musste и müsste, durfte и dürfte: разбор темы уровня B1 с примерами и проверкой. Немецкий для русскоязычных."}],["$","meta","14",{"name":"twitter:image","content":"https://stellasdeutsch-dev.github.io/stellas-demo/og.png"}],["$","meta","15",{"name":"twitter:image:alt","content":"Stellas"}],["$","meta","16",{"name":"twitter:image:width","content":"1200"}],["$","meta","17",{"name":"twitter:image:height","content":"630"}],["$","link","18",{"rel":"icon","href":"/stellas-demo/icon.svg"}],["$","link","19",{"rel":"apple-touch-icon","href":"/stellas-demo/apple-touch-icon.png"}],["$","$L23","20",{}]]

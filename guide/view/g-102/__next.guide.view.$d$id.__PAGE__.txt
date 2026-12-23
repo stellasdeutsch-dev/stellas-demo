@@ -1,8 +1,8 @@
 1:"$Sreact.fragment"
-2:"/stellas-demo/_next/static/chunks/01_795soxd_62.js"
-3:"/stellas-demo/_next/static/chunks/1z3kf6rvh31-y.js"
-4:"/stellas-demo/_next/static/chunks/3opnmx6myt6d_.js"
-5:"/stellas-demo/_next/static/chunks/44yjwb-r5m_p4.js"
+2:"/stellas-demo/_next/static/chunks/441en-bm2hag7.js"
+3:"/stellas-demo/_next/static/chunks/0qzywfngz-fsl.js"
+4:"/stellas-demo/_next/static/chunks/0gnxo17ouvyhl.js"
+5:"/stellas-demo/_next/static/chunks/1ecujyrwpuozb.js"
 6:I[32818,["$2","$3","$4","$5"],"TimeTracker"]
 7:I[47168,["$2","$3","$4","$5"],"LiveProvider"]
 8:I[77511,["$2","$3","$4","$5"],"default"]
@@ -11,175 +11,41 @@ a:I[58298,["$2","$3","$4","$5","$9"],"default"]
 b:I[82787,["$2","$3","$4","$5"],"default"]
 c:I[64482,["$2","$3","$4","$5"],""]
 d:I[45844,["$2","$3","$4","$5"],"SiteSearch"]
-18:"/stellas-demo/_next/static/chunks/10whc6571vs1u.js"
-19:"/stellas-demo/_next/static/chunks/1ia-xk5q4kmim.js"
-1a:"/stellas-demo/_next/static/chunks/18xzczm6sju71.js"
+18:"/stellas-demo/_next/static/chunks/0ze9xb2t81h2h.js"
+19:"/stellas-demo/_next/static/chunks/0fw9jbqk9x4lr.js"
+1a:"/stellas-demo/_next/static/chunks/2_-62zhylf8_r.js"
 1b:I[343,["$2","$3","$4","$5","$18","$19","$1a"],"GuideView"]
-22:"ViewportBoundary"
+1c:I[26441,["$2","$3","$4","$5"],"OutletBoundary"]
+1d:"$Sreact.suspense"
+20:"ViewportBoundary"
+21:I[26441,["$2","$3","$4","$5"],"$20"]
+22:"MetadataBoundary"
 23:I[26441,["$2","$3","$4","$5"],"$22"]
-24:"MetadataBoundary"
-25:I[26441,["$2","$3","$4","$5"],"$24"]
-26:"$Sreact.suspense"
 :HL["/stellas-demo/_next/static/chunks/1-g1bichyt2uf.css","style"]
-:HL["/stellas-demo/_next/static/chunks/2h1v57pmg80rl.css","style"]
+:HL["/stellas-demo/_next/static/chunks/07_lr4c19xzp3.css","style"]
 f:X
 12:X
 12:C
-1c:T19ff,<div class="guide-media"><a href="https://gemini.google.com/share/d3b852f7d728" target="_blank" rel="noopener noreferrer">Разбор в чате Gemini</a></div>
-
-
-
-<hr>
-<h2>Введение</h2>
-<p>Косвенная речь (indirekte Rede) нужна, чтобы передавать слова другого человека не дословно, а по смыслу. Часто используется в разговорной речи, газетах и новостях.</p>
-<p>Примеры вводных выражений:</p>
-<ul>
-<li>Er sagt(e), …</li>
-<li>Sie meint(e), …</li>
-<li>Er behauptet(e), …</li>
-<li>Sie erklärt(e), …</li>
-<li>Er berichtet(e), …</li>
-</ul>
-<hr>
-<h3>Как преобразовать прямую речь в косвенную</h3>
-<p>1️⃣ Изменение местоимений:<br>Личные местоимения всегда сохраняются, но меняются по смыслу.</p>
-<p>Прямая речь: „Ich habe Hunger.“</p>
-<p>Косвенная речь: Er sagt, er habe Hunger.</p>
-<p>2️⃣ Изменение глагольных форм (обычно используется конъюнктив):</p>
-<p>Прямая речь: „Sie kommt morgen.“</p>
-<p>Косвенная речь: Er sagt, sie komme morgen.</p>
-<p>3️⃣ Изменение обстоятельств времени и места:</p>
-<p>Прямая речь: „Ich war gestern hier.“</p>
-<p>Косвенная речь: Er sagte, er sei am Tag zuvor dort gewesen.</p>
-<hr>
-<h3>Повествовательные предложения</h3>
-<p>В косвенной речи повествовательные предложения можно вводить союзом dass или бессоюзно:</p>
-<p>Прямая речь: „Ich lerne Deutsch.“</p>
-<p>Косвенная речь:</p>
-<ul>
-<li>Er sagt, er lerne Deutsch.</li>
-<li>Er sagt, dass er Deutsch lerne.</li>
-</ul>
-<hr>
-<h3>Вопросительные предложения</h3>
-<p>1️⃣ Частные вопросы (с вопросительным словом):</p>
-<p>Прямая речь: „Wo wohnst du?“</p>
-<p>Косвенная речь: Er fragt, wo ich wohne.</p>
-<p>2️⃣ Общие вопросы (без вопросительного слова) с союзом ob:</p>
-<p>Прямая речь: „Kommst du heute?“</p>
-<p>Косвенная речь: Er fragt, ob ich heute komme.</p>
-<hr>
-<h3>Требования и просьбы</h3>
-<p>Используем модальные глаголы sollen (требование) или mögen (вежливая просьба):</p>
-<p>Прямая речь: „Hilf mir!“</p>
-<p>Косвенная речь: Er sagt, ich solle ihm helfen.</p>
-<p>Прямая речь: „Können Sie bitte warten?“</p>
-<p>Косвенная речь: Er bittet, der Gast möge bitte warten.</p>
-<p>Также можно использовать инфинитив:<br>Er fordert mich auf, ihm zu helfen.</p>
-<hr>
-<h3>Индикатив vs Конъюнктив</h3>
-<ul>
-<li>Индикатив используется, когда информация не вызывает сомнений:<br>Walter sagt, dass er krank ist.</li>
-<li>Конъюнктив используется для нейтральной передачи информации:<br>Walter sagt, dass er krank sei.</li>
-</ul>
-<hr>
-<h3>Конъюнктив I и II</h3>
-<p>Использование Конъюнктив I – базовый способ передачи косвенной речи. Если формы Конъюнктива I совпадают с индикативом, переходим на Конъюнктив II или конструкцию с würde.</p>
-<p>Примеры:</p>
-<ul>
-<li>Прямая речь: „Wir haben gewonnen.“<p>
-Косвенная речь: Er sagt, sie hätten gewonnen.
-</p></li>
-<li>Прямая речь: „Sie lachen viel.“<p>
-Косвенная речь: Er sagt, sie würden viel lachen.
-</p></li>
-</ul>
-<hr>
-<h3>Важный нюанс</h3>
-<p>Использование Конъюнктива II вместо Конъюнктива I может означать сомнение говорящего в передаваемой информации:</p>
-<ul>
-<li>Er sagt, er sei krank. (нейтрально)</li>
-<li>Er sagt, er wäre krank. (сомнение)</li>
-</ul>
-<h3>Видео</h3>
-<div class="guide-media"><a href="https://www.youtube.com/watch?v=1FNrNKuEjks" target="_blank" rel="noopener noreferrer">Смотреть видео на YouTube</a></div>
-
-
-
-
-
-<h3>Упражнения</h3>
-<div class="guide-media"><a href="https://deutsch.lingolia.com/ru/grammatika/struktura-predlozhenija/pridatochnye-predlozhenija/kosvennaja-rech/uprazhnenija" target="_blank" rel="noopener noreferrer">deutsch.lingolia.com</a></div>
-
-
-
-
-
-<h3>Упражнение. Преобразуй прямую речь в косвенную (indirekte Rede)</h3>
-<p>Преобразуй предложения в <b>косвенную речь</b>.</p>
-<ol>
-<li>Er sagt: &quot;Ich lerne Deutsch.&quot;</li>
-<li>Sie sagt: &quot;Ich habe keine Zeit.&quot;</li>
-<li>Tom sagt: &quot;Wir fahren morgen nach Berlin.&quot;</li>
-<li>Anna sagt: &quot;Ich verstehe die Aufgabe nicht.&quot;</li>
-<li>Der Lehrer sagt: &quot;Ihr schreibt morgen einen Test.&quot;</li>
-<li>Er fragt: &quot;Wo wohnst du?&quot;</li>
-<li>Sie fragt: &quot;Kommst du heute zur Party?&quot;</li>
-<li>Der Chef sagt: &quot;Wir brauchen mehr Zeit.&quot;</li>
-</ol>
-<hr>
-<h3>Ответы и объяснение</h3><details><summary>Показать ответы</summary>
-<ol>
-<li><b>Er sagt, er lerne Deutsch.</b><p>
-Используется <b>Konjunktiv I (lerne)</b>.
-</p></li>
-<li><b>Sie sagt, sie habe keine Zeit.</b><p>
-<b>haben → habe</b> в Konjunktiv I.
-</p></li>
-<li><b>Tom sagt, sie führen morgen nach Berlin.</b><p>
-<b>fahren → führen</b> в Konjunktiv I.
-</p></li>
-<li><b>Anna sagt, sie verstehe die Aufgabe nicht.</b><p>
-<b>verstehen → verstehe</b>.
-</p></li>
-<li><b>Der Lehrer sagt, wir schrieben morgen einen Test.</b><p>
-<b>schreiben → schrieben</b>.
-</p></li>
-<li><b>Er fragt, wo ich wohne.</b><p>
-В вопросах сохраняется вопросительное слово.
-</p></li>
-<li><b>Sie fragt, ob ich heute zur Party komme.</b><p>
-Общий вопрос → <b>ob</b>.
-</p></li>
-<li><b>Der Chef sagt, sie bräuchten mehr Zeit.</b><p>
-Форма <b>Konjunktiv II</b>, так как форма Konjunktiv I совпадает с индикативом.
-</p></li>
-</ol>
-</details>17:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[["$","$L1b",null,{"id":"g-102","guide":{"title":"Косвенная речь","kind":"grammar","level":"B2","html":"$1c","materials":[],"meta":"Недели 21–24"}}],["$L1d","$L1e","$L1f"],"$L20"]}],"p":"$@21","v":null,"s":"$f"}}]]
+17:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[["$","$L1b",null,{"id":"g-102","guide":{"title":"Косвенная речь","kind":"grammar","level":"B2","url":"https://stellasdeutsch-dev.github.io/stellas-guides/b2-indirekte-rede/lesson/","materials":[],"meta":"Недели 21–24"},"next":{"title":"Предложения в пассивном залоге","href":"/guide/view/g-103"}}],[["$","script","script-0",{"src":"/stellas-demo/_next/static/chunks/0ze9xb2t81h2h.js","async":true}],["$","script","script-1",{"src":"/stellas-demo/_next/static/chunks/0fw9jbqk9x4lr.js","async":true}],["$","script","script-2",{"src":"/stellas-demo/_next/static/chunks/2_-62zhylf8_r.js","async":true}]],["$","$L1c",null,{"children":["$","$1d",null,{"name":"Next.MetadataOutlet","children":"$@1e"}]}]]}],"p":"$@1f","v":null,"s":"$f"}}]]
 15:[["children",{"s":{"n":"id","t":"d","k":"g-102","s":[]},"h":96,"d":{"r":["$","$1","c",{"children":[null,["$","$L8",null,{"parallelRouterKey":"children","template":["$","$Lb",null,{}]}]]}],"p":"$@16","v":"$12","s":"$f"},"c":"$Q17"}]]
 13:[["children",{"s":"view","h":96,"d":{"r":["$","$1","c",{"children":[null,["$","$L8",null,{"parallelRouterKey":"children","template":["$","$Lb",null,{}]}]]}],"p":"$@14","v":"$12","s":"$f"},"c":"$Q15"}]]
 10:[["children",{"s":"guide","h":96,"d":{"r":["$","$1","c",{"children":[null,["$","$L8",null,{"parallelRouterKey":"children","template":["$","$Lb",null,{}]}]]}],"p":"$@11","v":"$12","s":"$f"},"c":"$Q13"}]]
-0:{"t":{"t":{"s":"","h":80,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/stellas-demo/_next/static/chunks/1-g1bichyt2uf.css","precedence":"next"}],["$","link","1",{"rel":"stylesheet","href":"/stellas-demo/_next/static/chunks/2h1v57pmg80rl.css","precedence":"next"}],["$","script","script-0",{"src":"/stellas-demo/_next/static/chunks/01_795soxd_62.js","async":true}],["$","script","script-1",{"src":"/stellas-demo/_next/static/chunks/1z3kf6rvh31-y.js","async":true}],["$","script","script-2",{"src":"/stellas-demo/_next/static/chunks/3opnmx6myt6d_.js","async":true}],["$","script","script-3",{"src":"/stellas-demo/_next/static/chunks/44yjwb-r5m_p4.js","async":true}]],["$","html",null,{"lang":"ru","data-brand":"stellas","children":["$","body",null,{"children":[["$","$L6",null,{}],["$","$L7",null,{"children":["$","$L8",null,{"parallelRouterKey":"children","error":"$a","errorStyles":[],"errorScripts":[["$","script","script-0",{"src":"/stellas-demo/_next/static/chunks/3zs1iga1tih_5.js","async":true}]],"template":["$","$Lb",null,{}],"notFound":[["$","div",null,{"className":"relative flex min-h-dvh flex-col items-center justify-center gap-16 px-16 py-24","children":[["$","div",null,{"aria-hidden":true,"className":"fixed inset-0 -z-10 bg-(image:--gradient-app)"}],["$","main",null,{"className":"flex w-full max-w-(--grid-narrow) flex-col gap-16","children":[["$","div",null,{"className":"flex flex-wrap items-center justify-between gap-12","children":[["$","span",null,{"className":"flex items-center gap-12","children":[["$","span",null,{"aria-hidden":true,"className":"flex size-[30px] shrink-0 items-center justify-center rounded-sm bg-accent text-small-strong text-on-accent","children":"S"}],["$","span",null,{"className":"text-body-strong","children":"Stellas"}]]}],null]}],["$","section",null,{"className":"flex min-w-0 flex-col gap-12 rounded-lg p-20 md:p-24 bg-surface shadow-[inset_0_0_0_1px_var(--border-card)]","children":[["$","div",null,{"className":"flex flex-col gap-8","children":["$undefined",["$","h1",null,{"className":"text-h1","children":"Такой страницы нет"}],false,["$","p",null,{"className":"card-description text-body text-secondary","children":"Возможно, ссылка устарела."}]]}],["$","$Lc",null,{"href":"/plan","className":"inline-flex h-[46px] items-center justify-center gap-8 rounded-button text-center text-body-strong transition-[color,background-color,scale] active:scale-[0.97] btn-primary bg-accent px-20 text-on-accent hover:bg-accent-hover w-full","children":["$undefined","К плану"]}]]}]]}]]}],[]]}]}],["$","$Ld",null,{}]]}]}]]}],"p":"$@e","v":null,"s":"$f"},"c":"$Q10"},"h":{"r":["$","$1","h",{"children":[null,["$","$L23",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1, viewport-fit=cover"}]]}],["$","$L25",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$26",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Косвенная речь, B2 · Stellas"}],["$","meta","1",{"name":"description","content":"Косвенная речь: разбор темы уровня B2 с примерами и проверкой. Немецкий для русскоязычных."}],["$","meta","2",{"name":"robots","content":"noindex, nofollow"}],["$","link","3",{"rel":"canonical","href":"https://stellasdeutsch-dev.github.io/stellas-demo/guide/view/g-102/"}],["$","meta","4",{"property":"og:title","content":"Косвенная речь, B2 · Stellas"}],["$","meta","5",{"property":"og:description","content":"Косвенная речь: разбор темы уровня B2 с примерами и проверкой. Немецкий для русскоязычных."}],["$","meta","6",{"property":"og:url","content":"https://stellasdeutsch-dev.github.io/stellas-demo/guide/view/g-102/"}],["$","meta","7",{"property":"og:image","content":"https://stellasdeutsch-dev.github.io/stellas-demo/og.png"}],["$","meta","8",{"property":"og:image:width","content":"1200"}],["$","meta","9",{"property":"og:image:height","content":"630"}],["$","meta","10",{"property":"og:image:alt","content":"Stellas"}],["$","meta","11",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","12",{"name":"twitter:title","content":"Косвенная речь, B2 · Stellas"}],["$","meta","13",{"name":"twitter:description","content":"Косвенная речь: разбор темы уровня B2 с примерами и проверкой. Немецкий для русскоязычных."}],["$","meta","14",{"name":"twitter:image","content":"https://stellasdeutsch-dev.github.io/stellas-demo/og.png"}],"$L27","$L28","$L29","$L2a","$L2b","$L2c"]}]}],null]}],null]}],"p":"$@2d","v":null,"s":"$f"}},"a":"$@2e","u":"$@2f","b":"O3UoYSt4Cok-hs8TSqFBY"}
-30:I[26441,["$2","$3","$4","$5"],"OutletBoundary"]
-32:I[5634,["$2","$3","$4","$5"],"IconMark"]
-1d:["$","script","script-0",{"src":"/stellas-demo/_next/static/chunks/10whc6571vs1u.js","async":true}]
-1e:["$","script","script-1",{"src":"/stellas-demo/_next/static/chunks/1ia-xk5q4kmim.js","async":true}]
-1f:["$","script","script-2",{"src":"/stellas-demo/_next/static/chunks/18xzczm6sju71.js","async":true}]
-20:["$","$L30",null,{"children":["$","$26",null,{"name":"Next.MetadataOutlet","children":"$@31"}]}]
-27:["$","meta","15",{"name":"twitter:image:alt","content":"Stellas"}]
-28:["$","meta","16",{"name":"twitter:image:width","content":"1200"}]
-29:["$","meta","17",{"name":"twitter:image:height","content":"630"}]
-2a:["$","link","18",{"rel":"icon","href":"/stellas-demo/icon.svg"}]
-2b:["$","link","19",{"rel":"apple-touch-icon","href":"/stellas-demo/apple-touch-icon.png"}]
-2c:["$","$L32","20",{}]
+0:{"t":{"t":{"s":"","h":80,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/stellas-demo/_next/static/chunks/1-g1bichyt2uf.css","precedence":"next"}],["$","link","1",{"rel":"stylesheet","href":"/stellas-demo/_next/static/chunks/07_lr4c19xzp3.css","precedence":"next"}],["$","script","script-0",{"src":"/stellas-demo/_next/static/chunks/441en-bm2hag7.js","async":true}],["$","script","script-1",{"src":"/stellas-demo/_next/static/chunks/0qzywfngz-fsl.js","async":true}],["$","script","script-2",{"src":"/stellas-demo/_next/static/chunks/0gnxo17ouvyhl.js","async":true}],["$","script","script-3",{"src":"/stellas-demo/_next/static/chunks/1ecujyrwpuozb.js","async":true}]],["$","html",null,{"lang":"ru","data-brand":"stellas","children":["$","body",null,{"children":[["$","$L6",null,{}],["$","$L7",null,{"children":["$","$L8",null,{"parallelRouterKey":"children","error":"$a","errorStyles":[],"errorScripts":[["$","script","script-0",{"src":"/stellas-demo/_next/static/chunks/3zs1iga1tih_5.js","async":true}]],"template":["$","$Lb",null,{}],"notFound":[["$","div",null,{"className":"relative flex min-h-dvh flex-col items-center justify-center gap-16 px-16 py-24","children":[["$","div",null,{"aria-hidden":true,"className":"fixed inset-0 -z-10 bg-(image:--gradient-app)"}],["$","main",null,{"className":"flex w-full max-w-(--grid-narrow) flex-col gap-16","children":[["$","div",null,{"className":"flex flex-wrap items-center justify-between gap-12","children":[["$","span",null,{"className":"flex items-center gap-12","children":[["$","span",null,{"aria-hidden":true,"className":"flex size-[30px] shrink-0 items-center justify-center rounded-sm bg-accent text-small-strong text-on-accent","children":"S"}],["$","span",null,{"className":"text-body-strong","children":"Stellas"}]]}],null]}],["$","section",null,{"className":"flex min-w-0 flex-col gap-12 rounded-lg p-20 md:p-24 bg-surface shadow-[inset_0_0_0_1px_var(--border-card)]","children":[["$","div",null,{"className":"flex flex-col gap-8","children":["$undefined",["$","h1",null,{"className":"text-h1","children":"Такой страницы нет"}],false,["$","p",null,{"className":"card-description text-body text-secondary","children":"Возможно, ссылка устарела."}]]}],["$","$Lc",null,{"href":"/plan","className":"inline-flex h-[46px] items-center justify-center gap-8 rounded-button text-center text-body-strong transition-[color,background-color,scale] active:scale-[0.97] btn-primary bg-accent px-20 text-on-accent hover:bg-accent-hover w-full","children":["$undefined","К плану"]}]]}]]}]]}],[]]}]}],["$","$Ld",null,{}]]}]}]]}],"p":"$@e","v":null,"s":"$f"},"c":"$Q10"},"h":{"r":["$","$1","h",{"children":[null,["$","$L21",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1, viewport-fit=cover"}]]}],["$","$L23",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$1d",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Косвенная речь, B2 · Stellas"}],["$","meta","1",{"name":"description","content":"Косвенная речь: разбор темы уровня B2 с примерами и проверкой. Немецкий для русскоязычных."}],["$","meta","2",{"name":"robots","content":"noindex, nofollow"}],["$","link","3",{"rel":"canonical","href":"https://stellasdeutsch-dev.github.io/stellas-demo/guide/view/g-102/"}],["$","meta","4",{"property":"og:title","content":"Косвенная речь, B2 · Stellas"}],["$","meta","5",{"property":"og:description","content":"Косвенная речь: разбор темы уровня B2 с примерами и проверкой. Немецкий для русскоязычных."}],["$","meta","6",{"property":"og:url","content":"https://stellasdeutsch-dev.github.io/stellas-demo/guide/view/g-102/"}],["$","meta","7",{"property":"og:image","content":"https://stellasdeutsch-dev.github.io/stellas-demo/og.png"}],["$","meta","8",{"property":"og:image:width","content":"1200"}],["$","meta","9",{"property":"og:image:height","content":"630"}],["$","meta","10",{"property":"og:image:alt","content":"Stellas"}],["$","meta","11",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","12",{"name":"twitter:title","content":"Косвенная речь, B2 · Stellas"}],["$","meta","13",{"name":"twitter:description","content":"Косвенная речь: разбор темы уровня B2 с примерами и проверкой. Немецкий для русскоязычных."}],["$","meta","14",{"name":"twitter:image","content":"https://stellasdeutsch-dev.github.io/stellas-demo/og.png"}],"$L24","$L25","$L26","$L27","$L28","$L29"]}]}],null]}],null]}],"p":"$@2a","v":null,"s":"$f"}},"a":"$@2b","u":"$@2c","b":"2mFw7GLoQcn6nN4eLVKc-"}
+2d:I[5634,["$2","$3","$4","$5"],"IconMark"]
+1e:null
+24:["$","meta","15",{"name":"twitter:image:alt","content":"Stellas"}]
+25:["$","meta","16",{"name":"twitter:image:width","content":"1200"}]
+26:["$","meta","17",{"name":"twitter:image:height","content":"630"}]
+27:["$","link","18",{"rel":"icon","href":"/stellas-demo/icon.svg"}]
+28:["$","link","19",{"rel":"apple-touch-icon","href":"/stellas-demo/apple-touch-icon.png"}]
+29:["$","$L2d","20",{}]
 f:300
-31:null
-2f:true
+2c:true
 f:C
-2e:0
+2b:0
 16:"$undefined"
 14:"$undefined"
 11:"$undefined"
 e:"$undefined"
-2d:"$undefined"
-21:"$undefined"
+2a:"$undefined"
+1f:"$undefined"

@@ -1,8 +1,8 @@
 1:"$Sreact.fragment"
-2:"/stellas-demo/_next/static/chunks/01_795soxd_62.js"
-3:"/stellas-demo/_next/static/chunks/1z3kf6rvh31-y.js"
-4:"/stellas-demo/_next/static/chunks/3opnmx6myt6d_.js"
-5:"/stellas-demo/_next/static/chunks/44yjwb-r5m_p4.js"
+2:"/stellas-demo/_next/static/chunks/441en-bm2hag7.js"
+3:"/stellas-demo/_next/static/chunks/0qzywfngz-fsl.js"
+4:"/stellas-demo/_next/static/chunks/0gnxo17ouvyhl.js"
+5:"/stellas-demo/_next/static/chunks/1ecujyrwpuozb.js"
 6:I[32818,["$2","$3","$4","$5"],"TimeTracker"]
 7:I[47168,["$2","$3","$4","$5"],"LiveProvider"]
 8:I[77511,["$2","$3","$4","$5"],"default"]
@@ -20,156 +20,130 @@ d:I[45844,["$2","$3","$4","$5"],"SiteSearch"]
 1d:"/stellas-demo/_next/static/chunks/2_k8b0b3vhuty.js"
 1e:I[63491,["$2","$3","$4","$5","$1d"],"default"]
 :HL["/stellas-demo/_next/static/chunks/1-g1bichyt2uf.css","style"]
-:HL["/stellas-demo/_next/static/chunks/2h1v57pmg80rl.css","style"]
+:HL["/stellas-demo/_next/static/chunks/07_lr4c19xzp3.css","style"]
 :HC["/",""]
 f:X
-12:[["children",{"s":"__PAGE__","h":512,"d":{"r":["$","$1","c",{"children":["$L13",[["$","script","script-0",{"src":"/stellas-demo/_next/static/chunks/10whc6571vs1u.js","async":true,"nonce":"$undefined"}],["$","script","script-1",{"src":"/stellas-demo/_next/static/chunks/1ia-xk5q4kmim.js","async":true,"nonce":"$undefined"}],["$","script","script-2",{"src":"/stellas-demo/_next/static/chunks/18xzczm6sju71.js","async":true,"nonce":"$undefined"}]],["$","$L14",null,{"children":["$","$15",null,{"name":"Next.MetadataOutlet","children":"$@16"}]}]]}],"p":false,"v":null}}]]
+12:[["children",{"s":"__PAGE__","h":512,"d":{"r":["$","$1","c",{"children":["$L13",[["$","script","script-0",{"src":"/stellas-demo/_next/static/chunks/0ze9xb2t81h2h.js","async":true,"nonce":"$undefined"}],["$","script","script-1",{"src":"/stellas-demo/_next/static/chunks/0fw9jbqk9x4lr.js","async":true,"nonce":"$undefined"}],["$","script","script-2",{"src":"/stellas-demo/_next/static/chunks/2_-62zhylf8_r.js","async":true,"nonce":"$undefined"}]],["$","$L14",null,{"children":["$","$15",null,{"name":"Next.MetadataOutlet","children":"$@16"}]}]]}],"p":false,"v":null}}]]
 11:[["children",{"s":{"n":"id","t":"d","k":"g-026","s":[]},"h":512,"d":{"r":["$","$1","c",{"children":[null,["$","$L8",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$Lb",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":"$f"},"c":"$Q12"}]]
 10:[["children",{"s":"view","h":512,"d":{"r":["$","$1","c",{"children":[null,["$","$L8",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$Lb",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":"$f"},"c":"$Q11"}]]
 e:[["children",{"s":"guide","h":512,"d":{"r":["$","$1","c",{"children":[null,["$","$L8",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$Lb",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":"$f"},"c":"$Q10"}]]
-0:{"P":null,"c":["","guide","view","g-026",""],"q":"","i":false,"t":{"t":{"s":"","h":528,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/stellas-demo/_next/static/chunks/1-g1bichyt2uf.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","link","1",{"rel":"stylesheet","href":"/stellas-demo/_next/static/chunks/2h1v57pmg80rl.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","script","script-0",{"src":"/stellas-demo/_next/static/chunks/01_795soxd_62.js","async":true,"nonce":"$undefined"}],["$","script","script-1",{"src":"/stellas-demo/_next/static/chunks/1z3kf6rvh31-y.js","async":true,"nonce":"$undefined"}],["$","script","script-2",{"src":"/stellas-demo/_next/static/chunks/3opnmx6myt6d_.js","async":true,"nonce":"$undefined"}],["$","script","script-3",{"src":"/stellas-demo/_next/static/chunks/44yjwb-r5m_p4.js","async":true,"nonce":"$undefined"}]],["$","html",null,{"lang":"ru","data-brand":"stellas","children":["$","body",null,{"children":[["$","$L6",null,{}],["$","$L7",null,{"children":["$","$L8",null,{"parallelRouterKey":"children","error":"$a","errorStyles":[],"errorScripts":[["$","script","script-0",{"src":"/stellas-demo/_next/static/chunks/3zs1iga1tih_5.js","async":true,"nonce":"$undefined"}]],"template":["$","$Lb",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[["$","div",null,{"className":"relative flex min-h-dvh flex-col items-center justify-center gap-16 px-16 py-24","children":[["$","div",null,{"aria-hidden":true,"className":"fixed inset-0 -z-10 bg-(image:--gradient-app)"}],["$","main",null,{"className":"flex w-full max-w-(--grid-narrow) flex-col gap-16","children":[["$","div",null,{"className":"flex flex-wrap items-center justify-between gap-12","children":[["$","span",null,{"className":"flex items-center gap-12","children":[["$","span",null,{"aria-hidden":true,"className":"flex size-[30px] shrink-0 items-center justify-center rounded-sm bg-accent text-small-strong text-on-accent","children":"S"}],["$","span",null,{"className":"text-body-strong","children":"Stellas"}]]}],null]}],["$","section",null,{"className":"flex min-w-0 flex-col gap-12 rounded-lg p-20 md:p-24 bg-surface shadow-[inset_0_0_0_1px_var(--border-card)]","children":[["$","div",null,{"className":"flex flex-col gap-8","children":["$undefined",["$","h1",null,{"className":"text-h1","children":"Такой страницы нет"}],false,["$","p",null,{"className":"card-description text-body text-secondary","children":"Возможно, ссылка устарела."}]]}],["$","$Lc",null,{"href":"/plan","className":"inline-flex h-[46px] items-center justify-center gap-8 rounded-button text-center text-body-strong transition-[color,background-color,scale] active:scale-[0.97] btn-primary bg-accent px-20 text-on-accent hover:bg-accent-hover w-full","children":["$undefined","К плану"]}]]}]]}]]}],[]],"forbidden":"$undefined","unauthorized":"$undefined"}]}],["$","$Ld",null,{}]]}]}]]}],"p":false,"v":null},"c":"$Qe"},"h":{"r":["$","$1","h",{"children":[null,["$","$L18",null,{"children":"$L19"}],["$","$L1b",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$15",null,{"name":"Next.Metadata","children":"$L1c"}]}],null]}],null]}],"p":false,"v":null}},"m":"$undefined","G":["$1e",[["$","link","0",{"rel":"stylesheet","href":"/stellas-demo/_next/static/chunks/1-g1bichyt2uf.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","link","1",{"rel":"stylesheet","href":"/stellas-demo/_next/static/chunks/2h1v57pmg80rl.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]]],"S":true,"r":"$undefined","s":"$undefined","a":"$undefined","l":"$undefined","p":"$undefined","d":"$undefined","b":"O3UoYSt4Cok-hs8TSqFBY"}
-1f:"/stellas-demo/_next/static/chunks/10whc6571vs1u.js"
-20:"/stellas-demo/_next/static/chunks/1ia-xk5q4kmim.js"
-21:"/stellas-demo/_next/static/chunks/18xzczm6sju71.js"
+0:{"P":null,"c":["","guide","view","g-026",""],"q":"","i":false,"t":{"t":{"s":"","h":528,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/stellas-demo/_next/static/chunks/1-g1bichyt2uf.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","link","1",{"rel":"stylesheet","href":"/stellas-demo/_next/static/chunks/07_lr4c19xzp3.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","script","script-0",{"src":"/stellas-demo/_next/static/chunks/441en-bm2hag7.js","async":true,"nonce":"$undefined"}],["$","script","script-1",{"src":"/stellas-demo/_next/static/chunks/0qzywfngz-fsl.js","async":true,"nonce":"$undefined"}],["$","script","script-2",{"src":"/stellas-demo/_next/static/chunks/0gnxo17ouvyhl.js","async":true,"nonce":"$undefined"}],["$","script","script-3",{"src":"/stellas-demo/_next/static/chunks/1ecujyrwpuozb.js","async":true,"nonce":"$undefined"}]],["$","html",null,{"lang":"ru","data-brand":"stellas","children":["$","body",null,{"children":[["$","$L6",null,{}],["$","$L7",null,{"children":["$","$L8",null,{"parallelRouterKey":"children","error":"$a","errorStyles":[],"errorScripts":[["$","script","script-0",{"src":"/stellas-demo/_next/static/chunks/3zs1iga1tih_5.js","async":true,"nonce":"$undefined"}]],"template":["$","$Lb",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[["$","div",null,{"className":"relative flex min-h-dvh flex-col items-center justify-center gap-16 px-16 py-24","children":[["$","div",null,{"aria-hidden":true,"className":"fixed inset-0 -z-10 bg-(image:--gradient-app)"}],["$","main",null,{"className":"flex w-full max-w-(--grid-narrow) flex-col gap-16","children":[["$","div",null,{"className":"flex flex-wrap items-center justify-between gap-12","children":[["$","span",null,{"className":"flex items-center gap-12","children":[["$","span",null,{"aria-hidden":true,"className":"flex size-[30px] shrink-0 items-center justify-center rounded-sm bg-accent text-small-strong text-on-accent","children":"S"}],["$","span",null,{"className":"text-body-strong","children":"Stellas"}]]}],null]}],["$","section",null,{"className":"flex min-w-0 flex-col gap-12 rounded-lg p-20 md:p-24 bg-surface shadow-[inset_0_0_0_1px_var(--border-card)]","children":[["$","div",null,{"className":"flex flex-col gap-8","children":["$undefined",["$","h1",null,{"className":"text-h1","children":"Такой страницы нет"}],false,["$","p",null,{"className":"card-description text-body text-secondary","children":"Возможно, ссылка устарела."}]]}],["$","$Lc",null,{"href":"/plan","className":"inline-flex h-[46px] items-center justify-center gap-8 rounded-button text-center text-body-strong transition-[color,background-color,scale] active:scale-[0.97] btn-primary bg-accent px-20 text-on-accent hover:bg-accent-hover w-full","children":["$undefined","К плану"]}]]}]]}]]}],[]],"forbidden":"$undefined","unauthorized":"$undefined"}]}],["$","$Ld",null,{}]]}]}]]}],"p":false,"v":null},"c":"$Qe"},"h":{"r":["$","$1","h",{"children":[null,["$","$L18",null,{"children":"$L19"}],["$","$L1b",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$15",null,{"name":"Next.Metadata","children":"$L1c"}]}],null]}],null]}],"p":false,"v":null}},"m":"$undefined","G":["$1e",[["$","link","0",{"rel":"stylesheet","href":"/stellas-demo/_next/static/chunks/1-g1bichyt2uf.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","link","1",{"rel":"stylesheet","href":"/stellas-demo/_next/static/chunks/07_lr4c19xzp3.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]]],"S":true,"r":"$undefined","s":"$undefined","a":"$undefined","l":"$undefined","p":"$undefined","d":"$undefined","b":"2mFw7GLoQcn6nN4eLVKc-"}
+1f:"/stellas-demo/_next/static/chunks/0ze9xb2t81h2h.js"
+20:"/stellas-demo/_next/static/chunks/0fw9jbqk9x4lr.js"
+21:"/stellas-demo/_next/static/chunks/2_-62zhylf8_r.js"
 22:I[343,["$2","$3","$4","$5","$1f","$20","$21"],"GuideView"]
 f:C
-23:T27e6,<div class="guide-media"><a href="https://gemini.google.com/share/a6f5bb0e7af9" target="_blank" rel="noopener noreferrer">Разбор в чате Gemini</a></div>
+23:T26e4,<div class="guide-media"><a href="https://gemini.google.com/share/a6f5bb0e7af9" target="_blank" rel="noopener noreferrer">Разбор в чате Gemini</a></div>
 
-
-
-
-
-<div class="guide-callout">
-
-
-<p>
-Stellas - онлайн курсы немецкого языка 
-</p>
-
-
-</div>
-
-
-
-<p>Винительный падеж (Akkusativ) — это суперважный инструмент, который помогает выразить прямое дополнение, то есть объект, на который направлено действие. Если вы хотите уверенно строить предложения на немецком, с ним обязательно нужно подружиться. Давайте разберемся, как его использовать и когда он необходим!</p>
+<p>Винительный падеж (Akkusativ) это суперважный инструмент, который помогает выразить прямое дополнение, то есть объект, на который направлено действие. Если вы хотите уверенно строить предложения на немецком, с ним обязательно нужно подружиться. Давайте разберемся, как его использовать и когда он необходим!</p>
 <hr>
 <h2><b>Когда использовать Akkusativ?</b></h2>
-<h3>1️⃣ <b>Прямое дополнение (wen? was?):</b></h3>
-<p>Винительный падеж отвечает на вопросы <i>«кого?»</i> или <i>«что?»</i>.</p>
+<h3>1. <b>Прямое дополнение (wen? was?):</b></h3>
+<p>Винительный падеж отвечает на вопросы <i>“кого?”</i> или <i>“что?”</i>.</p>
 <p><b>Примеры:</b></p>
 <ul>
-<li>Ich sehe <b>den Mann.</b> — Я вижу мужчину.</li>
-<li>Sie liest <b>das Buch.</b> — Она читает книгу.</li>
+<li>Ich sehe <b>den Mann.</b> Я вижу мужчину.</li>
+<li>Sie liest <b>das Buch.</b> Она читает книгу.</li>
 </ul>
-<p>Если в предложении есть объект действия — скорее всего, он в Akkusativ.</p>
+<p>Если в предложении есть объект действия, скорее всего, он в Akkusativ.</p>
 <hr>
-<h3>2️⃣ <b>Направление (wohin?):</b></h3>
+<h3>2. <b>Направление (wohin?):</b></h3>
 <p>Если мы говорим о движении куда-то, тоже используем Akkusativ.</p>
 <p><b>Примеры:</b></p>
 <ul>
-<li>Ich gehe <b>in die Bibliothek.</b> — Я иду в библиотеку.</li>
-<li>Wir fahren <b>durch den Tunnel.</b> — Мы едем через тоннель.</li>
+<li>Ich gehe <b>in die Bibliothek.</b> Я иду в библиотеку.</li>
+<li>Wir fahren <b>durch den Tunnel.</b> Мы едем через тоннель.</li>
 </ul>
 <p>Лайфхак: вопросы типа <i>куда?</i> всегда сигнализируют о необходимости Akkusativ.</p>
 <hr>
-<h3>3️⃣ <b>Время и расстояние:</b></h3>
+<h3>3. <b>Время и расстояние:</b></h3>
 <p>Хотите рассказать, как долго что-то длилось или на каком расстоянии произошло действие? Тоже понадобится винительный падеж.</p>
 <p><b>Примеры:</b></p>
 <ul>
-<li>Er arbeitete <b>den ganzen Tag.</b> — Он работал весь день.</li>
-<li>Wir fuhren <b>zwei Stunden.</b> — Мы ехали два часа.</li>
+<li>Er arbeitete <b>den ganzen Tag.</b> Он работал весь день.</li>
+<li>Wir fuhren <b>zwei Stunden.</b> Мы ехали два часа.</li>
 </ul>
 <hr>
-<h3>4️⃣ <b>Словосочетания и устойчивые выражения:</b></h3>
+<h3>4. <b>Словосочетания и устойчивые выражения:</b></h3>
 <p>Есть фразы, где Akkusativ используется автоматически.</p>
 <p><b>Примеры:</b></p>
 <ul>
-<li><b>Einen Walzer tanzen.</b> — Танцевать вальс.</li>
-<li><b>Ski fahren.</b> — Кататься на лыжах.</li>
+<li><b>Einen Walzer tanzen.</b> Танцевать вальс.</li>
+<li><b>Ski fahren.</b> Кататься на лыжах.</li>
 </ul>
 <p>Даже если смысл очевиден без падежа, немцы всё равно его используют.</p>
 <hr>
-<h3>5️⃣ <b>Akkusativ + инфинитив:</b></h3>
+<h3>5. <b>Akkusativ + инфинитив:</b></h3>
 <p>Это редкое, но стильное явление из латинского (Accusativus cum infinitivo). Мы описываем действия, которые воспринимаем через органы чувств.</p>
 <p><b>Примеры:</b></p>
 <ul>
-<li>Ich sehe <b>sie tanzen.</b> — Я вижу, как она танцует.</li>
-<li>Wir hören <b>ihn singen.</b> — Мы слышим, как он поёт.</li>
+<li>Ich sehe <b>sie tanzen.</b> Я вижу, как она танцует.</li>
+<li>Wir hören <b>ihn singen.</b> Мы слышим, как он поёт.</li>
 </ul>
 <hr>
 <h3><b>Склонение артиклей в Akkusativ</b></h3>
 <p>Главное изменение в винительном падеже касается <b>мужского рода</b>.</p>
-<div class="guide-table"><table> <tr> <td> <b>Род</b> </td> <td> <b>Определенный</b> </td> <td> <b>Неопределенный</b> </td> <td> <b>Отрицательный</b> </td> </tr> <tr> <td> <b>Мужской</b> </td> <td> den </td> <td> einen </td> <td> keinen </td> </tr> <tr> <td> <b>Средний</b> </td> <td> das </td> <td> ein </td> <td> kein </td> </tr> <tr> <td> <b>Женский</b> </td> <td> die </td> <td> eine </td> <td> keine </td> </tr> <tr> <td> <b>Множественное</b> </td> <td> die </td> <td> — </td> <td> keine </td> </tr> </table></div>
-
-
+<div class="guide-table" tabindex="0" role="region" aria-label="Таблица"><table> <tr> <td> <b>Род</b> </td> <td> <b>Определенный</b> </td> <td> <b>Неопределенный</b> </td> <td> <b>Отрицательный</b> </td> </tr> <tr> <td> <b>Мужской</b> </td> <td> den </td> <td> einen </td> <td> keinen </td> </tr> <tr> <td> <b>Средний</b> </td> <td> das </td> <td> ein </td> <td> kein </td> </tr> <tr> <td> <b>Женский</b> </td> <td> die </td> <td> eine </td> <td> keine </td> </tr> <tr> <td> <b>Множественное</b> </td> <td> die </td> <td> - </td> <td> keine </td> </tr> </table></div>
 
 <p><b>Пример:</b></p>
 <ul>
-<li>Ich sehe <b>einen Hund.</b> — Я вижу собаку.</li>
-<li>Sie kaufen <b>das Buch.</b> — Они покупают книгу.</li>
-<li>Er hat <b>keine Antwort.</b> — У него нет ответа.</li>
+<li>Ich sehe <b>einen Hund.</b> Я вижу собаку.</li>
+<li>Sie kaufen <b>das Buch.</b> Они покупают книгу.</li>
+<li>Er hat <b>keine Antwort.</b> У него нет ответа.</li>
 </ul>
 <hr>
 <h3><b>Предлоги, которые всегда требуют Akkusativ</b></h3>
-<p>В немецком языке есть группа предлогов, которые автоматически «запускают» винительный падеж. Запомните их!</p>
+<p>В немецком языке есть группа предлогов, которые автоматически “запускают” винительный падеж. Запомните их!</p>
 <ul>
-<li><b>durch</b> (через): <i>Wir laufen durch den Park.</i> — Мы идём через парк.</li>
-<li><b>für</b> (для): <i>Das Geschenk ist für dich.</i> — Этот подарок для тебя.</li>
-<li><b>ohne</b> (без): <i>Ohne dich ist alles leer.</i> — Без тебя всё пусто.</li>
-<li><b>gegen</b> (против): <i>Ich bin gegen diese Idee.</i> — Я против этой идеи.</li>
-<li><b>um</b> (вокруг): <i>Er läuft um das Haus.</i> — Он бегает вокруг дома.</li>
+<li><b>durch</b> (через): <i>Wir laufen durch den Park.</i> Мы идём через парк.</li>
+<li><b>für</b> (для): <i>Das Geschenk ist für dich.</i> Этот подарок для тебя.</li>
+<li><b>ohne</b> (без): <i>Ohne dich ist alles leer.</i> Без тебя всё пусто.</li>
+<li><b>gegen</b> (против): <i>Ich bin gegen diese Idee.</i> Я против этой идеи.</li>
+<li><b>um</b> (вокруг): <i>Er läuft um das Haus.</i> Он бегает вокруг дома.</li>
 </ul>
 <p>Эти предлоги легко выучить, и с ними не бывает исключений.</p>
 <hr>
 <h3><b>Когда Akkusativ встречается неожиданно?</b></h3>
 <p>Иногда винительный падеж появляется там, где мы его не ожидаем. Вот несколько интересных случаев:</p>
-<p>1️⃣ <b>Устойчивые выражения:</b></p>
+<p>1. <b>Устойчивые выражения:</b></p>
 <ul>
-<li>Bittere Tränen weinen. — Плакать горькими слезами.</li>
-<li>Einen tiefen Schlaf schlafen. — Спать глубоким сном.</li>
-<li>Den Heldentod sterben. — Умереть героической смертью.</li>
+<li>Bittere Tränen weinen. Плакать горькими слезами.</li>
+<li>Einen tiefen Schlaf schlafen. Спать глубоким сном.</li>
+<li>Den Heldentod sterben. Умереть героической смертью.</li>
 </ul>
 <p>Эти фразы просто надо заучить.</p>
-<p>2️⃣ <b>Продолжительность времени и возраст:</b></p>
+<p>2. <b>Продолжительность времени и возраст:</b></p>
 <ul>
-<li><b>Einen Tag lang</b> — В течение одного дня.</li>
-<li><b>Fünf Jahre alt</b> — Пять лет от роду.</li>
+<li><b>Einen Tag lang</b> - В течение одного дня.</li>
+<li><b>Fünf Jahre alt</b> - Пять лет от роду.</li>
 </ul>
-<p>3️⃣ <b>Конструкция Accusativus cum infinitivo:</b></p>
+<p>3. <b>Конструкция Accusativus cum infinitivo:</b></p>
 <ul>
-<li>Ich sehe <b>sie tanzen.</b> — Я вижу, как она танцует.</li>
+<li>Ich sehe <b>sie tanzen.</b> Я вижу, как она танцует.</li>
 </ul>
-<p>4️⃣ <b>Сложные конструкции с пояснениями:</b></p>
+<p>4. <b>Сложные конструкции с пояснениями:</b></p>
 <ul>
-<li>Sie saß da, <b>die Augen voller Tränen.</b> — Она сидела там, глаза полные слёз.</li>
-<li>Er wartete, <b>die Hände in den Taschen.</b> — Он ждал, с руками в карманах.</li>
+<li>Sie saß da, <b>die Augen voller Tränen.</b> Она сидела там, глаза полные слёз.</li>
+<li>Er wartete, <b>die Hände in den Taschen.</b> Он ждал, с руками в карманах.</li>
 </ul>
 <hr>
 <h3><b>Советы для изучения Akkusativ</b></h3>
-<p>1️⃣ Запомните основные предлоги! Они спасают, когда не знаете, какой падеж использовать.</p>
-<p>2️⃣ Если видите мужской род, проверьте окончание: <i>der → den</i>, <i>ein → einen</i>.</p>
-<p>3️⃣ Тренируйтесь на устойчивых выражениях. Они часто встречаются в речи и текстах.</p>
-<p>4️⃣ Практикуйте с вопросами: <i>wen? was? wohin?</i> — это ваш ключ к правильному использованию винительного падежа.</p>
+<p>1. Запомните основные предлоги! Они спасают, когда не знаете, какой падеж использовать.</p>
+<p>2. Если видите мужской род, проверьте окончание: <i>der → den</i>, <i>ein → einen</i>.</p>
+<p>3. Тренируйтесь на устойчивых выражениях. Они часто встречаются в речи и текстах.</p>
+<p>4. Практикуйте с вопросами: <i>wen? was? wohin?</i> это ваш ключ к правильному использованию винительного падежа.</p>
 <hr>
 <h2>Видео</h2>
 <div class="guide-media"><a href="https://www.youtube.com/watch?v=2YnesimnUvI" target="_blank" rel="noopener noreferrer">Смотреть видео на YouTube</a></div>
 
-
-
-
-
 <h2>Упражнение</h2>
 <div class="guide-media"><a href="https://ifu-institut.at/ru/online-lernen/grammatik/grammatikbungen-zu-dem-thema-12-a1" target="_blank" rel="noopener noreferrer">ifu-institut.at</a></div>
-
-
-
-
 
 <h3>
 Упражнение: найди объект действия 
 </h3>
 
-<p>В каждом предложении укажи слово в <b>винительном падеже (Akkusativ)</b> — то, на что направлено действие.</p>
+<p>В каждом предложении укажи слово в <b>винительном падеже (Akkusativ)</b>, то, на что направлено действие.</p>
 <ol>
 <li><b>Ich sehe den Hund.</b></li>
 <li><b>Sie kauft ein Kleid.</b></li>
@@ -186,28 +160,28 @@ Stellas - онлайн курсы немецкого языка
 
 <ol>
 <li><b>den Hund → Akkusativ</b><p>
-Вижу кого? Собаку. Глагол <i>sehen</i> всегда направлен на объект. <i>Der</i> сменился на <i>den</i> — классика винительного.
+Вижу кого? Собаку. Глагол <i>sehen</i> всегда направлен на объект. <i>Der</i> сменился на <i>den</i>: классика винительного.
 </p></li>
 <li><b>ein Kleid → Akkusativ</b><p>
 Покупает что? Платье. Средний род, артикль не меняется, но действие явно направлено на вещь.
 </p></li>
 <li><b>unsere Freunde → Akkusativ plural</b><p>
-Посещаем кого? Друзей. Во множественном артикль остаётся <i>die</i>, но смысл — чистый Akkusativ.
+Посещаем кого? Друзей. Во множественном артикль остаётся <i>die</i>, но смысл - чистый Akkusativ.
 </p></li>
 <li><b>einen Kaffee → Akkusativ</b><p>
 Пьёт что? Кофе. Мужской род снова выдал себя окончанием <i>-en</i>.
 </p></li>
 <li><b>das Buch → Akkusativ</b><p>
-Берёт что? Книгу. Средний род ведёт себя спокойно — <i>das</i> не меняется.
+Берёт что? Книгу. Средний род ведёт себя спокойно: <i>das</i> не меняется.
 </p></li>
 <li><b>keine Zeit → Akkusativ</b><p>
-Не имеет чего? Времени. Женский род, вопрос <i>was?</i>, всё по правилам.
+Не имеет чего? Времени. Женский род, вопрос <i>was?</i>, всё по правилам.
 </p></li>
 <li><b>in die Stadt → Akkusativ (направление)</b><p>
-Куда идём? В город. Предлог <i>in</i> при движении требует Akkusativ — движение = действие.
+Куда идём? В город. Предлог <i>in</i> при движении требует Akkusativ: движение = действие.
 </p></li>
 </ol>
-</details>13:["$","$L22",null,{"id":"g-026","guide":{"title":"Akkusativ","kind":"grammar","level":"A1","html":"$23","materials":[],"meta":"Недели 7–8"}}]
+</details>13:["$","$L22",null,{"id":"g-026","guide":{"title":"Akkusativ","kind":"grammar","level":"A1","html":"$23","materials":[],"meta":"Недели 7–8"},"next":{"title":"Предлоги Akkusativ","href":"/guide/view/g-027"}}]
 19:[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1, viewport-fit=cover"}]]
 24:I[5634,["$2","$3","$4","$5"],"IconMark"]
 16:null

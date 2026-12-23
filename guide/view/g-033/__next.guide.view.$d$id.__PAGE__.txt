@@ -1,8 +1,8 @@
 1:"$Sreact.fragment"
-2:"/stellas-demo/_next/static/chunks/01_795soxd_62.js"
-3:"/stellas-demo/_next/static/chunks/1z3kf6rvh31-y.js"
-4:"/stellas-demo/_next/static/chunks/3opnmx6myt6d_.js"
-5:"/stellas-demo/_next/static/chunks/44yjwb-r5m_p4.js"
+2:"/stellas-demo/_next/static/chunks/441en-bm2hag7.js"
+3:"/stellas-demo/_next/static/chunks/0qzywfngz-fsl.js"
+4:"/stellas-demo/_next/static/chunks/0gnxo17ouvyhl.js"
+5:"/stellas-demo/_next/static/chunks/1ecujyrwpuozb.js"
 6:I[32818,["$2","$3","$4","$5"],"TimeTracker"]
 7:I[47168,["$2","$3","$4","$5"],"LiveProvider"]
 8:I[77511,["$2","$3","$4","$5"],"default"]
@@ -11,9 +11,9 @@ a:I[58298,["$2","$3","$4","$5","$9"],"default"]
 b:I[82787,["$2","$3","$4","$5"],"default"]
 c:I[64482,["$2","$3","$4","$5"],""]
 d:I[45844,["$2","$3","$4","$5"],"SiteSearch"]
-18:"/stellas-demo/_next/static/chunks/10whc6571vs1u.js"
-19:"/stellas-demo/_next/static/chunks/1ia-xk5q4kmim.js"
-1a:"/stellas-demo/_next/static/chunks/18xzczm6sju71.js"
+18:"/stellas-demo/_next/static/chunks/0ze9xb2t81h2h.js"
+19:"/stellas-demo/_next/static/chunks/0fw9jbqk9x4lr.js"
+1a:"/stellas-demo/_next/static/chunks/2_-62zhylf8_r.js"
 1b:I[343,["$2","$3","$4","$5","$18","$19","$1a"],"GuideView"]
 22:"ViewportBoundary"
 23:I[26441,["$2","$3","$4","$5"],"$22"]
@@ -21,31 +21,19 @@ d:I[45844,["$2","$3","$4","$5"],"SiteSearch"]
 25:I[26441,["$2","$3","$4","$5"],"$24"]
 26:"$Sreact.suspense"
 :HL["/stellas-demo/_next/static/chunks/1-g1bichyt2uf.css","style"]
-:HL["/stellas-demo/_next/static/chunks/2h1v57pmg80rl.css","style"]
+:HL["/stellas-demo/_next/static/chunks/07_lr4c19xzp3.css","style"]
 f:X
 12:X
 12:C
-1c:T3542,<div class="guide-media"><a href="https://gemini.google.com/share/292dc7e0f14f" target="_blank" rel="noopener noreferrer">Разбор в чате Gemini</a></div>
+1c:T344a,<div class="guide-media"><a href="https://gemini.google.com/share/292dc7e0f14f" target="_blank" rel="noopener noreferrer">Разбор в чате Gemini</a></div>
 
-
-
-
-
-<div class="guide-callout">
-
-
-<p>Stellas - онлайн курсы немецкого</p>
-</div>
-
-
-
-<p>В немецком языке существует группа предлогов, требующих использования <b>дательного падежа (Dativ)</b>. Эти предлоги помогают обозначить различные пространственные, временные и смысловые отношения между словами в предложении.</p>
+<p>В немецком языке существует группа предлогов, требующих использования <b>дательного падежа (Dativ)</b>. Эти предлоги помогают обозначить различные пространственные, временные и смысловые отношения между словами в предложении.</p>
 <hr>
 <h2>Общие правила для предлогов с Dativ</h2>
 <ul>
 <li><b>После них всегда используется дательный падеж.</b></li>
-<li><b>Не нужно задавать вопрос, чтобы понять, какой падеж употребляется.</b></li>
-<li><b>Во множественном числе к существительным чаще всего добавляется окончание –(e)n.</b></li>
+<li><b>Не нужно задавать вопрос, чтобы понять, какой падеж употребляется.</b></li>
+<li><b>Во множественном числе к существительным чаще всего добавляется окончание –(e)n.</b></li>
 </ul>
 <p>Чтобы запомнить минимум таких предлогов, можно воспользоваться простой считалкой:</p>
 <blockquote>
@@ -60,40 +48,40 @@ f:X
 <h2>1. <b>mit</b></h2>
 <p><b>Значения:</b></p>
 <ol>
-<li><b>С кем-либо (совместно)</b><p>
+<li><b>С кем-либо (совместно)</b><p>
 <i>Jeden Sonntag gehe ich mit meinen Eltern in die Kirche.</i>
 </p>
 
 <p>
-— Каждое воскресенье я с родителями иду в церковь.
+Каждое воскресенье я с родителями иду в церковь.
 </p></li>
 <li><b>При помощи какого-либо средства или инструмента</b><p>
 <i>Er öffnete die Tür mit einem Schlüssel.</i>
 </p>
 
 <p>
-— Он открыл дверь ключом.
+Он открыл дверь ключом.
 </p></li>
-<li><b>На каком-либо виде транспорта</b><p>
+<li><b>На каком-либо виде транспорта</b><p>
 <i>Ich fahre jeden Tag mit dem Bus.</i>
 </p>
 
 <p>
-— Я езжу каждый день на автобусе.
+Я езжу каждый день на автобусе.
 </p></li>
-<li><b>С чувством (без артикля)</b><p>
+<li><b>С чувством (без артикля)</b><p>
 <i>Ich habe mit Freude festgestellt, dass...</i>
 </p>
 
 <p>
-— Я с радостью обнаружил, что...
+Я с радостью обнаружил, что...
 </p></li>
 <li><b>При обозначении определенного пункта во времени (например, в каком-то возрасте)</b><p>
 <i>Mit 40 Jahren bin ich nach Deutschland umgezogen.</i>
 </p>
 
 <p>
-— В 40 лет я переехал в Германию.
+В 40 лет я переехал в Германию.
 </p></li>
 </ol>
 <hr>
@@ -105,21 +93,21 @@ f:X
 </p>
 
 <p>
-— Мы едем в Германию.
+Мы едем в Германию.
 </p></li>
 <li><b>Направление движения с указанием стороны</b><p>
 <i>Fahren Sie bitte nach links.</i>
 </p>
 
 <p>
-— Езжайте, пожалуйста, налево.
+Езжайте, пожалуйста, налево.
 </p></li>
 <li><b>Время (после определенного часа)</b><p>
 <i>Es ist fünf Minuten nach zwölf.</i>
 </p>
 
 <p>
-— Сейчас пять минут первого (пять минут после двенадцати).
+Сейчас пять минут первого (пять минут после двенадцати).
 </p></li>
 <li><b>Согласно (может стоять после существительного)</b><p>
 <i>Meiner Meinung nach ist der Satz richtig.</i>
@@ -130,47 +118,47 @@ f:X
 </p>
 
 <p>
-— По моему мнению предложение верно.
+По моему мнению предложение верно.
 </p>
 
 <p>
-— Согласно закону, мне нельзя здесь курить.
+Согласно закону, мне нельзя здесь курить.
 </p></li>
 <li><b>Устойчивое выражение:</b><p>
-<i>nach Hause</i> — домой
+<i>nach Hause</i> - домой
 </p></li>
 </ol>
 <hr>
 <h2>3. <b>aus</b></h2>
 <p><b>Значения:</b></p>
 <ol>
-<li><b>Из помещения</b><p>
+<li><b>Из помещения</b><p>
 <i>Er ging aus dem Haus.</i>
 </p>
 
 <p>
-— Он вышел из дома.
+Он вышел из дома.
 </p></li>
-<li><b>Из страны, города или другого населённого пункта</b><p>
+<li><b>Из страны, города или другого населённого пункта</b><p>
 <i>Wir kommen aus Russland.</i>
 </p>
 
 <p>
-— Мы приехали из России.
+Мы приехали из России.
 </p></li>
-<li><b>Из какого-то материала (без артикля)</b><p>
+<li><b>Из какого-то материала (без артикля)</b><p>
 <i>Mein Ehering ist aus Gold.</i>
 </p>
 
 <p>
-— Мое обручальное кольцо сделано из золота.
+Мое обручальное кольцо сделано из золота.
 </p></li>
-<li><b>Из чувства (без артикля)</b><p>
+<li><b>Из чувства (без артикля)</b><p>
 <i>Aus Liebe zu ihm verließ sie ihre Heimat.</i>
 </p>
 
 <p>
-— Из любви к нему она покинула свою Родину.
+Из любви к нему она покинула свою Родину.
 </p></li>
 </ol>
 <hr>
@@ -182,21 +170,21 @@ f:X
 </p>
 
 <p>
-— Завтра я поеду к бабушке.
+Завтра я поеду к бабушке.
 </p></li>
-<li><b>К определенному моменту времени</b><p>
+<li><b>К определенному моменту времени</b><p>
 <i>Zu dieser Zeit will ich die Prüfung ablegen.</i>
 </p>
 
 <p>
-— К этому времени я хочу сдать экзамен.
+К этому времени я хочу сдать экзамен.
 </p></li>
 <li><b>Для + существительное от инфинитива глагола</b><p>
 <i>Zum Lernen brauche ich dieses Buch.</i>
 </p>
 
 <p>
-— Для учебы мне нужна эта книга.
+Для учебы мне нужна эта книга.
 </p></li>
 </ol>
 <p><b>Слияния с артиклями:</b></p>
@@ -206,16 +194,16 @@ f:X
 </ul>
 <p><b>Устойчивые выражения:</b></p>
 <ul>
-<li><i>zu Hause sein</i> — быть дома</li>
-<li><i>zu Gast sein</i> — быть в гостях</li>
-<li><i>zu Ende sein</i> — заканчиваться</li>
-<li><i>zu Mittag essen</i> — обедать</li>
-<li><i>zu Abend essen</i> — ужинать</li>
-<li><i>zu Boden fallen</i> — падать на землю</li>
-<li><i>zu Hilfe kommen</i> — прийти на помощь</li>
-<li><i>zu Besuch kommen</i> — приходить в гости</li>
-<li><i>zu Fuß gehen</i> — ходить пешком</li>
-<li><i>zu Bett gehen</i> — ложиться спать</li>
+<li><i>zu Hause sein</i> - быть дома</li>
+<li><i>zu Gast sein</i> - быть в гостях</li>
+<li><i>zu Ende sein</i> - заканчиваться</li>
+<li><i>zu Mittag essen</i> - обедать</li>
+<li><i>zu Abend essen</i> - ужинать</li>
+<li><i>zu Boden fallen</i> - падать на землю</li>
+<li><i>zu Hilfe kommen</i> - прийти на помощь</li>
+<li><i>zu Besuch kommen</i> - приходить в гости</li>
+<li><i>zu Fuß gehen</i> - ходить пешком</li>
+<li><i>zu Bett gehen</i> - ложиться спать</li>
 </ul>
 <hr>
 <h2>5. <b>von</b></h2>
@@ -226,28 +214,28 @@ f:X
 </p>
 
 <p>
-— Я только что пришёл с вокзала.
+Я только что пришёл с вокзала.
 </p></li>
 <li><b>От... до... (о датах)</b><p>
 <i>Vom 1. April bis zum 15. Mai arbeite ich nicht.</i>
 </p>
 
 <p>
-— С 1 апреля по 15 мая я не работаю.
+С 1 апреля по 15 мая я не работаю.
 </p></li>
 <li><b>Принадлежность</b><p>
 <i>Ich mag Bücher von diesem Autor.</i>
 </p>
 
 <p>
-— Я люблю книги этого автора.
+Я люблю книги этого автора.
 </p></li>
-<li><b>В пассивных конструкциях – чем или кем что-то выполнено</b><p>
+<li><b>В пассивных конструкциях – чем или кем что-то выполнено</b><p>
 <i>Die Rechnung ist von meinem Freund bezahlt.</i>
 </p>
 
 <p>
-— Счёт оплачен моим другом.
+Счёт оплачен моим другом.
 </p></li>
 </ol>
 <p><b>Слияние:</b></p>
@@ -258,26 +246,26 @@ f:X
 <h2>6. <b>bei</b></h2>
 <p><b>Значения:</b></p>
 <ol>
-<li><b>У кого-либо, возле кого-либо</b><p>
+<li><b>У кого-либо, возле кого-либо</b><p>
 <i>Ich war beim Arzt.</i>
 </p>
 
 <p>
-— Я был у врача.
+Я был у врача.
 </p></li>
 <li><b>Вблизи, рядом с чем-либо</b><p>
 <i>Hanau liegt bei Frankfurt.</i>
 </p>
 
 <p>
-— Ганау расположен вблизи Франкфурта.
+Ганау расположен вблизи Франкфурта.
 </p></li>
-<li><b>Во время чего-либо</b><p>
+<li><b>Во время чего-либо</b><p>
 <i>Beim Kochen hat sie sich verbrannt.</i>
 </p>
 
 <p>
-— Во время готовки она обожглась.
+Во время готовки она обожглась.
 </p></li>
 </ol>
 <p><b>Слияние:</b></p>
@@ -288,55 +276,51 @@ f:X
 <h2>7. <b>ab</b></h2>
 <p><b>Значение:</b></p>
 <ul>
-<li><b>С какого-то момента в будущем</b><i>Ab morgen beginne ich Sport zu treiben.</i><br>— С завтрашнего дня я начну заниматься спортом.<i>Ab dem ersten Januar will ich mehr lesen.</i><br>— С 1 января я хочу больше читать.</li>
+<li><b>С какого-то момента в будущем</b><i>Ab morgen beginne ich Sport zu treiben.</i><br> С завтрашнего дня я начну заниматься спортом.<i>Ab dem ersten Januar will ich mehr lesen.</i><br> С 1 января я хочу больше читать.</li>
 </ul>
 <hr>
 <h2>8. <b>seit</b></h2>
 <p><b>Значения:</b></p>
 <ol>
-<li><b>С какого-то момента в прошлом и по сегодняшний день</b><i>Seit 1990 wohne ich in Bremen.</i><br>— С 1990 года я живу в Бремене.</li>
-<li><b>С какого-то момента в прошлом, длительный период до настоящего</b><i>Seit 5 Jahren arbeite ich bei Siemens.</i><br>— На протяжении 5 лет я работаю в &quot;Сименс&quot; (подразумевается, что продолжаю работать).</li>
+<li><b>С какого-то момента в прошлом и по сегодняшний день</b><i>Seit 1990 wohne ich in Bremen.</i><br> С 1990 года я живу в Бремене.</li>
+<li><b>С какого-то момента в прошлом, длительный период до настоящего</b><i>Seit 5 Jahren arbeite ich bei Siemens.</i><br> На протяжении 5 лет я работаю в &quot;Сименс&quot; (подразумевается, что продолжаю работать).</li>
 </ol>
 <hr>
 <h2>9. <b>außer</b></h2>
 <p><b>Значения:</b></p>
 <ol>
-<li><b>Кроме, за исключением</b><i>Alle Kinder spielen Fußball außer diesem Jungen.</i><br>— Все дети играют в футбол, кроме этого мальчика.</li>
-<li><b>Устойчивые выражения (без артикля):</b><i>außer Betrieb</i> — не работает<i>außer Frage</i> — вне сомнения<i>außer sich</i> — вне себя<i>außer Haus</i> — не дома, вне помещения</li>
+<li><b>Кроме, за исключением</b><i>Alle Kinder spielen Fußball außer diesem Jungen.</i><br> Все дети играют в футбол, кроме этого мальчика.</li>
+<li><b>Устойчивые выражения (без артикля):</b><i>außer Betrieb</i>, не работает<i>außer Frage</i>, вне сомнения<i>außer sich</i>, вне себя<i>außer Haus</i>, не дома, вне помещения</li>
 </ol>
 <hr>
 <h2>10. <b>entgegen</b></h2>
 <p><b>Значение:</b></p>
 <ul>
-<li><b>Вопреки, против ожиданий или желания</b><i>Den Wünschen seiner Eltern entgegen will er nicht Arzt werden.</i><br>— Вопреки желаниям своих родителей он не хочет становиться врачом.<i>Entgegen den allgemeinen Erwartungen gewann diese Partei die Wahl.</i><br>— Вопреки всеобщим ожиданиям эта партия выиграла выборы.</li>
+<li><b>Вопреки, против ожиданий или желания</b><i>Den Wünschen seiner Eltern entgegen will er nicht Arzt werden.</i><br> Вопреки желаниям своих родителей он не хочет становиться врачом.<i>Entgegen den allgemeinen Erwartungen gewann diese Partei die Wahl.</i><br> Вопреки всеобщим ожиданиям эта партия выиграла выборы.</li>
 </ul>
 <hr>
 <h2>11. <b>gegenüber</b></h2>
 <p><b>Значения:</b></p>
 <ol>
-<li><b>Напротив (может стоять как перед, так и после существительного)</b><i>Gegenüber der Post sehen Sie ein Reisebüro.</i><br>— Напротив почты вы увидите туристическое бюро.<i>Dem Rathaus gegenüber liegt ein Park.</i><br>— Напротив ратуши находится парк.</li>
-<li><b>По отношению к (обычно стоит после существительного)</b><i>Den Bitten seines Sohns gegenüber blieb er hart.</i><br>— По отношению к просьбам своего сына он оставался непреклонным.</li>
+<li><b>Напротив (может стоять как перед, так и после существительного)</b><i>Gegenüber der Post sehen Sie ein Reisebüro.</i><br> Напротив почты вы увидите туристическое бюро.<i>Dem Rathaus gegenüber liegt ein Park.</i><br> Напротив ратуши находится парк.</li>
+<li><b>По отношению к (обычно стоит после существительного)</b><i>Den Bitten seines Sohns gegenüber blieb er hart.</i><br> По отношению к просьбам своего сына он оставался непреклонным.</li>
 </ol>
 <hr>
 <h2>Итог</h2>
 <p>Предлоги дательного падежа – важная часть немецкой грамматики, которая помогает точно выражать пространственные, временные и смысловые отношения. Главное помнить:</p>
 <ul>
 <li><b>После всех этих предлогов всегда используется Dativ.</b></li>
-<li><b>Не требуется задавать специальные вопросы, чтобы определить падеж – правило простое и всегда действует.</b></li>
-<li><b>Во множественном числе большинство существительных получает окончание –(e)n.</b></li>
+<li><b>Не требуется задавать специальные вопросы, чтобы определить падеж – правило простое и всегда действует.</b></li>
+<li><b>Во множественном числе большинство существительных получает окончание –(e)n.</b></li>
 </ul>
 <p>Чтобы быстро запомнить основу, воспользуйтесь считалкой:</p>
 <blockquote>
 <p>&quot;Mit, nach, aus, zu, von, bei – Dativ ты не забывай!&quot;</p>
 </blockquote>
-<p>А дальше изучайте дополнительные предлоги: <b>ab, seit, außer, entgegen, gegenüber</b>.</p>
+<p>А дальше изучайте дополнительные предлоги: <b>ab, seit, außer, entgegen, gegenüber</b>.</p>
 <hr>
 <h3>Видео</h3>
 <div class="guide-media"><a href="https://www.youtube.com/watch?v=NV4qQT8ugSs" target="_blank" rel="noopener noreferrer">Смотреть видео на YouTube</a></div>
-
-
-
-
 
 <h3><b>Упражнение: Предлоги с Dativ</b></h3>
 <p>Вставь подходящий предлог из списка: <b>mit</b>, <b>nach</b>, <b>aus</b>, <b>zu</b>, <b>von</b>, <b>bei</b>, <b>ab</b>, <b>seit</b>, <b>außer</b>, <b>entgegen</b>, <b>gegenüber</b>.</p>
@@ -376,16 +360,16 @@ f:X
 <li>Nach</li>
 <li>Trotz / Entgegen</li>
 </ol>
-</details>17:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[["$","$L1b",null,{"id":"g-033","guide":{"title":"Предлоги Dativ","kind":"grammar","level":"A1","html":"$1c","materials":[],"meta":"Недели 9–10"}}],["$L1d","$L1e","$L1f"],"$L20"]}],"p":"$@21","v":null,"s":"$f"}}]]
+</details>17:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[["$","$L1b",null,{"id":"g-033","guide":{"title":"Предлоги Dativ","kind":"grammar","level":"A1","html":"$1c","materials":[],"meta":"Недели 9–10"},"next":{"title":"Предлоги места","href":"/guide/view/g-034"}}],["$L1d","$L1e","$L1f"],"$L20"]}],"p":"$@21","v":null,"s":"$f"}}]]
 15:[["children",{"s":{"n":"id","t":"d","k":"g-033","s":[]},"h":96,"d":{"r":["$","$1","c",{"children":[null,["$","$L8",null,{"parallelRouterKey":"children","template":["$","$Lb",null,{}]}]]}],"p":"$@16","v":"$12","s":"$f"},"c":"$Q17"}]]
 13:[["children",{"s":"view","h":96,"d":{"r":["$","$1","c",{"children":[null,["$","$L8",null,{"parallelRouterKey":"children","template":["$","$Lb",null,{}]}]]}],"p":"$@14","v":"$12","s":"$f"},"c":"$Q15"}]]
 10:[["children",{"s":"guide","h":96,"d":{"r":["$","$1","c",{"children":[null,["$","$L8",null,{"parallelRouterKey":"children","template":["$","$Lb",null,{}]}]]}],"p":"$@11","v":"$12","s":"$f"},"c":"$Q13"}]]
-0:{"t":{"t":{"s":"","h":80,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/stellas-demo/_next/static/chunks/1-g1bichyt2uf.css","precedence":"next"}],["$","link","1",{"rel":"stylesheet","href":"/stellas-demo/_next/static/chunks/2h1v57pmg80rl.css","precedence":"next"}],["$","script","script-0",{"src":"/stellas-demo/_next/static/chunks/01_795soxd_62.js","async":true}],["$","script","script-1",{"src":"/stellas-demo/_next/static/chunks/1z3kf6rvh31-y.js","async":true}],["$","script","script-2",{"src":"/stellas-demo/_next/static/chunks/3opnmx6myt6d_.js","async":true}],["$","script","script-3",{"src":"/stellas-demo/_next/static/chunks/44yjwb-r5m_p4.js","async":true}]],["$","html",null,{"lang":"ru","data-brand":"stellas","children":["$","body",null,{"children":[["$","$L6",null,{}],["$","$L7",null,{"children":["$","$L8",null,{"parallelRouterKey":"children","error":"$a","errorStyles":[],"errorScripts":[["$","script","script-0",{"src":"/stellas-demo/_next/static/chunks/3zs1iga1tih_5.js","async":true}]],"template":["$","$Lb",null,{}],"notFound":[["$","div",null,{"className":"relative flex min-h-dvh flex-col items-center justify-center gap-16 px-16 py-24","children":[["$","div",null,{"aria-hidden":true,"className":"fixed inset-0 -z-10 bg-(image:--gradient-app)"}],["$","main",null,{"className":"flex w-full max-w-(--grid-narrow) flex-col gap-16","children":[["$","div",null,{"className":"flex flex-wrap items-center justify-between gap-12","children":[["$","span",null,{"className":"flex items-center gap-12","children":[["$","span",null,{"aria-hidden":true,"className":"flex size-[30px] shrink-0 items-center justify-center rounded-sm bg-accent text-small-strong text-on-accent","children":"S"}],["$","span",null,{"className":"text-body-strong","children":"Stellas"}]]}],null]}],["$","section",null,{"className":"flex min-w-0 flex-col gap-12 rounded-lg p-20 md:p-24 bg-surface shadow-[inset_0_0_0_1px_var(--border-card)]","children":[["$","div",null,{"className":"flex flex-col gap-8","children":["$undefined",["$","h1",null,{"className":"text-h1","children":"Такой страницы нет"}],false,["$","p",null,{"className":"card-description text-body text-secondary","children":"Возможно, ссылка устарела."}]]}],["$","$Lc",null,{"href":"/plan","className":"inline-flex h-[46px] items-center justify-center gap-8 rounded-button text-center text-body-strong transition-[color,background-color,scale] active:scale-[0.97] btn-primary bg-accent px-20 text-on-accent hover:bg-accent-hover w-full","children":["$undefined","К плану"]}]]}]]}]]}],[]]}]}],["$","$Ld",null,{}]]}]}]]}],"p":"$@e","v":null,"s":"$f"},"c":"$Q10"},"h":{"r":["$","$1","h",{"children":[null,["$","$L23",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1, viewport-fit=cover"}]]}],["$","$L25",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$26",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Предлоги Dativ, A1 · Stellas"}],["$","meta","1",{"name":"description","content":"Предлоги Dativ: разбор темы уровня A1 с примерами и проверкой. Немецкий для русскоязычных."}],["$","meta","2",{"name":"robots","content":"noindex, nofollow"}],["$","link","3",{"rel":"canonical","href":"https://stellasdeutsch-dev.github.io/stellas-demo/guide/view/g-033/"}],["$","meta","4",{"property":"og:title","content":"Предлоги Dativ, A1 · Stellas"}],["$","meta","5",{"property":"og:description","content":"Предлоги Dativ: разбор темы уровня A1 с примерами и проверкой. Немецкий для русскоязычных."}],["$","meta","6",{"property":"og:url","content":"https://stellasdeutsch-dev.github.io/stellas-demo/guide/view/g-033/"}],["$","meta","7",{"property":"og:image","content":"https://stellasdeutsch-dev.github.io/stellas-demo/og.png"}],["$","meta","8",{"property":"og:image:width","content":"1200"}],["$","meta","9",{"property":"og:image:height","content":"630"}],["$","meta","10",{"property":"og:image:alt","content":"Stellas"}],["$","meta","11",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","12",{"name":"twitter:title","content":"Предлоги Dativ, A1 · Stellas"}],["$","meta","13",{"name":"twitter:description","content":"Предлоги Dativ: разбор темы уровня A1 с примерами и проверкой. Немецкий для русскоязычных."}],["$","meta","14",{"name":"twitter:image","content":"https://stellasdeutsch-dev.github.io/stellas-demo/og.png"}],"$L27","$L28","$L29","$L2a","$L2b","$L2c"]}]}],null]}],null]}],"p":"$@2d","v":null,"s":"$f"}},"a":"$@2e","u":"$@2f","b":"O3UoYSt4Cok-hs8TSqFBY"}
+0:{"t":{"t":{"s":"","h":80,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/stellas-demo/_next/static/chunks/1-g1bichyt2uf.css","precedence":"next"}],["$","link","1",{"rel":"stylesheet","href":"/stellas-demo/_next/static/chunks/07_lr4c19xzp3.css","precedence":"next"}],["$","script","script-0",{"src":"/stellas-demo/_next/static/chunks/441en-bm2hag7.js","async":true}],["$","script","script-1",{"src":"/stellas-demo/_next/static/chunks/0qzywfngz-fsl.js","async":true}],["$","script","script-2",{"src":"/stellas-demo/_next/static/chunks/0gnxo17ouvyhl.js","async":true}],["$","script","script-3",{"src":"/stellas-demo/_next/static/chunks/1ecujyrwpuozb.js","async":true}]],["$","html",null,{"lang":"ru","data-brand":"stellas","children":["$","body",null,{"children":[["$","$L6",null,{}],["$","$L7",null,{"children":["$","$L8",null,{"parallelRouterKey":"children","error":"$a","errorStyles":[],"errorScripts":[["$","script","script-0",{"src":"/stellas-demo/_next/static/chunks/3zs1iga1tih_5.js","async":true}]],"template":["$","$Lb",null,{}],"notFound":[["$","div",null,{"className":"relative flex min-h-dvh flex-col items-center justify-center gap-16 px-16 py-24","children":[["$","div",null,{"aria-hidden":true,"className":"fixed inset-0 -z-10 bg-(image:--gradient-app)"}],["$","main",null,{"className":"flex w-full max-w-(--grid-narrow) flex-col gap-16","children":[["$","div",null,{"className":"flex flex-wrap items-center justify-between gap-12","children":[["$","span",null,{"className":"flex items-center gap-12","children":[["$","span",null,{"aria-hidden":true,"className":"flex size-[30px] shrink-0 items-center justify-center rounded-sm bg-accent text-small-strong text-on-accent","children":"S"}],["$","span",null,{"className":"text-body-strong","children":"Stellas"}]]}],null]}],["$","section",null,{"className":"flex min-w-0 flex-col gap-12 rounded-lg p-20 md:p-24 bg-surface shadow-[inset_0_0_0_1px_var(--border-card)]","children":[["$","div",null,{"className":"flex flex-col gap-8","children":["$undefined",["$","h1",null,{"className":"text-h1","children":"Такой страницы нет"}],false,["$","p",null,{"className":"card-description text-body text-secondary","children":"Возможно, ссылка устарела."}]]}],["$","$Lc",null,{"href":"/plan","className":"inline-flex h-[46px] items-center justify-center gap-8 rounded-button text-center text-body-strong transition-[color,background-color,scale] active:scale-[0.97] btn-primary bg-accent px-20 text-on-accent hover:bg-accent-hover w-full","children":["$undefined","К плану"]}]]}]]}]]}],[]]}]}],["$","$Ld",null,{}]]}]}]]}],"p":"$@e","v":null,"s":"$f"},"c":"$Q10"},"h":{"r":["$","$1","h",{"children":[null,["$","$L23",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1, viewport-fit=cover"}]]}],["$","$L25",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$26",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Предлоги Dativ, A1 · Stellas"}],["$","meta","1",{"name":"description","content":"Предлоги Dativ: разбор темы уровня A1 с примерами и проверкой. Немецкий для русскоязычных."}],["$","meta","2",{"name":"robots","content":"noindex, nofollow"}],["$","link","3",{"rel":"canonical","href":"https://stellasdeutsch-dev.github.io/stellas-demo/guide/view/g-033/"}],["$","meta","4",{"property":"og:title","content":"Предлоги Dativ, A1 · Stellas"}],["$","meta","5",{"property":"og:description","content":"Предлоги Dativ: разбор темы уровня A1 с примерами и проверкой. Немецкий для русскоязычных."}],["$","meta","6",{"property":"og:url","content":"https://stellasdeutsch-dev.github.io/stellas-demo/guide/view/g-033/"}],["$","meta","7",{"property":"og:image","content":"https://stellasdeutsch-dev.github.io/stellas-demo/og.png"}],["$","meta","8",{"property":"og:image:width","content":"1200"}],["$","meta","9",{"property":"og:image:height","content":"630"}],["$","meta","10",{"property":"og:image:alt","content":"Stellas"}],["$","meta","11",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","12",{"name":"twitter:title","content":"Предлоги Dativ, A1 · Stellas"}],["$","meta","13",{"name":"twitter:description","content":"Предлоги Dativ: разбор темы уровня A1 с примерами и проверкой. Немецкий для русскоязычных."}],["$","meta","14",{"name":"twitter:image","content":"https://stellasdeutsch-dev.github.io/stellas-demo/og.png"}],"$L27","$L28","$L29","$L2a","$L2b","$L2c"]}]}],null]}],null]}],"p":"$@2d","v":null,"s":"$f"}},"a":"$@2e","u":"$@2f","b":"2mFw7GLoQcn6nN4eLVKc-"}
 30:I[26441,["$2","$3","$4","$5"],"OutletBoundary"]
 32:I[5634,["$2","$3","$4","$5"],"IconMark"]
-1d:["$","script","script-0",{"src":"/stellas-demo/_next/static/chunks/10whc6571vs1u.js","async":true}]
-1e:["$","script","script-1",{"src":"/stellas-demo/_next/static/chunks/1ia-xk5q4kmim.js","async":true}]
-1f:["$","script","script-2",{"src":"/stellas-demo/_next/static/chunks/18xzczm6sju71.js","async":true}]
+1d:["$","script","script-0",{"src":"/stellas-demo/_next/static/chunks/0ze9xb2t81h2h.js","async":true}]
+1e:["$","script","script-1",{"src":"/stellas-demo/_next/static/chunks/0fw9jbqk9x4lr.js","async":true}]
+1f:["$","script","script-2",{"src":"/stellas-demo/_next/static/chunks/2_-62zhylf8_r.js","async":true}]
 20:["$","$L30",null,{"children":["$","$26",null,{"name":"Next.MetadataOutlet","children":"$@31"}]}]
 27:["$","meta","15",{"name":"twitter:image:alt","content":"Stellas"}]
 28:["$","meta","16",{"name":"twitter:image:width","content":"1200"}]

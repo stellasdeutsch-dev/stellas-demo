@@ -1,8 +1,8 @@
 1:"$Sreact.fragment"
-2:"/stellas-demo/_next/static/chunks/01_795soxd_62.js"
-3:"/stellas-demo/_next/static/chunks/1z3kf6rvh31-y.js"
-4:"/stellas-demo/_next/static/chunks/3opnmx6myt6d_.js"
-5:"/stellas-demo/_next/static/chunks/44yjwb-r5m_p4.js"
+2:"/stellas-demo/_next/static/chunks/441en-bm2hag7.js"
+3:"/stellas-demo/_next/static/chunks/0qzywfngz-fsl.js"
+4:"/stellas-demo/_next/static/chunks/0gnxo17ouvyhl.js"
+5:"/stellas-demo/_next/static/chunks/1ecujyrwpuozb.js"
 6:I[32818,["$2","$3","$4","$5"],"TimeTracker"]
 7:I[47168,["$2","$3","$4","$5"],"LiveProvider"]
 8:I[77511,["$2","$3","$4","$5"],"default"]
@@ -20,271 +20,21 @@ d:I[45844,["$2","$3","$4","$5"],"SiteSearch"]
 1d:"/stellas-demo/_next/static/chunks/2_k8b0b3vhuty.js"
 1e:I[63491,["$2","$3","$4","$5","$1d"],"default"]
 :HL["/stellas-demo/_next/static/chunks/1-g1bichyt2uf.css","style"]
-:HL["/stellas-demo/_next/static/chunks/2h1v57pmg80rl.css","style"]
+:HL["/stellas-demo/_next/static/chunks/07_lr4c19xzp3.css","style"]
 :HC["/",""]
 f:X
-12:[["children",{"s":"__PAGE__","h":512,"d":{"r":["$","$1","c",{"children":["$L13",[["$","script","script-0",{"src":"/stellas-demo/_next/static/chunks/10whc6571vs1u.js","async":true,"nonce":"$undefined"}],["$","script","script-1",{"src":"/stellas-demo/_next/static/chunks/1ia-xk5q4kmim.js","async":true,"nonce":"$undefined"}],["$","script","script-2",{"src":"/stellas-demo/_next/static/chunks/18xzczm6sju71.js","async":true,"nonce":"$undefined"}]],["$","$L14",null,{"children":["$","$15",null,{"name":"Next.MetadataOutlet","children":"$@16"}]}]]}],"p":false,"v":null}}]]
+12:[["children",{"s":"__PAGE__","h":512,"d":{"r":["$","$1","c",{"children":["$L13",[["$","script","script-0",{"src":"/stellas-demo/_next/static/chunks/0ze9xb2t81h2h.js","async":true,"nonce":"$undefined"}],["$","script","script-1",{"src":"/stellas-demo/_next/static/chunks/0fw9jbqk9x4lr.js","async":true,"nonce":"$undefined"}],["$","script","script-2",{"src":"/stellas-demo/_next/static/chunks/2_-62zhylf8_r.js","async":true,"nonce":"$undefined"}]],["$","$L14",null,{"children":["$","$15",null,{"name":"Next.MetadataOutlet","children":"$@16"}]}]]}],"p":false,"v":null}}]]
 11:[["children",{"s":{"n":"id","t":"d","k":"g-133","s":[]},"h":512,"d":{"r":["$","$1","c",{"children":[null,["$","$L8",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$Lb",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":"$f"},"c":"$Q12"}]]
 10:[["children",{"s":"view","h":512,"d":{"r":["$","$1","c",{"children":[null,["$","$L8",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$Lb",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":"$f"},"c":"$Q11"}]]
 e:[["children",{"s":"guide","h":512,"d":{"r":["$","$1","c",{"children":[null,["$","$L8",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$Lb",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":"$f"},"c":"$Q10"}]]
-0:{"P":null,"c":["","guide","view","g-133",""],"q":"","i":false,"t":{"t":{"s":"","h":528,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/stellas-demo/_next/static/chunks/1-g1bichyt2uf.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","link","1",{"rel":"stylesheet","href":"/stellas-demo/_next/static/chunks/2h1v57pmg80rl.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","script","script-0",{"src":"/stellas-demo/_next/static/chunks/01_795soxd_62.js","async":true,"nonce":"$undefined"}],["$","script","script-1",{"src":"/stellas-demo/_next/static/chunks/1z3kf6rvh31-y.js","async":true,"nonce":"$undefined"}],["$","script","script-2",{"src":"/stellas-demo/_next/static/chunks/3opnmx6myt6d_.js","async":true,"nonce":"$undefined"}],["$","script","script-3",{"src":"/stellas-demo/_next/static/chunks/44yjwb-r5m_p4.js","async":true,"nonce":"$undefined"}]],["$","html",null,{"lang":"ru","data-brand":"stellas","children":["$","body",null,{"children":[["$","$L6",null,{}],["$","$L7",null,{"children":["$","$L8",null,{"parallelRouterKey":"children","error":"$a","errorStyles":[],"errorScripts":[["$","script","script-0",{"src":"/stellas-demo/_next/static/chunks/3zs1iga1tih_5.js","async":true,"nonce":"$undefined"}]],"template":["$","$Lb",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[["$","div",null,{"className":"relative flex min-h-dvh flex-col items-center justify-center gap-16 px-16 py-24","children":[["$","div",null,{"aria-hidden":true,"className":"fixed inset-0 -z-10 bg-(image:--gradient-app)"}],["$","main",null,{"className":"flex w-full max-w-(--grid-narrow) flex-col gap-16","children":[["$","div",null,{"className":"flex flex-wrap items-center justify-between gap-12","children":[["$","span",null,{"className":"flex items-center gap-12","children":[["$","span",null,{"aria-hidden":true,"className":"flex size-[30px] shrink-0 items-center justify-center rounded-sm bg-accent text-small-strong text-on-accent","children":"S"}],["$","span",null,{"className":"text-body-strong","children":"Stellas"}]]}],null]}],["$","section",null,{"className":"flex min-w-0 flex-col gap-12 rounded-lg p-20 md:p-24 bg-surface shadow-[inset_0_0_0_1px_var(--border-card)]","children":[["$","div",null,{"className":"flex flex-col gap-8","children":["$undefined",["$","h1",null,{"className":"text-h1","children":"Такой страницы нет"}],false,["$","p",null,{"className":"card-description text-body text-secondary","children":"Возможно, ссылка устарела."}]]}],["$","$Lc",null,{"href":"/plan","className":"inline-flex h-[46px] items-center justify-center gap-8 rounded-button text-center text-body-strong transition-[color,background-color,scale] active:scale-[0.97] btn-primary bg-accent px-20 text-on-accent hover:bg-accent-hover w-full","children":["$undefined","К плану"]}]]}]]}]]}],[]],"forbidden":"$undefined","unauthorized":"$undefined"}]}],["$","$Ld",null,{}]]}]}]]}],"p":false,"v":null},"c":"$Qe"},"h":{"r":["$","$1","h",{"children":[null,["$","$L18",null,{"children":"$L19"}],["$","$L1b",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$15",null,{"name":"Next.Metadata","children":"$L1c"}]}],null]}],null]}],"p":false,"v":null}},"m":"$undefined","G":["$1e",[["$","link","0",{"rel":"stylesheet","href":"/stellas-demo/_next/static/chunks/1-g1bichyt2uf.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","link","1",{"rel":"stylesheet","href":"/stellas-demo/_next/static/chunks/2h1v57pmg80rl.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]]],"S":true,"r":"$undefined","s":"$undefined","a":"$undefined","l":"$undefined","p":"$undefined","d":"$undefined","b":"O3UoYSt4Cok-hs8TSqFBY"}
-1f:"/stellas-demo/_next/static/chunks/10whc6571vs1u.js"
-20:"/stellas-demo/_next/static/chunks/1ia-xk5q4kmim.js"
-21:"/stellas-demo/_next/static/chunks/18xzczm6sju71.js"
+0:{"P":null,"c":["","guide","view","g-133",""],"q":"","i":false,"t":{"t":{"s":"","h":528,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/stellas-demo/_next/static/chunks/1-g1bichyt2uf.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","link","1",{"rel":"stylesheet","href":"/stellas-demo/_next/static/chunks/07_lr4c19xzp3.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","script","script-0",{"src":"/stellas-demo/_next/static/chunks/441en-bm2hag7.js","async":true,"nonce":"$undefined"}],["$","script","script-1",{"src":"/stellas-demo/_next/static/chunks/0qzywfngz-fsl.js","async":true,"nonce":"$undefined"}],["$","script","script-2",{"src":"/stellas-demo/_next/static/chunks/0gnxo17ouvyhl.js","async":true,"nonce":"$undefined"}],["$","script","script-3",{"src":"/stellas-demo/_next/static/chunks/1ecujyrwpuozb.js","async":true,"nonce":"$undefined"}]],["$","html",null,{"lang":"ru","data-brand":"stellas","children":["$","body",null,{"children":[["$","$L6",null,{}],["$","$L7",null,{"children":["$","$L8",null,{"parallelRouterKey":"children","error":"$a","errorStyles":[],"errorScripts":[["$","script","script-0",{"src":"/stellas-demo/_next/static/chunks/3zs1iga1tih_5.js","async":true,"nonce":"$undefined"}]],"template":["$","$Lb",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[["$","div",null,{"className":"relative flex min-h-dvh flex-col items-center justify-center gap-16 px-16 py-24","children":[["$","div",null,{"aria-hidden":true,"className":"fixed inset-0 -z-10 bg-(image:--gradient-app)"}],["$","main",null,{"className":"flex w-full max-w-(--grid-narrow) flex-col gap-16","children":[["$","div",null,{"className":"flex flex-wrap items-center justify-between gap-12","children":[["$","span",null,{"className":"flex items-center gap-12","children":[["$","span",null,{"aria-hidden":true,"className":"flex size-[30px] shrink-0 items-center justify-center rounded-sm bg-accent text-small-strong text-on-accent","children":"S"}],["$","span",null,{"className":"text-body-strong","children":"Stellas"}]]}],null]}],["$","section",null,{"className":"flex min-w-0 flex-col gap-12 rounded-lg p-20 md:p-24 bg-surface shadow-[inset_0_0_0_1px_var(--border-card)]","children":[["$","div",null,{"className":"flex flex-col gap-8","children":["$undefined",["$","h1",null,{"className":"text-h1","children":"Такой страницы нет"}],false,["$","p",null,{"className":"card-description text-body text-secondary","children":"Возможно, ссылка устарела."}]]}],["$","$Lc",null,{"href":"/plan","className":"inline-flex h-[46px] items-center justify-center gap-8 rounded-button text-center text-body-strong transition-[color,background-color,scale] active:scale-[0.97] btn-primary bg-accent px-20 text-on-accent hover:bg-accent-hover w-full","children":["$undefined","К плану"]}]]}]]}]]}],[]],"forbidden":"$undefined","unauthorized":"$undefined"}]}],["$","$Ld",null,{}]]}]}]]}],"p":false,"v":null},"c":"$Qe"},"h":{"r":["$","$1","h",{"children":[null,["$","$L18",null,{"children":"$L19"}],["$","$L1b",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$15",null,{"name":"Next.Metadata","children":"$L1c"}]}],null]}],null]}],"p":false,"v":null}},"m":"$undefined","G":["$1e",[["$","link","0",{"rel":"stylesheet","href":"/stellas-demo/_next/static/chunks/1-g1bichyt2uf.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","link","1",{"rel":"stylesheet","href":"/stellas-demo/_next/static/chunks/07_lr4c19xzp3.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]]],"S":true,"r":"$undefined","s":"$undefined","a":"$undefined","l":"$undefined","p":"$undefined","d":"$undefined","b":"2mFw7GLoQcn6nN4eLVKc-"}
+1f:"/stellas-demo/_next/static/chunks/0ze9xb2t81h2h.js"
+20:"/stellas-demo/_next/static/chunks/0fw9jbqk9x4lr.js"
+21:"/stellas-demo/_next/static/chunks/2_-62zhylf8_r.js"
 22:I[343,["$2","$3","$4","$5","$1f","$20","$21"],"GuideView"]
 f:C
-23:T25c0,<div class="guide-media"><a href="https://gemini.google.com/share/c655728360c4" target="_blank" rel="noopener noreferrer">Разбор в чате Gemini</a></div>
-
-
-
-<p><b>Passiversatzformen — как заменить пассив и не звучать как учебник</b></p>
-<p>Пассив в немецком — штука полезная, но если перегнуть, текст превращается в скучную бюрократическую кашу.</p>
-<p>Немцы придумали, как из этого выбраться: <b>Passiversatzformen</b> — конструкции, которые звучат живее, но при этом сохраняют смысл пассива.</p>
-<hr>
-<hr>
-<h2><b>1. Зачем вообще нужны Passiversatzformen?</b></h2>
-<ul>
-<li>Чтобы <b>избежать перегруза пассивом</b> — особенно в официальных и письменных текстах.</li>
-<li>Чтобы <b>не называть деятеля</b> (кто делает действие), но при этом описать сам процесс или результат.</li>
-<li>Чтобы звучать <b>по-немецки естественно</b>.</li>
-</ul>
-<hr>
-<h3><b>2. Основные типы Passiversatzformen</b></h3>
-<h3><b>1) sein + zu + Infinitiv</b></h3>
-<p>Модальный оттенок: <b>к müssen / können</b>.</p>
-<p>Означает, что <b>что-то должно или может быть сделано</b>.</p>
-<p><b>Примеры:</b></p>
-<ul>
-<li><i>Die Arbeiten müssen bis Montag abgeschlossen werden.</i> →<p>
-<i>Die Arbeiten sind bis Montag abzuschließen.</i>
-</p></li>
-<li><i>Der Kopierer kann nicht mehr repariert werden.</i> →<p>
-<i>Der Kopierer ist nicht mehr zu reparieren.</i>
-</p></li>
-</ul>
-<hr>
-<h3><b>2) sich lassen + Infinitiv</b></h3>
-<p>Модальный оттенок: <b>к können</b>.</p>
-<p>Используется, когда <b>что-то возможно сделать</b>.</p>
-<p><b>Примеры:</b></p>
-<ul>
-<li><i>Das kann so nicht gemacht werden.</i> →<p>
-<i>Das lässt sich so nicht machen.</i>
-</p></li>
-<li><i>Zusammenfassend kann gesagt werden, dass …</i> →<p>
-<i>Zusammenfassend lässt sich sagen, dass …</i>
-</p></li>
-</ul>
-<hr>
-<h3><b>3) sein + Adjektiv (-bar / -lich)</b></h3>
-<p>Тоже передаёт значение <b>к können</b>.</p>
-<p>Удобно, когда есть подходящее прилагательное.</p>
-<p><b>Примеры:</b></p>
-<ul>
-<li><i>Die Tapete kann abgewaschen werden.</i> →<p>
-<i>Die Tapete ist abwaschbar.</i>
-</p></li>
-<li><i>Die Aussage kann missverstanden werden.</i> →<p>
-<i>Die Aussage ist missverständlich.</i>
-</p></li>
-</ul>
-<hr>
-<h3><b>4) es gilt / es heißt</b></h3>
-<p>Оттенок <b>мüssen</b>.</p>
-<p>Используется для выражения необходимости или общего правила.</p>
-<p><b>Примеры:</b></p>
-<ul>
-<li><i>Es müssen mehr Arbeitsplätze geschaffen werden.</i> →<p>
-<i>Es gilt, mehr Arbeitsplätze zu schaffen.</i>
-</p></li>
-<li><i>Es muss mehr in Bildung investiert werden.</i> →<p>
-<i>Das heißt, mehr in Bildung zu investieren.</i>
-</p></li>
-</ul>
-<hr>
-<h3><b>5) sein + Adjektiv (-abel)</b></h3>
-<p>Опять же оттенок <b>к können</b>.</p>
-<p><b>Примеры:</b></p>
-<ul>
-<li><i>Das kann nicht akzeptiert werden.</i> →<p>
-<i>Das ist nicht akzeptabel.</i>
-</p></li>
-<li><i>Der Schaden kann nicht mehr repariert werden.</i> →<p>
-<i>Der Schaden ist irreparabel.</i>
-</p></li>
-</ul>
-<hr>
-<h3><b>6) Функциональные глагольные конструкции (Nomen-Verb-Verbindungen)</b></h3>
-<p>Используются для замены пассива в более «литературных» или официальных текстах.</p>
-<p><b>Примеры:</b></p>
-<ul>
-<li><i>Der Plan wurde heftig kritisiert.</i> →<p>
-<i>Der Plan stieß auf heftige Kritik.</i>
-</p></li>
-<li><i>Der neuen Urlaubsregelung wird zugestimmt.</i> →<p>
-<i>Die neue Urlaubsregelung findet Zustimmung.</i>
-</p></li>
-</ul>
-<hr>
-<h3><b>7) bekommen / kriegen + Partizip II</b></h3>
-<p>Разговорная альтернатива. Работает с глаголами, у которых есть <b>Akkusativ- и Dativ-объект</b>.</p>
-<p><b>Примеры:</b></p>
-<ul>
-<li><i>Mir werden die Schutzmaßnahmen erklärt.</i> →<p>
-<i>Ich bekomme die Schutzmaßnahmen erklärt.</i>
-</p></li>
-<li><i>Ihm wird die Verantwortung übertragen.</i> →<p>
-<i>Er bekommt die Verantwortung übertragen.</i>
-</p></li>
-</ul>
-<hr>
-<h3><b>3. Как выбрать нужную форму</b></h3>
-<ul>
-<li><b>Официальный стиль:</b> <i>sein + zu + Inf.</i>, <i>sein + Adjektiv</i>, <i>Nomen-Verb-Verbindung</i>.</li>
-<li><b>Разговорный стиль:</b> <i>sich lassen</i>, <i>bekommen/kriegen</i>.</li>
-<li><b>Правила и инструкции:</b> <i>es gilt</i>, <i>es heißt</i>.</li>
-</ul>
-<hr>
-<h3>Видео</h3>
-<div class="guide-media"><a href="https://youtu.be/JBAhaVxm0_A?si=hqTDCKSfNMZTKgNO" target="_blank" rel="noopener noreferrer">Смотреть видео на YouTube</a></div>
-
-
-
-
-
-<h3><b>Упражнение: Альтернативные формы пассива (Passiversatzformen)</b></h3>
-<h3><b>Вопрос 1</b></h3>
-<p>Какая из форм Passiversatzformen соответствует модальному оттенку «müssen» и используется для инструкций?</p>
-<ul>
-<li> <b>sein + zu + Infinitiv</b></li>
-<li> sich lassen + Infinitiv</li>
-<li> sein + Adjektiv (-bar)</li>
-<li> bekommen / kriegen + Partizip II</li>
-</ul>
-<details><summary><b>Объяснение:</b> </summary>
-
-
-
-
-<div class="guide-callout">
-
-
-<p>sein + zu + Infinitiv</p>
-</div>
-
-
-
-<p>Эта конструкция, например <code>ist abzuschließen</code>, передает значение «должно быть сделано».</p>
-</details>
-
-
-
-<hr>
-<h3><b>Вопрос 2</b></h3>
-<p>Какое из этих предложений является разговорной альтернативой пассиву?</p>
-<ul>
-<li> Der Schaden ist irreparabel.</li>
-<li> Die neue Urlaubsregelung findet Zustimmung.</li>
-<li> Es gilt, mehr Arbeitsplätze zu schaffen.</li>
-<li> <b>Ich bekomme die Schutzmaßnahmen erklärt.</b></li>
-</ul>
-<details><summary><b>Объяснение:</b> </summary>
-
-
-
-
-<div class="guide-callout">
-
-
-<p><b>Ich bekomme die Schutzmaßnahmen erklärt.</b></p>
-</div>
-
-
-
-<p>Эта конструкция с <code>bekommen</code> / <code>kriegen</code> является разговорной заменой пассива.</p>
-</details>
-
-
-
-<hr>
-<h3><b>Вопрос 3</b></h3>
-<p>Преобразуйте предложение <code>Die Tapete kann abgewaschen werden.</code> в Passiversatzform.</p>
-<ul>
-<li> Die Tapete lässt sich abwaschen.</li>
-<li> <b>Die Tapete ist abwaschbar.</b></li>
-<li> Es gilt, die Tapete abzuwaschen.</li>
-<li> Die Tapete kriegt abgewaschen.</li>
-</ul>
-<details><summary><b>Объяснение:</b></summary>
-
-
-
-
-<div class="guide-callout">
-
-
-<p>Die Tapete ist abwaschbar.</p>
-</div>
-
-
-
-<p>Эта форма <code>sein + Adjektiv (-bar)</code> является прямой и элегантной заменой пассива в данном случае. Передавая значение <b>«возможность сделать что-либо»</b> или <b>«пригодность к чему-либо»</b>. В данном случае, она означает, что обои можно мыть.</p>
-</details>
-
-
-
-<hr>
-<h3><b>Вопрос 4</b></h3>
-<p>Какое предложение лучше всего подходит для перевода «Это можно сделать» с использованием Passiversatzformen?</p>
-<ul>
-<li> Das muss gemacht werden.</li>
-<li> <b>Das lässt sich machen.</b></li>
-<li> Das heißt zu machen.</li>
-<li> Das ist machbar.</li>
-</ul>
-<details><summary><b>Объяснение:</b> </summary>
-
-
-
-
-<div class="guide-callout">
-
-
-<p>Das lässt sich machen.</p>
-</div>
-
-
-
-<p>Конструкция <code>sich lassen + Infinitiv</code> идеально передает значение возможности то есть <b>«это можно сделать»</b>. Она акцентирует внимание на том, что действие возможно без указания конкретного действующего лица.</p>
-</details>
-
-
-
-<hr>
-<h3><b>Вопрос 5</b></h3>
-<p>Какая из альтернативных форм пассива используется для создания более «литературных» или официальных текстов?</p>
-<ul>
-<li> sein + zu + Infinitiv</li>
-<li> <b>Nomen-Verb-Verbindungen</b></li>
-<li> bekommen / kriegen + Partizip II</li>
-<li> sich lassen + Infinitiv</li>
-</ul>
-<details><summary><b>Объяснение:</b> </summary>
-
-
-
-
-<div class="guide-callout">
-
-
-<p>Nomen-Verb-Verbindungen</p>
-</div>
-
-
-
-<p><b>Nomen-Verb-Verbindungen</b> (глаголы-существительные), такие как <b>&quot;zur Anwendung kommen&quot;</b> (применяться) или <b>&quot;eine Entscheidung treffen&quot;</b> (принимать решение), часто используются в официальном и литературном стиле, чтобы сделать текст более формальным и сложным.</p>
-</details>13:["$","$L22",null,{"id":"g-133","guide":{"title":"Альтернативные формы пассива","kind":"grammar","level":"C1","html":"$23","materials":[],"meta":"Недели 45–49"}}]
+13:["$","$L22",null,{"id":"g-133","guide":{"title":"Альтернативные формы пассива","kind":"grammar","level":"C1","url":"https://stellasdeutsch-dev.github.io/stellas-guides/c1-passiv-formen/lesson/","materials":[],"meta":"Недели 45–49"},"next":{"title":"Gerundiv как замена пассива","href":"/guide/view/g-134"}}]
 19:[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1, viewport-fit=cover"}]]
-24:I[5634,["$2","$3","$4","$5"],"IconMark"]
+23:I[5634,["$2","$3","$4","$5"],"IconMark"]
 16:null
-1c:[["$","title","0",{"children":"Альтернативные формы пассива, C1 · Stellas"}],["$","meta","1",{"name":"description","content":"Альтернативные формы пассива: разбор темы уровня C1 с примерами и проверкой. Немецкий для русскоязычных."}],["$","meta","2",{"name":"robots","content":"noindex, nofollow"}],["$","link","3",{"rel":"canonical","href":"https://stellasdeutsch-dev.github.io/stellas-demo/guide/view/g-133/"}],["$","meta","4",{"property":"og:title","content":"Альтернативные формы пассива, C1 · Stellas"}],["$","meta","5",{"property":"og:description","content":"Альтернативные формы пассива: разбор темы уровня C1 с примерами и проверкой. Немецкий для русскоязычных."}],["$","meta","6",{"property":"og:url","content":"https://stellasdeutsch-dev.github.io/stellas-demo/guide/view/g-133/"}],["$","meta","7",{"property":"og:image","content":"https://stellasdeutsch-dev.github.io/stellas-demo/og.png"}],["$","meta","8",{"property":"og:image:width","content":"1200"}],["$","meta","9",{"property":"og:image:height","content":"630"}],["$","meta","10",{"property":"og:image:alt","content":"Stellas"}],["$","meta","11",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","12",{"name":"twitter:title","content":"Альтернативные формы пассива, C1 · Stellas"}],["$","meta","13",{"name":"twitter:description","content":"Альтернативные формы пассива: разбор темы уровня C1 с примерами и проверкой. Немецкий для русскоязычных."}],["$","meta","14",{"name":"twitter:image","content":"https://stellasdeutsch-dev.github.io/stellas-demo/og.png"}],["$","meta","15",{"name":"twitter:image:alt","content":"Stellas"}],["$","meta","16",{"name":"twitter:image:width","content":"1200"}],["$","meta","17",{"name":"twitter:image:height","content":"630"}],["$","link","18",{"rel":"icon","href":"/stellas-demo/icon.svg"}],["$","link","19",{"rel":"apple-touch-icon","href":"/stellas-demo/apple-touch-icon.png"}],["$","$L24","20",{}]]
+1c:[["$","title","0",{"children":"Альтернативные формы пассива, C1 · Stellas"}],["$","meta","1",{"name":"description","content":"Альтернативные формы пассива: разбор темы уровня C1 с примерами и проверкой. Немецкий для русскоязычных."}],["$","meta","2",{"name":"robots","content":"noindex, nofollow"}],["$","link","3",{"rel":"canonical","href":"https://stellasdeutsch-dev.github.io/stellas-demo/guide/view/g-133/"}],["$","meta","4",{"property":"og:title","content":"Альтернативные формы пассива, C1 · Stellas"}],["$","meta","5",{"property":"og:description","content":"Альтернативные формы пассива: разбор темы уровня C1 с примерами и проверкой. Немецкий для русскоязычных."}],["$","meta","6",{"property":"og:url","content":"https://stellasdeutsch-dev.github.io/stellas-demo/guide/view/g-133/"}],["$","meta","7",{"property":"og:image","content":"https://stellasdeutsch-dev.github.io/stellas-demo/og.png"}],["$","meta","8",{"property":"og:image:width","content":"1200"}],["$","meta","9",{"property":"og:image:height","content":"630"}],["$","meta","10",{"property":"og:image:alt","content":"Stellas"}],["$","meta","11",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","12",{"name":"twitter:title","content":"Альтернативные формы пассива, C1 · Stellas"}],["$","meta","13",{"name":"twitter:description","content":"Альтернативные формы пассива: разбор темы уровня C1 с примерами и проверкой. Немецкий для русскоязычных."}],["$","meta","14",{"name":"twitter:image","content":"https://stellasdeutsch-dev.github.io/stellas-demo/og.png"}],["$","meta","15",{"name":"twitter:image:alt","content":"Stellas"}],["$","meta","16",{"name":"twitter:image:width","content":"1200"}],["$","meta","17",{"name":"twitter:image:height","content":"630"}],["$","link","18",{"rel":"icon","href":"/stellas-demo/icon.svg"}],["$","link","19",{"rel":"apple-touch-icon","href":"/stellas-demo/apple-touch-icon.png"}],["$","$L23","20",{}]]

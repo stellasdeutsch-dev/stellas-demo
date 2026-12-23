@@ -1,8 +1,8 @@
 1:"$Sreact.fragment"
-2:"/stellas-demo/_next/static/chunks/01_795soxd_62.js"
-3:"/stellas-demo/_next/static/chunks/1z3kf6rvh31-y.js"
-4:"/stellas-demo/_next/static/chunks/3opnmx6myt6d_.js"
-5:"/stellas-demo/_next/static/chunks/44yjwb-r5m_p4.js"
+2:"/stellas-demo/_next/static/chunks/441en-bm2hag7.js"
+3:"/stellas-demo/_next/static/chunks/0qzywfngz-fsl.js"
+4:"/stellas-demo/_next/static/chunks/0gnxo17ouvyhl.js"
+5:"/stellas-demo/_next/static/chunks/1ecujyrwpuozb.js"
 6:I[32818,["$2","$3","$4","$5"],"TimeTracker"]
 7:I[47168,["$2","$3","$4","$5"],"LiveProvider"]
 8:I[77511,["$2","$3","$4","$5"],"default"]
@@ -20,38 +20,33 @@ d:I[45844,["$2","$3","$4","$5"],"SiteSearch"]
 1d:"/stellas-demo/_next/static/chunks/2_k8b0b3vhuty.js"
 1e:I[63491,["$2","$3","$4","$5","$1d"],"default"]
 :HL["/stellas-demo/_next/static/chunks/1-g1bichyt2uf.css","style"]
-:HL["/stellas-demo/_next/static/chunks/2h1v57pmg80rl.css","style"]
+:HL["/stellas-demo/_next/static/chunks/07_lr4c19xzp3.css","style"]
 :HC["/",""]
 f:X
-12:[["children",{"s":"__PAGE__","h":512,"d":{"r":["$","$1","c",{"children":["$L13",[["$","script","script-0",{"src":"/stellas-demo/_next/static/chunks/10whc6571vs1u.js","async":true,"nonce":"$undefined"}],["$","script","script-1",{"src":"/stellas-demo/_next/static/chunks/1ia-xk5q4kmim.js","async":true,"nonce":"$undefined"}],["$","script","script-2",{"src":"/stellas-demo/_next/static/chunks/18xzczm6sju71.js","async":true,"nonce":"$undefined"}]],["$","$L14",null,{"children":["$","$15",null,{"name":"Next.MetadataOutlet","children":"$@16"}]}]]}],"p":false,"v":null}}]]
+12:[["children",{"s":"__PAGE__","h":512,"d":{"r":["$","$1","c",{"children":["$L13",[["$","script","script-0",{"src":"/stellas-demo/_next/static/chunks/0ze9xb2t81h2h.js","async":true,"nonce":"$undefined"}],["$","script","script-1",{"src":"/stellas-demo/_next/static/chunks/0fw9jbqk9x4lr.js","async":true,"nonce":"$undefined"}],["$","script","script-2",{"src":"/stellas-demo/_next/static/chunks/2_-62zhylf8_r.js","async":true,"nonce":"$undefined"}]],["$","$L14",null,{"children":["$","$15",null,{"name":"Next.MetadataOutlet","children":"$@16"}]}]]}],"p":false,"v":null}}]]
 11:[["children",{"s":{"n":"id","t":"d","k":"g-156","s":[]},"h":512,"d":{"r":["$","$1","c",{"children":[null,["$","$L8",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$Lb",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":"$f"},"c":"$Q12"}]]
 10:[["children",{"s":"view","h":512,"d":{"r":["$","$1","c",{"children":[null,["$","$L8",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$Lb",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":"$f"},"c":"$Q11"}]]
 e:[["children",{"s":"guide","h":512,"d":{"r":["$","$1","c",{"children":[null,["$","$L8",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$Lb",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":"$f"},"c":"$Q10"}]]
-0:{"P":null,"c":["","guide","view","g-156",""],"q":"","i":false,"t":{"t":{"s":"","h":528,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/stellas-demo/_next/static/chunks/1-g1bichyt2uf.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","link","1",{"rel":"stylesheet","href":"/stellas-demo/_next/static/chunks/2h1v57pmg80rl.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","script","script-0",{"src":"/stellas-demo/_next/static/chunks/01_795soxd_62.js","async":true,"nonce":"$undefined"}],["$","script","script-1",{"src":"/stellas-demo/_next/static/chunks/1z3kf6rvh31-y.js","async":true,"nonce":"$undefined"}],["$","script","script-2",{"src":"/stellas-demo/_next/static/chunks/3opnmx6myt6d_.js","async":true,"nonce":"$undefined"}],["$","script","script-3",{"src":"/stellas-demo/_next/static/chunks/44yjwb-r5m_p4.js","async":true,"nonce":"$undefined"}]],["$","html",null,{"lang":"ru","data-brand":"stellas","children":["$","body",null,{"children":[["$","$L6",null,{}],["$","$L7",null,{"children":["$","$L8",null,{"parallelRouterKey":"children","error":"$a","errorStyles":[],"errorScripts":[["$","script","script-0",{"src":"/stellas-demo/_next/static/chunks/3zs1iga1tih_5.js","async":true,"nonce":"$undefined"}]],"template":["$","$Lb",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[["$","div",null,{"className":"relative flex min-h-dvh flex-col items-center justify-center gap-16 px-16 py-24","children":[["$","div",null,{"aria-hidden":true,"className":"fixed inset-0 -z-10 bg-(image:--gradient-app)"}],["$","main",null,{"className":"flex w-full max-w-(--grid-narrow) flex-col gap-16","children":[["$","div",null,{"className":"flex flex-wrap items-center justify-between gap-12","children":[["$","span",null,{"className":"flex items-center gap-12","children":[["$","span",null,{"aria-hidden":true,"className":"flex size-[30px] shrink-0 items-center justify-center rounded-sm bg-accent text-small-strong text-on-accent","children":"S"}],["$","span",null,{"className":"text-body-strong","children":"Stellas"}]]}],null]}],["$","section",null,{"className":"flex min-w-0 flex-col gap-12 rounded-lg p-20 md:p-24 bg-surface shadow-[inset_0_0_0_1px_var(--border-card)]","children":[["$","div",null,{"className":"flex flex-col gap-8","children":["$undefined",["$","h1",null,{"className":"text-h1","children":"Такой страницы нет"}],false,["$","p",null,{"className":"card-description text-body text-secondary","children":"Возможно, ссылка устарела."}]]}],["$","$Lc",null,{"href":"/plan","className":"inline-flex h-[46px] items-center justify-center gap-8 rounded-button text-center text-body-strong transition-[color,background-color,scale] active:scale-[0.97] btn-primary bg-accent px-20 text-on-accent hover:bg-accent-hover w-full","children":["$undefined","К плану"]}]]}]]}]]}],[]],"forbidden":"$undefined","unauthorized":"$undefined"}]}],["$","$Ld",null,{}]]}]}]]}],"p":false,"v":null},"c":"$Qe"},"h":{"r":["$","$1","h",{"children":[null,["$","$L18",null,{"children":"$L19"}],["$","$L1b",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$15",null,{"name":"Next.Metadata","children":"$L1c"}]}],null]}],null]}],"p":false,"v":null}},"m":"$undefined","G":["$1e",[["$","link","0",{"rel":"stylesheet","href":"/stellas-demo/_next/static/chunks/1-g1bichyt2uf.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","link","1",{"rel":"stylesheet","href":"/stellas-demo/_next/static/chunks/2h1v57pmg80rl.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]]],"S":true,"r":"$undefined","s":"$undefined","a":"$undefined","l":"$undefined","p":"$undefined","d":"$undefined","b":"O3UoYSt4Cok-hs8TSqFBY"}
-1f:"/stellas-demo/_next/static/chunks/10whc6571vs1u.js"
-20:"/stellas-demo/_next/static/chunks/1ia-xk5q4kmim.js"
-21:"/stellas-demo/_next/static/chunks/18xzczm6sju71.js"
+0:{"P":null,"c":["","guide","view","g-156",""],"q":"","i":false,"t":{"t":{"s":"","h":528,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/stellas-demo/_next/static/chunks/1-g1bichyt2uf.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","link","1",{"rel":"stylesheet","href":"/stellas-demo/_next/static/chunks/07_lr4c19xzp3.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","script","script-0",{"src":"/stellas-demo/_next/static/chunks/441en-bm2hag7.js","async":true,"nonce":"$undefined"}],["$","script","script-1",{"src":"/stellas-demo/_next/static/chunks/0qzywfngz-fsl.js","async":true,"nonce":"$undefined"}],["$","script","script-2",{"src":"/stellas-demo/_next/static/chunks/0gnxo17ouvyhl.js","async":true,"nonce":"$undefined"}],["$","script","script-3",{"src":"/stellas-demo/_next/static/chunks/1ecujyrwpuozb.js","async":true,"nonce":"$undefined"}]],["$","html",null,{"lang":"ru","data-brand":"stellas","children":["$","body",null,{"children":[["$","$L6",null,{}],["$","$L7",null,{"children":["$","$L8",null,{"parallelRouterKey":"children","error":"$a","errorStyles":[],"errorScripts":[["$","script","script-0",{"src":"/stellas-demo/_next/static/chunks/3zs1iga1tih_5.js","async":true,"nonce":"$undefined"}]],"template":["$","$Lb",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[["$","div",null,{"className":"relative flex min-h-dvh flex-col items-center justify-center gap-16 px-16 py-24","children":[["$","div",null,{"aria-hidden":true,"className":"fixed inset-0 -z-10 bg-(image:--gradient-app)"}],["$","main",null,{"className":"flex w-full max-w-(--grid-narrow) flex-col gap-16","children":[["$","div",null,{"className":"flex flex-wrap items-center justify-between gap-12","children":[["$","span",null,{"className":"flex items-center gap-12","children":[["$","span",null,{"aria-hidden":true,"className":"flex size-[30px] shrink-0 items-center justify-center rounded-sm bg-accent text-small-strong text-on-accent","children":"S"}],["$","span",null,{"className":"text-body-strong","children":"Stellas"}]]}],null]}],["$","section",null,{"className":"flex min-w-0 flex-col gap-12 rounded-lg p-20 md:p-24 bg-surface shadow-[inset_0_0_0_1px_var(--border-card)]","children":[["$","div",null,{"className":"flex flex-col gap-8","children":["$undefined",["$","h1",null,{"className":"text-h1","children":"Такой страницы нет"}],false,["$","p",null,{"className":"card-description text-body text-secondary","children":"Возможно, ссылка устарела."}]]}],["$","$Lc",null,{"href":"/plan","className":"inline-flex h-[46px] items-center justify-center gap-8 rounded-button text-center text-body-strong transition-[color,background-color,scale] active:scale-[0.97] btn-primary bg-accent px-20 text-on-accent hover:bg-accent-hover w-full","children":["$undefined","К плану"]}]]}]]}]]}],[]],"forbidden":"$undefined","unauthorized":"$undefined"}]}],["$","$Ld",null,{}]]}]}]]}],"p":false,"v":null},"c":"$Qe"},"h":{"r":["$","$1","h",{"children":[null,["$","$L18",null,{"children":"$L19"}],["$","$L1b",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$15",null,{"name":"Next.Metadata","children":"$L1c"}]}],null]}],null]}],"p":false,"v":null}},"m":"$undefined","G":["$1e",[["$","link","0",{"rel":"stylesheet","href":"/stellas-demo/_next/static/chunks/1-g1bichyt2uf.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","link","1",{"rel":"stylesheet","href":"/stellas-demo/_next/static/chunks/07_lr4c19xzp3.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]]],"S":true,"r":"$undefined","s":"$undefined","a":"$undefined","l":"$undefined","p":"$undefined","d":"$undefined","b":"2mFw7GLoQcn6nN4eLVKc-"}
+1f:"/stellas-demo/_next/static/chunks/0ze9xb2t81h2h.js"
+20:"/stellas-demo/_next/static/chunks/0fw9jbqk9x4lr.js"
+21:"/stellas-demo/_next/static/chunks/2_-62zhylf8_r.js"
 22:I[343,["$2","$3","$4","$5","$1f","$20","$21"],"GuideView"]
 f:C
-23:T2247,<div class="guide-media"><a href="https://gemini.google.com/share/08180e9d8da1" target="_blank" rel="noopener noreferrer">Разбор в чате Gemini</a></div>
+23:T2272,<div class="guide-media"><a href="https://gemini.google.com/share/08180e9d8da1" target="_blank" rel="noopener noreferrer">Разбор в чате Gemini</a></div>
 
-
-
-<h2>Irreale Folgesätze — «слишком… чтобы…» по-немецки</h2>
+<h2>Irreale Folgesätze - “слишком… чтобы…” по-немецки</h2>
 <blockquote>
 
-
 <p>Иногда тебе нужно сказать:</p>
-<p>«Это слишком сложно, чтобы объяснить за 5 минут».</p>
-<p>В немецком для этого есть особые конструкции, которые сразу выдают C1.</p>
+<p>“Это слишком сложно, чтобы объяснить за 5 минут”.</p>
+<p>В немецком для этого есть особые конструкции, которые сразу выдают C1.</p>
 </blockquote>
-
-
 
 <hr>
 <h2>Что это вообще?</h2>
-<p><b>Irreale Folgesätze</b> — это предложения, в которых <b>причина делает результат невозможным</b>.</p>
-<p>То есть условие <b>не выполняется</b> или <b>невыполнимо</b>.</p>
+<p><b>Irreale Folgesätze</b> это предложения, в которых <b>причина делает результат невозможным</b>.</p>
+<p>То есть условие <b>не выполняется</b> или <b>невыполнимо</b>.</p>
 <hr>
 <h2>Две главные конструкции</h2>
 <h3>1. <b>zu + Adjektiv, als dass + Konjunktiv II</b></h3>
@@ -65,7 +60,7 @@ f:C
 <ul>
 <li>Для формальной письменной речи</li>
 <li>Чтобы подчеркнуть невозможность результата</li>
-<li>В научных и экзаменационных текстах</li>
+<li>В научных и экзаменационных текстах</li>
 </ul>
 <hr>
 <h3>2. <b>zu + Adjektiv, um … zu</b></h3>
@@ -82,7 +77,7 @@ f:C
 </ul>
 <hr>
 <h3>Сравнение конструкций</h3>
-<div class="guide-table"><table>
+<div class="guide-table" tabindex="0" role="region" aria-label="Таблица"><table>
 <thead>
 <tr>
 <th>Конструкция</th>
@@ -102,7 +97,7 @@ f:C
 </tr>
 </tbody></table></div>
 <hr>
-<h3>Частые прилагательные с «zu»:</h3>
+<h3>Частые прилагательные с “zu”:</h3>
 <ul>
 <li>zu schwierig</li>
 <li>zu kompliziert</li>
@@ -115,17 +110,13 @@ f:C
 <hr>
 <h3>Лайфхаки</h3>
 <ul>
-<li>В <b>als dass</b>конструкции почти всегда стоит <b>Konjunktiv II</b> (<i>könnte, wäre, hätte</i>), потому что речь идёт о <b>нереальном</b> действии.</li>
-<li>В <b>um … zu</b>варианте Konjunktiv не нужен, так как мы просто даём цель/невозможность.</li>
+<li>В <b>als dass</b>конструкции почти всегда стоит <b>Konjunktiv II</b> (<i>könnte, wäre, hätte</i>), потому что речь идёт о <b>нереальном</b> действии.</li>
+<li>В <b>um … zu</b>варианте Konjunktiv не нужен, так как мы просто даём цель/невозможность.</li>
 <li>Если подлежащее в обеих частях совпадает → лучше <b>um … zu</b>.</li>
 <li>Если разное → <b>als dass</b>.</li>
 </ul>
 <h3>Видео</h3>
 <div class="guide-media"><a href="https://youtu.be/ugXBomm10GI?si=Q6NjJHIMovNcIdW_" target="_blank" rel="noopener noreferrer">Смотреть видео на YouTube</a></div>
-
-
-
-
 
 <h3><b>Упражнения: Нереальные следственные предложения</b></h3>
 <h3><b>Задание 1: Составьте предложения, используя правильную конструкцию</b></h3>
@@ -149,23 +140,23 @@ f:C
 </details><h3><b>Задание 1: Составьте предложения, используя правильную конструкцию</b></h3>
 <ol>
 <li><b>Das Auto ist zu teuer, um es zu kaufen.</b><ul>
-<li><b>Объяснение:</b> Подлежащее одно и то же — &quot;wir&quot; в данном случае подразумевается как &quot;мы&quot; (покупатели). Поскольку подлежащее в обеих частях предложения одно и то же, используется более простая конструкция <b>um … zu</b>.</li>
+<li><b>Объяснение:</b> Подлежащее одно и то же - &quot;wir&quot; в данном случае подразумевается как &quot;мы&quot; (покупатели). Поскольку подлежащее в обеих частях предложения одно и то же, используется более простая конструкция <b>um … zu</b>.</li>
 </ul>
 </li>
 <li><b>Die Musik ist zu laut, als dass man sich unterhalten könnte.</b><ul>
-<li><b>Объяснение:</b> Подлежащие разные: &quot;die Musik&quot; в главной части и &quot;man&quot; (безличное местоимение) в придаточной. В этом случае необходима конструкция <b>als dass</b> с <b>Konjunktiv II</b> (&quot;könnte&quot;).</li>
+<li><b>Объяснение:</b> Подлежащие разные: &quot;die Musik&quot; в главной части и &quot;man&quot; (безличное местоимение) в придаточной. В этом случае необходима конструкция <b>als dass</b> с <b>Konjunktiv II</b> (&quot;könnte&quot;).</li>
 </ul>
 </li>
 <li><b>Die Prüfung war zu schwer, um sie zu bestehen.</b><ul>
-<li><b>Объяснение:</b> Подлежащее одно — &quot;ich&quot; (я). Поэтому используется <b>um … zu</b>.</li>
+<li><b>Объяснение:</b> Подлежащее одно - &quot;ich&quot; (я). Поэтому используется <b>um … zu</b>.</li>
 </ul>
 </li>
 <li><b>Der Kaffee ist zu heiß, als dass man ihn sofort trinken könnte.</b><ul>
-<li><b>Объяснение:</b> Подлежащие разные: &quot;der Kaffee&quot; и &quot;man&quot;. Необходимо использовать <b>als dass</b> с <b>Konjunktiv II</b>.</li>
+<li><b>Объяснение:</b> Подлежащие разные: &quot;der Kaffee&quot; и &quot;man&quot;. Необходимо использовать <b>als dass</b> с <b>Konjunktiv II</b>.</li>
 </ul>
 </li>
 <li><b>Das Problem ist zu komplex, als dass die Regierung es in kurzer Zeit lösen könnte.</b><ul>
-<li><b>Объяснение:</b> Подлежащие разные: &quot;das Problem&quot; и &quot;die Regierung&quot;. Используется <b>als dass</b> с <b>Konjunktiv II</b>.</li>
+<li><b>Объяснение:</b> Подлежащие разные: &quot;das Problem&quot; и &quot;die Regierung&quot;. Используется <b>als dass</b> с <b>Konjunktiv II</b>.</li>
 </ul>
 </li>
 </ol>
@@ -184,10 +175,10 @@ f:C
 </ul>
 </li>
 <li><b>Преобразование невозможно.</b><ul>
-<li><b>Объяснение:</b> Подлежащие разные: &quot;Der Film&quot; и &quot;Kinder&quot;. Поэтому использование конструкции <b>als dass</b> является обязательным, и преобразование в <b>um … zu</b> невозможно.</li>
+<li><b>Объяснение:</b> Подлежащие разные: &quot;Der Film&quot; и &quot;Kinder&quot;. Поэтому использование конструкции <b>als dass</b> является обязательным, и преобразование в <b>um … zu</b> невозможно.</li>
 </ul>
 </li>
-</ol>13:["$","$L22",null,{"id":"g-156","guide":{"title":"Нереальные следственные предложения","kind":"grammar","level":"C1","html":"$23","materials":[],"meta":"Недели 60–66"}}]
+</ol>13:["$","$L22",null,{"id":"g-156","guide":{"title":"Нереальные следственные предложения","kind":"grammar","level":"C1","html":"$23","materials":[],"meta":"Недели 60–66"},"next":{"title":"Косвенная речь: вопросы и повелительное наклонение","href":"/guide/view/g-157"}}]
 19:[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1, viewport-fit=cover"}]]
 24:I[5634,["$2","$3","$4","$5"],"IconMark"]
 16:null

@@ -1,8 +1,8 @@
 1:"$Sreact.fragment"
-2:"/stellas-demo/_next/static/chunks/01_795soxd_62.js"
-3:"/stellas-demo/_next/static/chunks/1z3kf6rvh31-y.js"
-4:"/stellas-demo/_next/static/chunks/3opnmx6myt6d_.js"
-5:"/stellas-demo/_next/static/chunks/44yjwb-r5m_p4.js"
+2:"/stellas-demo/_next/static/chunks/441en-bm2hag7.js"
+3:"/stellas-demo/_next/static/chunks/0qzywfngz-fsl.js"
+4:"/stellas-demo/_next/static/chunks/0gnxo17ouvyhl.js"
+5:"/stellas-demo/_next/static/chunks/1ecujyrwpuozb.js"
 6:I[32818,["$2","$3","$4","$5"],"TimeTracker"]
 7:I[47168,["$2","$3","$4","$5"],"LiveProvider"]
 8:I[77511,["$2","$3","$4","$5"],"default"]
@@ -11,9 +11,9 @@ a:I[58298,["$2","$3","$4","$5","$9"],"default"]
 b:I[82787,["$2","$3","$4","$5"],"default"]
 c:I[64482,["$2","$3","$4","$5"],""]
 d:I[45844,["$2","$3","$4","$5"],"SiteSearch"]
-18:"/stellas-demo/_next/static/chunks/10whc6571vs1u.js"
-19:"/stellas-demo/_next/static/chunks/1ia-xk5q4kmim.js"
-1a:"/stellas-demo/_next/static/chunks/18xzczm6sju71.js"
+18:"/stellas-demo/_next/static/chunks/0ze9xb2t81h2h.js"
+19:"/stellas-demo/_next/static/chunks/0fw9jbqk9x4lr.js"
+1a:"/stellas-demo/_next/static/chunks/2_-62zhylf8_r.js"
 1b:I[343,["$2","$3","$4","$5","$18","$19","$1a"],"GuideView"]
 22:"ViewportBoundary"
 23:I[26441,["$2","$3","$4","$5"],"$22"]
@@ -21,25 +21,20 @@ d:I[45844,["$2","$3","$4","$5"],"SiteSearch"]
 25:I[26441,["$2","$3","$4","$5"],"$24"]
 26:"$Sreact.suspense"
 :HL["/stellas-demo/_next/static/chunks/1-g1bichyt2uf.css","style"]
-:HL["/stellas-demo/_next/static/chunks/2h1v57pmg80rl.css","style"]
+:HL["/stellas-demo/_next/static/chunks/07_lr4c19xzp3.css","style"]
 f:X
 12:X
 12:C
-1c:T52e6,<h2>Kausale Zusammenhänge — Причинно-следственные связи</h2><div class="guide-media"><a href="https://gemini.google.com/share/5eef8b43ee77" target="_blank" rel="noopener noreferrer">Разбор в чате Gemini</a></div>
+1c:T53e7,<h2>Kausale Zusammenhänge - Причинно-следственные связи</h2><div class="guide-media"><a href="https://gemini.google.com/share/5eef8b43ee77" target="_blank" rel="noopener noreferrer">Разбор в чате Gemini</a></div>
 
-
-
-<h2>Kausale Zusammenhänge — когда хочешь объяснить «почему»</h2>
+<h2>Kausale Zusammenhänge: когда хочешь объяснить “почему”</h2>
 <blockquote>
-
 
 <p>Тебя спросят: Warum?</p>
 <p>Ты не просто скажешь <i>weil ich müde bin</i></p>
 <p>Ты выложишь арсенал: <i>deshalb</i>, <i>aufgrund</i>, <i>infolge</i>, <i>da</i>, <i>wegen</i>, <i>nämlich</i>.</p>
-<p>И звучишь как C1-машина 💣</p>
+<p>И звучишь как C1-машина</p>
 </blockquote>
-
-
 
 <hr>
 <h2>Что такое Kausalsätze?</h2>
@@ -49,7 +44,7 @@ f:X
 </blockquote>
 <hr>
 <h2>Структура причинного предложения:</h2>
-<div class="guide-table"><table>
+<div class="guide-table" tabindex="0" role="region" aria-label="Таблица"><table>
 <thead>
 <tr>
 <th>Тип</th>
@@ -60,7 +55,7 @@ f:X
 <tbody><tr>
 <td>HS + <b>weil</b> NS</td>
 <td>Ich bleibe zu Hause, <b>weil ich krank bin</b>.</td>
-<td>Я остаюсь дома, потому что болен.</td>
+<td>Я остаюсь дома, потому что болен.</td>
 </tr>
 <tr>
 <td><b>Da</b> NS + HS</td>
@@ -70,36 +65,36 @@ f:X
 <tr>
 <td>HS + <b>denn</b> HS</td>
 <td>Ich bleibe zu Hause, <b>denn ich bin krank</b>.</td>
-<td>Я остаюсь дома, ведь я болен.</td>
+<td>Я остаюсь дома, ведь я болен.</td>
 </tr>
 <tr>
 <td>HS. <b>nämlich</b> HS</td>
 <td>Ich bin zu Hause. Ich bin <b>nämlich</b> krank.</td>
-<td>Я дома. Я, видите ли, болен.</td>
+<td>Я дома. Я, видите ли, болен.</td>
 </tr>
 </tbody></table></div>
 <hr>
 <h2>Основные каузальные союзы:</h2>
-<h3>1. <b>weil</b> — потому что</h3>
+<h3>1. <b>weil</b>: потому что</h3>
 <p>Самый базовый союз, причина в Nebensatz (NS).</p>
 <p><i>Ich komme nicht, weil ich müde bin.</i></p>
 <p>(Союзное слово на <b>конце</b>, структура NS)</p>
 <hr>
-<h3>2. <b>da</b> — так как</h3>
-<p>💼 Более формально, часто <b>в начале предложения</b>. Указывает на <b>известную</b> причину.</p>
+<h3>2. <b>da</b>: так как</h3>
+<p>Более формально, часто <b>в начале предложения</b>. Указывает на <b>известную</b> причину.</p>
 <p><i>Da es regnet, bleiben wir zu Hause.</i></p>
 <hr>
-<h3>3. <b>denn</b> — ведь</h3>
-<p>➡️ Строит связь между <b>двумя Hauptsätzen</b>, без инверсии. Кома обязательна!</p>
+<h3>3. <b>denn</b> - ведь</h3>
+<p>Строит связь между <b>двумя Hauptsätzen</b>, без инверсии. Запятая обязательна!</p>
 <p><i>Ich gehe nicht raus, denn es ist kalt.</i></p>
 <hr>
-<h3>4. <b>nämlich</b> — а именно / видите ли</h3>
-<p>⚠️ Стоит на <b>третьем месте</b>, <b>после точки</b>, используется только <b>во втором Hauptsatz</b>.</p>
+<h3>4. <b>nämlich</b>: а именно / видите ли</h3>
+<p>Стоит на <b>третьем месте</b>, <b>после точки</b>, используется только <b>во втором Hauptsatz</b>.</p>
 <p><i>Ich kann heute nicht kommen. Ich bin nämlich krank.</i></p>
 <hr>
 <h2>Причинные Adverbien (с инверсией!)</h2>
 <p>Эти слова всегда требуют: <b>Adverb (1 или 3 позиция) + глагол</b></p>
-<div class="guide-table"><table>
+<div class="guide-table" tabindex="0" role="region" aria-label="Таблица"><table>
 <thead>
 <tr>
 <th>Наречие</th>
@@ -116,7 +111,7 @@ f:X
 </tr>
 <tr>
 <td><b>daher</b></td>
-<td>по этой причине</td>
+<td>по этой причине</td>
 </tr>
 <tr>
 <td><b>darum</b></td>
@@ -124,15 +119,15 @@ f:X
 </tr>
 <tr>
 <td><b>aus diesem Grund</b></td>
-<td>по этой причине</td>
+<td>по этой причине</td>
 </tr>
 </tbody></table></div>
 <p><i>Es regnet. Deshalb bleibe ich zu Hause.</i></p>
 <p><i>Ich habe kein Geld. Ich gehe deswegen nicht ins Kino.</i></p>
 <hr>
-<h2>🧾 Nominalstil: Причина через существительное</h2>
+<h2>Nominalstil: Причина через существительное</h2>
 <p>Если хочешь звучать как профессор, используй <b>предлоги + существительное</b>.</p>
-<div class="guide-table"><table>
+<div class="guide-table" tabindex="0" role="region" aria-label="Таблица"><table>
 <thead>
 <tr>
 <th>Предлог</th>
@@ -167,7 +162,7 @@ f:X
 </tr>
 </tbody></table></div>
 <hr>
-<h3>💡 Формула Nominalstil:</h3>
+<h3>Формула Nominalstil:</h3>
 <blockquote>
 <p>Präposition + Substantiv (mit Artikel) = Grund</p>
 </blockquote>
@@ -176,7 +171,7 @@ f:X
 <p><i>Vor Angst konnte sie nicht sprechen.</i></p>
 <hr>
 <h2>Сравнение:</h2>
-<div class="guide-table"><table>
+<div class="guide-table" tabindex="0" role="region" aria-label="Таблица"><table>
 <thead>
 <tr>
 <th>Формат</th>
@@ -222,19 +217,17 @@ f:X
 <li><b>Хочешь упростить речь?</b> → используй <i>weil</i>, <i>denn</i></li>
 <li><b>Хочешь быть формальным?</b> → начинай с <i>da</i></li>
 <li><b>Хочешь точности?</b> → <i>wegen</i> + Genitiv всегда работает</li>
-</ul><hr><h2>Konditionale Zusammenhänge — Условные связи</h2><div class="guide-media"><a href="https://gemini.google.com/share/15a7553a0ea1" target="_blank" rel="noopener noreferrer">Разбор в чате Gemini</a></div>
-
-
+</ul><hr><h2>Konditionale Zusammenhänge - Условные связи</h2><div class="guide-media"><a href="https://gemini.google.com/share/15a7553a0ea1" target="_blank" rel="noopener noreferrer">Разбор в чате Gemini</a></div>
 
 <hr>
-<h2>Konditionale Zusammenhänge — если бы да кабы, да по-немецки</h2>
+<h2>Konditionale Zusammenhänge: если бы да кабы, да по-немецки</h2>
 <p>Это <b>придаточные предложения условия</b> (Konditionalsätze), которые отвечают на вопрос:</p>
 <blockquote>
-<p>Unter welcher Bedingung? — При каком условии?</p>
+<p>Unter welcher Bedingung? При каком условии?</p>
 </blockquote>
 <hr>
 <h2>3 уровня условности:</h2>
-<div class="guide-table"><table>
+<div class="guide-table" tabindex="0" role="region" aria-label="Таблица"><table>
 <thead>
 <tr>
 <th>Условие</th>
@@ -266,58 +259,55 @@ f:X
 <h2>Основная структура:</h2>
 <blockquote>
 
-
 <p>Wenn + NS (условие), HS (результат)</p>
 <p>или</p>
 <p><b>HS, wenn + NS</b></p>
 </blockquote>
 
-
-
 <hr>
 <h2>Варианты выражения условия:</h2>
-<h3>1. <b>wenn</b> — если, когда</h3>
+<h3>1. <b>wenn</b>: если, когда</h3>
 <p>Самый универсальный союз для условия.</p>
 <p><i>Wenn es regnet, bleiben wir zu Hause.</i></p>
-<p>→ Если пойдёт дождь — останемся дома.</p>
+<p>→ Если пойдёт дождь, останемся дома.</p>
 <hr>
-<h3>2. <b>falls</b> — в случае если</h3>
+<h3>2. <b>falls</b> - в случае если</h3>
 <p>Более формально, чем <i>wenn</i>.</p>
 <p><i>Falls du Fragen hast, sag Bescheid.</i></p>
-<p>→ В случае, если у тебя будут вопросы — скажи.</p>
+<p>→ В случае, если у тебя будут вопросы: скажи.</p>
 <hr>
-<h3>3. <b>sofern</b> — при условии, что</h3>
+<h3>3. <b>sofern</b> - при условии, что</h3>
 <p>Официально, часто в контрактах.</p>
 <p><i>Sie bekommen das Geld zurück, sofern Sie den Beleg vorzeigen.</i></p>
 <p>→ Вы получите деньги обратно, при условии, что покажете чек.</p>
 <hr>
-<h3>4. <b>unter der Voraussetzung, dass</b> — при условии, что</h3>
-<p>💼 Очень формально. Часто в договорах, научных текстах.</p>
+<h3>4. <b>unter der Voraussetzung, dass</b> - при условии, что</h3>
+<p>Очень формально. Часто в договорах, научных текстах.</p>
 <p><i>Unter der Voraussetzung, dass Sie pünktlich zahlen, wird der Vertrag verlängert.</i></p>
 <p>→ Если вы вовремя платите, договор продлевается.</p>
 <hr>
-<h3>5. <b>es sei denn</b> — если только не / разве что</h3>
+<h3>5. <b>es sei denn</b>: если только не / разве что</h3>
 <p>Используется в <b>главном предложении</b> и вводит <b>исключение</b> из правила.</p>
 <p><i>Ich gehe joggen, es sei denn, es regnet.</i></p>
-<p>→ Я пойду на пробежку — разве что пойдёт дождь.</p>
+<p>→ Я пойду на пробежку: разве что пойдёт дождь.</p>
 <hr>
-<h3>6. <b>außer wenn / außer dass</b> — кроме как, если не</h3>
+<h3>6. <b>außer wenn / außer dass</b> - кроме как, если не</h3>
 <p>Синоним <i>es sei denn</i>, но чаще в разговорной речи.</p>
 <p><i>Ich mache das nicht, außer wenn du mitkommst.</i></p>
-<p>→ Я это не сделаю, если только ты не пойдёшь со мной.</p>
+<p>→ Я этого не сделаю, если только ты не пойдёшь со мной.</p>
 <hr>
-<h3>7. <b>nur wenn</b> — только если</h3>
+<h3>7. <b>nur wenn</b> - только если</h3>
 <p>Ограничивает действие.</p>
 <p><i>Du darfst mitkommen, nur wenn du leise bist.</i></p>
 <p>→ Ты можешь пойти, только если будешь тихим.</p>
 <hr>
-<h3>8. <b>im Falle, dass...</b> — в случае, если</h3>
+<h3>8. <b>im Falle, dass...</b> в случае, если</h3>
 <p>Формальное выражение, заменяет <i>wenn</i></p>
 <p><i>Im Falle, dass die Lieferung nicht ankommt, informieren Sie uns sofort.</i></p>
-<p>→ В случае, если поставка не придёт — сообщите нам.</p>
+<p>→ В случае, если поставка не придёт: сообщите нам.</p>
 <hr>
 <h2>Сравнение: wenn vs falls vs sofern</h2>
-<div class="guide-table"><table>
+<div class="guide-table" tabindex="0" role="region" aria-label="Таблица"><table>
 <thead>
 <tr>
 <th>Союз</th>
@@ -343,7 +333,7 @@ f:X
 </tbody></table></div>
 <hr>
 <h2>Irreale Bedingung: Konjunktiv-Power</h2>
-<div class="guide-table"><table>
+<div class="guide-table" tabindex="0" role="region" aria-label="Таблица"><table>
 <thead>
 <tr>
 <th>Условие</th>
@@ -361,12 +351,9 @@ f:X
 </tbody></table></div>
 <blockquote>
 
-
 <p>Формула:</p>
 <p><b>wenn + Konjunktiv II / II Vergangenheit</b>, <b>würde / hätte / wäre + Infinitiv / Partizip II</b></p>
 </blockquote>
-
-
 
 <hr>
 <h2>Лайфхаки:</h2>
@@ -374,9 +361,7 @@ f:X
 <li><b>Es sei denn</b> = <i>исключение</i>, а не условие</li>
 <li><b>Nur wenn</b> = <i>строгое условие</i>, не путать с <i>immer wenn</i></li>
 <li>Всегда смотри на <b>время</b> и <b>реальность</b> ситуации, чтобы правильно выбрать форму</li>
-</ul><hr><h2>Konzessive Zusammenhänge — Уступительные связи</h2><div class="guide-media"><a href="https://gemini.google.com/share/bd6b0c1de1c5" target="_blank" rel="noopener noreferrer">Разбор в чате Gemini</a></div>
-
-
+</ul><hr><h2>Konzessive Zusammenhänge - Уступительные связи</h2><div class="guide-media"><a href="https://gemini.google.com/share/bd6b0c1de1c5" target="_blank" rel="noopener noreferrer">Разбор в чате Gemini</a></div>
 
 <hr>
 <h2>Что вообще считается уступкой</h2>
@@ -388,37 +373,37 @@ f:X
 </ul>
 <hr>
 <h3>Быстрые формулы (с примерами)</h3>
-<p><b>1) obwohl / obgleich / obschon / wenngleich</b> — «хотя» (факт)</p>
+<p><b>1) obwohl / obgleich / obschon / wenngleich</b> - “хотя” (факт)</p>
 <p><b>Формула:</b> <code>NS [Verb am Ende], HS [Inversion]</code></p>
 <p><i>Obwohl der Bericht fertig ist, fragt der Chef nach Änderungen.</i></p>
 <p><i>Wenngleich es regnete, blieben wir im Park.</i></p>
-<p><b>2) auch wenn / selbst wenn</b> — «даже если» (гипотеза/условие; у <b>selbst</b> — сильнее)</p>
+<p><b>2) auch wenn / selbst wenn</b> - “даже если” (гипотеза/условие; у <b>selbst</b> - сильнее)</p>
 <p><b>Формула:</b> <code>NS [Verb am Ende], HS [Inversion]</code></p>
 <p><i>Selbst wenn du Recht hast, ändere ich die Strategie nicht.</i></p>
 <p><i>Auch wenn es teuer wäre, würden wir es kaufen.</i></p>
-<p><b>3) trotzdem / dennoch / gleichwohl</b> — «несмотря на это» (наречие в главном)</p>
+<p><b>3) trotzdem / dennoch / gleichwohl</b> - “несмотря на это” (наречие в главном)</p>
 <p><b>Формула:</b> <code>…, trotzdem + V + S …</code> (инверсия после наречия!)</p>
 <p><i>Die Kritik war hart, trotzdem blieb das Team ruhig.</i></p>
 <p><i>Die Daten sind lückenhaft; dennoch präsentieren wir die Ergebnisse.</i></p>
-<p><b>4) zwar …, aber …</b> — «хотя и…, но…» (контраст внутри главных)</p>
+<p><b>4) zwar …, aber …</b> “хотя и…, но…” (контраст внутри главных)</p>
 <p><b>Формула:</b> <code>Zwar + HS, aber + HS</code></p>
 <p><i>Zwar ist der Plan riskant, aber die Chance ist einmalig.</i></p>
-<p><b>5) wie/so/noch … auch</b> — изящная уступка «как ни…» (C1)</p>
+<p><b>5) wie/so/noch … auch</b> - изящная уступка “как ни…” (C1)</p>
 <p><b>Формула:</b> <code>Wie/So + Adj/Adv + … + auch + [Verb am Ende], HS</code></p>
 <p><i>Wie überzeugend die Zahlen auch wirken, wir bleiben vorsichtig.</i></p>
 <p><i>So sehr ich mich auch bemühe, der Fehler bleibt.</i></p>
-<p><b>6) mag … auch (, so)</b> — формально-книжное «пусть даже…»</p>
+<p><b>6) mag … auch (, so)</b> - формально-книжное “пусть даже…”</p>
 <p><b>Формула:</b> <code>Mag + S + … + auch, so + HS</code></p>
 <p><i>Mag die Lösung auch elegant sein, so ist sie kaum praktikabel.</i></p>
 <p><b>7) Предлоги (номинально)</b></p>
 <ul>
-<li><b>trotz + Gen</b> — <i>несмотря на</i><p>
+<li><b>trotz + Gen</b> - <i>несмотря на</i><p>
 <i>Trotz des Regens fand das Konzert statt.</i>
 </p></li>
-<li><b>selbst/auch bei + Dat</b> — <i>даже при</i><p>
+<li><b>selbst/auch bei + Dat</b> - <i>даже при</i><p>
 <i>Selbst bei minimalem Budget liefern wir Qualität.</i>
 </p></li>
-<li><b>ungeachtet + Gen / zum Trotz</b> — формальнее/выразительнее<p>
+<li><b>ungeachtet + Gen / zum Trotz</b> - формальнее/выразительнее<p>
 <i>Ungeachtet der Einwände wurde der Vertrag unterschrieben.</i>
 </p>
 
@@ -430,12 +415,12 @@ f:X
 <h3>Когда что выбирать (смысл и оттенки)</h3>
 <ul>
 <li><b>Факт vs гипотеза:</b> <i>obwohl</i> = реальный факт; <i>(selbst/auch) wenn</i> = допущение/условие.</li>
-<li><b>Сила уступки:</b> <code>selbst wenn</code> &gt; <code>auch wenn</code> по «жёсткости».</li>
-<li><b>Стиль:</b> <code>dennoch/gleichwohl, ungeachtet</code> — формальнее; <code>zwar…aber</code> — нейтрально-письменно; <code>mag … auch</code> — книжно.</li>
+<li><b>Сила уступки:</b> <code>selbst wenn</code> &gt; <code>auch wenn</code> по “жёсткости”.</li>
+<li><b>Стиль:</b> <code>dennoch/gleichwohl, ungeachtet</code> - формальнее; <code>zwar…aber</code> - нейтрально-письменно; <code>mag … auch</code> - книжно.</li>
 <li><b>Фокус:</b> предлоги (<i>trotz, bei</i>) уплотняют текст (номинальный стиль), а союзы дают динамику (вербальный стиль).</li>
 </ul>
 <hr>
-<h3>Порядок слов и запятых — мини-шпаргалка</h3>
+<h3>Порядок слов и запятые: мини-шпаргалка</h3>
 <ul>
 <li><b>Придаточное вперёд → инверсия в главном:</b><p>
 <i>Obwohl er müde war, </i><i><b>arbeitete</b></i><i> er weiter.</i> (глагол сразу после запятой)
@@ -443,7 +428,7 @@ f:X
 <li><b>trotzdem/dennoch в начале главного → инверсия:</b><p>
 <i>…; trotzdem </i><i><b>bleiben</b></i><i> wir dran.</i>
 </p></li>
-<li><b>trotz vs trotzdem — не путать:</b><p>
+<li><b>trotz vs trotzdem, не путать:</b><p>
 <code>trotz</code> = предлог (<i>trotz des Lärms</i>), <code>trotzdem</code> = наречие (<i>Es war laut, trotzdem…</i>).
 </p></li>
 </ul>
@@ -457,7 +442,7 @@ f:X
 <li><b>✗</b> Нет инверсии после <i>trotzdem</i>: <i>Trotzdem wir bleiben hier.</i><p>
 <b>✓</b> <i>Trotzdem bleiben wir hier.</i>
 </p></li>
-<li><b>Genitiv после trotz:</b> в разговорной речи встречается Dativ (<i>trotz dem</i>), но в норме — <b>Genitiv</b>.</li>
+<li><b>Genitiv после trotz:</b> в разговорной речи встречается Dativ (<i>trotz dem</i>), но в норме - <b>Genitiv</b>.</li>
 </ul>
 <hr>
 <h3>Быстрая перекомпоновка: говорим то же, но по-разному</h3>
@@ -485,20 +470,16 @@ f:X
 </p></li>
 </ul>
 <hr>
-<h3>Итог — что запомнить</h3>
+<h3>Итог: что запомнить</h3>
 <ul>
 <li><b>Факт?</b> → <i>obwohl/wenngleich</i> или <i>trotzdem/dennoch</i>.</li>
 <li><b>Гипотеза/допущение?</b> → <i>(selbst/auch) wenn</i>.</li>
 <li><b>Литературно/усилить?</b> → <i>wie/so/noch … auch</i>, <i>mag … auch</i>, <i>ungeachtet</i>.</li>
-<li><b>Композиция важнее всего:</b> после придаточного — <b>инверсия</b> в главном; <i>trotz</i> ≠ <i>trotzdem</i>; после наречий-связок — <b>инверсия</b>.</li>
+<li><b>Композиция важнее всего:</b> после придаточного, <b>инверсия</b> в главном; <i>trotz</i> ≠ <i>trotzdem</i>; после наречий-связок - <b>инверсия</b>.</li>
 </ul>
 <hr>
 <h3>Видео</h3>
 <div class="guide-media"><a href="https://youtu.be/fVFAUjnB30w?si=kXE49SMh6ZfXtU0r" target="_blank" rel="noopener noreferrer">Смотреть видео на YouTube</a></div>
-
-
-
-
 
 <h3>Мини-тренажёр (1 формат, 10 заданий)</h3>
 <p><b>A. Переформулируй, сохрани смысл уступки.</b></p>
@@ -543,16 +524,16 @@ f:X
 </li>
 <li><p><i><b>Selbst bei</b></i><i> komplexer Lösung spart sie Zeit.</i></p>
 </li>
-</ol>17:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[["$","$L1b",null,{"id":"g-159","guide":{"title":"Kausale Zusammenhänge, Konditionale, Konzessive","kind":"grammar","level":"C1","html":"$1c","materials":[],"meta":"Недели 60–66"}}],["$L1d","$L1e","$L1f"],"$L20"]}],"p":"$@21","v":null,"s":"$f"}}]]
+</ol>17:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[["$","$L1b",null,{"id":"g-159","guide":{"title":"Kausale Zusammenhänge, Konditionale, Konzessive","kind":"grammar","level":"C1","html":"$1c","materials":[],"meta":"Недели 60–66"},"next":{"title":"Temporale, Finale, Konsekutive Zusammenhänge","href":"/guide/view/g-160"}}],["$L1d","$L1e","$L1f"],"$L20"]}],"p":"$@21","v":null,"s":"$f"}}]]
 15:[["children",{"s":{"n":"id","t":"d","k":"g-159","s":[]},"h":96,"d":{"r":["$","$1","c",{"children":[null,["$","$L8",null,{"parallelRouterKey":"children","template":["$","$Lb",null,{}]}]]}],"p":"$@16","v":"$12","s":"$f"},"c":"$Q17"}]]
 13:[["children",{"s":"view","h":96,"d":{"r":["$","$1","c",{"children":[null,["$","$L8",null,{"parallelRouterKey":"children","template":["$","$Lb",null,{}]}]]}],"p":"$@14","v":"$12","s":"$f"},"c":"$Q15"}]]
 10:[["children",{"s":"guide","h":96,"d":{"r":["$","$1","c",{"children":[null,["$","$L8",null,{"parallelRouterKey":"children","template":["$","$Lb",null,{}]}]]}],"p":"$@11","v":"$12","s":"$f"},"c":"$Q13"}]]
-0:{"t":{"t":{"s":"","h":80,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/stellas-demo/_next/static/chunks/1-g1bichyt2uf.css","precedence":"next"}],["$","link","1",{"rel":"stylesheet","href":"/stellas-demo/_next/static/chunks/2h1v57pmg80rl.css","precedence":"next"}],["$","script","script-0",{"src":"/stellas-demo/_next/static/chunks/01_795soxd_62.js","async":true}],["$","script","script-1",{"src":"/stellas-demo/_next/static/chunks/1z3kf6rvh31-y.js","async":true}],["$","script","script-2",{"src":"/stellas-demo/_next/static/chunks/3opnmx6myt6d_.js","async":true}],["$","script","script-3",{"src":"/stellas-demo/_next/static/chunks/44yjwb-r5m_p4.js","async":true}]],["$","html",null,{"lang":"ru","data-brand":"stellas","children":["$","body",null,{"children":[["$","$L6",null,{}],["$","$L7",null,{"children":["$","$L8",null,{"parallelRouterKey":"children","error":"$a","errorStyles":[],"errorScripts":[["$","script","script-0",{"src":"/stellas-demo/_next/static/chunks/3zs1iga1tih_5.js","async":true}]],"template":["$","$Lb",null,{}],"notFound":[["$","div",null,{"className":"relative flex min-h-dvh flex-col items-center justify-center gap-16 px-16 py-24","children":[["$","div",null,{"aria-hidden":true,"className":"fixed inset-0 -z-10 bg-(image:--gradient-app)"}],["$","main",null,{"className":"flex w-full max-w-(--grid-narrow) flex-col gap-16","children":[["$","div",null,{"className":"flex flex-wrap items-center justify-between gap-12","children":[["$","span",null,{"className":"flex items-center gap-12","children":[["$","span",null,{"aria-hidden":true,"className":"flex size-[30px] shrink-0 items-center justify-center rounded-sm bg-accent text-small-strong text-on-accent","children":"S"}],["$","span",null,{"className":"text-body-strong","children":"Stellas"}]]}],null]}],["$","section",null,{"className":"flex min-w-0 flex-col gap-12 rounded-lg p-20 md:p-24 bg-surface shadow-[inset_0_0_0_1px_var(--border-card)]","children":[["$","div",null,{"className":"flex flex-col gap-8","children":["$undefined",["$","h1",null,{"className":"text-h1","children":"Такой страницы нет"}],false,["$","p",null,{"className":"card-description text-body text-secondary","children":"Возможно, ссылка устарела."}]]}],["$","$Lc",null,{"href":"/plan","className":"inline-flex h-[46px] items-center justify-center gap-8 rounded-button text-center text-body-strong transition-[color,background-color,scale] active:scale-[0.97] btn-primary bg-accent px-20 text-on-accent hover:bg-accent-hover w-full","children":["$undefined","К плану"]}]]}]]}]]}],[]]}]}],["$","$Ld",null,{}]]}]}]]}],"p":"$@e","v":null,"s":"$f"},"c":"$Q10"},"h":{"r":["$","$1","h",{"children":[null,["$","$L23",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1, viewport-fit=cover"}]]}],["$","$L25",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$26",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Kausale Zusammenhänge, Konditionale, Konzessive, C1 · Stellas"}],["$","meta","1",{"name":"description","content":"Kausale Zusammenhänge, Konditionale, Konzessive: разбор темы уровня C1 с примерами и проверкой. Немецкий для русскоязычных."}],["$","meta","2",{"name":"robots","content":"noindex, nofollow"}],["$","link","3",{"rel":"canonical","href":"https://stellasdeutsch-dev.github.io/stellas-demo/guide/view/g-159/"}],["$","meta","4",{"property":"og:title","content":"Kausale Zusammenhänge, Konditionale, Konzessive, C1 · Stellas"}],["$","meta","5",{"property":"og:description","content":"Kausale Zusammenhänge, Konditionale, Konzessive: разбор темы уровня C1 с примерами и проверкой. Немецкий для русскоязычных."}],["$","meta","6",{"property":"og:url","content":"https://stellasdeutsch-dev.github.io/stellas-demo/guide/view/g-159/"}],["$","meta","7",{"property":"og:image","content":"https://stellasdeutsch-dev.github.io/stellas-demo/og.png"}],["$","meta","8",{"property":"og:image:width","content":"1200"}],["$","meta","9",{"property":"og:image:height","content":"630"}],["$","meta","10",{"property":"og:image:alt","content":"Stellas"}],["$","meta","11",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","12",{"name":"twitter:title","content":"Kausale Zusammenhänge, Konditionale, Konzessive, C1 · Stellas"}],"$L27","$L28","$L29","$L2a","$L2b","$L2c","$L2d","$L2e"]}]}],null]}],null]}],"p":"$@2f","v":null,"s":"$f"}},"a":"$@30","u":"$@31","b":"O3UoYSt4Cok-hs8TSqFBY"}
+0:{"t":{"t":{"s":"","h":80,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/stellas-demo/_next/static/chunks/1-g1bichyt2uf.css","precedence":"next"}],["$","link","1",{"rel":"stylesheet","href":"/stellas-demo/_next/static/chunks/07_lr4c19xzp3.css","precedence":"next"}],["$","script","script-0",{"src":"/stellas-demo/_next/static/chunks/441en-bm2hag7.js","async":true}],["$","script","script-1",{"src":"/stellas-demo/_next/static/chunks/0qzywfngz-fsl.js","async":true}],["$","script","script-2",{"src":"/stellas-demo/_next/static/chunks/0gnxo17ouvyhl.js","async":true}],["$","script","script-3",{"src":"/stellas-demo/_next/static/chunks/1ecujyrwpuozb.js","async":true}]],["$","html",null,{"lang":"ru","data-brand":"stellas","children":["$","body",null,{"children":[["$","$L6",null,{}],["$","$L7",null,{"children":["$","$L8",null,{"parallelRouterKey":"children","error":"$a","errorStyles":[],"errorScripts":[["$","script","script-0",{"src":"/stellas-demo/_next/static/chunks/3zs1iga1tih_5.js","async":true}]],"template":["$","$Lb",null,{}],"notFound":[["$","div",null,{"className":"relative flex min-h-dvh flex-col items-center justify-center gap-16 px-16 py-24","children":[["$","div",null,{"aria-hidden":true,"className":"fixed inset-0 -z-10 bg-(image:--gradient-app)"}],["$","main",null,{"className":"flex w-full max-w-(--grid-narrow) flex-col gap-16","children":[["$","div",null,{"className":"flex flex-wrap items-center justify-between gap-12","children":[["$","span",null,{"className":"flex items-center gap-12","children":[["$","span",null,{"aria-hidden":true,"className":"flex size-[30px] shrink-0 items-center justify-center rounded-sm bg-accent text-small-strong text-on-accent","children":"S"}],["$","span",null,{"className":"text-body-strong","children":"Stellas"}]]}],null]}],["$","section",null,{"className":"flex min-w-0 flex-col gap-12 rounded-lg p-20 md:p-24 bg-surface shadow-[inset_0_0_0_1px_var(--border-card)]","children":[["$","div",null,{"className":"flex flex-col gap-8","children":["$undefined",["$","h1",null,{"className":"text-h1","children":"Такой страницы нет"}],false,["$","p",null,{"className":"card-description text-body text-secondary","children":"Возможно, ссылка устарела."}]]}],["$","$Lc",null,{"href":"/plan","className":"inline-flex h-[46px] items-center justify-center gap-8 rounded-button text-center text-body-strong transition-[color,background-color,scale] active:scale-[0.97] btn-primary bg-accent px-20 text-on-accent hover:bg-accent-hover w-full","children":["$undefined","К плану"]}]]}]]}]]}],[]]}]}],["$","$Ld",null,{}]]}]}]]}],"p":"$@e","v":null,"s":"$f"},"c":"$Q10"},"h":{"r":["$","$1","h",{"children":[null,["$","$L23",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1, viewport-fit=cover"}]]}],["$","$L25",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$26",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Kausale Zusammenhänge, Konditionale, Konzessive, C1 · Stellas"}],["$","meta","1",{"name":"description","content":"Kausale Zusammenhänge, Konditionale, Konzessive: разбор темы уровня C1 с примерами и проверкой. Немецкий для русскоязычных."}],["$","meta","2",{"name":"robots","content":"noindex, nofollow"}],["$","link","3",{"rel":"canonical","href":"https://stellasdeutsch-dev.github.io/stellas-demo/guide/view/g-159/"}],["$","meta","4",{"property":"og:title","content":"Kausale Zusammenhänge, Konditionale, Konzessive, C1 · Stellas"}],["$","meta","5",{"property":"og:description","content":"Kausale Zusammenhänge, Konditionale, Konzessive: разбор темы уровня C1 с примерами и проверкой. Немецкий для русскоязычных."}],["$","meta","6",{"property":"og:url","content":"https://stellasdeutsch-dev.github.io/stellas-demo/guide/view/g-159/"}],["$","meta","7",{"property":"og:image","content":"https://stellasdeutsch-dev.github.io/stellas-demo/og.png"}],["$","meta","8",{"property":"og:image:width","content":"1200"}],["$","meta","9",{"property":"og:image:height","content":"630"}],["$","meta","10",{"property":"og:image:alt","content":"Stellas"}],["$","meta","11",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","12",{"name":"twitter:title","content":"Kausale Zusammenhänge, Konditionale, Konzessive, C1 · Stellas"}],"$L27","$L28","$L29","$L2a","$L2b","$L2c","$L2d","$L2e"]}]}],null]}],null]}],"p":"$@2f","v":null,"s":"$f"}},"a":"$@30","u":"$@31","b":"2mFw7GLoQcn6nN4eLVKc-"}
 32:I[26441,["$2","$3","$4","$5"],"OutletBoundary"]
 34:I[5634,["$2","$3","$4","$5"],"IconMark"]
-1d:["$","script","script-0",{"src":"/stellas-demo/_next/static/chunks/10whc6571vs1u.js","async":true}]
-1e:["$","script","script-1",{"src":"/stellas-demo/_next/static/chunks/1ia-xk5q4kmim.js","async":true}]
-1f:["$","script","script-2",{"src":"/stellas-demo/_next/static/chunks/18xzczm6sju71.js","async":true}]
+1d:["$","script","script-0",{"src":"/stellas-demo/_next/static/chunks/0ze9xb2t81h2h.js","async":true}]
+1e:["$","script","script-1",{"src":"/stellas-demo/_next/static/chunks/0fw9jbqk9x4lr.js","async":true}]
+1f:["$","script","script-2",{"src":"/stellas-demo/_next/static/chunks/2_-62zhylf8_r.js","async":true}]
 20:["$","$L32",null,{"children":["$","$26",null,{"name":"Next.MetadataOutlet","children":"$@33"}]}]
 27:["$","meta","13",{"name":"twitter:description","content":"Kausale Zusammenhänge, Konditionale, Konzessive: разбор темы уровня C1 с примерами и проверкой. Немецкий для русскоязычных."}]
 28:["$","meta","14",{"name":"twitter:image","content":"https://stellasdeutsch-dev.github.io/stellas-demo/og.png"}]

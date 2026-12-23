@@ -1,8 +1,8 @@
 1:"$Sreact.fragment"
-2:"/stellas-demo/_next/static/chunks/01_795soxd_62.js"
-3:"/stellas-demo/_next/static/chunks/1z3kf6rvh31-y.js"
-4:"/stellas-demo/_next/static/chunks/3opnmx6myt6d_.js"
-5:"/stellas-demo/_next/static/chunks/44yjwb-r5m_p4.js"
+2:"/stellas-demo/_next/static/chunks/441en-bm2hag7.js"
+3:"/stellas-demo/_next/static/chunks/0qzywfngz-fsl.js"
+4:"/stellas-demo/_next/static/chunks/0gnxo17ouvyhl.js"
+5:"/stellas-demo/_next/static/chunks/1ecujyrwpuozb.js"
 6:I[32818,["$2","$3","$4","$5"],"TimeTracker"]
 7:I[47168,["$2","$3","$4","$5"],"LiveProvider"]
 8:I[77511,["$2","$3","$4","$5"],"default"]
@@ -11,9 +11,9 @@ a:I[58298,["$2","$3","$4","$5","$9"],"default"]
 b:I[82787,["$2","$3","$4","$5"],"default"]
 c:I[64482,["$2","$3","$4","$5"],""]
 d:I[45844,["$2","$3","$4","$5"],"SiteSearch"]
-18:"/stellas-demo/_next/static/chunks/10whc6571vs1u.js"
-19:"/stellas-demo/_next/static/chunks/1ia-xk5q4kmim.js"
-1a:"/stellas-demo/_next/static/chunks/18xzczm6sju71.js"
+18:"/stellas-demo/_next/static/chunks/0ze9xb2t81h2h.js"
+19:"/stellas-demo/_next/static/chunks/0fw9jbqk9x4lr.js"
+1a:"/stellas-demo/_next/static/chunks/2_-62zhylf8_r.js"
 1b:I[343,["$2","$3","$4","$5","$18","$19","$1a"],"GuideView"]
 22:"ViewportBoundary"
 23:I[26441,["$2","$3","$4","$5"],"$22"]
@@ -21,24 +21,22 @@ d:I[45844,["$2","$3","$4","$5"],"SiteSearch"]
 25:I[26441,["$2","$3","$4","$5"],"$24"]
 26:"$Sreact.suspense"
 :HL["/stellas-demo/_next/static/chunks/1-g1bichyt2uf.css","style"]
-:HL["/stellas-demo/_next/static/chunks/2h1v57pmg80rl.css","style"]
+:HL["/stellas-demo/_next/static/chunks/07_lr4c19xzp3.css","style"]
 f:X
 12:X
 12:C
-1c:T15c6,<div class="guide-media"><a href="https://gemini.google.com/share/6d76129e755e" target="_blank" rel="noopener noreferrer">Разбор в чате Gemini</a></div>
+1c:T168c,<div class="guide-media"><a href="https://gemini.google.com/share/6d76129e755e" target="_blank" rel="noopener noreferrer">Разбор в чате Gemini</a></div>
 
-
-
-<h2>Как длинное предложение превратить в «одно умное слово»</h2>
-<p><b>Nominalisierung</b> — секрет компактного академического письма</p>
+<h2>Как длинное предложение превратить в “одно умное слово”</h2>
+<p><b>Nominalisierung</b> - секрет компактного академического письма</p>
 <hr>
-<p>В немецком можно целое предложение с глаголом превратить в <b>одно существительное с «хвостом»</b>. Это любят в официальных текстах, научных статьях и на C1–C2 экзаменах.</p>
-<p>➕ Плюсы: текст короче, стиль — серьёзнее.</p>
-<p>➖ Минус: в устной речи почти не используют — звучит слишком формально.</p>
+<p>В немецком можно целое предложение с глаголом превратить в <b>одно существительное с “хвостом”</b>. Это любят в официальных текстах, научных статьях и на C1–C2 экзаменах.</p>
+<p>Плюсы: текст короче, стиль, серьёзнее.</p>
+<p>Минус: в устной речи почти не используют, звучит слишком формально.</p>
 <hr>
 <h2>1. Nominalisierung von <b>Infinitivsätzen</b></h2>
 <p><b>Инфинитив + zu</b> → существительное.</p>
-<div class="guide-table"><table>
+<div class="guide-table" tabindex="0" role="region" aria-label="Таблица"><table>
 <thead>
 <tr>
 <th>Verbalstil</th>
@@ -54,11 +52,11 @@ f:X
 <td>Er plant <b>eine Arbeit im Ausland</b>.</td>
 </tr>
 </tbody></table></div>
-<p>💡 Важно: инфинитив → глагол без окончания + подходящий суффикс (<b>-ung</b>, <b>-en</b>) или готовое Nomen.</p>
+<p>Важно: инфинитив → глагол без окончания + подходящий суффикс (<b>-ung</b>, <b>-en</b>) или готовое Nomen.</p>
 <hr>
 <h2>2. Nominalisierung von <b>Hauptsätzen</b></h2>
 <p>Целое предложение превращаем в абстрактное существительное.</p>
-<div class="guide-table"><table>
+<div class="guide-table" tabindex="0" role="region" aria-label="Таблица"><table>
 <thead>
 <tr>
 <th>Hauptsatz</th>
@@ -74,11 +72,11 @@ f:X
 <td><b>Die gegenseitige Hilfe der Schüler</b> war beeindruckend.</td>
 </tr>
 </tbody></table></div>
-<p>💡 Чаще всего глагол заменяется на <b>-ung</b>-форму (<i>kommen → das Kommen</i>, <i>helfen → die Hilfe</i>).</p>
+<p>Чаще всего глагол заменяется на <b>-ung</b>-форму (<i>kommen → das Kommen</i>, <i>helfen → die Hilfe</i>).</p>
 <hr>
 <h2>3. Nominalisierung von <b>Nebensätzen</b></h2>
 <p>Работает с <b>dass-, weil-, wenn-, obwohl-</b> и др.</p>
-<div class="guide-table"><table>
+<div class="guide-table" tabindex="0" role="region" aria-label="Таблица"><table>
 <thead>
 <tr>
 <th>Nebensatz</th>
@@ -98,7 +96,7 @@ f:X
 <td><b>Trotz des Regens</b> gingen wir spazieren.</td>
 </tr>
 </tbody></table></div>
-<p>💡 При замене часто используют:</p>
+<p>При замене часто используют:</p>
 <ul>
 <li><b>wegen / trotz + Genitiv</b></li>
 <li><b>aufgrund + Genitiv</b></li>
@@ -106,7 +104,7 @@ f:X
 </ul>
 <hr>
 <h2>Таблица-тренажёр: Verbalstil → Nominalstil</h2>
-<div class="guide-table"><table>
+<div class="guide-table" tabindex="0" role="region" aria-label="Таблица"><table>
 <thead>
 <tr>
 <th>Verbalstil</th>
@@ -135,17 +133,13 @@ f:X
 <pre><code>[Verb/ganzer Satz] → [passendes Nomen + Attribute]
 </code></pre>
 <hr>
-<p><b>В живом языке</b></p>
+<p><b>В живом языке</b></p>
 <ul>
 <li>Разговорно: <i>Ich will im Ausland arbeiten.</i></li>
 <li>Формально: <i>Mein Wunsch nach einer Arbeit im Ausland.</i></li>
 </ul>
 <h2>Видео</h2>
 <div class="guide-media"><a href="https://youtu.be/JR1lm8JgfeE?si=ki9M8DQeUrzhsXs4" target="_blank" rel="noopener noreferrer">Смотреть видео на YouTube</a></div>
-
-
-
-
 
 <h2>Упражнение: Verbalstil → Nominalstil</h2>
 <p>Преобразуй предложения в <b>Nominalstil</b>.</p>
@@ -157,34 +151,34 @@ f:X
 <li>Obwohl es regnete, gingen wir joggen.</li>
 </ol>
 <hr>
-<h3>✅ Ответы и пояснения</h3><details><summary>Показать ответы</summary>
+<h3>Ответы и пояснения</h3><details><summary>Показать ответы</summary>
 <ol>
 <li><b>Ihr Wunsch nach einer Arbeit in Deutschland</b><p>
-<i>(глагол + инфинитив → существительное с «Wunsch»)</i>
+<i>(глагол + инфинитив → существительное с “Wunsch”)</i>
 </p></li>
 <li><b>Unser Beschluss zum Start des Projekts</b><p>
-<i>(глагол «beschließen» → Nomen «Beschluss»)</i>
+<i>(глагол “beschließen” → Nomen “Beschluss”)</i>
 </p></li>
 <li><b>Seine Krankheit verhinderte sein Kommen</b> / <b>Wegen seiner Krankheit konnte er nicht kommen</b><p>
-<i>(причина → «wegen + Genitiv» или существительное)</i>
+<i>(причина → “wegen + Genitiv” или существительное)</i>
 </p></li>
 <li><b>Das Bestehen der Prüfung durch alle Teilnehmer</b><p>
-<i>(глагол «bestehen» → Nomen «das Bestehen»)</i>
+<i>(глагол “bestehen” → Nomen “das Bestehen”)</i>
 </p></li>
 <li><b>Trotz des Regens gingen wir joggen</b><p>
-<i>(уступка → «trotz + Genitiv»)</i>
+<i>(уступка → “trotz + Genitiv”)</i>
 </p></li>
 </ol>
-</details>17:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[["$","$L1b",null,{"id":"g-165","guide":{"title":"Субстантивация инфинитивных и придаточных предложений","kind":"grammar","level":"C1","html":"$1c","materials":[],"meta":"Недели 67–70"}}],["$L1d","$L1e","$L1f"],"$L20"]}],"p":"$@21","v":null,"s":"$f"}}]]
+</details>17:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[["$","$L1b",null,{"id":"g-165","guide":{"title":"Субстантивация инфинитивных и придаточных предложений","kind":"grammar","level":"C1","html":"$1c","materials":[],"meta":"Недели 67–70"},"next":{"title":"Doppelte Verneinung: двойное отрицание","href":"/guide/view/g-166"}}],["$L1d","$L1e","$L1f"],"$L20"]}],"p":"$@21","v":null,"s":"$f"}}]]
 15:[["children",{"s":{"n":"id","t":"d","k":"g-165","s":[]},"h":96,"d":{"r":["$","$1","c",{"children":[null,["$","$L8",null,{"parallelRouterKey":"children","template":["$","$Lb",null,{}]}]]}],"p":"$@16","v":"$12","s":"$f"},"c":"$Q17"}]]
 13:[["children",{"s":"view","h":96,"d":{"r":["$","$1","c",{"children":[null,["$","$L8",null,{"parallelRouterKey":"children","template":["$","$Lb",null,{}]}]]}],"p":"$@14","v":"$12","s":"$f"},"c":"$Q15"}]]
 10:[["children",{"s":"guide","h":96,"d":{"r":["$","$1","c",{"children":[null,["$","$L8",null,{"parallelRouterKey":"children","template":["$","$Lb",null,{}]}]]}],"p":"$@11","v":"$12","s":"$f"},"c":"$Q13"}]]
-0:{"t":{"t":{"s":"","h":80,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/stellas-demo/_next/static/chunks/1-g1bichyt2uf.css","precedence":"next"}],["$","link","1",{"rel":"stylesheet","href":"/stellas-demo/_next/static/chunks/2h1v57pmg80rl.css","precedence":"next"}],["$","script","script-0",{"src":"/stellas-demo/_next/static/chunks/01_795soxd_62.js","async":true}],["$","script","script-1",{"src":"/stellas-demo/_next/static/chunks/1z3kf6rvh31-y.js","async":true}],["$","script","script-2",{"src":"/stellas-demo/_next/static/chunks/3opnmx6myt6d_.js","async":true}],["$","script","script-3",{"src":"/stellas-demo/_next/static/chunks/44yjwb-r5m_p4.js","async":true}]],["$","html",null,{"lang":"ru","data-brand":"stellas","children":["$","body",null,{"children":[["$","$L6",null,{}],["$","$L7",null,{"children":["$","$L8",null,{"parallelRouterKey":"children","error":"$a","errorStyles":[],"errorScripts":[["$","script","script-0",{"src":"/stellas-demo/_next/static/chunks/3zs1iga1tih_5.js","async":true}]],"template":["$","$Lb",null,{}],"notFound":[["$","div",null,{"className":"relative flex min-h-dvh flex-col items-center justify-center gap-16 px-16 py-24","children":[["$","div",null,{"aria-hidden":true,"className":"fixed inset-0 -z-10 bg-(image:--gradient-app)"}],["$","main",null,{"className":"flex w-full max-w-(--grid-narrow) flex-col gap-16","children":[["$","div",null,{"className":"flex flex-wrap items-center justify-between gap-12","children":[["$","span",null,{"className":"flex items-center gap-12","children":[["$","span",null,{"aria-hidden":true,"className":"flex size-[30px] shrink-0 items-center justify-center rounded-sm bg-accent text-small-strong text-on-accent","children":"S"}],["$","span",null,{"className":"text-body-strong","children":"Stellas"}]]}],null]}],["$","section",null,{"className":"flex min-w-0 flex-col gap-12 rounded-lg p-20 md:p-24 bg-surface shadow-[inset_0_0_0_1px_var(--border-card)]","children":[["$","div",null,{"className":"flex flex-col gap-8","children":["$undefined",["$","h1",null,{"className":"text-h1","children":"Такой страницы нет"}],false,["$","p",null,{"className":"card-description text-body text-secondary","children":"Возможно, ссылка устарела."}]]}],["$","$Lc",null,{"href":"/plan","className":"inline-flex h-[46px] items-center justify-center gap-8 rounded-button text-center text-body-strong transition-[color,background-color,scale] active:scale-[0.97] btn-primary bg-accent px-20 text-on-accent hover:bg-accent-hover w-full","children":["$undefined","К плану"]}]]}]]}]]}],[]]}]}],["$","$Ld",null,{}]]}]}]]}],"p":"$@e","v":null,"s":"$f"},"c":"$Q10"},"h":{"r":["$","$1","h",{"children":[null,["$","$L23",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1, viewport-fit=cover"}]]}],["$","$L25",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$26",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Субстантивация инфинитивных и придаточных предложений, C1 · Stellas"}],["$","meta","1",{"name":"description","content":"Субстантивация инфинитивных и придаточных предложений: разбор темы уровня C1 с примерами и проверкой. Немецкий для русскоязычных."}],["$","meta","2",{"name":"robots","content":"noindex, nofollow"}],["$","link","3",{"rel":"canonical","href":"https://stellasdeutsch-dev.github.io/stellas-demo/guide/view/g-165/"}],["$","meta","4",{"property":"og:title","content":"Субстантивация инфинитивных и придаточных предложений, C1 · Stellas"}],["$","meta","5",{"property":"og:description","content":"Субстантивация инфинитивных и придаточных предложений: разбор темы уровня C1 с примерами и проверкой. Немецкий для русскоязычных."}],["$","meta","6",{"property":"og:url","content":"https://stellasdeutsch-dev.github.io/stellas-demo/guide/view/g-165/"}],["$","meta","7",{"property":"og:image","content":"https://stellasdeutsch-dev.github.io/stellas-demo/og.png"}],["$","meta","8",{"property":"og:image:width","content":"1200"}],["$","meta","9",{"property":"og:image:height","content":"630"}],["$","meta","10",{"property":"og:image:alt","content":"Stellas"}],["$","meta","11",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","12",{"name":"twitter:title","content":"Субстантивация инфинитивных и придаточных предложений, C1 · Stellas"}],"$L27","$L28","$L29","$L2a","$L2b","$L2c","$L2d","$L2e"]}]}],null]}],null]}],"p":"$@2f","v":null,"s":"$f"}},"a":"$@30","u":"$@31","b":"O3UoYSt4Cok-hs8TSqFBY"}
+0:{"t":{"t":{"s":"","h":80,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/stellas-demo/_next/static/chunks/1-g1bichyt2uf.css","precedence":"next"}],["$","link","1",{"rel":"stylesheet","href":"/stellas-demo/_next/static/chunks/07_lr4c19xzp3.css","precedence":"next"}],["$","script","script-0",{"src":"/stellas-demo/_next/static/chunks/441en-bm2hag7.js","async":true}],["$","script","script-1",{"src":"/stellas-demo/_next/static/chunks/0qzywfngz-fsl.js","async":true}],["$","script","script-2",{"src":"/stellas-demo/_next/static/chunks/0gnxo17ouvyhl.js","async":true}],["$","script","script-3",{"src":"/stellas-demo/_next/static/chunks/1ecujyrwpuozb.js","async":true}]],["$","html",null,{"lang":"ru","data-brand":"stellas","children":["$","body",null,{"children":[["$","$L6",null,{}],["$","$L7",null,{"children":["$","$L8",null,{"parallelRouterKey":"children","error":"$a","errorStyles":[],"errorScripts":[["$","script","script-0",{"src":"/stellas-demo/_next/static/chunks/3zs1iga1tih_5.js","async":true}]],"template":["$","$Lb",null,{}],"notFound":[["$","div",null,{"className":"relative flex min-h-dvh flex-col items-center justify-center gap-16 px-16 py-24","children":[["$","div",null,{"aria-hidden":true,"className":"fixed inset-0 -z-10 bg-(image:--gradient-app)"}],["$","main",null,{"className":"flex w-full max-w-(--grid-narrow) flex-col gap-16","children":[["$","div",null,{"className":"flex flex-wrap items-center justify-between gap-12","children":[["$","span",null,{"className":"flex items-center gap-12","children":[["$","span",null,{"aria-hidden":true,"className":"flex size-[30px] shrink-0 items-center justify-center rounded-sm bg-accent text-small-strong text-on-accent","children":"S"}],["$","span",null,{"className":"text-body-strong","children":"Stellas"}]]}],null]}],["$","section",null,{"className":"flex min-w-0 flex-col gap-12 rounded-lg p-20 md:p-24 bg-surface shadow-[inset_0_0_0_1px_var(--border-card)]","children":[["$","div",null,{"className":"flex flex-col gap-8","children":["$undefined",["$","h1",null,{"className":"text-h1","children":"Такой страницы нет"}],false,["$","p",null,{"className":"card-description text-body text-secondary","children":"Возможно, ссылка устарела."}]]}],["$","$Lc",null,{"href":"/plan","className":"inline-flex h-[46px] items-center justify-center gap-8 rounded-button text-center text-body-strong transition-[color,background-color,scale] active:scale-[0.97] btn-primary bg-accent px-20 text-on-accent hover:bg-accent-hover w-full","children":["$undefined","К плану"]}]]}]]}]]}],[]]}]}],["$","$Ld",null,{}]]}]}]]}],"p":"$@e","v":null,"s":"$f"},"c":"$Q10"},"h":{"r":["$","$1","h",{"children":[null,["$","$L23",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1, viewport-fit=cover"}]]}],["$","$L25",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$26",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Субстантивация инфинитивных и придаточных предложений, C1 · Stellas"}],["$","meta","1",{"name":"description","content":"Субстантивация инфинитивных и придаточных предложений: разбор темы уровня C1 с примерами и проверкой. Немецкий для русскоязычных."}],["$","meta","2",{"name":"robots","content":"noindex, nofollow"}],["$","link","3",{"rel":"canonical","href":"https://stellasdeutsch-dev.github.io/stellas-demo/guide/view/g-165/"}],["$","meta","4",{"property":"og:title","content":"Субстантивация инфинитивных и придаточных предложений, C1 · Stellas"}],["$","meta","5",{"property":"og:description","content":"Субстантивация инфинитивных и придаточных предложений: разбор темы уровня C1 с примерами и проверкой. Немецкий для русскоязычных."}],["$","meta","6",{"property":"og:url","content":"https://stellasdeutsch-dev.github.io/stellas-demo/guide/view/g-165/"}],["$","meta","7",{"property":"og:image","content":"https://stellasdeutsch-dev.github.io/stellas-demo/og.png"}],["$","meta","8",{"property":"og:image:width","content":"1200"}],["$","meta","9",{"property":"og:image:height","content":"630"}],["$","meta","10",{"property":"og:image:alt","content":"Stellas"}],["$","meta","11",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","12",{"name":"twitter:title","content":"Субстантивация инфинитивных и придаточных предложений, C1 · Stellas"}],"$L27","$L28","$L29","$L2a","$L2b","$L2c","$L2d","$L2e"]}]}],null]}],null]}],"p":"$@2f","v":null,"s":"$f"}},"a":"$@30","u":"$@31","b":"2mFw7GLoQcn6nN4eLVKc-"}
 32:I[26441,["$2","$3","$4","$5"],"OutletBoundary"]
 34:I[5634,["$2","$3","$4","$5"],"IconMark"]
-1d:["$","script","script-0",{"src":"/stellas-demo/_next/static/chunks/10whc6571vs1u.js","async":true}]
-1e:["$","script","script-1",{"src":"/stellas-demo/_next/static/chunks/1ia-xk5q4kmim.js","async":true}]
-1f:["$","script","script-2",{"src":"/stellas-demo/_next/static/chunks/18xzczm6sju71.js","async":true}]
+1d:["$","script","script-0",{"src":"/stellas-demo/_next/static/chunks/0ze9xb2t81h2h.js","async":true}]
+1e:["$","script","script-1",{"src":"/stellas-demo/_next/static/chunks/0fw9jbqk9x4lr.js","async":true}]
+1f:["$","script","script-2",{"src":"/stellas-demo/_next/static/chunks/2_-62zhylf8_r.js","async":true}]
 20:["$","$L32",null,{"children":["$","$26",null,{"name":"Next.MetadataOutlet","children":"$@33"}]}]
 27:["$","meta","13",{"name":"twitter:description","content":"Субстантивация инфинитивных и придаточных предложений: разбор темы уровня C1 с примерами и проверкой. Немецкий для русскоязычных."}]
 28:["$","meta","14",{"name":"twitter:image","content":"https://stellasdeutsch-dev.github.io/stellas-demo/og.png"}]

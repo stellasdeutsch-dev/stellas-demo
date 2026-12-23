@@ -1,8 +1,8 @@
 1:"$Sreact.fragment"
-2:"/stellas-demo/_next/static/chunks/01_795soxd_62.js"
-3:"/stellas-demo/_next/static/chunks/1z3kf6rvh31-y.js"
-4:"/stellas-demo/_next/static/chunks/3opnmx6myt6d_.js"
-5:"/stellas-demo/_next/static/chunks/44yjwb-r5m_p4.js"
+2:"/stellas-demo/_next/static/chunks/441en-bm2hag7.js"
+3:"/stellas-demo/_next/static/chunks/0qzywfngz-fsl.js"
+4:"/stellas-demo/_next/static/chunks/0gnxo17ouvyhl.js"
+5:"/stellas-demo/_next/static/chunks/1ecujyrwpuozb.js"
 6:I[32818,["$2","$3","$4","$5"],"TimeTracker"]
 7:I[47168,["$2","$3","$4","$5"],"LiveProvider"]
 8:I[77511,["$2","$3","$4","$5"],"default"]
@@ -11,204 +11,42 @@ a:I[58298,["$2","$3","$4","$5","$9"],"default"]
 b:I[82787,["$2","$3","$4","$5"],"default"]
 c:I[64482,["$2","$3","$4","$5"],""]
 d:I[45844,["$2","$3","$4","$5"],"SiteSearch"]
-18:"/stellas-demo/_next/static/chunks/10whc6571vs1u.js"
-19:"/stellas-demo/_next/static/chunks/1ia-xk5q4kmim.js"
-1a:"/stellas-demo/_next/static/chunks/18xzczm6sju71.js"
+18:"/stellas-demo/_next/static/chunks/0ze9xb2t81h2h.js"
+19:"/stellas-demo/_next/static/chunks/0fw9jbqk9x4lr.js"
+1a:"/stellas-demo/_next/static/chunks/2_-62zhylf8_r.js"
 1b:I[343,["$2","$3","$4","$5","$18","$19","$1a"],"GuideView"]
-22:"ViewportBoundary"
+1c:I[26441,["$2","$3","$4","$5"],"OutletBoundary"]
+1d:"$Sreact.suspense"
+20:"ViewportBoundary"
+21:I[26441,["$2","$3","$4","$5"],"$20"]
+22:"MetadataBoundary"
 23:I[26441,["$2","$3","$4","$5"],"$22"]
-24:"MetadataBoundary"
-25:I[26441,["$2","$3","$4","$5"],"$24"]
-26:"$Sreact.suspense"
 :HL["/stellas-demo/_next/static/chunks/1-g1bichyt2uf.css","style"]
-:HL["/stellas-demo/_next/static/chunks/2h1v57pmg80rl.css","style"]
+:HL["/stellas-demo/_next/static/chunks/07_lr4c19xzp3.css","style"]
 f:X
 12:X
 12:C
-1c:T245b,<div class="guide-media"><a href="https://gemini.google.com/share/0d4dc04d8bf7" target="_blank" rel="noopener noreferrer">Разбор в чате Gemini</a></div>
-
-
-
-<p><b>НЕ ПРОСТО „НЕ“!</b></p>
-<p>Как НЕМЦЫ образуют отрицательные прилагательные и говорят НЕТ стильно 💅</p>
-<p>Забудь школьное &quot;nicht + прилагательное&quot;. У немцев есть целый АРСЕНАЛ способов сказать, что <b>что-то не так</b>. В этом посте ты узнаешь:</p>
-<ul>
-<li>
-Как отрицать с помощью приставок 
-</li>
-<li>
-Где уместны суффиксы 🚫
-</li>
-<li>
-Чем <b>uninteressant</b> отличается от <b>desinteressiert</b>
-</li>
-<li>
-Почему <b>sinnlos</b> — это не "без греха" 😅
-</li>
-</ul>
-
-<hr>
-<h2>1. <b>ПРИСТАВКИ</b>, которые встраиваются в ДНК слова</h2>
-<p>Они добавляют перед корнем, и — бац! — уже антоним:</p>
-<div class="guide-table"><table> <tr> <td> 🔗 Приставка </td> <td> Значение </td> <td> 💬 Пример </td> </tr> <tr> <td> <b>a-</b> </td> <td> не- (как «a-typical») </td> <td> <i>atypisch</i> — нетипичный </td> </tr> <tr> <td> <b>des-</b> </td> <td> разрушение, лишение </td> <td> <i>desillusioniert</i> — разочарованный </td> </tr> <tr> <td> <b>ir-</b> </td> <td> противоположность </td> <td> <i>irrelevant</i> — неактуальный </td> </tr> <tr> <td> <b>miss-</b> </td> <td> ошибка, неправильность </td> <td> <i>missverständlich</i> — вводящий в заблуждение </td> </tr> <tr> <td> <b>non-</b> </td> <td> нет, отсутствие </td> <td> <i>nonverbal</i> — невербальный </td> </tr> <tr> <td> <b>un-</b> </td> <td> самый частый антониматор </td> <td> <i>unfreundlich</i> — недружелюбный </td> </tr> </table></div>
-
-
-
-<hr>
-<h3>🔥 2. <b>СУФФИКСЫ</b>, которые шепчут: &quot;без…&quot;</h3>
-<p>💡 Чаще всего — <b>-los</b>: передаёт идею <i>отсутствия чего-то важного</i></p>
-<div class="guide-table"><table> <tr> <td> 📎 Слово </td> <td> 📖 Значение </td> </tr> <tr> <td> <i>hilflos</i> </td> <td> беспомощный </td> </tr> <tr> <td> <i>arbeitslos</i> </td> <td> безработный </td> </tr> <tr> <td> <i>humorlos</i> </td> <td> без чувства юмора </td> </tr> <tr> <td> <i>sinnlos</i> </td> <td> бессмысленный </td> </tr> <tr> <td> <i>verantwortungslos</i> </td> <td> безответственный </td> </tr> </table></div>
-
-
-
-<p>💡 Простой шаблон:</p>
-<blockquote>
-<p>[существительное] + -los = без этого</p>
-</blockquote>
-<p><i>Hilfe (помощь) → hilflos (без помощи)</i></p>
-<hr>
-<h3>🚨 3. НЕ ВСЕ ОДИНАКОВО ОТРИЦАТЕЛЬНЫ</h3>
-<p>Некоторые пары выглядят похоже, но по смыслу – совсем разные звери:</p>
-<div class="guide-table"><table> <tr> <td> ❗️Слово </td> <td> 🎯 Значение </td> </tr> <tr> <td> <i>uninteressant</i> </td> <td> просто неинтересный </td> </tr> <tr> <td> <i>desinteressiert</i> </td> <td> равнодушный, отрешённый </td> </tr> <tr> <td> <i>hilflos</i> </td> <td> беспомощный </td> </tr> <tr> <td> <i>hilfsbedürftig</i> </td> <td> нуждающийся в помощи </td> </tr> </table></div>
-
-
-
-<hr>
-<h3>ПОДКАЧАЙ СЛОВАРНЫЙ ЗАПАС</h3>
-<p>Вот топ 🔝 универсальных негативных прилагательных, чтобы впечатлить любого преподавателя или нативчика:</p>
-<div class="guide-table"><table> <tr> <td> Слово </td> <td> Перевод </td> </tr> <tr> <td> <i>ungerecht</i> </td> <td> несправедливый </td> </tr> <tr> <td> <i>unhöflich</i> </td> <td> невежливый </td> </tr> <tr> <td> <i>instabil</i> </td> <td> нестабильный </td> </tr> <tr> <td> <i>intolerant</i> </td> <td> нетерпимый </td> </tr> <tr> <td> <i>irreparabel</i> </td> <td> непоправимый </td> </tr> <tr> <td> <i>unglaublich</i> </td> <td> невероятный (но в хорошем смысле!) </td> </tr> </table></div>
-
-
-
-<hr>
-<h3>💡 ВИЖН ПО ПРОСТОМУ</h3>
-<div class="guide-table"><table> <tr> <td> 🔧 Структура </td> <td> 🛠 Пример </td> <td> 💥 Значение </td> </tr> <tr> <td> <b>un-</b> + прилагательное </td> <td> <i>unmöglich</i> </td> <td> невозможный </td> </tr> <tr> <td> <b>-los</b> после корня </td> <td> <i>wertlos</i> </td> <td> бесполезный, ничего не стоит </td> </tr> <tr> <td> <b>a-/in-/ir-/des-</b> </td> <td> <i>asozial, irrelevant, desinteressiert</i> </td> <td> антисоциальный, неважный, без интереса </td> </tr> </table></div>
-
-
-
-<hr>
-<h3>🚀 БОНУС: ОТРИЦАТЕЛЬНЫЕ ПРЕДЛОЖЕНИЯ ПО-ГЕНИАЛЬНОМУ</h3>
-<p>Ты ведь не всегда хочешь сказать просто &quot;нет&quot;? Вот тебе КОМБО-ХОДЫ:</p>
-<div class="guide-table"><table> <tr> <td> Конструкция </td> <td> Пример </td> </tr> <tr> <td> <b>nicht …, sondern …</b> </td> <td> <i>Nicht ich, sondern er hat das gemacht.</i> </td> </tr> <tr> <td> <b>weder … noch …</b> </td> <td> <i>Ich mag weder Kaffee noch Tee.</i> </td> </tr> <tr> <td> <b>ohne … zu + Inf.</b> </td> <td> <i>Sie ging, ohne sich zu verabschieden.</i> </td> </tr> <tr> <td> <b>außer + Dativ</b> </td> <td> <i>Alle kamen pünktlich, außer dem Chef.</i> </td> </tr> </table></div>
-
-
-
-<hr>
-<h3>Видео</h3>
-<div class="guide-media"><a href="https://www.youtube.com/watch?v=wSTSaIB0Kcg" target="_blank" rel="noopener noreferrer">Смотреть видео на YouTube</a></div>
-
-
-
-
-
-<h3>Упражнения</h3>
-<div class="guide-media"><a href="https://ifu-institut.at/ru/online-lernen/grammatik/deutsch-grammatik-a2-thema-30" target="_blank" rel="noopener noreferrer">ifu-institut.at</a></div>
-
-
-
-
-
-<h3>УПРАЖНЕНИЕ. Отрицательные прилагательные в деле</h3>
-<p><b>Задание:</b></p>
-<p>Выбери ПРАВИЛЬНЫЙ вариант. Где нужно, обрати внимание, приставка это или суффикс и меняется ли смысл слова.</p>
-<ol>
-<li>Der Film war total ___ (интересный).<p>
-a) desinteressiert
-</p>
-
-<p>
-b) uninteressant
-</p></li>
-<li>Das war eine ___ Entscheidung. Niemand versteht sie.<p>
-a) sinnvolle
-</p>
-
-<p>
-b) sinnlose
-</p></li>
-<li>Er hat die Aufgabe erklärt, aber es war sehr ___.<p>
-a) missverständlich
-</p>
-
-<p>
-b) unverständlich
-</p></li>
-<li>Sie wirkt nicht kalt, sondern einfach ___.<p>
-a) uninteressant
-</p>
-
-<p>
-b) desinteressiert
-</p></li>
-<li>Ohne Hilfe war er völlig ___.<p>
-a) hilfsbedürftig
-</p>
-
-<p>
-b) hilflos
-</p></li>
-<li>Dieses Problem ist ___. Man kann nichts mehr tun.<p>
-a) irreparabel
-</p>
-
-<p>
-b) instabil
-</p></li>
-</ol>
-<hr>
-<h2>✅ ОТВЕТЫ И ОБЪЯСНЕНИЯ</h2>
-<p><b>1) b) uninteressant</b></p>
-<p>Речь о фильме. Он просто неинтересный.</p>
-<p><i>desinteressiert</i> используется ТОЛЬКО про людей и их отношение.</p>
-<p><b>2) b) sinnlose</b></p>
-<p><i>sinnlos</i> = без смысла. Суффикс -los показывает отсутствие чего-то важного.</p>
-<p><b>3) a) missverständlich</b></p>
-<p><i>miss-</i> = ошибка, неправильность.</p>
-<p>Объяснение есть, но оно вводит в заблуждение.</p>
-<p><i>unverständlich</i> было бы если вообще ничего не понятно.</p>
-<p><b>4) b) desinteressiert</b></p>
-<p>Опять человек.</p>
-<p><i>desinteressiert</i> = равнодушная, отрешенная.</p>
-<p><i>uninteressant</i> тут логически не подходит.</p>
-<p><b>5) b) hilflos</b></p>
-<p><i>hilflos</i> = без помощи, беспомощный.</p>
-<p><i>hilfsbedürftig</i> означает нуждающийся в помощи, но не обязательно беспомощный.</p>
-<p><b>6) a) irreparabel</b></p>
-<p><i>irreparabel</i> = непоправимый.</p>
-<p><i>instabil</i> = нестабильный, это про состояние, а не про невозможность исправить.</p>
-<hr>
-<h3>🔑 КОРОТКОЕ ПРАВИЛО, ЧТОБЫ НЕ ТУПИТЬ</h3>
-<ul>
-<li><b>un-</b> чаще просто антоним</li>
-<li><b>des-</b> часто про потерю интереса, состояния</li>
-<li><b>miss-</b> всегда про ошибку</li>
-<li><b>los</b> = без этого, ноль, пусто</li>
-</ul>17:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[["$","$L1b",null,{"id":"g-113","guide":{"title":"Отрицание приставками и суффиксами","kind":"grammar","level":"B2","html":"$1c","materials":[],"meta":"Недели 29–32"}}],["$L1d","$L1e","$L1f"],"$L20"]}],"p":"$@21","v":null,"s":"$f"}}]]
+17:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[["$","$L1b",null,{"id":"g-113","guide":{"title":"Отрицание приставками и суффиксами","kind":"grammar","level":"B2","url":"https://stellasdeutsch-dev.github.io/stellas-guides/b2-negation-praefixe/lesson/","materials":[],"meta":"Недели 29–32"},"next":{"title":"Модальные частицы","href":"/guide/view/g-114"}}],[["$","script","script-0",{"src":"/stellas-demo/_next/static/chunks/0ze9xb2t81h2h.js","async":true}],["$","script","script-1",{"src":"/stellas-demo/_next/static/chunks/0fw9jbqk9x4lr.js","async":true}],["$","script","script-2",{"src":"/stellas-demo/_next/static/chunks/2_-62zhylf8_r.js","async":true}]],["$","$L1c",null,{"children":["$","$1d",null,{"name":"Next.MetadataOutlet","children":"$@1e"}]}]]}],"p":"$@1f","v":null,"s":"$f"}}]]
 15:[["children",{"s":{"n":"id","t":"d","k":"g-113","s":[]},"h":96,"d":{"r":["$","$1","c",{"children":[null,["$","$L8",null,{"parallelRouterKey":"children","template":["$","$Lb",null,{}]}]]}],"p":"$@16","v":"$12","s":"$f"},"c":"$Q17"}]]
 13:[["children",{"s":"view","h":96,"d":{"r":["$","$1","c",{"children":[null,["$","$L8",null,{"parallelRouterKey":"children","template":["$","$Lb",null,{}]}]]}],"p":"$@14","v":"$12","s":"$f"},"c":"$Q15"}]]
 10:[["children",{"s":"guide","h":96,"d":{"r":["$","$1","c",{"children":[null,["$","$L8",null,{"parallelRouterKey":"children","template":["$","$Lb",null,{}]}]]}],"p":"$@11","v":"$12","s":"$f"},"c":"$Q13"}]]
-0:{"t":{"t":{"s":"","h":80,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/stellas-demo/_next/static/chunks/1-g1bichyt2uf.css","precedence":"next"}],["$","link","1",{"rel":"stylesheet","href":"/stellas-demo/_next/static/chunks/2h1v57pmg80rl.css","precedence":"next"}],["$","script","script-0",{"src":"/stellas-demo/_next/static/chunks/01_795soxd_62.js","async":true}],["$","script","script-1",{"src":"/stellas-demo/_next/static/chunks/1z3kf6rvh31-y.js","async":true}],["$","script","script-2",{"src":"/stellas-demo/_next/static/chunks/3opnmx6myt6d_.js","async":true}],["$","script","script-3",{"src":"/stellas-demo/_next/static/chunks/44yjwb-r5m_p4.js","async":true}]],["$","html",null,{"lang":"ru","data-brand":"stellas","children":["$","body",null,{"children":[["$","$L6",null,{}],["$","$L7",null,{"children":["$","$L8",null,{"parallelRouterKey":"children","error":"$a","errorStyles":[],"errorScripts":[["$","script","script-0",{"src":"/stellas-demo/_next/static/chunks/3zs1iga1tih_5.js","async":true}]],"template":["$","$Lb",null,{}],"notFound":[["$","div",null,{"className":"relative flex min-h-dvh flex-col items-center justify-center gap-16 px-16 py-24","children":[["$","div",null,{"aria-hidden":true,"className":"fixed inset-0 -z-10 bg-(image:--gradient-app)"}],["$","main",null,{"className":"flex w-full max-w-(--grid-narrow) flex-col gap-16","children":[["$","div",null,{"className":"flex flex-wrap items-center justify-between gap-12","children":[["$","span",null,{"className":"flex items-center gap-12","children":[["$","span",null,{"aria-hidden":true,"className":"flex size-[30px] shrink-0 items-center justify-center rounded-sm bg-accent text-small-strong text-on-accent","children":"S"}],["$","span",null,{"className":"text-body-strong","children":"Stellas"}]]}],null]}],["$","section",null,{"className":"flex min-w-0 flex-col gap-12 rounded-lg p-20 md:p-24 bg-surface shadow-[inset_0_0_0_1px_var(--border-card)]","children":[["$","div",null,{"className":"flex flex-col gap-8","children":["$undefined",["$","h1",null,{"className":"text-h1","children":"Такой страницы нет"}],false,["$","p",null,{"className":"card-description text-body text-secondary","children":"Возможно, ссылка устарела."}]]}],["$","$Lc",null,{"href":"/plan","className":"inline-flex h-[46px] items-center justify-center gap-8 rounded-button text-center text-body-strong transition-[color,background-color,scale] active:scale-[0.97] btn-primary bg-accent px-20 text-on-accent hover:bg-accent-hover w-full","children":["$undefined","К плану"]}]]}]]}]]}],[]]}]}],["$","$Ld",null,{}]]}]}]]}],"p":"$@e","v":null,"s":"$f"},"c":"$Q10"},"h":{"r":["$","$1","h",{"children":[null,["$","$L23",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1, viewport-fit=cover"}]]}],["$","$L25",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$26",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Отрицание приставками и суффиксами, B2 · Stellas"}],["$","meta","1",{"name":"description","content":"Отрицание приставками и суффиксами: разбор темы уровня B2 с примерами и проверкой. Немецкий для русскоязычных."}],["$","meta","2",{"name":"robots","content":"noindex, nofollow"}],["$","link","3",{"rel":"canonical","href":"https://stellasdeutsch-dev.github.io/stellas-demo/guide/view/g-113/"}],["$","meta","4",{"property":"og:title","content":"Отрицание приставками и суффиксами, B2 · Stellas"}],["$","meta","5",{"property":"og:description","content":"Отрицание приставками и суффиксами: разбор темы уровня B2 с примерами и проверкой. Немецкий для русскоязычных."}],["$","meta","6",{"property":"og:url","content":"https://stellasdeutsch-dev.github.io/stellas-demo/guide/view/g-113/"}],["$","meta","7",{"property":"og:image","content":"https://stellasdeutsch-dev.github.io/stellas-demo/og.png"}],["$","meta","8",{"property":"og:image:width","content":"1200"}],["$","meta","9",{"property":"og:image:height","content":"630"}],["$","meta","10",{"property":"og:image:alt","content":"Stellas"}],["$","meta","11",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","12",{"name":"twitter:title","content":"Отрицание приставками и суффиксами, B2 · Stellas"}],["$","meta","13",{"name":"twitter:description","content":"Отрицание приставками и суффиксами: разбор темы уровня B2 с примерами и проверкой. Немецкий для русскоязычных."}],"$L27","$L28","$L29","$L2a","$L2b","$L2c","$L2d"]}]}],null]}],null]}],"p":"$@2e","v":null,"s":"$f"}},"a":"$@2f","u":"$@30","b":"O3UoYSt4Cok-hs8TSqFBY"}
-31:I[26441,["$2","$3","$4","$5"],"OutletBoundary"]
-33:I[5634,["$2","$3","$4","$5"],"IconMark"]
-1d:["$","script","script-0",{"src":"/stellas-demo/_next/static/chunks/10whc6571vs1u.js","async":true}]
-1e:["$","script","script-1",{"src":"/stellas-demo/_next/static/chunks/1ia-xk5q4kmim.js","async":true}]
-1f:["$","script","script-2",{"src":"/stellas-demo/_next/static/chunks/18xzczm6sju71.js","async":true}]
-20:["$","$L31",null,{"children":["$","$26",null,{"name":"Next.MetadataOutlet","children":"$@32"}]}]
-27:["$","meta","14",{"name":"twitter:image","content":"https://stellasdeutsch-dev.github.io/stellas-demo/og.png"}]
-28:["$","meta","15",{"name":"twitter:image:alt","content":"Stellas"}]
-29:["$","meta","16",{"name":"twitter:image:width","content":"1200"}]
-2a:["$","meta","17",{"name":"twitter:image:height","content":"630"}]
-2b:["$","link","18",{"rel":"icon","href":"/stellas-demo/icon.svg"}]
-2c:["$","link","19",{"rel":"apple-touch-icon","href":"/stellas-demo/apple-touch-icon.png"}]
-2d:["$","$L33","20",{}]
+0:{"t":{"t":{"s":"","h":80,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/stellas-demo/_next/static/chunks/1-g1bichyt2uf.css","precedence":"next"}],["$","link","1",{"rel":"stylesheet","href":"/stellas-demo/_next/static/chunks/07_lr4c19xzp3.css","precedence":"next"}],["$","script","script-0",{"src":"/stellas-demo/_next/static/chunks/441en-bm2hag7.js","async":true}],["$","script","script-1",{"src":"/stellas-demo/_next/static/chunks/0qzywfngz-fsl.js","async":true}],["$","script","script-2",{"src":"/stellas-demo/_next/static/chunks/0gnxo17ouvyhl.js","async":true}],["$","script","script-3",{"src":"/stellas-demo/_next/static/chunks/1ecujyrwpuozb.js","async":true}]],["$","html",null,{"lang":"ru","data-brand":"stellas","children":["$","body",null,{"children":[["$","$L6",null,{}],["$","$L7",null,{"children":["$","$L8",null,{"parallelRouterKey":"children","error":"$a","errorStyles":[],"errorScripts":[["$","script","script-0",{"src":"/stellas-demo/_next/static/chunks/3zs1iga1tih_5.js","async":true}]],"template":["$","$Lb",null,{}],"notFound":[["$","div",null,{"className":"relative flex min-h-dvh flex-col items-center justify-center gap-16 px-16 py-24","children":[["$","div",null,{"aria-hidden":true,"className":"fixed inset-0 -z-10 bg-(image:--gradient-app)"}],["$","main",null,{"className":"flex w-full max-w-(--grid-narrow) flex-col gap-16","children":[["$","div",null,{"className":"flex flex-wrap items-center justify-between gap-12","children":[["$","span",null,{"className":"flex items-center gap-12","children":[["$","span",null,{"aria-hidden":true,"className":"flex size-[30px] shrink-0 items-center justify-center rounded-sm bg-accent text-small-strong text-on-accent","children":"S"}],["$","span",null,{"className":"text-body-strong","children":"Stellas"}]]}],null]}],["$","section",null,{"className":"flex min-w-0 flex-col gap-12 rounded-lg p-20 md:p-24 bg-surface shadow-[inset_0_0_0_1px_var(--border-card)]","children":[["$","div",null,{"className":"flex flex-col gap-8","children":["$undefined",["$","h1",null,{"className":"text-h1","children":"Такой страницы нет"}],false,["$","p",null,{"className":"card-description text-body text-secondary","children":"Возможно, ссылка устарела."}]]}],["$","$Lc",null,{"href":"/plan","className":"inline-flex h-[46px] items-center justify-center gap-8 rounded-button text-center text-body-strong transition-[color,background-color,scale] active:scale-[0.97] btn-primary bg-accent px-20 text-on-accent hover:bg-accent-hover w-full","children":["$undefined","К плану"]}]]}]]}]]}],[]]}]}],["$","$Ld",null,{}]]}]}]]}],"p":"$@e","v":null,"s":"$f"},"c":"$Q10"},"h":{"r":["$","$1","h",{"children":[null,["$","$L21",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1, viewport-fit=cover"}]]}],["$","$L23",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$1d",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Отрицание приставками и суффиксами, B2 · Stellas"}],["$","meta","1",{"name":"description","content":"Отрицание приставками и суффиксами: разбор темы уровня B2 с примерами и проверкой. Немецкий для русскоязычных."}],["$","meta","2",{"name":"robots","content":"noindex, nofollow"}],["$","link","3",{"rel":"canonical","href":"https://stellasdeutsch-dev.github.io/stellas-demo/guide/view/g-113/"}],["$","meta","4",{"property":"og:title","content":"Отрицание приставками и суффиксами, B2 · Stellas"}],["$","meta","5",{"property":"og:description","content":"Отрицание приставками и суффиксами: разбор темы уровня B2 с примерами и проверкой. Немецкий для русскоязычных."}],["$","meta","6",{"property":"og:url","content":"https://stellasdeutsch-dev.github.io/stellas-demo/guide/view/g-113/"}],["$","meta","7",{"property":"og:image","content":"https://stellasdeutsch-dev.github.io/stellas-demo/og.png"}],["$","meta","8",{"property":"og:image:width","content":"1200"}],["$","meta","9",{"property":"og:image:height","content":"630"}],["$","meta","10",{"property":"og:image:alt","content":"Stellas"}],["$","meta","11",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","12",{"name":"twitter:title","content":"Отрицание приставками и суффиксами, B2 · Stellas"}],["$","meta","13",{"name":"twitter:description","content":"Отрицание приставками и суффиксами: разбор темы уровня B2 с примерами и проверкой. Немецкий для русскоязычных."}],"$L24","$L25","$L26","$L27","$L28","$L29","$L2a"]}]}],null]}],null]}],"p":"$@2b","v":null,"s":"$f"}},"a":"$@2c","u":"$@2d","b":"2mFw7GLoQcn6nN4eLVKc-"}
+2e:I[5634,["$2","$3","$4","$5"],"IconMark"]
+1e:null
+24:["$","meta","14",{"name":"twitter:image","content":"https://stellasdeutsch-dev.github.io/stellas-demo/og.png"}]
+25:["$","meta","15",{"name":"twitter:image:alt","content":"Stellas"}]
+26:["$","meta","16",{"name":"twitter:image:width","content":"1200"}]
+27:["$","meta","17",{"name":"twitter:image:height","content":"630"}]
+28:["$","link","18",{"rel":"icon","href":"/stellas-demo/icon.svg"}]
+29:["$","link","19",{"rel":"apple-touch-icon","href":"/stellas-demo/apple-touch-icon.png"}]
+2a:["$","$L2e","20",{}]
 f:300
-32:null
-30:true
+2d:true
 f:C
-2f:0
+2c:0
 16:"$undefined"
 14:"$undefined"
 11:"$undefined"
 e:"$undefined"
-2e:"$undefined"
-21:"$undefined"
+2b:"$undefined"
+1f:"$undefined"

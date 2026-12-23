@@ -1,8 +1,8 @@
 1:"$Sreact.fragment"
-2:"/stellas-demo/_next/static/chunks/01_795soxd_62.js"
-3:"/stellas-demo/_next/static/chunks/1z3kf6rvh31-y.js"
-4:"/stellas-demo/_next/static/chunks/3opnmx6myt6d_.js"
-5:"/stellas-demo/_next/static/chunks/44yjwb-r5m_p4.js"
+2:"/stellas-demo/_next/static/chunks/441en-bm2hag7.js"
+3:"/stellas-demo/_next/static/chunks/0qzywfngz-fsl.js"
+4:"/stellas-demo/_next/static/chunks/0gnxo17ouvyhl.js"
+5:"/stellas-demo/_next/static/chunks/1ecujyrwpuozb.js"
 6:I[32818,["$2","$3","$4","$5"],"TimeTracker"]
 7:I[47168,["$2","$3","$4","$5"],"LiveProvider"]
 8:I[77511,["$2","$3","$4","$5"],"default"]
@@ -11,9 +11,9 @@ a:I[58298,["$2","$3","$4","$5","$9"],"default"]
 b:I[82787,["$2","$3","$4","$5"],"default"]
 c:I[64482,["$2","$3","$4","$5"],""]
 d:I[45844,["$2","$3","$4","$5"],"SiteSearch"]
-18:"/stellas-demo/_next/static/chunks/10whc6571vs1u.js"
-19:"/stellas-demo/_next/static/chunks/1ia-xk5q4kmim.js"
-1a:"/stellas-demo/_next/static/chunks/18xzczm6sju71.js"
+18:"/stellas-demo/_next/static/chunks/0ze9xb2t81h2h.js"
+19:"/stellas-demo/_next/static/chunks/0fw9jbqk9x4lr.js"
+1a:"/stellas-demo/_next/static/chunks/2_-62zhylf8_r.js"
 1b:I[343,["$2","$3","$4","$5","$18","$19","$1a"],"GuideView"]
 22:"ViewportBoundary"
 23:I[26441,["$2","$3","$4","$5"],"$22"]
@@ -21,24 +21,19 @@ d:I[45844,["$2","$3","$4","$5"],"SiteSearch"]
 25:I[26441,["$2","$3","$4","$5"],"$24"]
 26:"$Sreact.suspense"
 :HL["/stellas-demo/_next/static/chunks/1-g1bichyt2uf.css","style"]
-:HL["/stellas-demo/_next/static/chunks/2h1v57pmg80rl.css","style"]
+:HL["/stellas-demo/_next/static/chunks/07_lr4c19xzp3.css","style"]
 f:X
 12:X
 12:C
-1c:T1e76,<div class="guide-media"><a href="https://gemini.google.com/share/45fededbf5a4" target="_blank" rel="noopener noreferrer">Разбор в чате Gemini</a></div>
+1c:T1edf,<div class="guide-media"><a href="https://gemini.google.com/share/45fededbf5a4" target="_blank" rel="noopener noreferrer">Разбор в чате Gemini</a></div>
 
-
-
-<h2>Vorsilben bei Verben — как не попасть под umfahren</h2>
+<h2>Vorsilben bei Verben: как не попасть под umfahren</h2>
 <blockquote>
 
-
-<p>В немецком всё выглядит красиво, пока не приходит Vorsilbe.</p>
+<p>В немецком всё выглядит красиво, пока не приходит Vorsilbe.</p>
 <p>Она не просто <b>меняет смысл глагола</b>.</p>
 <p>Она <b>ломает всё</b>: порядок слов, построение Perfekt, и даже <b>смысл может развернуть на 180°</b>.</p>
 </blockquote>
-
-
 
 <hr>
 <h2>Что такое Vorsilbe?</h2>
@@ -50,31 +45,31 @@ f:X
 <li>решает: будет глагол <b>trennbar</b> (отделяемый) или <b>untrennbar</b> (неотделяемый).</li>
 </ul>
 <hr>
-<h2>🚦 3 типа глаголов по приставкам:</h2>
+<h2>3 типа глаголов по приставкам:</h2>
 <h3>1. Trennbare Verben (отделяемые)</h3>
 <p><b>Приставки:</b></p>
 <p>ab-, an-, auf-, aus-, ein-, mit-, nach-, vor-, weg-, zurück- и т.д.</p>
-<p>✅ В <b>Präsens / Präteritum</b> приставка уходит в конец</p>
-<p>✅ В <b>Perfekt</b>: <b>ge</b> идёт между приставкой и глаголом</p>
+<p>В <b>Präsens / Präteritum</b> приставка уходит в конец</p>
+<p>В <b>Perfekt</b>: <b>ge</b> идёт между приставкой и глаголом</p>
 <p><b>Пример:</b></p>
 <p><i>Ich kaufe im Supermarkt ein.</i></p>
 <p><i>Ich habe im Supermarkt eingekauft.</i></p>
 <hr>
-<h3>2. 🔒 Untrennbare Verben (неотделяемые)</h3>
+<h3>2. Untrennbare Verben (неотделяемые)</h3>
 <p><b>Приставки:</b></p>
 <p>be-, emp-, ent-, er-, ge-, miss-, ver-, zer-</p>
-<p>❌ Никогда не отделяются</p>
-<p>❌ В Partizip II — <b>без &quot;ge-&quot;</b></p>
+<p>Никогда не отделяются</p>
+<p>В Partizip II - <b>без &quot;ge-&quot;</b></p>
 <p><b>Пример:</b></p>
 <p><i>Ich verstehe dich.</i></p>
 <p><i>Ich habe dich verstanden.</i></p>
-<p>(не &quot;geverstehen&quot;, не &quot;verstanden<b>ge</b>&quot;)</p>
+<p>(не &quot;geverstehen&quot;, не &quot;verstanden<b>ge</b>&quot;)</p>
 <hr>
-<h3>3. ⚠️ Двойные: trennbar UND untrennbar</h3>
+<h3>3. Двойные: trennbar UND untrennbar</h3>
 <p><b>Приставки-хамелеоны:</b></p>
 <p>durch-, über-, um-, unter-, hinter-, wider-</p>
 <p>Значение зависит от <b>интонации</b>, <b>контекста</b>, <b>ударения</b>.</p>
-<div class="guide-table"><table>
+<div class="guide-table" tabindex="0" role="region" aria-label="Таблица"><table>
 <thead>
 <tr>
 <th>Глагол</th>
@@ -110,7 +105,7 @@ f:X
 </ul>
 <hr>
 <h2>Как образуется Partizip II?</h2>
-<div class="guide-table"><table>
+<div class="guide-table" tabindex="0" role="region" aria-label="Таблица"><table>
 <thead>
 <tr>
 <th>Тип глагола</th>
@@ -136,7 +131,7 @@ f:X
 </tbody></table></div>
 <hr>
 <h2>Часто путаемые Vorsilben:</h2>
-<div class="guide-table"><table>
+<div class="guide-table" tabindex="0" role="region" aria-label="Таблица"><table>
 <thead>
 <tr>
 <th>Vorsilbe</th>
@@ -203,22 +198,13 @@ f:X
 <h2>Запомни:</h2>
 <blockquote>
 
-
 <p>Vorsilbe = судьба твоего глагола</p>
 <p>Одно слово может быть убийцей (<i>umfahren</i>) или героем (<i>verstehen</i>)</p>
-<p>Главное — не перепутать ударение и не добавить ge, куда не надо</p>
+<p>Главное, не перепутать ударение и не добавить ge, куда не надо</p>
 </blockquote>
-
-
-
-
 
 <h3>Видео</h3>
 <div class="guide-media"><a href="https://youtu.be/TPGj9Df_XH4?si=_LlPGdAIHXejWER7" target="_blank" rel="noopener noreferrer">Смотреть видео на YouTube</a></div>
-
-
-
-
 
 <h3>Упражнения по приставкам у глаголов</h3>
 <hr>
@@ -244,7 +230,7 @@ f:X
 <p>d) Ich habe im Geschäft <b>gekauftein</b>.</p>
 <p>e) Sie hat das Haus <b>vergebaut</b>.</p>
 <hr>
-<h3>✅ Ответы + короткие объяснения</h3><details><summary>Показать ответы</summary>
+<h3>Ответы + короткие объяснения</h3><details><summary>Показать ответы</summary>
 <p><b>1. Тип глагола</b></p>
 <p>a) anfangen → Trennbar</p>
 <p>b) besuchen → Untrennbar</p>
@@ -263,16 +249,16 @@ f:X
 <p>c) falsch → Er hat das Handy <b>erklärt</b>.</p>
 <p>d) falsch → Ich habe im Geschäft <b>eingekauft</b>.</p>
 <p>e) falsch → Sie hat das Haus <b>gebaut</b>.</p>
-</details>17:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[["$","$L1b",null,{"id":"g-147","guide":{"title":"Приставки у глаголов","kind":"grammar","level":"C1","html":"$1c","materials":[],"meta":"Недели 55–59"}}],["$L1d","$L1e","$L1f"],"$L20"]}],"p":"$@21","v":null,"s":"$f"}}]]
+</details>17:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[["$","$L1b",null,{"id":"g-147","guide":{"title":"Приставки у глаголов","kind":"grammar","level":"C1","html":"$1c","materials":[],"meta":"Недели 55–59"},"next":{"title":"Суффиксы существительных","href":"/guide/view/g-148"}}],["$L1d","$L1e","$L1f"],"$L20"]}],"p":"$@21","v":null,"s":"$f"}}]]
 15:[["children",{"s":{"n":"id","t":"d","k":"g-147","s":[]},"h":96,"d":{"r":["$","$1","c",{"children":[null,["$","$L8",null,{"parallelRouterKey":"children","template":["$","$Lb",null,{}]}]]}],"p":"$@16","v":"$12","s":"$f"},"c":"$Q17"}]]
 13:[["children",{"s":"view","h":96,"d":{"r":["$","$1","c",{"children":[null,["$","$L8",null,{"parallelRouterKey":"children","template":["$","$Lb",null,{}]}]]}],"p":"$@14","v":"$12","s":"$f"},"c":"$Q15"}]]
 10:[["children",{"s":"guide","h":96,"d":{"r":["$","$1","c",{"children":[null,["$","$L8",null,{"parallelRouterKey":"children","template":["$","$Lb",null,{}]}]]}],"p":"$@11","v":"$12","s":"$f"},"c":"$Q13"}]]
-0:{"t":{"t":{"s":"","h":80,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/stellas-demo/_next/static/chunks/1-g1bichyt2uf.css","precedence":"next"}],["$","link","1",{"rel":"stylesheet","href":"/stellas-demo/_next/static/chunks/2h1v57pmg80rl.css","precedence":"next"}],["$","script","script-0",{"src":"/stellas-demo/_next/static/chunks/01_795soxd_62.js","async":true}],["$","script","script-1",{"src":"/stellas-demo/_next/static/chunks/1z3kf6rvh31-y.js","async":true}],["$","script","script-2",{"src":"/stellas-demo/_next/static/chunks/3opnmx6myt6d_.js","async":true}],["$","script","script-3",{"src":"/stellas-demo/_next/static/chunks/44yjwb-r5m_p4.js","async":true}]],["$","html",null,{"lang":"ru","data-brand":"stellas","children":["$","body",null,{"children":[["$","$L6",null,{}],["$","$L7",null,{"children":["$","$L8",null,{"parallelRouterKey":"children","error":"$a","errorStyles":[],"errorScripts":[["$","script","script-0",{"src":"/stellas-demo/_next/static/chunks/3zs1iga1tih_5.js","async":true}]],"template":["$","$Lb",null,{}],"notFound":[["$","div",null,{"className":"relative flex min-h-dvh flex-col items-center justify-center gap-16 px-16 py-24","children":[["$","div",null,{"aria-hidden":true,"className":"fixed inset-0 -z-10 bg-(image:--gradient-app)"}],["$","main",null,{"className":"flex w-full max-w-(--grid-narrow) flex-col gap-16","children":[["$","div",null,{"className":"flex flex-wrap items-center justify-between gap-12","children":[["$","span",null,{"className":"flex items-center gap-12","children":[["$","span",null,{"aria-hidden":true,"className":"flex size-[30px] shrink-0 items-center justify-center rounded-sm bg-accent text-small-strong text-on-accent","children":"S"}],["$","span",null,{"className":"text-body-strong","children":"Stellas"}]]}],null]}],["$","section",null,{"className":"flex min-w-0 flex-col gap-12 rounded-lg p-20 md:p-24 bg-surface shadow-[inset_0_0_0_1px_var(--border-card)]","children":[["$","div",null,{"className":"flex flex-col gap-8","children":["$undefined",["$","h1",null,{"className":"text-h1","children":"Такой страницы нет"}],false,["$","p",null,{"className":"card-description text-body text-secondary","children":"Возможно, ссылка устарела."}]]}],["$","$Lc",null,{"href":"/plan","className":"inline-flex h-[46px] items-center justify-center gap-8 rounded-button text-center text-body-strong transition-[color,background-color,scale] active:scale-[0.97] btn-primary bg-accent px-20 text-on-accent hover:bg-accent-hover w-full","children":["$undefined","К плану"]}]]}]]}]]}],[]]}]}],["$","$Ld",null,{}]]}]}]]}],"p":"$@e","v":null,"s":"$f"},"c":"$Q10"},"h":{"r":["$","$1","h",{"children":[null,["$","$L23",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1, viewport-fit=cover"}]]}],["$","$L25",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$26",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Приставки у глаголов, C1 · Stellas"}],["$","meta","1",{"name":"description","content":"Приставки у глаголов: разбор темы уровня C1 с примерами и проверкой. Немецкий для русскоязычных."}],["$","meta","2",{"name":"robots","content":"noindex, nofollow"}],["$","link","3",{"rel":"canonical","href":"https://stellasdeutsch-dev.github.io/stellas-demo/guide/view/g-147/"}],["$","meta","4",{"property":"og:title","content":"Приставки у глаголов, C1 · Stellas"}],["$","meta","5",{"property":"og:description","content":"Приставки у глаголов: разбор темы уровня C1 с примерами и проверкой. Немецкий для русскоязычных."}],["$","meta","6",{"property":"og:url","content":"https://stellasdeutsch-dev.github.io/stellas-demo/guide/view/g-147/"}],["$","meta","7",{"property":"og:image","content":"https://stellasdeutsch-dev.github.io/stellas-demo/og.png"}],["$","meta","8",{"property":"og:image:width","content":"1200"}],["$","meta","9",{"property":"og:image:height","content":"630"}],["$","meta","10",{"property":"og:image:alt","content":"Stellas"}],["$","meta","11",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","12",{"name":"twitter:title","content":"Приставки у глаголов, C1 · Stellas"}],["$","meta","13",{"name":"twitter:description","content":"Приставки у глаголов: разбор темы уровня C1 с примерами и проверкой. Немецкий для русскоязычных."}],"$L27","$L28","$L29","$L2a","$L2b","$L2c","$L2d"]}]}],null]}],null]}],"p":"$@2e","v":null,"s":"$f"}},"a":"$@2f","u":"$@30","b":"O3UoYSt4Cok-hs8TSqFBY"}
+0:{"t":{"t":{"s":"","h":80,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/stellas-demo/_next/static/chunks/1-g1bichyt2uf.css","precedence":"next"}],["$","link","1",{"rel":"stylesheet","href":"/stellas-demo/_next/static/chunks/07_lr4c19xzp3.css","precedence":"next"}],["$","script","script-0",{"src":"/stellas-demo/_next/static/chunks/441en-bm2hag7.js","async":true}],["$","script","script-1",{"src":"/stellas-demo/_next/static/chunks/0qzywfngz-fsl.js","async":true}],["$","script","script-2",{"src":"/stellas-demo/_next/static/chunks/0gnxo17ouvyhl.js","async":true}],["$","script","script-3",{"src":"/stellas-demo/_next/static/chunks/1ecujyrwpuozb.js","async":true}]],["$","html",null,{"lang":"ru","data-brand":"stellas","children":["$","body",null,{"children":[["$","$L6",null,{}],["$","$L7",null,{"children":["$","$L8",null,{"parallelRouterKey":"children","error":"$a","errorStyles":[],"errorScripts":[["$","script","script-0",{"src":"/stellas-demo/_next/static/chunks/3zs1iga1tih_5.js","async":true}]],"template":["$","$Lb",null,{}],"notFound":[["$","div",null,{"className":"relative flex min-h-dvh flex-col items-center justify-center gap-16 px-16 py-24","children":[["$","div",null,{"aria-hidden":true,"className":"fixed inset-0 -z-10 bg-(image:--gradient-app)"}],["$","main",null,{"className":"flex w-full max-w-(--grid-narrow) flex-col gap-16","children":[["$","div",null,{"className":"flex flex-wrap items-center justify-between gap-12","children":[["$","span",null,{"className":"flex items-center gap-12","children":[["$","span",null,{"aria-hidden":true,"className":"flex size-[30px] shrink-0 items-center justify-center rounded-sm bg-accent text-small-strong text-on-accent","children":"S"}],["$","span",null,{"className":"text-body-strong","children":"Stellas"}]]}],null]}],["$","section",null,{"className":"flex min-w-0 flex-col gap-12 rounded-lg p-20 md:p-24 bg-surface shadow-[inset_0_0_0_1px_var(--border-card)]","children":[["$","div",null,{"className":"flex flex-col gap-8","children":["$undefined",["$","h1",null,{"className":"text-h1","children":"Такой страницы нет"}],false,["$","p",null,{"className":"card-description text-body text-secondary","children":"Возможно, ссылка устарела."}]]}],["$","$Lc",null,{"href":"/plan","className":"inline-flex h-[46px] items-center justify-center gap-8 rounded-button text-center text-body-strong transition-[color,background-color,scale] active:scale-[0.97] btn-primary bg-accent px-20 text-on-accent hover:bg-accent-hover w-full","children":["$undefined","К плану"]}]]}]]}]]}],[]]}]}],["$","$Ld",null,{}]]}]}]]}],"p":"$@e","v":null,"s":"$f"},"c":"$Q10"},"h":{"r":["$","$1","h",{"children":[null,["$","$L23",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1, viewport-fit=cover"}]]}],["$","$L25",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$26",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Приставки у глаголов, C1 · Stellas"}],["$","meta","1",{"name":"description","content":"Приставки у глаголов: разбор темы уровня C1 с примерами и проверкой. Немецкий для русскоязычных."}],["$","meta","2",{"name":"robots","content":"noindex, nofollow"}],["$","link","3",{"rel":"canonical","href":"https://stellasdeutsch-dev.github.io/stellas-demo/guide/view/g-147/"}],["$","meta","4",{"property":"og:title","content":"Приставки у глаголов, C1 · Stellas"}],["$","meta","5",{"property":"og:description","content":"Приставки у глаголов: разбор темы уровня C1 с примерами и проверкой. Немецкий для русскоязычных."}],["$","meta","6",{"property":"og:url","content":"https://stellasdeutsch-dev.github.io/stellas-demo/guide/view/g-147/"}],["$","meta","7",{"property":"og:image","content":"https://stellasdeutsch-dev.github.io/stellas-demo/og.png"}],["$","meta","8",{"property":"og:image:width","content":"1200"}],["$","meta","9",{"property":"og:image:height","content":"630"}],["$","meta","10",{"property":"og:image:alt","content":"Stellas"}],["$","meta","11",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","12",{"name":"twitter:title","content":"Приставки у глаголов, C1 · Stellas"}],["$","meta","13",{"name":"twitter:description","content":"Приставки у глаголов: разбор темы уровня C1 с примерами и проверкой. Немецкий для русскоязычных."}],"$L27","$L28","$L29","$L2a","$L2b","$L2c","$L2d"]}]}],null]}],null]}],"p":"$@2e","v":null,"s":"$f"}},"a":"$@2f","u":"$@30","b":"2mFw7GLoQcn6nN4eLVKc-"}
 31:I[26441,["$2","$3","$4","$5"],"OutletBoundary"]
 33:I[5634,["$2","$3","$4","$5"],"IconMark"]
-1d:["$","script","script-0",{"src":"/stellas-demo/_next/static/chunks/10whc6571vs1u.js","async":true}]
-1e:["$","script","script-1",{"src":"/stellas-demo/_next/static/chunks/1ia-xk5q4kmim.js","async":true}]
-1f:["$","script","script-2",{"src":"/stellas-demo/_next/static/chunks/18xzczm6sju71.js","async":true}]
+1d:["$","script","script-0",{"src":"/stellas-demo/_next/static/chunks/0ze9xb2t81h2h.js","async":true}]
+1e:["$","script","script-1",{"src":"/stellas-demo/_next/static/chunks/0fw9jbqk9x4lr.js","async":true}]
+1f:["$","script","script-2",{"src":"/stellas-demo/_next/static/chunks/2_-62zhylf8_r.js","async":true}]
 20:["$","$L31",null,{"children":["$","$26",null,{"name":"Next.MetadataOutlet","children":"$@32"}]}]
 27:["$","meta","14",{"name":"twitter:image","content":"https://stellasdeutsch-dev.github.io/stellas-demo/og.png"}]
 28:["$","meta","15",{"name":"twitter:image:alt","content":"Stellas"}]

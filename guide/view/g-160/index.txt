@@ -1,8 +1,8 @@
 1:"$Sreact.fragment"
-2:"/stellas-demo/_next/static/chunks/01_795soxd_62.js"
-3:"/stellas-demo/_next/static/chunks/1z3kf6rvh31-y.js"
-4:"/stellas-demo/_next/static/chunks/3opnmx6myt6d_.js"
-5:"/stellas-demo/_next/static/chunks/44yjwb-r5m_p4.js"
+2:"/stellas-demo/_next/static/chunks/441en-bm2hag7.js"
+3:"/stellas-demo/_next/static/chunks/0qzywfngz-fsl.js"
+4:"/stellas-demo/_next/static/chunks/0gnxo17ouvyhl.js"
+5:"/stellas-demo/_next/static/chunks/1ecujyrwpuozb.js"
 6:I[32818,["$2","$3","$4","$5"],"TimeTracker"]
 7:I[47168,["$2","$3","$4","$5"],"LiveProvider"]
 8:I[77511,["$2","$3","$4","$5"],"default"]
@@ -20,33 +20,31 @@ d:I[45844,["$2","$3","$4","$5"],"SiteSearch"]
 1d:"/stellas-demo/_next/static/chunks/2_k8b0b3vhuty.js"
 1e:I[63491,["$2","$3","$4","$5","$1d"],"default"]
 :HL["/stellas-demo/_next/static/chunks/1-g1bichyt2uf.css","style"]
-:HL["/stellas-demo/_next/static/chunks/2h1v57pmg80rl.css","style"]
+:HL["/stellas-demo/_next/static/chunks/07_lr4c19xzp3.css","style"]
 :HC["/",""]
 f:X
-12:[["children",{"s":"__PAGE__","h":512,"d":{"r":["$","$1","c",{"children":["$L13",[["$","script","script-0",{"src":"/stellas-demo/_next/static/chunks/10whc6571vs1u.js","async":true,"nonce":"$undefined"}],["$","script","script-1",{"src":"/stellas-demo/_next/static/chunks/1ia-xk5q4kmim.js","async":true,"nonce":"$undefined"}],["$","script","script-2",{"src":"/stellas-demo/_next/static/chunks/18xzczm6sju71.js","async":true,"nonce":"$undefined"}]],["$","$L14",null,{"children":["$","$15",null,{"name":"Next.MetadataOutlet","children":"$@16"}]}]]}],"p":false,"v":null}}]]
+12:[["children",{"s":"__PAGE__","h":512,"d":{"r":["$","$1","c",{"children":["$L13",[["$","script","script-0",{"src":"/stellas-demo/_next/static/chunks/0ze9xb2t81h2h.js","async":true,"nonce":"$undefined"}],["$","script","script-1",{"src":"/stellas-demo/_next/static/chunks/0fw9jbqk9x4lr.js","async":true,"nonce":"$undefined"}],["$","script","script-2",{"src":"/stellas-demo/_next/static/chunks/2_-62zhylf8_r.js","async":true,"nonce":"$undefined"}]],["$","$L14",null,{"children":["$","$15",null,{"name":"Next.MetadataOutlet","children":"$@16"}]}]]}],"p":false,"v":null}}]]
 11:[["children",{"s":{"n":"id","t":"d","k":"g-160","s":[]},"h":512,"d":{"r":["$","$1","c",{"children":[null,["$","$L8",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$Lb",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":"$f"},"c":"$Q12"}]]
 10:[["children",{"s":"view","h":512,"d":{"r":["$","$1","c",{"children":[null,["$","$L8",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$Lb",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":"$f"},"c":"$Q11"}]]
 e:[["children",{"s":"guide","h":512,"d":{"r":["$","$1","c",{"children":[null,["$","$L8",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$Lb",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":"$f"},"c":"$Q10"}]]
-0:{"P":null,"c":["","guide","view","g-160",""],"q":"","i":false,"t":{"t":{"s":"","h":528,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/stellas-demo/_next/static/chunks/1-g1bichyt2uf.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","link","1",{"rel":"stylesheet","href":"/stellas-demo/_next/static/chunks/2h1v57pmg80rl.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","script","script-0",{"src":"/stellas-demo/_next/static/chunks/01_795soxd_62.js","async":true,"nonce":"$undefined"}],["$","script","script-1",{"src":"/stellas-demo/_next/static/chunks/1z3kf6rvh31-y.js","async":true,"nonce":"$undefined"}],["$","script","script-2",{"src":"/stellas-demo/_next/static/chunks/3opnmx6myt6d_.js","async":true,"nonce":"$undefined"}],["$","script","script-3",{"src":"/stellas-demo/_next/static/chunks/44yjwb-r5m_p4.js","async":true,"nonce":"$undefined"}]],["$","html",null,{"lang":"ru","data-brand":"stellas","children":["$","body",null,{"children":[["$","$L6",null,{}],["$","$L7",null,{"children":["$","$L8",null,{"parallelRouterKey":"children","error":"$a","errorStyles":[],"errorScripts":[["$","script","script-0",{"src":"/stellas-demo/_next/static/chunks/3zs1iga1tih_5.js","async":true,"nonce":"$undefined"}]],"template":["$","$Lb",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[["$","div",null,{"className":"relative flex min-h-dvh flex-col items-center justify-center gap-16 px-16 py-24","children":[["$","div",null,{"aria-hidden":true,"className":"fixed inset-0 -z-10 bg-(image:--gradient-app)"}],["$","main",null,{"className":"flex w-full max-w-(--grid-narrow) flex-col gap-16","children":[["$","div",null,{"className":"flex flex-wrap items-center justify-between gap-12","children":[["$","span",null,{"className":"flex items-center gap-12","children":[["$","span",null,{"aria-hidden":true,"className":"flex size-[30px] shrink-0 items-center justify-center rounded-sm bg-accent text-small-strong text-on-accent","children":"S"}],["$","span",null,{"className":"text-body-strong","children":"Stellas"}]]}],null]}],["$","section",null,{"className":"flex min-w-0 flex-col gap-12 rounded-lg p-20 md:p-24 bg-surface shadow-[inset_0_0_0_1px_var(--border-card)]","children":[["$","div",null,{"className":"flex flex-col gap-8","children":["$undefined",["$","h1",null,{"className":"text-h1","children":"Такой страницы нет"}],false,["$","p",null,{"className":"card-description text-body text-secondary","children":"Возможно, ссылка устарела."}]]}],["$","$Lc",null,{"href":"/plan","className":"inline-flex h-[46px] items-center justify-center gap-8 rounded-button text-center text-body-strong transition-[color,background-color,scale] active:scale-[0.97] btn-primary bg-accent px-20 text-on-accent hover:bg-accent-hover w-full","children":["$undefined","К плану"]}]]}]]}]]}],[]],"forbidden":"$undefined","unauthorized":"$undefined"}]}],["$","$Ld",null,{}]]}]}]]}],"p":false,"v":null},"c":"$Qe"},"h":{"r":["$","$1","h",{"children":[null,["$","$L18",null,{"children":"$L19"}],["$","$L1b",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$15",null,{"name":"Next.Metadata","children":"$L1c"}]}],null]}],null]}],"p":false,"v":null}},"m":"$undefined","G":["$1e",[["$","link","0",{"rel":"stylesheet","href":"/stellas-demo/_next/static/chunks/1-g1bichyt2uf.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","link","1",{"rel":"stylesheet","href":"/stellas-demo/_next/static/chunks/2h1v57pmg80rl.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]]],"S":true,"r":"$undefined","s":"$undefined","a":"$undefined","l":"$undefined","p":"$undefined","d":"$undefined","b":"O3UoYSt4Cok-hs8TSqFBY"}
-1f:"/stellas-demo/_next/static/chunks/10whc6571vs1u.js"
-20:"/stellas-demo/_next/static/chunks/1ia-xk5q4kmim.js"
-21:"/stellas-demo/_next/static/chunks/18xzczm6sju71.js"
+0:{"P":null,"c":["","guide","view","g-160",""],"q":"","i":false,"t":{"t":{"s":"","h":528,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/stellas-demo/_next/static/chunks/1-g1bichyt2uf.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","link","1",{"rel":"stylesheet","href":"/stellas-demo/_next/static/chunks/07_lr4c19xzp3.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","script","script-0",{"src":"/stellas-demo/_next/static/chunks/441en-bm2hag7.js","async":true,"nonce":"$undefined"}],["$","script","script-1",{"src":"/stellas-demo/_next/static/chunks/0qzywfngz-fsl.js","async":true,"nonce":"$undefined"}],["$","script","script-2",{"src":"/stellas-demo/_next/static/chunks/0gnxo17ouvyhl.js","async":true,"nonce":"$undefined"}],["$","script","script-3",{"src":"/stellas-demo/_next/static/chunks/1ecujyrwpuozb.js","async":true,"nonce":"$undefined"}]],["$","html",null,{"lang":"ru","data-brand":"stellas","children":["$","body",null,{"children":[["$","$L6",null,{}],["$","$L7",null,{"children":["$","$L8",null,{"parallelRouterKey":"children","error":"$a","errorStyles":[],"errorScripts":[["$","script","script-0",{"src":"/stellas-demo/_next/static/chunks/3zs1iga1tih_5.js","async":true,"nonce":"$undefined"}]],"template":["$","$Lb",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[["$","div",null,{"className":"relative flex min-h-dvh flex-col items-center justify-center gap-16 px-16 py-24","children":[["$","div",null,{"aria-hidden":true,"className":"fixed inset-0 -z-10 bg-(image:--gradient-app)"}],["$","main",null,{"className":"flex w-full max-w-(--grid-narrow) flex-col gap-16","children":[["$","div",null,{"className":"flex flex-wrap items-center justify-between gap-12","children":[["$","span",null,{"className":"flex items-center gap-12","children":[["$","span",null,{"aria-hidden":true,"className":"flex size-[30px] shrink-0 items-center justify-center rounded-sm bg-accent text-small-strong text-on-accent","children":"S"}],["$","span",null,{"className":"text-body-strong","children":"Stellas"}]]}],null]}],["$","section",null,{"className":"flex min-w-0 flex-col gap-12 rounded-lg p-20 md:p-24 bg-surface shadow-[inset_0_0_0_1px_var(--border-card)]","children":[["$","div",null,{"className":"flex flex-col gap-8","children":["$undefined",["$","h1",null,{"className":"text-h1","children":"Такой страницы нет"}],false,["$","p",null,{"className":"card-description text-body text-secondary","children":"Возможно, ссылка устарела."}]]}],["$","$Lc",null,{"href":"/plan","className":"inline-flex h-[46px] items-center justify-center gap-8 rounded-button text-center text-body-strong transition-[color,background-color,scale] active:scale-[0.97] btn-primary bg-accent px-20 text-on-accent hover:bg-accent-hover w-full","children":["$undefined","К плану"]}]]}]]}]]}],[]],"forbidden":"$undefined","unauthorized":"$undefined"}]}],["$","$Ld",null,{}]]}]}]]}],"p":false,"v":null},"c":"$Qe"},"h":{"r":["$","$1","h",{"children":[null,["$","$L18",null,{"children":"$L19"}],["$","$L1b",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$15",null,{"name":"Next.Metadata","children":"$L1c"}]}],null]}],null]}],"p":false,"v":null}},"m":"$undefined","G":["$1e",[["$","link","0",{"rel":"stylesheet","href":"/stellas-demo/_next/static/chunks/1-g1bichyt2uf.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","link","1",{"rel":"stylesheet","href":"/stellas-demo/_next/static/chunks/07_lr4c19xzp3.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]]],"S":true,"r":"$undefined","s":"$undefined","a":"$undefined","l":"$undefined","p":"$undefined","d":"$undefined","b":"2mFw7GLoQcn6nN4eLVKc-"}
+1f:"/stellas-demo/_next/static/chunks/0ze9xb2t81h2h.js"
+20:"/stellas-demo/_next/static/chunks/0fw9jbqk9x4lr.js"
+21:"/stellas-demo/_next/static/chunks/2_-62zhylf8_r.js"
 22:I[343,["$2","$3","$4","$5","$1f","$20","$21"],"GuideView"]
 f:C
-23:T47c4,<h2>Temporale Zusammenhänge — Временные связи</h2><div class="guide-media"><a href="https://gemini.google.com/share/83568f5aabd0" target="_blank" rel="noopener noreferrer">Разбор в чате Gemini</a></div>
+23:T48d7,<h2>Temporale Zusammenhänge - Временные связи</h2><div class="guide-media"><a href="https://gemini.google.com/share/83568f5aabd0" target="_blank" rel="noopener noreferrer">Разбор в чате Gemini</a></div>
 
-
-
-<h2>🕒 Как сказать «когда», «пока» и «после того, как» по-немецки</h2>
-<p><b>Temporale Zusammenhänge</b> — связываем события во времени</p>
+<h2>Как сказать “когда”, “пока” и “после того, как” по-немецки</h2>
+<p><b>Temporale Zusammenhänge</b> - связываем события во времени</p>
 <hr>
-<p>В немецком временные связи отвечают на вопрос:</p>
+<p>В немецком временные связи отвечают на вопрос:</p>
 <blockquote>
 <p>Wann? Seit wann? Wie lange? Bis wann? (Когда? С какого момента? Как долго? До какого момента?)</p>
 </blockquote>
 <hr>
-<h2>1. Главное оружие — временные союзы</h2>
-<div class="guide-table"><table>
+<h2>1. Главное оружие: временные союзы</h2>
+<div class="guide-table" tabindex="0" role="region" aria-label="Таблица"><table>
 <thead>
 <tr>
 <th>Союз</th>
@@ -87,19 +85,19 @@ f:C
 </tr>
 <tr>
 <td><b>seit / seitdem</b></td>
-<td>с тех пор как</td>
+<td>с тех пор как</td>
 <td>глагол в конце</td>
 <td><b>Seitdem</b> ich hier wohne, kenne ich viele Leute.</td>
 </tr>
 <tr>
 <td><b>bis</b></td>
-<td>до тех пор, пока</td>
+<td>до тех пор, пока</td>
 <td>глагол в конце</td>
 <td>Warte, <b>bis</b> ich zurückkomme.</td>
 </tr>
 <tr>
 <td><b>während</b></td>
-<td>в то время как, пока</td>
+<td>в то время как, пока</td>
 <td>глагол в конце</td>
 <td><b>Während</b> er kochte, las sie ein Buch.</td>
 </tr>
@@ -112,7 +110,7 @@ f:C
 </tbody></table></div>
 <hr>
 <h2>2. Präpositionen für Zeitangaben</h2>
-<div class="guide-table"><table>
+<div class="guide-table" tabindex="0" role="region" aria-label="Таблица"><table>
 <thead>
 <tr>
 <th>Präposition</th>
@@ -132,7 +130,7 @@ f:C
 </tr>
 <tr>
 <td><b>seit + Dativ</b></td>
-<td>с (какого времени)</td>
+<td>с (какого времени)</td>
 <td>Er lebt seit 2015 in München.</td>
 </tr>
 <tr>
@@ -146,10 +144,10 @@ f:C
 <td>Ich bleibe bis nächste Woche.</td>
 </tr>
 </tbody></table></div>
-<p>💡 Präpositionen = всегда <b>Nomen</b> после предлога, а не целое предложение.</p>
+<p>Präpositionen = всегда <b>Nomen</b> после предлога, а не целое предложение.</p>
 <hr>
 <h2>3. Kompakte Nebensätze mit Partizip</h2>
-<div class="guide-table"><table>
+<div class="guide-table" tabindex="0" role="region" aria-label="Таблица"><table>
 <thead>
 <tr>
 <th>Конструкция</th>
@@ -158,15 +156,15 @@ f:C
 </thead>
 <tbody><tr>
 <td><b>Beim + Infinitiv</b></td>
-<td>Beim Essen hörte er Musik. — Во время еды он слушал музыку.</td>
+<td>Beim Essen hörte er Musik. Во время еды он слушал музыку.</td>
 </tr>
 <tr>
 <td><b>Nach + Infinitiv</b></td>
-<td>Nach dem Essen ging er spazieren. — После еды он пошёл гулять.</td>
+<td>Nach dem Essen ging er spazieren. После еды он пошёл гулять.</td>
 </tr>
 <tr>
 <td><b>Vor + Infinitiv</b></td>
-<td>Vor dem Schlafengehen liest er. — Перед сном он читает.</td>
+<td>Vor dem Schlafengehen liest er. Перед сном он читает.</td>
 </tr>
 </tbody></table></div>
 <hr>
@@ -188,10 +186,6 @@ f:C
 <h3>Видео</h3>
 <div class="guide-media"><a href="https://youtu.be/T6LW_m_cAvU?si=odo4F0eUdUWp9JQl" target="_blank" rel="noopener noreferrer">Смотреть видео на YouTube</a></div>
 
-
-
-
-
 <h3>Упражнение: Выбери правильный временной союз или предлог</h3>
 <p>Вставь подходящее слово из списка: <b>als, wenn, nachdem, bevor, seit, bis, während, vor, nach, in</b>.</p>
 <p>Смотри на контекст и время действия.</p>
@@ -208,81 +202,67 @@ f:C
 <li>Ich war in Rom ______ drei Jahren.</li>
 </ol>
 <hr>
-<h3>✅ Ответы и пояснения</h3><details><summary>Показать ответы</summary>
+<h3>Ответы и пояснения</h3><details><summary>Показать ответы</summary>
 <ol>
-<li><b>Als</b> — одноразовое действие в прошлом: <i>Als ich in Wien war…</i></li>
-<li><b>bevor</b> — действие происходит перед другим: <i>…bevor wir ins Kino gehen.</i></li>
-<li><b>bis</b> — «до того, как»: <i>Ich warte hier, bis du zurückkommst.</i></li>
-<li><b>Nach</b> — предлог с существительным: <i>Nach dem Essen…</i></li>
-<li><b>nachdem</b> — последовательность действий: <i>…nachdem er angekommen war.</i></li>
-<li><b>seit</b> — «с тех пор как»: <i>…seit sie nach Berlin gezogen ist.</i></li>
-<li><b>Vor</b> — «перед» + Dativ: <i>Vor dem Frühstück…</i></li>
-<li><b>in</b> — «через»: <i>…in zwei Wochen.</i></li>
-<li><b>während</b> — одновременность: <i>Während er kochte…</i></li>
-<li><b>vor</b> — «…назад»: <i>…vor drei Jahren.</i></li>
+<li><b>Als</b> - одноразовое действие в прошлом: <i>Als ich in Wien war…</i></li>
+<li><b>bevor</b> - действие происходит перед другим: <i>…bevor wir ins Kino gehen.</i></li>
+<li><b>bis</b> - “до того, как”: <i>Ich warte hier, bis du zurückkommst.</i></li>
+<li><b>Nach</b> - предлог с существительным: <i>Nach dem Essen…</i></li>
+<li><b>nachdem</b> - последовательность действий: <i>…nachdem er angekommen war.</i></li>
+<li><b>seit</b> - “с тех пор как”: <i>…seit sie nach Berlin gezogen ist.</i></li>
+<li><b>Vor</b> - “перед” + Dativ: <i>Vor dem Frühstück…</i></li>
+<li><b>in</b> - “через”: <i>…in zwei Wochen.</i></li>
+<li><b>während</b> - одновременность: <i>Während er kochte…</i></li>
+<li><b>vor</b> - “…назад”: <i>…vor drei Jahren.</i></li>
 </ol>
-</details><hr><h2>Finale Zusammenhänge — Целевые связи</h2><div class="guide-media"><a href="https://gemini.google.com/share/9ef62f495ca2" target="_blank" rel="noopener noreferrer">Разбор в чате Gemini</a></div>
+</details><hr><h2>Finale Zusammenhänge - Целевые связи</h2><div class="guide-media"><a href="https://gemini.google.com/share/9ef62f495ca2" target="_blank" rel="noopener noreferrer">Разбор в чате Gemini</a></div>
 
-
-
-<h2>Как сказать <i>«зачем?»</i> по-немецки</h2>
-<p><b>Finale Zusammenhänge</b> — выражаем <b>цель действия</b></p>
+<h2>Как сказать <i>“зачем?”</i> по-немецки</h2>
+<p><b>Finale Zusammenhänge</b> - выражаем <b>цель действия</b></p>
 <hr>
-<p>В немецком <b>Finalsätze</b> отвечают на вопрос <b>Wozu? / Zu welchem Zweck?</b> (<i>Зачем? С какой целью?</i>) и оформляются разными конструкциями — от разговорных до академических.</p>
+<p>В немецком <b>Finalsätze</b> отвечают на вопрос <b>Wozu? / Zu welchem Zweck?</b> (<i>Зачем? С какой целью?</i>) и оформляются разными конструкциями: от разговорных до академических.</p>
 <hr>
 <h2>1. Союз <b>damit</b></h2>
 <p>Используется, когда <b>подлежащее разное</b> в главном и придаточном предложении.</p>
 <blockquote>
 
-
 <p>Ich lerne Deutsch, damit ich in Deutschland studieren kann.</p>
-<p>— Я учу немецкий, чтобы учиться в Германии.</p>
+<p>Я учу немецкий, чтобы учиться в Германии.</p>
 </blockquote>
 
-
-
-<p>💡 После <b>damit</b> — глагол в конце, порядок как в обычном Nebensatz.</p>
+<p>После <b>damit</b>: глагол в конце, порядок как в обычном Nebensatz.</p>
 <hr>
 <h2>2. <b>um… zu</b> + Infinitiv</h2>
 <p>Когда <b>подлежащее одинаковое</b> в обеих частях предложения.</p>
 <blockquote>
 
-
 <p>Ich lerne Deutsch, um in Deutschland zu studieren.</p>
-<p>— Я учу немецкий, чтобы учиться в Германии.</p>
+<p>Я учу немецкий, чтобы учиться в Германии.</p>
 </blockquote>
 
-
-
-<p>💡 Конструкция компактная, но <b>всегда с одинаковым действующим лицом</b>.</p>
+<p>Конструкция компактная, но <b>всегда с одинаковым действующим лицом</b>.</p>
 <hr>
 <h2>3. Формальные конструкции: <b>zwecks + Genitiv</b></h2>
-<p>📍 Официальная письменная речь: объявления, контракты, отчёты.</p>
+<p>Официальная письменная речь: объявления, контракты, отчёты.</p>
 <blockquote>
 
-
 <p>Zwecks weiterer Informationen wenden Sie sich bitte an das Büro.</p>
-<p>— Для получения дополнительной информации обращайтесь в офис.</p>
+<p>Для получения дополнительной информации обращайтесь в офис.</p>
 </blockquote>
-
-
 
 <hr>
 <h2>4. Разговорные варианты: <b>für + Akk</b></h2>
-<p>Используется в живой речи, когда говорим «для чего-то».</p>
+<p>Используется в живой речи, когда говорим “для чего-то”.</p>
 <blockquote>
 
-
 <p>Ich spare Geld für eine Reise nach Spanien.</p>
-<p>— Я коплю деньги на поездку в Испанию.</p>
+<p>Я коплю деньги на поездку в Испанию.</p>
 </blockquote>
 
-
-
-<p>💡 Разница: <b>für</b> обозначает цель как объект, а <b>damit / um… zu</b> — как действие.</p>
+<p>Разница: <b>für</b> обозначает цель как объект, а <b>damit / um… zu</b>, как действие.</p>
 <hr>
 <h2>5. Конструкции с <b>auf dass</b></h2>
-<p>📍 Устаревающе-официальный, но встречается в литературе и религиозных текстах.</p>
+<p>Устаревающе-официальный, но встречается в литературе и религиозных текстах.</p>
 <blockquote>
 <p>Er kämpfte, auf dass seine Familie in Frieden leben möge.</p>
 </blockquote>
@@ -291,12 +271,9 @@ f:C
 <p>Часто в деловой и научной речи:</p>
 <blockquote>
 
-
 <p>Er traf sich mit dem Team zur Besprechung des Projekts.</p>
-<p>— Он встретился с командой для обсуждения проекта.</p>
+<p>Он встретился с командой для обсуждения проекта.</p>
 </blockquote>
-
-
 
 <hr>
 <h3>Мини-формула для цели:</h3>
@@ -305,17 +282,13 @@ f:C
 <hr>
 <h3>Запомни</h3>
 <ul>
-<li><b>damit</b> — разные подлежащие.</li>
-<li><b>um… zu</b> — одинаковые подлежащие.</li>
-<li><b>zwecks / zu + Nomen</b> — формально.</li>
-<li><b>für + Akk</b> — разговорно и просто.</li>
+<li><b>damit</b> - разные подлежащие.</li>
+<li><b>um… zu</b> - одинаковые подлежащие.</li>
+<li><b>zwecks / zu + Nomen</b> - формально.</li>
+<li><b>für + Akk</b> - разговорно и просто.</li>
 </ul>
 <h3>Видео</h3>
 <div class="guide-media"><a href="https://youtu.be/u36SxFGEfrQ?si=6A44uprq4Ng32GX8" target="_blank" rel="noopener noreferrer">Смотреть видео на YouTube</a></div>
-
-
-
-
 
 <h3>Упражнение: Подставь правильную конструкцию цели</h3>
 <p>Выбери из списка: <b>damit, um … zu, für, zwecks, zu + Nomen</b>.</p>
@@ -330,26 +303,24 @@ f:C
 <hr>
 <h3>Ответы и пояснения</h3><details><summary>Показать ответы</summary>
 <ol>
-<li><b>damit</b> — разные подлежащие (<i>ich</i> / <i>meine Augen</i>): <i>Ich mache eine Pause, damit meine Augen sich erholen.</i></li>
-<li><b>um … zu</b> — одинаковое подлежащее (<i>sie</i>): <i>Sie lernt Spanisch, um in Madrid zu studieren.</i></li>
-<li><b>zu + Nomen</b> — нейтрально-формальное: <i>Wir treffen uns morgen zur Besprechung.</i></li>
-<li><b>für</b> — цель-объект: <i>Er kauft Blumen für seine Mutter.</i></li>
-<li><b>zwecks</b> — официально: <i>Zwecks weiterer Informationen besuchen Sie bitte unsere Website.</i></li>
+<li><b>damit</b> - разные подлежащие (<i>ich</i> / <i>meine Augen</i>): <i>Ich mache eine Pause, damit meine Augen sich erholen.</i></li>
+<li><b>um … zu</b> - одинаковое подлежащее (<i>sie</i>): <i>Sie lernt Spanisch, um in Madrid zu studieren.</i></li>
+<li><b>zu + Nomen</b> - нейтрально-формальное: <i>Wir treffen uns morgen zur Besprechung.</i></li>
+<li><b>für</b> - цель-объект: <i>Er kauft Blumen für seine Mutter.</i></li>
+<li><b>zwecks</b> - официально: <i>Zwecks weiterer Informationen besuchen Sie bitte unsere Website.</i></li>
 </ol>
-</details><hr><h2>Konsekutive Zusammenhänge — Следственные связи</h2><div class="guide-media"><a href="https://gemini.google.com/share/5bcd14f4fd83" target="_blank" rel="noopener noreferrer">Разбор в чате Gemini</a></div>
+</details><hr><h2>Konsekutive Zusammenhänge - Следственные связи</h2><div class="guide-media"><a href="https://gemini.google.com/share/5bcd14f4fd83" target="_blank" rel="noopener noreferrer">Разбор в чате Gemini</a></div>
 
-
-
-<h2>Как сказать «поэтому», «в итоге» и «так, что…» по-немецки</h2>
-<p><b>Konsekutive Zusammenhänge</b> — показываем <b>результат или следствие</b></p>
+<h2>Как сказать “поэтому”, “в итоге” и “так, что…” по-немецки</h2>
+<p><b>Konsekutive Zusammenhänge</b> - показываем <b>результат или следствие</b></p>
 <hr>
-<p>В немецком эти конструкции отвечают на вопрос:</p>
+<p>В немецком эти конструкции отвечают на вопрос:</p>
 <blockquote>
 <p>Was ist die Folge? (Каков результат? Что из этого вышло?)</p>
 </blockquote>
 <hr>
-<h3>1. Главные герои — союзные слова и связки</h3>
-<div class="guide-table"><table>
+<h3>1. Главные герои: союзные слова и связки</h3>
+<div class="guide-table" tabindex="0" role="region" aria-label="Таблица"><table>
 <thead>
 <tr>
 <th>Связка / союз</th>
@@ -389,10 +360,10 @@ f:C
 <td>Es ist spät, <b>also</b> gehen wir.</td>
 </tr>
 </tbody></table></div>
-<p>💡 <b>deshalb / darum / daher</b> — взаимозаменяемы, но в экзаменационном письме чередуй, чтобы речь не выглядела однообразно.</p>
+<p><b>deshalb / darum / daher</b> - взаимозаменяемы, но в экзаменационном письме чередуй, чтобы речь не выглядела однообразно.</p>
 <hr>
-<h3>2. Конструкция <b>so…dass</b> — «так…, что…»</h3>
-<div class="guide-table"><table>
+<h3>2. Конструкция <b>so…dass</b>: “так…, что…”</h3>
+<div class="guide-table" tabindex="0" role="region" aria-label="Таблица"><table>
 <thead>
 <tr>
 <th>Формат</th>
@@ -401,27 +372,24 @@ f:C
 </thead>
 <tbody><tr>
 <td><b>so + Adj/Adv + dass</b></td>
-<td>Es war <b>so</b> kalt, <b>dass</b> das Wasser gefror. — Было так холодно, что вода замёрзла.</td>
+<td>Es war <b>so</b> kalt, <b>dass</b> das Wasser gefror. Было так холодно, что вода замёрзла.</td>
 </tr>
 <tr>
 <td><b>so + viel/wenig + dass</b></td>
 <td>Er hatte <b>so viel</b> Arbeit, <b>dass</b> er nicht kommen konnte.</td>
 </tr>
 </tbody></table></div>
-<p>💡 Здесь <b>dass</b> уводит глагол в конец, как в обычном Nebensatz.</p>
+<p>Здесь <b>dass</b> уводит глагол в конец, как в обычном Nebensatz.</p>
 <hr>
 <h3>3. Intensiv + Folge</h3>
 <p>Можно показывать следствие через усилители:</p>
 <blockquote>
 
-
 <p>Der Lärm war dermaßen laut, dass niemand schlafen konnte.</p>
-<p>— Шум был настолько громким, что никто не мог уснуть.</p>
+<p>Шум был настолько громким, что никто не мог уснуть.</p>
 </blockquote>
 
-
-
-<div class="guide-table"><table>
+<div class="guide-table" tabindex="0" role="region" aria-label="Таблица"><table>
 <thead>
 <tr>
 <th>Усилитель</th>
@@ -446,9 +414,9 @@ f:C
 </tr>
 </tbody></table></div>
 <hr>
-<h3>4. Разговорная «связка-реакция»</h3>
-<p>В повседневной речи часто цепляют короткие маркеры результата:</p>
-<div class="guide-table"><table>
+<h3>4. Разговорная “связка-реакция”</h3>
+<p>В повседневной речи часто цепляют короткие маркеры результата:</p>
+<div class="guide-table" tabindex="0" role="region" aria-label="Таблица"><table>
 <thead>
 <tr>
 <th>Разговорно</th>
@@ -470,7 +438,7 @@ f:C
 </tbody></table></div>
 <hr>
 <h3>Мини-шпаргалка по стилю</h3>
-<div class="guide-table"><table>
+<div class="guide-table" tabindex="0" role="region" aria-label="Таблица"><table>
 <thead>
 <tr>
 <th>Стиль речи</th>
@@ -493,10 +461,6 @@ f:C
 <h3>Видео</h3>
 <div class="guide-media"><a href="https://youtu.be/jrp65ZzxoI4?si=Y2JyfDEeNyvbxtL7" target="_blank" rel="noopener noreferrer">Смотреть видео на YouTube</a></div>
 
-
-
-
-
 <h3>Упражнение: Подбери правильную конструкцию следствия</h3>
 <p>Заполни пропуски, выбрав из списка: <b>deshalb, darum, daher, folglich, also, so … dass</b>.</p>
 <ol>
@@ -507,15 +471,15 @@ f:C
 <li>Das Wetter war ______ schlecht, ______ wir das Picknick abgesagt haben.</li>
 </ol>
 <hr>
-<h3>✅ Ответы и пояснения</h3><details><summary>Показать ответы</summary>
+<h3>Ответы и пояснения</h3><details><summary>Показать ответы</summary>
 <ol>
-<li><b>deshalb</b> — нейтральная связка для результата: <i>Es hat den ganzen Tag geregnet, deshalb konnten wir nicht spazieren gehen.</i></li>
-<li><b>so … dass</b> — конструкция «так…, что…»: <i>Er hatte so viel Arbeit, dass er keine Zeit für Urlaub hatte.</i></li>
-<li><b>folglich</b> — формальное «следовательно»: <i>Die Firma hat die Investoren verloren, folglich musste sie Insolvenz anmelden.</i></li>
-<li><b>darum</b> или <b>also</b> — оба подходят в разговорной речи: <i>Wir haben die letzte Bahn verpasst, darum mussten wir zu Fuß nach Hause gehen.</i></li>
-<li><b>so … dass</b> — для усиления: <i>Das Wetter war so schlecht, dass wir das Picknick abgesagt haben.</i></li>
+<li><b>deshalb</b> - нейтральная связка для результата: <i>Es hat den ganzen Tag geregnet, deshalb konnten wir nicht spazieren gehen.</i></li>
+<li><b>so … dass</b> - конструкция “так…, что…”: <i>Er hatte so viel Arbeit, dass er keine Zeit für Urlaub hatte.</i></li>
+<li><b>folglich</b> - формальное “следовательно”: <i>Die Firma hat die Investoren verloren, folglich musste sie Insolvenz anmelden.</i></li>
+<li><b>darum</b> или <b>also</b>, оба подходят в разговорной речи: <i>Wir haben die letzte Bahn verpasst, darum mussten wir zu Fuß nach Hause gehen.</i></li>
+<li><b>so … dass</b> - для усиления: <i>Das Wetter war so schlecht, dass wir das Picknick abgesagt haben.</i></li>
 </ol>
-</details>13:["$","$L22",null,{"id":"g-160","guide":{"title":"Temporale, Finale, Konsekutive Zusammenhänge","kind":"grammar","level":"C1","html":"$23","materials":[],"meta":"Недели 60–66"}}]
+</details>13:["$","$L22",null,{"id":"g-160","guide":{"title":"Temporale, Finale, Konsekutive Zusammenhänge","kind":"grammar","level":"C1","html":"$23","materials":[],"meta":"Недели 60–66"},"next":{"title":"Modale Zusammenhänge и Vergleiche","href":"/guide/view/g-161"}}]
 19:[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1, viewport-fit=cover"}]]
 24:I[5634,["$2","$3","$4","$5"],"IconMark"]
 16:null

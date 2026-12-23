@@ -1,8 +1,8 @@
 1:"$Sreact.fragment"
-2:"/stellas-demo/_next/static/chunks/01_795soxd_62.js"
-3:"/stellas-demo/_next/static/chunks/1z3kf6rvh31-y.js"
-4:"/stellas-demo/_next/static/chunks/3opnmx6myt6d_.js"
-5:"/stellas-demo/_next/static/chunks/44yjwb-r5m_p4.js"
+2:"/stellas-demo/_next/static/chunks/441en-bm2hag7.js"
+3:"/stellas-demo/_next/static/chunks/0qzywfngz-fsl.js"
+4:"/stellas-demo/_next/static/chunks/0gnxo17ouvyhl.js"
+5:"/stellas-demo/_next/static/chunks/1ecujyrwpuozb.js"
 6:I[32818,["$2","$3","$4","$5"],"TimeTracker"]
 7:I[47168,["$2","$3","$4","$5"],"LiveProvider"]
 8:I[77511,["$2","$3","$4","$5"],"default"]
@@ -11,9 +11,9 @@ a:I[58298,["$2","$3","$4","$5","$9"],"default"]
 b:I[82787,["$2","$3","$4","$5"],"default"]
 c:I[64482,["$2","$3","$4","$5"],""]
 d:I[45844,["$2","$3","$4","$5"],"SiteSearch"]
-18:"/stellas-demo/_next/static/chunks/10whc6571vs1u.js"
-19:"/stellas-demo/_next/static/chunks/1ia-xk5q4kmim.js"
-1a:"/stellas-demo/_next/static/chunks/18xzczm6sju71.js"
+18:"/stellas-demo/_next/static/chunks/0ze9xb2t81h2h.js"
+19:"/stellas-demo/_next/static/chunks/0fw9jbqk9x4lr.js"
+1a:"/stellas-demo/_next/static/chunks/2_-62zhylf8_r.js"
 1b:I[343,["$2","$3","$4","$5","$18","$19","$1a"],"GuideView"]
 22:"ViewportBoundary"
 23:I[26441,["$2","$3","$4","$5"],"$22"]
@@ -21,128 +21,110 @@ d:I[45844,["$2","$3","$4","$5"],"SiteSearch"]
 25:I[26441,["$2","$3","$4","$5"],"$24"]
 26:"$Sreact.suspense"
 :HL["/stellas-demo/_next/static/chunks/1-g1bichyt2uf.css","style"]
-:HL["/stellas-demo/_next/static/chunks/2h1v57pmg80rl.css","style"]
+:HL["/stellas-demo/_next/static/chunks/07_lr4c19xzp3.css","style"]
 f:X
 12:X
 12:C
-1c:T29d8,<div class="guide-media"><a href="https://gemini.google.com/share/017f37662f78" target="_blank" rel="noopener noreferrer">Разбор в чате Gemini</a></div>
-
-
+1c:T29ae,<div class="guide-media"><a href="https://gemini.google.com/share/017f37662f78" target="_blank" rel="noopener noreferrer">Разбор в чате Gemini</a></div>
 
 <p>Указательные местоимения (Demonstrativpronomen) помогают указывать на конкретный предмет, объект или явление и выделять их из ряда похожих вещей. В немецком языке к этой категории относятся:</p>
 <ul>
-<li><b>dieser, -e, -es</b> — этот, эта, это;</li>
-<li><b>jener, -e, -es</b> — тот, та, то;</li>
-<li><b>solcher, -e, -es</b> — такой, такая, такое.</li>
+<li><b>dieser, -e, -es</b> - этот, эта, это;</li>
+<li><b>jener, -e, -es</b> - тот, та, то;</li>
+<li><b>solcher, -e, -es</b> - такой, такая, такое.</li>
 </ul>
 <hr>
 <h2><b>1. Склонение указательных местоимений</b></h2>
 <p>Указательные местоимения изменяются по числу, роду и падежу, как и определённые артикли.</p>
-<div class="guide-table"><table> <tr> <td> Падеж </td> <td> Муж. род (der) </td> <td> Жен. род (die) </td> <td> Сред. род (das) </td> <td> Множественное число </td> </tr> <tr> <td> <b>Nominativ</b> (кто? что?) </td> <td> dieser / jener </td> <td> diese / jene </td> <td> dieses / jenes </td> <td> diese / jene </td> </tr> <tr> <td> <b>Genitiv</b> (чей? чьего?) </td> <td> dieses / jenes +(e)s </td> <td> dieser / jener </td> <td> dieses / jenes +(e)s </td> <td> dieser / jener </td> </tr> <tr> <td> <b>Dativ</b> (кому? чему?) </td> <td> diesem / jenem </td> <td> dieser / jener </td> <td> diesem / jenem </td> <td> diesen / jenen +(e)n </td> </tr> <tr> <td> <b>Akkusativ</b> (кого? что?) </td> <td> diesen / jenen </td> <td> diese / jene </td> <td> dieses / jenes </td> <td> diese / jene </td> </tr> </table></div>
-
-
+<div class="guide-table" tabindex="0" role="region" aria-label="Таблица"><table> <tr> <td> Падеж </td> <td> Муж. род (der) </td> <td> Жен. род (die) </td> <td> Сред. род (das) </td> <td> Множественное число </td> </tr> <tr> <td> <b>Nominativ</b> (кто? что?) </td> <td> dieser / jener </td> <td> diese / jene </td> <td> dieses / jenes </td> <td> diese / jene </td> </tr> <tr> <td> <b>Genitiv</b> (чей? чьего?) </td> <td> dieses / jenes +(e)s </td> <td> dieser / jener </td> <td> dieses / jenes +(e)s </td> <td> dieser / jener </td> </tr> <tr> <td> <b>Dativ</b> (кому? чему?) </td> <td> diesem / jenem </td> <td> dieser / jener </td> <td> diesem / jenem </td> <td> diesen / jenen +(e)n </td> </tr> <tr> <td> <b>Akkusativ</b> (кого? что?) </td> <td> diesen / jenen </td> <td> diese / jene </td> <td> dieses / jenes </td> <td> diese / jene </td> </tr> </table></div>
 
 <p>- <b>Пример:</b></p>
 <ul>
-<li><b>Dieser Roman ist spannend. Jener Roman ist langweilig.</b> — Этот роман увлекателен. Тот роман скучен.</li>
-<li><b>Dieses Auto ist neu. Jenes Auto ist alt.</b> — Эта машина новая. Та машина старая.</li>
-<li><b>Diese Tasche ist teuer. Jene Tasche ist billiger.</b> — Эта сумка дорогая. Та сумка дешевле.</li>
+<li><b>Dieser Roman ist spannend. Jener Roman ist langweilig.</b> Этот роман увлекателен. Тот роман скучен.</li>
+<li><b>Dieses Auto ist neu. Jenes Auto ist alt.</b> Эта машина новая. Та машина старая.</li>
+<li><b>Diese Tasche ist teuer. Jene Tasche ist billiger.</b> Эта сумка дорогая. Та сумка дешевле.</li>
 </ul>
 <hr>
 <h2><b>2. Указательное местоимение „solcher“</b></h2>
 <p>Местоимение <b>solcher</b> (такой, такая, такое) склоняется по той же схеме:</p>
-<div class="guide-table"><table> <tr> <td> Падеж </td> <td> Муж. род (der) </td> <td> Жен. род (die) </td> <td> Сред. род (das) </td> <td> Множественное число </td> </tr> <tr> <td> <b>Nominativ</b> </td> <td> solcher </td> <td> solche </td> <td> solches </td> <td> solche </td> </tr> <tr> <td> <b>Genitiv</b> </td> <td> solches +(e)s </td> <td> solcher </td> <td> solches +(e)s </td> <td> solcher </td> </tr> <tr> <td> <b>Dativ</b> </td> <td> solchem </td> <td> solcher </td> <td> solchem </td> <td> solchen +(e)n </td> </tr> <tr> <td> <b>Akkusativ</b> </td> <td> solchen </td> <td> solche </td> <td> solches </td> <td> solche </td> </tr> </table></div>
-
-
+<div class="guide-table" tabindex="0" role="region" aria-label="Таблица"><table> <tr> <td> Падеж </td> <td> Муж. род (der) </td> <td> Жен. род (die) </td> <td> Сред. род (das) </td> <td> Множественное число </td> </tr> <tr> <td> <b>Nominativ</b> </td> <td> solcher </td> <td> solche </td> <td> solches </td> <td> solche </td> </tr> <tr> <td> <b>Genitiv</b> </td> <td> solches +(e)s </td> <td> solcher </td> <td> solches +(e)s </td> <td> solcher </td> </tr> <tr> <td> <b>Dativ</b> </td> <td> solchem </td> <td> solcher </td> <td> solchem </td> <td> solchen +(e)n </td> </tr> <tr> <td> <b>Akkusativ</b> </td> <td> solchen </td> <td> solche </td> <td> solches </td> <td> solche </td> </tr> </table></div>
 
 <p>- <b>Пример:</b></p>
 <ul>
-<li><b>Solcher Mensch kann nichts Gutes tun.</b> — Такой человек не может делать ничего хорошего.</li>
-<li><b>Solche Aufgabe könnt ihr zu Hause machen.</b> — Такое задание вы можете выполнить дома.</li>
-<li><b>Solches Buch möchte ich haben.</b> — Я хотел бы иметь такую книгу.</li>
+<li><b>Solcher Mensch kann nichts Gutes tun.</b> Такой человек не может делать ничего хорошего.</li>
+<li><b>Solche Aufgabe könnt ihr zu Hause machen.</b> Такое задание вы можете выполнить дома.</li>
+<li><b>Solches Buch möchte ich haben.</b> Я хотел бы иметь такую книгу.</li>
 </ul>
 <hr>
 <h2><b>3. Особенности употребления указательных местоимений</b></h2>
-<p>1️⃣ <b>Dieser и jener</b></p>
+<p>1. <b>Dieser и jener</b></p>
 <ul>
-<li><b>Dieser</b> — указывает на объект, который ближе к говорящему.</li>
-<li><b>Jener</b> — обозначает объект, который дальше.</li>
+<li><b>Dieser</b> - указывает на объект, который ближе к говорящему.</li>
+<li><b>Jener</b> - обозначает объект, который дальше.</li>
 </ul>
-<p>2️⃣ <b>Solcher</b></p>
+<p>2. <b>Solcher</b></p>
 <ul>
 <li>Может употребляться с артиклем: <i>solch ein Haus</i> → <i>такой дом</i>.</li>
-<li>Может употребляться без существительного: <i>Ich würde ein solches nie verkaufen</i> → <i>Я бы такое никогда не продал</i>.</li>
+<li>Может употребляться без существительного: <i>Ich würde ein solches nie verkaufen</i> → <i>Я бы такое никогда не продал</i>.</li>
 </ul>
-<p>3️⃣ <b>Der, die, das</b></p>
+<p>3. <b>Der, die, das</b></p>
 <ul>
 <li>Может использоваться вместо существительного, чтобы избежать тавтологии.</li>
-<li><b>Das kenne ich nicht.</b> — <i>Этого я не знаю.</i></li>
+<li><b>Das kenne ich nicht.</b> <i>Этого я не знаю.</i></li>
 </ul>
-<p>4️⃣ <b>Derselbe и derjenige</b></p>
+<p>4. <b>Derselbe и derjenige</b></p>
 <ul>
-<li><b>Derselbe</b> — тот же самый: <i>Ich lese dasselbe Buch.</i> → <i>Я читаю ту же самую книгу.</i></li>
-<li><b>Derjenige</b> — используется в сложных конструкциях: <i>Derjenige, der das weiß, soll nicht schweigen.</i> → <i>Тот, кто это знает, не должен молчать.</i></li>
+<li><b>Derselbe</b> - тот же самый: <i>Ich lese dasselbe Buch.</i> → <i>Я читаю ту же самую книгу.</i></li>
+<li><b>Derjenige</b> - используется в сложных конструкциях: <i>Derjenige, der das weiß, soll nicht schweigen.</i> → <i>Тот, кто это знает, не должен молчать.</i></li>
 </ul>
 <hr>
 <h2><b>4. Примеры употребления</b></h2>
 <p>- <b>Dieser / diese / dieses / diese</b></p>
 <ul>
-<li><b>Dieser Mann ist sehr intelligent.</b> — Этот мужчина очень умный.</li>
-<li><b>Diese Blume ist wunderschön.</b> — Этот цветок прекрасен.</li>
-<li><b>Dieses Auto gehört mir.</b> — Эта машина принадлежит мне.</li>
+<li><b>Dieser Mann ist sehr intelligent.</b> Этот мужчина очень умный.</li>
+<li><b>Diese Blume ist wunderschön.</b> Этот цветок прекрасен.</li>
+<li><b>Dieses Auto gehört mir.</b> Эта машина принадлежит мне.</li>
 </ul>
 <p>- <b>Jener / jene / jenes / jene</b></p>
 <ul>
-<li><b>Jener Tag war unvergesslich.</b> — Тот день был незабываемым.</li>
-<li><b>Jene Stadt ist größer als diese.</b> — Тот город больше, чем этот.</li>
-<li><b>Jenes Gebäude ist sehr alt.</b> — То здание очень старое.</li>
+<li><b>Jener Tag war unvergesslich.</b> Тот день был незабываемым.</li>
+<li><b>Jene Stadt ist größer als diese.</b> Тот город больше, чем этот.</li>
+<li><b>Jenes Gebäude ist sehr alt.</b> То здание очень старое.</li>
 </ul>
 <p>- <b>Solcher / solche / solches / solche</b></p>
 <ul>
-<li><b>Solcher Mensch ist selten.</b> — Такой человек встречается редко.</li>
-<li><b>Solche Probleme haben viele Leute.</b> — Такие проблемы есть у многих людей.</li>
-<li><b>Solches Wetter ist perfekt für den Urlaub.</b> — Такая погода идеальна для отпуска.</li>
+<li><b>Solcher Mensch ist selten.</b> Такой человек встречается редко.</li>
+<li><b>Solche Probleme haben viele Leute.</b> Такие проблемы есть у многих людей.</li>
+<li><b>Solches Wetter ist perfekt für den Urlaub.</b> Такая погода идеальна для отпуска.</li>
 </ul>
 <p>- <b>Der, die, das</b></p>
 <ul>
-<li><b>Mit der Kaffeemaschine wirst du zufrieden sein.</b> — С <i>этой</i> кофемашиной ты будешь доволен.</li>
-<li><b>Ich nehme dieses Buch, nicht jenes.</b> — Я возьму <i>эту</i> книгу, а не <i>ту</i>.</li>
+<li><b>Mit der Kaffeemaschine wirst du zufrieden sein.</b> С <i>этой</i> кофемашиной ты будешь доволен.</li>
+<li><b>Ich nehme dieses Buch, nicht jenes.</b> Я возьму <i>эту</i> книгу, а не <i>ту</i>.</li>
 </ul>
 <p>- <b>Derselbe / derjenige</b></p>
 <ul>
-<li><b>Wir stammen aus derselben Stadt.</b> — Мы из одного и того же города.</li>
-<li><b>Derjenige, der zuerst kommt, bekommt einen Preis.</b> — Тот, кто придёт первым, получит приз.</li>
+<li><b>Wir stammen aus derselben Stadt.</b> Мы из одного и того же города.</li>
+<li><b>Derjenige, der zuerst kommt, bekommt einen Preis.</b> Тот, кто придёт первым, получит приз.</li>
 </ul>
 <p>- <b>Selbst и selber</b></p>
 <ul>
-<li><b>Er macht es selbst.</b> — Он делает это сам.</li>
-<li><b>Ich kann das selber machen.</b> — Я могу это сделать сам.</li>
+<li><b>Er macht es selbst.</b> Он делает это сам.</li>
+<li><b>Ich kann das selber machen.</b> Я могу это сделать сам.</li>
 </ul>
 <hr>
 <h2><b>5. Итог</b></h2>
-<p>✅ <b>Указательные местоимения помогают выделять объекты или людей.</b></p>
-<p>✅ <b>Склоняются так же, как определённые артикли.</b></p>
-<p>✅ <b>Dieser — ближе, jener — дальше, solcher — такой.</b></p>
-<p>✅ <b>Местоимения derselbe и derjenige используются в сложных конструкциях.</b></p>
+<p><b>Указательные местоимения помогают выделять объекты или людей.</b></p>
+<p><b>Склоняются так же, как определённые артикли.</b></p>
+<p><b>Dieser - ближе, jener - дальше, solcher - такой.</b></p>
+<p><b>Местоимения derselbe и derjenige используются в сложных конструкциях.</b></p>
 <h3>Видео</h3>
 <div class="guide-media"><a href="https://www.youtube.com/watch?v=4C3BDNFzMAc" target="_blank" rel="noopener noreferrer">Смотреть видео на YouTube</a></div>
-
-
-
-
 
 <h3>Упражнения</h3>
 <div class="guide-media"><a href="https://ifu-institut.at/ru/online-lernen/grammatik/deutsch-grammatik-a1-thema-16" target="_blank" rel="noopener noreferrer">ifu-institut.at</a></div>
 
-
-
-
-
 <div class="guide-media"><a href="https://ifu-institut.at/ru/online-lernen/grammatik/grammatikbungen-zu-dem-thema-16-a1" target="_blank" rel="noopener noreferrer">ifu-institut.at</a></div>
-
-
-
-
 
 <h3>Задание: вставь правильное указательное местоимение</h3>
 <p>Выбери правильную форму <b>Demonstrativpronomen</b>: <i>dieser, diese, dieses, jener, jene, jenes, solcher, solche, solches, derselbe, derjenige</i>.</p>
@@ -157,38 +139,38 @@ f:X
 <p><b>8.</b> ___ Problem ist sehr schwierig, aber wir müssen es lösen.</p>
 <hr>
 <h3>
-✅ Ответы и объяснения 
+Ответы и объяснения
 </h3><details><summary>Показать ответы</summary>
 
 <ol>
 <li><b>Jener</b> – указывает на мужчину, который дальше от говорящего.</li>
 <li><b>Dieses</b> – показывает конкретную книгу, которую выбирает говорящий, ближе к нему → Nominativ ср. род.</li>
-<li><b>Solches</b> – «такая погода», ср. род, Nominativ.</li>
-<li><b>Diese</b> – «эта цветок», жен. род, Nominativ, ближе к говорящему.</li>
-<li><b>Derselbe</b> – «тот же самый город» → используется для обозначения идентичного объекта.</li>
-<li><b>Derjenige</b> – «тот, кто знает» → сложная конструкция с определением.</li>
-<li><b>Jenes</b> – «то авто», которое дальше, средний род, Nominativ.</li>
-<li><b>Dieses</b> – «эта проблема», ср. род, Nominativ, ближе к говорящему.</li>
+<li><b>Solches</b> – “такая погода”, ср. род, Nominativ.</li>
+<li><b>Diese</b> – “этот цветок”, жен. род, Nominativ, ближе к говорящему.</li>
+<li><b>Derselbe</b> – “тот же самый город” → используется для обозначения идентичного объекта.</li>
+<li><b>Derjenige</b> – “тот, кто знает” → сложная конструкция с определением.</li>
+<li><b>Jenes</b> – “то авто”, которое дальше, средний род, Nominativ.</li>
+<li><b>Dieses</b> – “эта проблема”, ср. род, Nominativ, ближе к говорящему.</li>
 </ol>
 <hr>
-<p>🩵 <b>Фишка:</b></p>
+<p><b>Фишка:</b></p>
 <ul>
 <li><i>Dieser / diese / dieses</i> → ближе к говорящему</li>
 <li><i>Jener / jene / jenes</i> → дальше от говорящего</li>
-<li><i>Solcher / solche / solches</i> → «такой»</li>
-<li><i>Derselbe / derjenige</i> → для указания «тот же самый» или сложных конструкций.</li>
+<li><i>Solcher / solche / solches</i> → “такой”</li>
+<li><i>Derselbe / derjenige</i> → для указания “тот же самый” или сложных конструкций.</li>
 </ul>
 <p>Сначала определяешь род, число, падеж → потом подбираешь нужное местоимение.</p>
-</details>17:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[["$","$L1b",null,{"id":"g-038","guide":{"title":"Указательные местоимения","kind":"grammar","level":"A1","html":"$1c","materials":[],"meta":"Недели 11–12"}}],["$L1d","$L1e","$L1f"],"$L20"]}],"p":"$@21","v":null,"s":"$f"}}]]
+</details>17:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[["$","$L1b",null,{"id":"g-038","guide":{"title":"Указательные местоимения","kind":"grammar","level":"A1","html":"$1c","materials":[],"meta":"Недели 11–12"},"next":{"title":"Неопределённые местоимения","href":"/guide/view/g-039"}}],["$L1d","$L1e","$L1f"],"$L20"]}],"p":"$@21","v":null,"s":"$f"}}]]
 15:[["children",{"s":{"n":"id","t":"d","k":"g-038","s":[]},"h":96,"d":{"r":["$","$1","c",{"children":[null,["$","$L8",null,{"parallelRouterKey":"children","template":["$","$Lb",null,{}]}]]}],"p":"$@16","v":"$12","s":"$f"},"c":"$Q17"}]]
 13:[["children",{"s":"view","h":96,"d":{"r":["$","$1","c",{"children":[null,["$","$L8",null,{"parallelRouterKey":"children","template":["$","$Lb",null,{}]}]]}],"p":"$@14","v":"$12","s":"$f"},"c":"$Q15"}]]
 10:[["children",{"s":"guide","h":96,"d":{"r":["$","$1","c",{"children":[null,["$","$L8",null,{"parallelRouterKey":"children","template":["$","$Lb",null,{}]}]]}],"p":"$@11","v":"$12","s":"$f"},"c":"$Q13"}]]
-0:{"t":{"t":{"s":"","h":80,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/stellas-demo/_next/static/chunks/1-g1bichyt2uf.css","precedence":"next"}],["$","link","1",{"rel":"stylesheet","href":"/stellas-demo/_next/static/chunks/2h1v57pmg80rl.css","precedence":"next"}],["$","script","script-0",{"src":"/stellas-demo/_next/static/chunks/01_795soxd_62.js","async":true}],["$","script","script-1",{"src":"/stellas-demo/_next/static/chunks/1z3kf6rvh31-y.js","async":true}],["$","script","script-2",{"src":"/stellas-demo/_next/static/chunks/3opnmx6myt6d_.js","async":true}],["$","script","script-3",{"src":"/stellas-demo/_next/static/chunks/44yjwb-r5m_p4.js","async":true}]],["$","html",null,{"lang":"ru","data-brand":"stellas","children":["$","body",null,{"children":[["$","$L6",null,{}],["$","$L7",null,{"children":["$","$L8",null,{"parallelRouterKey":"children","error":"$a","errorStyles":[],"errorScripts":[["$","script","script-0",{"src":"/stellas-demo/_next/static/chunks/3zs1iga1tih_5.js","async":true}]],"template":["$","$Lb",null,{}],"notFound":[["$","div",null,{"className":"relative flex min-h-dvh flex-col items-center justify-center gap-16 px-16 py-24","children":[["$","div",null,{"aria-hidden":true,"className":"fixed inset-0 -z-10 bg-(image:--gradient-app)"}],["$","main",null,{"className":"flex w-full max-w-(--grid-narrow) flex-col gap-16","children":[["$","div",null,{"className":"flex flex-wrap items-center justify-between gap-12","children":[["$","span",null,{"className":"flex items-center gap-12","children":[["$","span",null,{"aria-hidden":true,"className":"flex size-[30px] shrink-0 items-center justify-center rounded-sm bg-accent text-small-strong text-on-accent","children":"S"}],["$","span",null,{"className":"text-body-strong","children":"Stellas"}]]}],null]}],["$","section",null,{"className":"flex min-w-0 flex-col gap-12 rounded-lg p-20 md:p-24 bg-surface shadow-[inset_0_0_0_1px_var(--border-card)]","children":[["$","div",null,{"className":"flex flex-col gap-8","children":["$undefined",["$","h1",null,{"className":"text-h1","children":"Такой страницы нет"}],false,["$","p",null,{"className":"card-description text-body text-secondary","children":"Возможно, ссылка устарела."}]]}],["$","$Lc",null,{"href":"/plan","className":"inline-flex h-[46px] items-center justify-center gap-8 rounded-button text-center text-body-strong transition-[color,background-color,scale] active:scale-[0.97] btn-primary bg-accent px-20 text-on-accent hover:bg-accent-hover w-full","children":["$undefined","К плану"]}]]}]]}]]}],[]]}]}],["$","$Ld",null,{}]]}]}]]}],"p":"$@e","v":null,"s":"$f"},"c":"$Q10"},"h":{"r":["$","$1","h",{"children":[null,["$","$L23",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1, viewport-fit=cover"}]]}],["$","$L25",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$26",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Указательные местоимения, A1 · Stellas"}],["$","meta","1",{"name":"description","content":"Указательные местоимения: разбор темы уровня A1 с примерами и проверкой. Немецкий для русскоязычных."}],["$","meta","2",{"name":"robots","content":"noindex, nofollow"}],["$","link","3",{"rel":"canonical","href":"https://stellasdeutsch-dev.github.io/stellas-demo/guide/view/g-038/"}],["$","meta","4",{"property":"og:title","content":"Указательные местоимения, A1 · Stellas"}],["$","meta","5",{"property":"og:description","content":"Указательные местоимения: разбор темы уровня A1 с примерами и проверкой. Немецкий для русскоязычных."}],["$","meta","6",{"property":"og:url","content":"https://stellasdeutsch-dev.github.io/stellas-demo/guide/view/g-038/"}],["$","meta","7",{"property":"og:image","content":"https://stellasdeutsch-dev.github.io/stellas-demo/og.png"}],["$","meta","8",{"property":"og:image:width","content":"1200"}],["$","meta","9",{"property":"og:image:height","content":"630"}],["$","meta","10",{"property":"og:image:alt","content":"Stellas"}],["$","meta","11",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","12",{"name":"twitter:title","content":"Указательные местоимения, A1 · Stellas"}],["$","meta","13",{"name":"twitter:description","content":"Указательные местоимения: разбор темы уровня A1 с примерами и проверкой. Немецкий для русскоязычных."}],"$L27","$L28","$L29","$L2a","$L2b","$L2c","$L2d"]}]}],null]}],null]}],"p":"$@2e","v":null,"s":"$f"}},"a":"$@2f","u":"$@30","b":"O3UoYSt4Cok-hs8TSqFBY"}
+0:{"t":{"t":{"s":"","h":80,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/stellas-demo/_next/static/chunks/1-g1bichyt2uf.css","precedence":"next"}],["$","link","1",{"rel":"stylesheet","href":"/stellas-demo/_next/static/chunks/07_lr4c19xzp3.css","precedence":"next"}],["$","script","script-0",{"src":"/stellas-demo/_next/static/chunks/441en-bm2hag7.js","async":true}],["$","script","script-1",{"src":"/stellas-demo/_next/static/chunks/0qzywfngz-fsl.js","async":true}],["$","script","script-2",{"src":"/stellas-demo/_next/static/chunks/0gnxo17ouvyhl.js","async":true}],["$","script","script-3",{"src":"/stellas-demo/_next/static/chunks/1ecujyrwpuozb.js","async":true}]],["$","html",null,{"lang":"ru","data-brand":"stellas","children":["$","body",null,{"children":[["$","$L6",null,{}],["$","$L7",null,{"children":["$","$L8",null,{"parallelRouterKey":"children","error":"$a","errorStyles":[],"errorScripts":[["$","script","script-0",{"src":"/stellas-demo/_next/static/chunks/3zs1iga1tih_5.js","async":true}]],"template":["$","$Lb",null,{}],"notFound":[["$","div",null,{"className":"relative flex min-h-dvh flex-col items-center justify-center gap-16 px-16 py-24","children":[["$","div",null,{"aria-hidden":true,"className":"fixed inset-0 -z-10 bg-(image:--gradient-app)"}],["$","main",null,{"className":"flex w-full max-w-(--grid-narrow) flex-col gap-16","children":[["$","div",null,{"className":"flex flex-wrap items-center justify-between gap-12","children":[["$","span",null,{"className":"flex items-center gap-12","children":[["$","span",null,{"aria-hidden":true,"className":"flex size-[30px] shrink-0 items-center justify-center rounded-sm bg-accent text-small-strong text-on-accent","children":"S"}],["$","span",null,{"className":"text-body-strong","children":"Stellas"}]]}],null]}],["$","section",null,{"className":"flex min-w-0 flex-col gap-12 rounded-lg p-20 md:p-24 bg-surface shadow-[inset_0_0_0_1px_var(--border-card)]","children":[["$","div",null,{"className":"flex flex-col gap-8","children":["$undefined",["$","h1",null,{"className":"text-h1","children":"Такой страницы нет"}],false,["$","p",null,{"className":"card-description text-body text-secondary","children":"Возможно, ссылка устарела."}]]}],["$","$Lc",null,{"href":"/plan","className":"inline-flex h-[46px] items-center justify-center gap-8 rounded-button text-center text-body-strong transition-[color,background-color,scale] active:scale-[0.97] btn-primary bg-accent px-20 text-on-accent hover:bg-accent-hover w-full","children":["$undefined","К плану"]}]]}]]}]]}],[]]}]}],["$","$Ld",null,{}]]}]}]]}],"p":"$@e","v":null,"s":"$f"},"c":"$Q10"},"h":{"r":["$","$1","h",{"children":[null,["$","$L23",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1, viewport-fit=cover"}]]}],["$","$L25",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$26",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Указательные местоимения, A1 · Stellas"}],["$","meta","1",{"name":"description","content":"Указательные местоимения: разбор темы уровня A1 с примерами и проверкой. Немецкий для русскоязычных."}],["$","meta","2",{"name":"robots","content":"noindex, nofollow"}],["$","link","3",{"rel":"canonical","href":"https://stellasdeutsch-dev.github.io/stellas-demo/guide/view/g-038/"}],["$","meta","4",{"property":"og:title","content":"Указательные местоимения, A1 · Stellas"}],["$","meta","5",{"property":"og:description","content":"Указательные местоимения: разбор темы уровня A1 с примерами и проверкой. Немецкий для русскоязычных."}],["$","meta","6",{"property":"og:url","content":"https://stellasdeutsch-dev.github.io/stellas-demo/guide/view/g-038/"}],["$","meta","7",{"property":"og:image","content":"https://stellasdeutsch-dev.github.io/stellas-demo/og.png"}],["$","meta","8",{"property":"og:image:width","content":"1200"}],["$","meta","9",{"property":"og:image:height","content":"630"}],["$","meta","10",{"property":"og:image:alt","content":"Stellas"}],["$","meta","11",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","12",{"name":"twitter:title","content":"Указательные местоимения, A1 · Stellas"}],["$","meta","13",{"name":"twitter:description","content":"Указательные местоимения: разбор темы уровня A1 с примерами и проверкой. Немецкий для русскоязычных."}],"$L27","$L28","$L29","$L2a","$L2b","$L2c","$L2d"]}]}],null]}],null]}],"p":"$@2e","v":null,"s":"$f"}},"a":"$@2f","u":"$@30","b":"2mFw7GLoQcn6nN4eLVKc-"}
 31:I[26441,["$2","$3","$4","$5"],"OutletBoundary"]
 33:I[5634,["$2","$3","$4","$5"],"IconMark"]
-1d:["$","script","script-0",{"src":"/stellas-demo/_next/static/chunks/10whc6571vs1u.js","async":true}]
-1e:["$","script","script-1",{"src":"/stellas-demo/_next/static/chunks/1ia-xk5q4kmim.js","async":true}]
-1f:["$","script","script-2",{"src":"/stellas-demo/_next/static/chunks/18xzczm6sju71.js","async":true}]
+1d:["$","script","script-0",{"src":"/stellas-demo/_next/static/chunks/0ze9xb2t81h2h.js","async":true}]
+1e:["$","script","script-1",{"src":"/stellas-demo/_next/static/chunks/0fw9jbqk9x4lr.js","async":true}]
+1f:["$","script","script-2",{"src":"/stellas-demo/_next/static/chunks/2_-62zhylf8_r.js","async":true}]
 20:["$","$L31",null,{"children":["$","$26",null,{"name":"Next.MetadataOutlet","children":"$@32"}]}]
 27:["$","meta","14",{"name":"twitter:image","content":"https://stellasdeutsch-dev.github.io/stellas-demo/og.png"}]
 28:["$","meta","15",{"name":"twitter:image:alt","content":"Stellas"}]

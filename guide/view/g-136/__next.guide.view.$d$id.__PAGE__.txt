@@ -1,8 +1,8 @@
 1:"$Sreact.fragment"
-2:"/stellas-demo/_next/static/chunks/01_795soxd_62.js"
-3:"/stellas-demo/_next/static/chunks/1z3kf6rvh31-y.js"
-4:"/stellas-demo/_next/static/chunks/3opnmx6myt6d_.js"
-5:"/stellas-demo/_next/static/chunks/44yjwb-r5m_p4.js"
+2:"/stellas-demo/_next/static/chunks/441en-bm2hag7.js"
+3:"/stellas-demo/_next/static/chunks/0qzywfngz-fsl.js"
+4:"/stellas-demo/_next/static/chunks/0gnxo17ouvyhl.js"
+5:"/stellas-demo/_next/static/chunks/1ecujyrwpuozb.js"
 6:I[32818,["$2","$3","$4","$5"],"TimeTracker"]
 7:I[47168,["$2","$3","$4","$5"],"LiveProvider"]
 8:I[77511,["$2","$3","$4","$5"],"default"]
@@ -11,395 +11,42 @@ a:I[58298,["$2","$3","$4","$5","$9"],"default"]
 b:I[82787,["$2","$3","$4","$5"],"default"]
 c:I[64482,["$2","$3","$4","$5"],""]
 d:I[45844,["$2","$3","$4","$5"],"SiteSearch"]
-18:"/stellas-demo/_next/static/chunks/10whc6571vs1u.js"
-19:"/stellas-demo/_next/static/chunks/1ia-xk5q4kmim.js"
-1a:"/stellas-demo/_next/static/chunks/18xzczm6sju71.js"
+18:"/stellas-demo/_next/static/chunks/0ze9xb2t81h2h.js"
+19:"/stellas-demo/_next/static/chunks/0fw9jbqk9x4lr.js"
+1a:"/stellas-demo/_next/static/chunks/2_-62zhylf8_r.js"
 1b:I[343,["$2","$3","$4","$5","$18","$19","$1a"],"GuideView"]
-22:"ViewportBoundary"
+1c:I[26441,["$2","$3","$4","$5"],"OutletBoundary"]
+1d:"$Sreact.suspense"
+20:"ViewportBoundary"
+21:I[26441,["$2","$3","$4","$5"],"$20"]
+22:"MetadataBoundary"
 23:I[26441,["$2","$3","$4","$5"],"$22"]
-24:"MetadataBoundary"
-25:I[26441,["$2","$3","$4","$5"],"$24"]
-26:"$Sreact.suspense"
 :HL["/stellas-demo/_next/static/chunks/1-g1bichyt2uf.css","style"]
-:HL["/stellas-demo/_next/static/chunks/2h1v57pmg80rl.css","style"]
+:HL["/stellas-demo/_next/static/chunks/07_lr4c19xzp3.css","style"]
 f:X
 12:X
 12:C
-1c:T43b2,<h2>Предлоги с дательным падежом</h2><div class="guide-media"><a href="https://gemini.google.com/share/61ba051dd480" target="_blank" rel="noopener noreferrer">Разбор в чате Gemini</a></div>
-
-
-
-<h2><b>Предлоги с Dativ: звучим как умный немец</b></h2>
-<p>Когда ты только начинаешь учить немецкий, кажется, что все предлоги уже выучены. Но нет — есть ещё редкие и «вкусные» варианты, которые немцы любят в письменной и официальной речи.</p>
-<p>У нас 4 героя: <b>entsprechend, samt, fern, zuliebe</b>. Все они <b>требуют Dativ</b>. И да, порядок слов иногда меняется.</p>
-<hr>
-<h3><b>1️⃣ entsprechend</b> — <i>в соответствии с</i></h3>
-<p><b>Формула:</b></p>
-<pre><code>entsprechend + Dativ
-</code></pre>
-<p><b>Значение:</b> «согласно чему-либо», «в соответствии с».</p>
-<p><b>Контекст:</b> официальная речь, отчёты, инструкции.</p>
-<p><b>Примеры:</b></p>
-<ul>
-<li><b>Entsprechend dem Vertrag</b> müssen beide Parteien zustimmen. — Согласно договору, обе стороны должны согласиться.</li>
-<li><b>Entsprechend den Anweisungen</b> handeln. — Действовать в соответствии с инструкциями.</li>
-</ul>
-<p>💡 <i>Лайфхак:</i> часто стоит в начале предложения, чтобы подчеркнуть официальность.</p>
-<hr>
-<h3><b>2️⃣ samt</b> — <i>вместе с</i></h3>
-<p><b>Формула:</b></p>
-<pre><code>samt + Dativ
-</code></pre>
-<p><b>Значение:</b> «вместе с», «включая».</p>
-<p><b>Контекст:</b> книжный стиль, иногда в новостях.</p>
-<p><b>Примеры:</b></p>
-<ul>
-<li><b>Er kam samt Familie.</b> — Он пришёл вместе с семьёй.</li>
-<li><b>Die Tasche samt Inhalt</b> wurde gefunden. — Сумка вместе с содержимым была найдена.</li>
-</ul>
-<p>💡 <i>Фишка:</i> часто заменяет <b>mit</b> в более «красивом» варианте.</p>
-<hr>
-<h3><b>3️⃣ fern</b> — <i>вдали от</i></h3>
-<p><b>Формула:</b></p>
-<pre><code>fern + Dativ
-</code></pre>
-<p><b>Значение:</b> «вдали от», «далеко от».</p>
-<p><b>Контекст:</b> книжный, поэтический или описательный стиль.</p>
-<p><b>Примеры:</b></p>
-<ul>
-<li><b>Fern der Heimat</b> fühlte er sich einsam. — Вдали от родины он чувствовал себя одиноко.</li>
-<li><b>Fern dem Alltag</b> kann man sich erholen. — Далеко от повседневности можно отдохнуть.</li>
-</ul>
-<p>💡 <i>Лайфхак:</i> красиво звучит в рассказах, путевых заметках и Instagram-подписях.</p>
-<hr>
-<h3><b>4️⃣ zuliebe</b> — <i>ради (кого-то / чего-то)</i></h3>
-<p><b>Формула:</b></p>
-<pre><code>[Существительное в Dativ] + zuliebe
-</code></pre>
-<p><b>Значение:</b> «ради кого/чего», «в угоду».</p>
-<p><b>Контекст:</b> и в разговоре, и в официальной речи.</p>
-<p><b>Примеры:</b></p>
-<ul>
-<li><b>Dir zuliebe</b> mache ich das. — Ради тебя я это сделаю.</li>
-<li><b>Seiner Gesundheit zuliebe</b> hat er mit dem Rauchen aufgehört. — Ради своего здоровья он бросил курить.</li>
-</ul>
-<p>💡 <i>Фишка:</i> почти всегда ставится <b>после существительного</b>.</p>
-<hr>
-<h3><b>Как запомнить</b></h3>
-<ol>
-<li><b>entsprechend</b> — звучит как юрист.</li>
-<li><b>samt</b> — вместо простого <b>mit</b>, но стильнее.</li>
-<li><b>fern</b> — поэтичная альтернатива «далеко от».</li>
-<li><b>zuliebe</b> — всегда «ради кого-то» и <b>после Dativ</b>.</li>
-</ol>
-<hr>
-<h3><b>Мини-таблица</b></h3>
-<div class="guide-table"><table>
-<thead>
-<tr>
-<th>Предлог</th>
-<th>Перевод</th>
-<th>Пример</th>
-</tr>
-</thead>
-<tbody><tr>
-<td>entsprechend</td>
-<td>согласно</td>
-<td>Entsprechend dem Plan starten wir um 9 Uhr.</td>
-</tr>
-<tr>
-<td>samt</td>
-<td>вместе с</td>
-<td>Er kam samt Hund.</td>
-</tr>
-<tr>
-<td>fern</td>
-<td>вдали от</td>
-<td>Fern der Stadt ist es ruhig.</td>
-</tr>
-<tr>
-<td>zuliebe</td>
-<td>ради</td>
-<td>Dir zuliebe mache ich das.</td>
-</tr>
-</tbody></table></div>
-<h3>Видео</h3>
-<div class="guide-media"><a href="https://youtu.be/dFy8B-WvnSM?si=tFiHGqiuB9INAn0x" target="_blank" rel="noopener noreferrer">Смотреть видео на YouTube</a></div>
-
-
-
-
-
-<h3>Упражнение: Предлоги с Dativ</h3>
-<h3>Дополните предложения правильным предлогом (entsprechend, samt, fern, zuliebe)</h3>
-<ol>
-<li>Das Buch wurde <b>____</b> <b>(das Manuskript)</b> gedruckt.</li>
-<li>Sie fuhr <b>____</b> <b>(der Familie)</b> in den Urlaub.</li>
-<li><b>____</b> <b>(der Lärm)</b> wollte er in Ruhe arbeiten.</li>
-<li>Der Chef hat die Entscheidung <b>____</b> <b>(der Kollege)</b> getroffen.</li>
-<li>Die Mutter packte das Geschenk <b>____</b> <b>(der Schleife)</b> ein.</li>
-</ol>
-<hr>
-<h3>Ответы и объяснения</h3><details><summary>Показать ответы</summary>
-<ol>
-<li><b>entsprechend dem Manuskript</b><ul>
-<li><b>Объяснение:</b> Речь об официальном соответствии, поэтому используется <b>entsprechend</b> с Dativ.</li>
-</ul>
-</li>
-<li><b>samt der Familie</b><ul>
-<li><b>Объяснение:</b> Предлог <b>samt</b> означает &quot;вместе с&quot;, что подходит по смыслу, и требует Dativ.</li>
-</ul>
-</li>
-<li><b>Fern dem Lärm</b><ul>
-<li><b>Объяснение:</b> Предлог <b>fern</b> означает &quot;вдали от&quot; и подходит для описания местоположения.</li>
-</ul>
-</li>
-<li><b>dem Kollegen zuliebe</b><ul>
-<li><b>Объяснение:</b> Предлог <b>zuliebe</b> используется, когда действие делается ради кого-то. Он ставится после существительного в Dativ.</li>
-</ul>
-</li>
-<li><b>samt der Schleife</b><ul>
-<li><b>Объяснение:</b> <b>samt</b> здесь используется для того, чтобы подчеркнуть, что подарок упаковали вместе с бантом.</li>
-</ul>
-</li>
-</ol>
-</details><hr><h2>Предлоги с родительным падежом</h2><div class="guide-media"><a href="https://gemini.google.com/share/1647e3dd30c9" target="_blank" rel="noopener noreferrer">Разбор в чате Gemini</a></div>
-
-
-
-<p><b>Genitiv-магия: как говорить на немецком, будто у тебя диплом филфака</b></p>
-<p>Если ты думаешь, что Genitiv нужен только в учебниках — ошибаешься. В официальной речи, в газетах и на работе он встречается постоянно.</p>
-<hr>
-<h2><b>1️⃣ angesichts</b> — <i>ввиду, учитывая</i></h2>
-<p><b>Формула:</b></p>
-<pre><code>angesichts + Genitiv
-</code></pre>
-<p><b>Значение:</b> «из-за», «в свете», «учитывая ситуацию».</p>
-<p><b>Примеры:</b></p>
-<ul>
-<li><b>Angesichts der Lage</b> müssen wir schnell handeln. — Ввиду ситуации, мы должны действовать быстро.</li>
-<li><b>Angesichts der hohen Kosten</b> überlegen wir es uns noch einmal. — Учитывая высокие расходы, мы ещё подумаем.</li>
-</ul>
-<p>💡 <i>Фишка:</i> любимец журналистов и политиков.</p>
-<hr>
-<h3><b>2️⃣ anlässlich</b> — <i>по случаю</i></h3>
-<p><b>Формула:</b></p>
-<pre><code>anlässlich + Genitiv
-</code></pre>
-<p><b>Значение:</b> «по случаю», «в связи с».</p>
-<p><b>Примеры:</b></p>
-<ul>
-<li><b>Anlässlich seines Geburtstags</b> gab er eine Feier. — По случаю своего дня рождения он устроил праздник.</li>
-<li><b>Anlässlich des Jubiläums</b> gibt es Rabatte. — В связи с юбилеем — скидки.</li>
-</ul>
-<p>💡 <i>Фишка:</i> звучит торжественно и официально.</p>
-<hr>
-<h3><b>3️⃣ unweit</b> — <i>недалеко от</i></h3>
-<p><b>Формула:</b></p>
-<pre><code>unweit + Genitiv
-</code></pre>
-<p><b>Значение:</b> «недалеко от».</p>
-<p><b>Примеры:</b></p>
-<ul>
-<li><b>Unweit des Bahnhofs</b> liegt ein schönes Café. — Недалеко от вокзала есть красивое кафе.</li>
-<li><b>Unweit der Grenze</b> kam es zu einem Unfall. — Недалеко от границы произошёл несчастный случай.</li>
-</ul>
-<p>💡 <i>Фишка:</i> заменяет простое <b>in der Nähe von</b>, но выглядит интеллигентно.</p>
-<hr>
-<h3><b>4️⃣ mithilfe</b> — <i>с помощью</i></h3>
-<p><b>Формула:</b></p>
-<pre><code>mithilfe + Genitiv
-</code></pre>
-<p><b>Значение:</b> «с помощью чего-то / кого-то».</p>
-<p><b>Примеры:</b></p>
-<ul>
-<li><b>Mithilfe moderner Technik</b> wurde das Problem gelöst. — С помощью современной техники проблему решили.</li>
-<li><b>Mithilfe seiner Freunde</b> schaffte er den Umzug. — С помощью друзей он справился с переездом.</li>
-</ul>
-<p>💡 <i>Фишка:</i> в разговоре часто заменяют на <b>mit</b>, но в официальном тексте <b>mithilfe</b> выглядит солиднее.</p>
-<hr>
-<h3><b>5️⃣ mittels</b> — <i>посредством</i></h3>
-<p><b>Формула:</b></p>
-<pre><code>mittels + Genitiv
-</code></pre>
-<p><b>Значение:</b> «через», «посредством».</p>
-<p><b>Примеры:</b></p>
-<ul>
-<li><b>Mittels eines speziellen Geräts</b> konnte er das Schloss öffnen. — Посредством специального устройства он смог открыть замок.</li>
-<li><b>Mittels Analyse</b> wurden die Fehler erkannt. — Путём анализа ошибки были выявлены.</li>
-</ul>
-<p>💡 <i>Фишка:</i> почти всегда в письменной речи.</p>
-<hr>
-<h3><b>6️⃣ ungeachtet</b> — <i>несмотря на</i></h3>
-<p><b>Формула:</b></p>
-<pre><code>ungeachtet + Genitiv
-</code></pre>
-<p><b>Значение:</b> «вопреки», «несмотря на».</p>
-<p><b>Примеры:</b></p>
-<ul>
-<li><b>Ungeachtet der Warnungen</b> fuhr er weiter. — Несмотря на предупреждения, он продолжал ехать.</li>
-<li><b>Ungeachtet seiner Erfahrung</b> machte er Fehler. — Несмотря на опыт, он допустил ошибки.</li>
-</ul>
-<p>В разговоре заменяется на <b>trotz</b>, но звучит более официально.</p>
-<hr>
-<h3><b>7️⃣ oberhalb</b> — <i>выше, над</i></h3>
-<p><b>Формула:</b></p>
-<pre><code>oberhalb + Genitiv
-</code></pre>
-<p><b>Значение:</b> «над чем-то».</p>
-<p><b>Примеры:</b></p>
-<ul>
-<li><b>Oberhalb der Stadt</b> liegt eine alte Burg. — Над городом находится старый замок.</li>
-<li><b>Oberhalb des Flusses</b> führt ein Wanderweg. — Над рекой проходит пешеходная тропа.</li>
-</ul>
-<p>💡 <i>Фишка:</i> близко по значению к <b>über</b>, но подчёркивает пространственное расположение.</p>
-<hr>
-<h3><b>8️⃣ hinsichtlich</b> — <i>в отношении, касательно</i></h3>
-<p><b>Формула:</b></p>
-<pre><code>hinsichtlich + Genitiv
-</code></pre>
-<p><b>Значение:</b> «в отношении», «касательно».</p>
-<p><b>Примеры:</b></p>
-<ul>
-<li><b>Hinsichtlich der neuen Regeln</b> gibt es noch Fragen. — Касательно новых правил есть ещё вопросы.</li>
-<li><b>Hinsichtlich seiner Leistung</b> sind wir zufrieden. — В отношении его работы мы довольны.</li>
-</ul>
-<p>💡 <i>Фишка:</i> часто в деловой переписке и отчётах.</p>
-<hr>
-<h3><b>Мини-таблица для запоминания</b></h3>
-<div class="guide-table"><table>
-<thead>
-<tr>
-<th>Предлог</th>
-<th>Перевод</th>
-<th>Пример</th>
-</tr>
-</thead>
-<tbody><tr>
-<td>angesichts</td>
-<td>ввиду</td>
-<td>Angesichts der Krise reagieren wir sofort.</td>
-</tr>
-<tr>
-<td>anlässlich</td>
-<td>по случаю</td>
-<td>Anlässlich des Festes gab es Musik.</td>
-</tr>
-<tr>
-<td>unweit</td>
-<td>недалеко от</td>
-<td>Unweit des Parks ist ein See.</td>
-</tr>
-<tr>
-<td>mithilfe</td>
-<td>с помощью</td>
-<td>Mithilfe des Internets finden wir Infos.</td>
-</tr>
-<tr>
-<td>mittels</td>
-<td>посредством</td>
-<td>Mittels Tests wurden Daten geprüft.</td>
-</tr>
-<tr>
-<td>ungeachtet</td>
-<td>несмотря на</td>
-<td>Ungeachtet der Kritik blieb er ruhig.</td>
-</tr>
-<tr>
-<td>oberhalb</td>
-<td>над</td>
-<td>Oberhalb des Hauses ist ein Wald.</td>
-</tr>
-<tr>
-<td>hinsichtlich</td>
-<td>касательно</td>
-<td>Hinsichtlich des Projekts gibt es Pläne.</td>
-</tr>
-</tbody></table></div>
-<h3>Видео</h3>
-<div class="guide-media"><a href="https://youtu.be/mL6wmbHbEAo?si=rWEuABeCt9Wlomii" target="_blank" rel="noopener noreferrer">Смотреть видео на YouTube</a></div>
-
-
-
-
-
-<h3>Упражнение: Предлоги с Genitiv</h3>
-<h3>
-Дополните предложения подходящим предлогом 
-</h3>
-
-<ol>
-<li><b>____</b> <b>(das schlechte Wetter)</b> blieb er zu Hause.</li>
-<li><b>____</b> <b>(seine Erfahrung)</b> war die Entscheidung falsch.</li>
-<li><b>____</b> <b>(das Jubiläum)</b> findet eine große Feier statt.</li>
-<li><b>____</b> <b>(ein Seil)</b> konnte er die Kiste hochziehen.</li>
-<li><b>____</b> <b>(die Stadt)</b> liegt ein kleiner See.</li>
-<li><b>____</b> <b>(die vielen Probleme)</b> müssen wir eine Lösung finden.</li>
-<li><b>____</b> <b>(der Hauptbahnhof)</b> gibt es viele Geschäfte.</li>
-<li><b>____</b> <b>(die finanzielle Situation)</b> gibt es keine Änderungen.</li>
-</ol>
-<hr>
-<h3>Ответы и объяснения</h3><details><summary>Показать ответы</summary>
-<ol>
-<li><b>Ungeachtet des schlechten Wetters</b><ul>
-<li><b>Объяснение:</b> <b>Ungeachtet</b> означает &quot;несмотря на&quot;, что подходит по смыслу. Существительное ставится в Genitiv.</li>
-</ul>
-</li>
-<li><b>Hinsichtlich seiner Erfahrung</b><ul>
-<li><b>Объяснение:</b> <b>Hinsichtlich</b> означает &quot;касательно&quot; или &quot;в отношении&quot; и используется для уточнения.</li>
-</ul>
-</li>
-<li><b>Anlässlich des Jubiläums</b><ul>
-<li><b>Объяснение:</b> <b>Anlässlich</b> означает &quot;по случаю&quot;, что соответствует контексту праздника.</li>
-</ul>
-</li>
-<li><b>Mithilfe eines Seils</b><ul>
-<li><b>Объяснение:</b> <b>Mithilfe</b> используется, когда речь идет о помощи или использовании какого-либо средства.</li>
-</ul>
-</li>
-<li><b>Oberhalb der Stadt</b><ul>
-<li><b>Объяснение:</b> <b>Oberhalb</b> указывает на местоположение &quot;над&quot; чем-либо.</li>
-</ul>
-</li>
-<li><b>Angesichts der vielen Probleme</b><ul>
-<li><b>Объяснение:</b> <b>Angesichts</b> означает &quot;ввиду, учитывая&quot; и указывает на причину.</li>
-</ul>
-</li>
-<li><b>Unweit des Hauptbahnhofs</b><ul>
-<li><b>Объяснение:</b> <b>Unweit</b> означает &quot;недалеко от&quot; и используется для указания местоположения.</li>
-</ul>
-</li>
-<li><b>Hinsichtlich der finanziellen Situation</b><ul>
-<li><b>Объяснение:</b> <b>Hinsichtlich</b> снова используется для того, чтобы уточнить, что разговор ведется &quot;касательно&quot; финансовой ситуации.</li>
-</ul>
-</li>
-</ol>
-</details>17:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[["$","$L1b",null,{"id":"g-136","guide":{"title":"Предлоги с Dativ и предлоги с Genitiv","kind":"grammar","level":"C1","html":"$1c","materials":[],"meta":"Недели 50–54"}}],["$L1d","$L1e","$L1f"],"$L20"]}],"p":"$@21","v":null,"s":"$f"}}]]
+17:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[["$","$L1b",null,{"id":"g-136","guide":{"title":"Предлоги с Dativ и предлоги с Genitiv","kind":"grammar","level":"C1","url":"https://stellasdeutsch-dev.github.io/stellas-guides/c1-praep-genitiv/lesson/","materials":[],"meta":"Недели 50–54"},"next":{"title":"Существительные с фиксированными предлогами","href":"/guide/view/g-137"}}],[["$","script","script-0",{"src":"/stellas-demo/_next/static/chunks/0ze9xb2t81h2h.js","async":true}],["$","script","script-1",{"src":"/stellas-demo/_next/static/chunks/0fw9jbqk9x4lr.js","async":true}],["$","script","script-2",{"src":"/stellas-demo/_next/static/chunks/2_-62zhylf8_r.js","async":true}]],["$","$L1c",null,{"children":["$","$1d",null,{"name":"Next.MetadataOutlet","children":"$@1e"}]}]]}],"p":"$@1f","v":null,"s":"$f"}}]]
 15:[["children",{"s":{"n":"id","t":"d","k":"g-136","s":[]},"h":96,"d":{"r":["$","$1","c",{"children":[null,["$","$L8",null,{"parallelRouterKey":"children","template":["$","$Lb",null,{}]}]]}],"p":"$@16","v":"$12","s":"$f"},"c":"$Q17"}]]
 13:[["children",{"s":"view","h":96,"d":{"r":["$","$1","c",{"children":[null,["$","$L8",null,{"parallelRouterKey":"children","template":["$","$Lb",null,{}]}]]}],"p":"$@14","v":"$12","s":"$f"},"c":"$Q15"}]]
 10:[["children",{"s":"guide","h":96,"d":{"r":["$","$1","c",{"children":[null,["$","$L8",null,{"parallelRouterKey":"children","template":["$","$Lb",null,{}]}]]}],"p":"$@11","v":"$12","s":"$f"},"c":"$Q13"}]]
-0:{"t":{"t":{"s":"","h":80,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/stellas-demo/_next/static/chunks/1-g1bichyt2uf.css","precedence":"next"}],["$","link","1",{"rel":"stylesheet","href":"/stellas-demo/_next/static/chunks/2h1v57pmg80rl.css","precedence":"next"}],["$","script","script-0",{"src":"/stellas-demo/_next/static/chunks/01_795soxd_62.js","async":true}],["$","script","script-1",{"src":"/stellas-demo/_next/static/chunks/1z3kf6rvh31-y.js","async":true}],["$","script","script-2",{"src":"/stellas-demo/_next/static/chunks/3opnmx6myt6d_.js","async":true}],["$","script","script-3",{"src":"/stellas-demo/_next/static/chunks/44yjwb-r5m_p4.js","async":true}]],["$","html",null,{"lang":"ru","data-brand":"stellas","children":["$","body",null,{"children":[["$","$L6",null,{}],["$","$L7",null,{"children":["$","$L8",null,{"parallelRouterKey":"children","error":"$a","errorStyles":[],"errorScripts":[["$","script","script-0",{"src":"/stellas-demo/_next/static/chunks/3zs1iga1tih_5.js","async":true}]],"template":["$","$Lb",null,{}],"notFound":[["$","div",null,{"className":"relative flex min-h-dvh flex-col items-center justify-center gap-16 px-16 py-24","children":[["$","div",null,{"aria-hidden":true,"className":"fixed inset-0 -z-10 bg-(image:--gradient-app)"}],["$","main",null,{"className":"flex w-full max-w-(--grid-narrow) flex-col gap-16","children":[["$","div",null,{"className":"flex flex-wrap items-center justify-between gap-12","children":[["$","span",null,{"className":"flex items-center gap-12","children":[["$","span",null,{"aria-hidden":true,"className":"flex size-[30px] shrink-0 items-center justify-center rounded-sm bg-accent text-small-strong text-on-accent","children":"S"}],["$","span",null,{"className":"text-body-strong","children":"Stellas"}]]}],null]}],["$","section",null,{"className":"flex min-w-0 flex-col gap-12 rounded-lg p-20 md:p-24 bg-surface shadow-[inset_0_0_0_1px_var(--border-card)]","children":[["$","div",null,{"className":"flex flex-col gap-8","children":["$undefined",["$","h1",null,{"className":"text-h1","children":"Такой страницы нет"}],false,["$","p",null,{"className":"card-description text-body text-secondary","children":"Возможно, ссылка устарела."}]]}],["$","$Lc",null,{"href":"/plan","className":"inline-flex h-[46px] items-center justify-center gap-8 rounded-button text-center text-body-strong transition-[color,background-color,scale] active:scale-[0.97] btn-primary bg-accent px-20 text-on-accent hover:bg-accent-hover w-full","children":["$undefined","К плану"]}]]}]]}]]}],[]]}]}],["$","$Ld",null,{}]]}]}]]}],"p":"$@e","v":null,"s":"$f"},"c":"$Q10"},"h":{"r":["$","$1","h",{"children":[null,["$","$L23",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1, viewport-fit=cover"}]]}],["$","$L25",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$26",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Предлоги с Dativ и предлоги с Genitiv, C1 · Stellas"}],["$","meta","1",{"name":"description","content":"Предлоги с Dativ и предлоги с Genitiv: разбор темы уровня C1 с примерами и проверкой. Немецкий для русскоязычных."}],["$","meta","2",{"name":"robots","content":"noindex, nofollow"}],["$","link","3",{"rel":"canonical","href":"https://stellasdeutsch-dev.github.io/stellas-demo/guide/view/g-136/"}],["$","meta","4",{"property":"og:title","content":"Предлоги с Dativ и предлоги с Genitiv, C1 · Stellas"}],["$","meta","5",{"property":"og:description","content":"Предлоги с Dativ и предлоги с Genitiv: разбор темы уровня C1 с примерами и проверкой. Немецкий для русскоязычных."}],["$","meta","6",{"property":"og:url","content":"https://stellasdeutsch-dev.github.io/stellas-demo/guide/view/g-136/"}],["$","meta","7",{"property":"og:image","content":"https://stellasdeutsch-dev.github.io/stellas-demo/og.png"}],["$","meta","8",{"property":"og:image:width","content":"1200"}],["$","meta","9",{"property":"og:image:height","content":"630"}],["$","meta","10",{"property":"og:image:alt","content":"Stellas"}],["$","meta","11",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","12",{"name":"twitter:title","content":"Предлоги с Dativ и предлоги с Genitiv, C1 · Stellas"}],["$","meta","13",{"name":"twitter:description","content":"Предлоги с Dativ и предлоги с Genitiv: разбор темы уровня C1 с примерами и проверкой. Немецкий для русскоязычных."}],"$L27","$L28","$L29","$L2a","$L2b","$L2c","$L2d"]}]}],null]}],null]}],"p":"$@2e","v":null,"s":"$f"}},"a":"$@2f","u":"$@30","b":"O3UoYSt4Cok-hs8TSqFBY"}
-31:I[26441,["$2","$3","$4","$5"],"OutletBoundary"]
-33:I[5634,["$2","$3","$4","$5"],"IconMark"]
-1d:["$","script","script-0",{"src":"/stellas-demo/_next/static/chunks/10whc6571vs1u.js","async":true}]
-1e:["$","script","script-1",{"src":"/stellas-demo/_next/static/chunks/1ia-xk5q4kmim.js","async":true}]
-1f:["$","script","script-2",{"src":"/stellas-demo/_next/static/chunks/18xzczm6sju71.js","async":true}]
-20:["$","$L31",null,{"children":["$","$26",null,{"name":"Next.MetadataOutlet","children":"$@32"}]}]
-27:["$","meta","14",{"name":"twitter:image","content":"https://stellasdeutsch-dev.github.io/stellas-demo/og.png"}]
-28:["$","meta","15",{"name":"twitter:image:alt","content":"Stellas"}]
-29:["$","meta","16",{"name":"twitter:image:width","content":"1200"}]
-2a:["$","meta","17",{"name":"twitter:image:height","content":"630"}]
-2b:["$","link","18",{"rel":"icon","href":"/stellas-demo/icon.svg"}]
-2c:["$","link","19",{"rel":"apple-touch-icon","href":"/stellas-demo/apple-touch-icon.png"}]
-2d:["$","$L33","20",{}]
+0:{"t":{"t":{"s":"","h":80,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/stellas-demo/_next/static/chunks/1-g1bichyt2uf.css","precedence":"next"}],["$","link","1",{"rel":"stylesheet","href":"/stellas-demo/_next/static/chunks/07_lr4c19xzp3.css","precedence":"next"}],["$","script","script-0",{"src":"/stellas-demo/_next/static/chunks/441en-bm2hag7.js","async":true}],["$","script","script-1",{"src":"/stellas-demo/_next/static/chunks/0qzywfngz-fsl.js","async":true}],["$","script","script-2",{"src":"/stellas-demo/_next/static/chunks/0gnxo17ouvyhl.js","async":true}],["$","script","script-3",{"src":"/stellas-demo/_next/static/chunks/1ecujyrwpuozb.js","async":true}]],["$","html",null,{"lang":"ru","data-brand":"stellas","children":["$","body",null,{"children":[["$","$L6",null,{}],["$","$L7",null,{"children":["$","$L8",null,{"parallelRouterKey":"children","error":"$a","errorStyles":[],"errorScripts":[["$","script","script-0",{"src":"/stellas-demo/_next/static/chunks/3zs1iga1tih_5.js","async":true}]],"template":["$","$Lb",null,{}],"notFound":[["$","div",null,{"className":"relative flex min-h-dvh flex-col items-center justify-center gap-16 px-16 py-24","children":[["$","div",null,{"aria-hidden":true,"className":"fixed inset-0 -z-10 bg-(image:--gradient-app)"}],["$","main",null,{"className":"flex w-full max-w-(--grid-narrow) flex-col gap-16","children":[["$","div",null,{"className":"flex flex-wrap items-center justify-between gap-12","children":[["$","span",null,{"className":"flex items-center gap-12","children":[["$","span",null,{"aria-hidden":true,"className":"flex size-[30px] shrink-0 items-center justify-center rounded-sm bg-accent text-small-strong text-on-accent","children":"S"}],["$","span",null,{"className":"text-body-strong","children":"Stellas"}]]}],null]}],["$","section",null,{"className":"flex min-w-0 flex-col gap-12 rounded-lg p-20 md:p-24 bg-surface shadow-[inset_0_0_0_1px_var(--border-card)]","children":[["$","div",null,{"className":"flex flex-col gap-8","children":["$undefined",["$","h1",null,{"className":"text-h1","children":"Такой страницы нет"}],false,["$","p",null,{"className":"card-description text-body text-secondary","children":"Возможно, ссылка устарела."}]]}],["$","$Lc",null,{"href":"/plan","className":"inline-flex h-[46px] items-center justify-center gap-8 rounded-button text-center text-body-strong transition-[color,background-color,scale] active:scale-[0.97] btn-primary bg-accent px-20 text-on-accent hover:bg-accent-hover w-full","children":["$undefined","К плану"]}]]}]]}]]}],[]]}]}],["$","$Ld",null,{}]]}]}]]}],"p":"$@e","v":null,"s":"$f"},"c":"$Q10"},"h":{"r":["$","$1","h",{"children":[null,["$","$L21",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1, viewport-fit=cover"}]]}],["$","$L23",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$1d",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Предлоги с Dativ и предлоги с Genitiv, C1 · Stellas"}],["$","meta","1",{"name":"description","content":"Предлоги с Dativ и предлоги с Genitiv: разбор темы уровня C1 с примерами и проверкой. Немецкий для русскоязычных."}],["$","meta","2",{"name":"robots","content":"noindex, nofollow"}],["$","link","3",{"rel":"canonical","href":"https://stellasdeutsch-dev.github.io/stellas-demo/guide/view/g-136/"}],["$","meta","4",{"property":"og:title","content":"Предлоги с Dativ и предлоги с Genitiv, C1 · Stellas"}],["$","meta","5",{"property":"og:description","content":"Предлоги с Dativ и предлоги с Genitiv: разбор темы уровня C1 с примерами и проверкой. Немецкий для русскоязычных."}],["$","meta","6",{"property":"og:url","content":"https://stellasdeutsch-dev.github.io/stellas-demo/guide/view/g-136/"}],["$","meta","7",{"property":"og:image","content":"https://stellasdeutsch-dev.github.io/stellas-demo/og.png"}],["$","meta","8",{"property":"og:image:width","content":"1200"}],["$","meta","9",{"property":"og:image:height","content":"630"}],["$","meta","10",{"property":"og:image:alt","content":"Stellas"}],["$","meta","11",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","12",{"name":"twitter:title","content":"Предлоги с Dativ и предлоги с Genitiv, C1 · Stellas"}],["$","meta","13",{"name":"twitter:description","content":"Предлоги с Dativ и предлоги с Genitiv: разбор темы уровня C1 с примерами и проверкой. Немецкий для русскоязычных."}],"$L24","$L25","$L26","$L27","$L28","$L29","$L2a"]}]}],null]}],null]}],"p":"$@2b","v":null,"s":"$f"}},"a":"$@2c","u":"$@2d","b":"2mFw7GLoQcn6nN4eLVKc-"}
+2e:I[5634,["$2","$3","$4","$5"],"IconMark"]
+1e:null
+24:["$","meta","14",{"name":"twitter:image","content":"https://stellasdeutsch-dev.github.io/stellas-demo/og.png"}]
+25:["$","meta","15",{"name":"twitter:image:alt","content":"Stellas"}]
+26:["$","meta","16",{"name":"twitter:image:width","content":"1200"}]
+27:["$","meta","17",{"name":"twitter:image:height","content":"630"}]
+28:["$","link","18",{"rel":"icon","href":"/stellas-demo/icon.svg"}]
+29:["$","link","19",{"rel":"apple-touch-icon","href":"/stellas-demo/apple-touch-icon.png"}]
+2a:["$","$L2e","20",{}]
 f:300
-32:null
-30:true
+2d:true
 f:C
-2f:0
+2c:0
 16:"$undefined"
 14:"$undefined"
 11:"$undefined"
 e:"$undefined"
-2e:"$undefined"
-21:"$undefined"
+2b:"$undefined"
+1f:"$undefined"

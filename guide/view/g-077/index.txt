@@ -1,8 +1,8 @@
 1:"$Sreact.fragment"
-2:"/stellas-demo/_next/static/chunks/01_795soxd_62.js"
-3:"/stellas-demo/_next/static/chunks/1z3kf6rvh31-y.js"
-4:"/stellas-demo/_next/static/chunks/3opnmx6myt6d_.js"
-5:"/stellas-demo/_next/static/chunks/44yjwb-r5m_p4.js"
+2:"/stellas-demo/_next/static/chunks/441en-bm2hag7.js"
+3:"/stellas-demo/_next/static/chunks/0qzywfngz-fsl.js"
+4:"/stellas-demo/_next/static/chunks/0gnxo17ouvyhl.js"
+5:"/stellas-demo/_next/static/chunks/1ecujyrwpuozb.js"
 6:I[32818,["$2","$3","$4","$5"],"TimeTracker"]
 7:I[47168,["$2","$3","$4","$5"],"LiveProvider"]
 8:I[77511,["$2","$3","$4","$5"],"default"]
@@ -20,36 +20,29 @@ d:I[45844,["$2","$3","$4","$5"],"SiteSearch"]
 1d:"/stellas-demo/_next/static/chunks/2_k8b0b3vhuty.js"
 1e:I[63491,["$2","$3","$4","$5","$1d"],"default"]
 :HL["/stellas-demo/_next/static/chunks/1-g1bichyt2uf.css","style"]
-:HL["/stellas-demo/_next/static/chunks/2h1v57pmg80rl.css","style"]
+:HL["/stellas-demo/_next/static/chunks/07_lr4c19xzp3.css","style"]
 :HC["/",""]
 f:X
-12:[["children",{"s":"__PAGE__","h":512,"d":{"r":["$","$1","c",{"children":["$L13",[["$","script","script-0",{"src":"/stellas-demo/_next/static/chunks/10whc6571vs1u.js","async":true,"nonce":"$undefined"}],["$","script","script-1",{"src":"/stellas-demo/_next/static/chunks/1ia-xk5q4kmim.js","async":true,"nonce":"$undefined"}],["$","script","script-2",{"src":"/stellas-demo/_next/static/chunks/18xzczm6sju71.js","async":true,"nonce":"$undefined"}]],["$","$L14",null,{"children":["$","$15",null,{"name":"Next.MetadataOutlet","children":"$@16"}]}]]}],"p":false,"v":null}}]]
+12:[["children",{"s":"__PAGE__","h":512,"d":{"r":["$","$1","c",{"children":["$L13",[["$","script","script-0",{"src":"/stellas-demo/_next/static/chunks/0ze9xb2t81h2h.js","async":true,"nonce":"$undefined"}],["$","script","script-1",{"src":"/stellas-demo/_next/static/chunks/0fw9jbqk9x4lr.js","async":true,"nonce":"$undefined"}],["$","script","script-2",{"src":"/stellas-demo/_next/static/chunks/2_-62zhylf8_r.js","async":true,"nonce":"$undefined"}]],["$","$L14",null,{"children":["$","$15",null,{"name":"Next.MetadataOutlet","children":"$@16"}]}]]}],"p":false,"v":null}}]]
 11:[["children",{"s":{"n":"id","t":"d","k":"g-077","s":[]},"h":512,"d":{"r":["$","$1","c",{"children":[null,["$","$L8",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$Lb",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":"$f"},"c":"$Q12"}]]
 10:[["children",{"s":"view","h":512,"d":{"r":["$","$1","c",{"children":[null,["$","$L8",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$Lb",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":"$f"},"c":"$Q11"}]]
 e:[["children",{"s":"guide","h":512,"d":{"r":["$","$1","c",{"children":[null,["$","$L8",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$Lb",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":"$f"},"c":"$Q10"}]]
-0:{"P":null,"c":["","guide","view","g-077",""],"q":"","i":false,"t":{"t":{"s":"","h":528,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/stellas-demo/_next/static/chunks/1-g1bichyt2uf.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","link","1",{"rel":"stylesheet","href":"/stellas-demo/_next/static/chunks/2h1v57pmg80rl.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","script","script-0",{"src":"/stellas-demo/_next/static/chunks/01_795soxd_62.js","async":true,"nonce":"$undefined"}],["$","script","script-1",{"src":"/stellas-demo/_next/static/chunks/1z3kf6rvh31-y.js","async":true,"nonce":"$undefined"}],["$","script","script-2",{"src":"/stellas-demo/_next/static/chunks/3opnmx6myt6d_.js","async":true,"nonce":"$undefined"}],["$","script","script-3",{"src":"/stellas-demo/_next/static/chunks/44yjwb-r5m_p4.js","async":true,"nonce":"$undefined"}]],["$","html",null,{"lang":"ru","data-brand":"stellas","children":["$","body",null,{"children":[["$","$L6",null,{}],["$","$L7",null,{"children":["$","$L8",null,{"parallelRouterKey":"children","error":"$a","errorStyles":[],"errorScripts":[["$","script","script-0",{"src":"/stellas-demo/_next/static/chunks/3zs1iga1tih_5.js","async":true,"nonce":"$undefined"}]],"template":["$","$Lb",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[["$","div",null,{"className":"relative flex min-h-dvh flex-col items-center justify-center gap-16 px-16 py-24","children":[["$","div",null,{"aria-hidden":true,"className":"fixed inset-0 -z-10 bg-(image:--gradient-app)"}],["$","main",null,{"className":"flex w-full max-w-(--grid-narrow) flex-col gap-16","children":[["$","div",null,{"className":"flex flex-wrap items-center justify-between gap-12","children":[["$","span",null,{"className":"flex items-center gap-12","children":[["$","span",null,{"aria-hidden":true,"className":"flex size-[30px] shrink-0 items-center justify-center rounded-sm bg-accent text-small-strong text-on-accent","children":"S"}],["$","span",null,{"className":"text-body-strong","children":"Stellas"}]]}],null]}],["$","section",null,{"className":"flex min-w-0 flex-col gap-12 rounded-lg p-20 md:p-24 bg-surface shadow-[inset_0_0_0_1px_var(--border-card)]","children":[["$","div",null,{"className":"flex flex-col gap-8","children":["$undefined",["$","h1",null,{"className":"text-h1","children":"Такой страницы нет"}],false,["$","p",null,{"className":"card-description text-body text-secondary","children":"Возможно, ссылка устарела."}]]}],["$","$Lc",null,{"href":"/plan","className":"inline-flex h-[46px] items-center justify-center gap-8 rounded-button text-center text-body-strong transition-[color,background-color,scale] active:scale-[0.97] btn-primary bg-accent px-20 text-on-accent hover:bg-accent-hover w-full","children":["$undefined","К плану"]}]]}]]}]]}],[]],"forbidden":"$undefined","unauthorized":"$undefined"}]}],["$","$Ld",null,{}]]}]}]]}],"p":false,"v":null},"c":"$Qe"},"h":{"r":["$","$1","h",{"children":[null,["$","$L18",null,{"children":"$L19"}],["$","$L1b",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$15",null,{"name":"Next.Metadata","children":"$L1c"}]}],null]}],null]}],"p":false,"v":null}},"m":"$undefined","G":["$1e",[["$","link","0",{"rel":"stylesheet","href":"/stellas-demo/_next/static/chunks/1-g1bichyt2uf.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","link","1",{"rel":"stylesheet","href":"/stellas-demo/_next/static/chunks/2h1v57pmg80rl.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]]],"S":true,"r":"$undefined","s":"$undefined","a":"$undefined","l":"$undefined","p":"$undefined","d":"$undefined","b":"O3UoYSt4Cok-hs8TSqFBY"}
-1f:"/stellas-demo/_next/static/chunks/10whc6571vs1u.js"
-20:"/stellas-demo/_next/static/chunks/1ia-xk5q4kmim.js"
-21:"/stellas-demo/_next/static/chunks/18xzczm6sju71.js"
+0:{"P":null,"c":["","guide","view","g-077",""],"q":"","i":false,"t":{"t":{"s":"","h":528,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/stellas-demo/_next/static/chunks/1-g1bichyt2uf.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","link","1",{"rel":"stylesheet","href":"/stellas-demo/_next/static/chunks/07_lr4c19xzp3.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","script","script-0",{"src":"/stellas-demo/_next/static/chunks/441en-bm2hag7.js","async":true,"nonce":"$undefined"}],["$","script","script-1",{"src":"/stellas-demo/_next/static/chunks/0qzywfngz-fsl.js","async":true,"nonce":"$undefined"}],["$","script","script-2",{"src":"/stellas-demo/_next/static/chunks/0gnxo17ouvyhl.js","async":true,"nonce":"$undefined"}],["$","script","script-3",{"src":"/stellas-demo/_next/static/chunks/1ecujyrwpuozb.js","async":true,"nonce":"$undefined"}]],["$","html",null,{"lang":"ru","data-brand":"stellas","children":["$","body",null,{"children":[["$","$L6",null,{}],["$","$L7",null,{"children":["$","$L8",null,{"parallelRouterKey":"children","error":"$a","errorStyles":[],"errorScripts":[["$","script","script-0",{"src":"/stellas-demo/_next/static/chunks/3zs1iga1tih_5.js","async":true,"nonce":"$undefined"}]],"template":["$","$Lb",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[["$","div",null,{"className":"relative flex min-h-dvh flex-col items-center justify-center gap-16 px-16 py-24","children":[["$","div",null,{"aria-hidden":true,"className":"fixed inset-0 -z-10 bg-(image:--gradient-app)"}],["$","main",null,{"className":"flex w-full max-w-(--grid-narrow) flex-col gap-16","children":[["$","div",null,{"className":"flex flex-wrap items-center justify-between gap-12","children":[["$","span",null,{"className":"flex items-center gap-12","children":[["$","span",null,{"aria-hidden":true,"className":"flex size-[30px] shrink-0 items-center justify-center rounded-sm bg-accent text-small-strong text-on-accent","children":"S"}],["$","span",null,{"className":"text-body-strong","children":"Stellas"}]]}],null]}],["$","section",null,{"className":"flex min-w-0 flex-col gap-12 rounded-lg p-20 md:p-24 bg-surface shadow-[inset_0_0_0_1px_var(--border-card)]","children":[["$","div",null,{"className":"flex flex-col gap-8","children":["$undefined",["$","h1",null,{"className":"text-h1","children":"Такой страницы нет"}],false,["$","p",null,{"className":"card-description text-body text-secondary","children":"Возможно, ссылка устарела."}]]}],["$","$Lc",null,{"href":"/plan","className":"inline-flex h-[46px] items-center justify-center gap-8 rounded-button text-center text-body-strong transition-[color,background-color,scale] active:scale-[0.97] btn-primary bg-accent px-20 text-on-accent hover:bg-accent-hover w-full","children":["$undefined","К плану"]}]]}]]}]]}],[]],"forbidden":"$undefined","unauthorized":"$undefined"}]}],["$","$Ld",null,{}]]}]}]]}],"p":false,"v":null},"c":"$Qe"},"h":{"r":["$","$1","h",{"children":[null,["$","$L18",null,{"children":"$L19"}],["$","$L1b",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$15",null,{"name":"Next.Metadata","children":"$L1c"}]}],null]}],null]}],"p":false,"v":null}},"m":"$undefined","G":["$1e",[["$","link","0",{"rel":"stylesheet","href":"/stellas-demo/_next/static/chunks/1-g1bichyt2uf.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","link","1",{"rel":"stylesheet","href":"/stellas-demo/_next/static/chunks/07_lr4c19xzp3.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]]],"S":true,"r":"$undefined","s":"$undefined","a":"$undefined","l":"$undefined","p":"$undefined","d":"$undefined","b":"2mFw7GLoQcn6nN4eLVKc-"}
+1f:"/stellas-demo/_next/static/chunks/0ze9xb2t81h2h.js"
+20:"/stellas-demo/_next/static/chunks/0fw9jbqk9x4lr.js"
+21:"/stellas-demo/_next/static/chunks/2_-62zhylf8_r.js"
 22:I[343,["$2","$3","$4","$5","$1f","$20","$21"],"GuideView"]
 f:C
-23:T20e2,<div class="guide-callout">
+23:T20b5,<div class="guide-callout">
 
-
-<p><b>PDF-гайд для телефона:</b> <a href="https://drive.google.com/open?id=1aOt9AFtfd2Bs0FJd1lMhmwxVtzZjaNjs" target="_blank" rel="noopener noreferrer">Relativsätze — скачать PDF</a></p>
+<p><b>PDF-гайд для телефона:</b> <a href="https://drive.google.com/open?id=1aOt9AFtfd2Bs0FJd1lMhmwxVtzZjaNjs" target="_blank" rel="noopener noreferrer">Relativsätze, скачать PDF</a></p>
 </div>
-
-
-
-
 
 <div class="guide-media"><a href="https://gemini.google.com/share/6decce9cb4d7" target="_blank" rel="noopener noreferrer">Разбор в чате Gemini</a></div>
 
-
-
 <p>Придаточные определительные (Relativsätze) – это специальные придаточные предложения, которые дают дополнительную информацию о существительном или местоимении из главного предложения.</p>
 <p><b>Пример:</b></p>
-<p>✅ <b>Ich kenne einen Investor, der Interesse an einem Projekt hat.</b></p>
+<p><b>Ich kenne einen Investor, der Interesse an einem Projekt hat.</b></p>
 <p>(Я знаю инвестора, который заинтересован в проекте.)</p>
 <p>Они <b>всегда стоят после существительного</b>, к которому относятся.</p>
 <p>Они <b>соединяются с главным предложением с помощью относительных местоимений (Relativpronomen)</b>.</p>
@@ -57,49 +50,47 @@ f:C
 <hr>
 <h2><b>1. Относительные местоимения (Relativpronomen)</b></h2>
 <p>Эти местоимения указывают на существительное в главном предложении и изменяются по роду, числу и падежу.</p>
-<div class="guide-table"><table> <tr> <td> <b>Падеж</b> </td> <td> <b>Мужской (der)</b> </td> <td> <b>Женский (die)</b> </td> <td> <b>Средний (das)</b> </td> <td> <b>Множественное (die)</b> </td> </tr> <tr> <td> <b>Nominativ (кто? что?)</b> </td> <td> der </td> <td> die </td> <td> das </td> <td> die </td> </tr> <tr> <td> <b>Akkusativ (кого? что?)</b> </td> <td> den </td> <td> die </td> <td> das </td> <td> die </td> </tr> <tr> <td> <b>Dativ (кому? чему?)</b> </td> <td> dem </td> <td> der </td> <td> dem </td> <td> denen </td> </tr> </table></div>
+<div class="guide-table" tabindex="0" role="region" aria-label="Таблица"><table> <tr> <td> <b>Падеж</b> </td> <td> <b>Мужской (der)</b> </td> <td> <b>Женский (die)</b> </td> <td> <b>Средний (das)</b> </td> <td> <b>Множественное (die)</b> </td> </tr> <tr> <td> <b>Nominativ (кто? что?)</b> </td> <td> der </td> <td> die </td> <td> das </td> <td> die </td> </tr> <tr> <td> <b>Akkusativ (кого? что?)</b> </td> <td> den </td> <td> die </td> <td> das </td> <td> die </td> </tr> <tr> <td> <b>Dativ (кому? чему?)</b> </td> <td> dem </td> <td> der </td> <td> dem </td> <td> denen </td> </tr> </table></div>
 
-
-
-<p>📌 <b>Как это работает?</b></p>
+<p><b>Как это работает?</b></p>
 <ul>
 <li><b>Род и число</b> относительного местоимения зависят от слова в главном предложении.</li>
 <li><b>Падеж</b> определяется функцией слова в придаточном предложении.</li>
 </ul>
 <hr>
 <h2><b>2. Как выбирать правильное относительное местоимение?</b></h2>
-<h3><b>📌 Примеры по падежам</b></h3>
+<h3><b>Примеры по падежам</b></h3>
 <h3><b>Именительный падеж (Nominativ – кто? что?)</b></h3>
 <p>Относительное местоимение <b>является подлежащим</b> в придаточном предложении.</p>
-<p>✅ <b>Ich kenne einen Investor, der Interesse an einem Projekt hat.</b></p>
+<p><b>Ich kenne einen Investor, der Interesse an einem Projekt hat.</b></p>
 <p>(Я знаю инвестора, который заинтересован в проекте.)</p>
-<p>✅ <b>Sie sucht eine Frau, die Deutsch spricht.</b></p>
+<p><b>Sie sucht eine Frau, die Deutsch spricht.</b></p>
 <p>(Она ищет женщину, которая говорит по-немецки.)</p>
-<p>✅ <b>Ich habe ein Buch, das sehr spannend ist.</b></p>
+<p><b>Ich habe ein Buch, das sehr spannend ist.</b></p>
 <p>(У меня есть книга, которая очень увлекательная.)</p>
 <hr>
 <h3><b>Винительный падеж (Akkusativ – кого? что?)</b></h3>
 <p>Относительное местоимение <b>является дополнением</b> в придаточном предложении.</p>
-<p>✅ <b>Ich kenne einen Investor, den ich mal anrufen kann.</b></p>
-<p>(Я знаю инвестора, которого могу однажды позвонить.)</p>
-<p>✅ <b>Sie sucht eine Frau, die sie schon lange nicht gesehen hat.</b></p>
+<p><b>Ich kenne einen Investor, den ich mal anrufen kann.</b></p>
+<p>(Я знаю инвестора, которому могу однажды позвонить.)</p>
+<p><b>Sie sucht eine Frau, die sie schon lange nicht gesehen hat.</b></p>
 <p>(Она ищет женщину, которую давно не видела.)</p>
-<p>✅ <b>Ich habe ein Buch, das ich dir empfehlen kann.</b></p>
+<p><b>Ich habe ein Buch, das ich dir empfehlen kann.</b></p>
 <p>(У меня есть книга, которую я могу тебе порекомендовать.)</p>
 <hr>
 <h3><b>Дательный падеж (Dativ – кому? чему?)</b></h3>
 <p>Относительное местоимение стоит <b>после предлога или является косвенным дополнением</b>.</p>
-<p>✅ <b>Ich kenne einen Investor, mit dem ich zusammenarbeite.</b></p>
+<p><b>Ich kenne einen Investor, mit dem ich zusammenarbeite.</b></p>
 <p>(Я знаю инвестора, с которым сотрудничаю.)</p>
-<p>✅ <b>Sie sucht eine Frau, mit der sie studiert hat.</b></p>
+<p><b>Sie sucht eine Frau, mit der sie studiert hat.</b></p>
 <p>(Она ищет женщину, с которой училась.)</p>
-<p>✅ <b>Ich habe ein Buch, von dem ich sehr begeistert bin.</b></p>
+<p><b>Ich habe ein Buch, von dem ich sehr begeistert bin.</b></p>
 <p>(У меня есть книга, от которой я в восторге.)</p>
-<p>✅ <b>Ich habe viele Freunde, denen ich vertraue.</b></p>
+<p><b>Ich habe viele Freunde, denen ich vertraue.</b></p>
 <p>(У меня много друзей, которым я доверяю.)</p>
 <hr>
 <h2><b>3. Порядок слов в Relativsatz</b></h2>
-<p>В таких предложениях глагол <b>ВСЕГДА стоит в конце</b>.</p>
+<p>В таких предложениях глагол <b>ВСЕГДА стоит в конце</b>.</p>
 <p><b>Ich kenne einen Mann, der in Berlin lebt.</b></p>
 <p>(Я знаю мужчину, который живёт в Берлине.)</p>
 <p><b>Sie sucht eine Wohnung, die größer als ihre jetzige ist.</b></p>
@@ -107,25 +98,21 @@ f:C
 <hr>
 <h2><b>4. Относительные местоимения с предлогами</b></h2>
 <p>Если относительное местоимение стоит с предлогом, то предлог переносится в начало придаточного предложения.</p>
-<p>✅ <b>Das ist der Freund, mit dem ich nach Paris gefahren bin.</b></p>
+<p><b>Das ist der Freund, mit dem ich nach Paris gefahren bin.</b></p>
 <p>(Это друг, с которым я ездил в Париж.)</p>
-<p>✅ <b>Das ist das Hotel, in dem wir übernachtet haben.</b></p>
+<p><b>Das ist das Hotel, in dem wir übernachtet haben.</b></p>
 <p>(Это отель, в котором мы ночевали.)</p>
-<p>✅ <b>Das ist die Stadt, aus der sie kommt.</b></p>
+<p><b>Das ist die Stadt, aus der sie kommt.</b></p>
 <p>(Это город, из которого она родом.)</p>
 <hr>
 <h2><b>5. Итог</b></h2>
-<p>✅ <b>Придаточные определительные предложения</b> дают дополнительную информацию об объекте.</p>
-<p>✅ <b>Относительное местоимение зависит от рода и числа существительного в главном предложении.</b></p>
-<p>✅ <b>Падеж определяется функцией в придаточном предложении.</b></p>
-<p>✅ <b>В таких предложениях глагол всегда в конце.</b></p>
-<p>✅ <b>Предлог в относительных предложениях ставится перед местоимением.</b></p>
+<p><b>Придаточные определительные предложения</b> дают дополнительную информацию об объекте.</p>
+<p><b>Относительное местоимение зависит от рода и числа существительного в главном предложении.</b></p>
+<p><b>Падеж определяется функцией в придаточном предложении.</b></p>
+<p><b>В таких предложениях глагол всегда в конце.</b></p>
+<p><b>Предлог в относительных предложениях ставится перед местоимением.</b></p>
 <h3>Видео</h3>
 <div class="guide-media"><a href="https://www.youtube.com/watch?v=hi9FDmsPsTY" target="_blank" rel="noopener noreferrer">Смотреть видео на YouTube</a></div>
-
-
-
-
 
 <h3><b>Упражнение: Вставь правильное относительное местоимение</b></h3>
 <p>Вставь нужную форму относительного местоимения (<b>der, die, das, dem, den, denen</b>).</p>
@@ -155,7 +142,7 @@ f:C
 <li>denen</li>
 <li>der</li>
 </ol>
-</details>13:["$","$L22",null,{"id":"g-077","guide":{"title":"Придаточные определительные предложения","kind":"grammar","level":"B1","html":"$23","materials":[],"meta":"Недели 10–12"}}]
+</details>13:["$","$L22",null,{"id":"g-077","guide":{"title":"Придаточные определительные предложения","kind":"grammar","level":"B1","html":"$23","materials":[],"meta":"Недели 10–12"},"next":{"title":"Типы склонения прилагательных","href":"/guide/view/g-078"}}]
 19:[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1, viewport-fit=cover"}]]
 24:I[5634,["$2","$3","$4","$5"],"IconMark"]
 16:null

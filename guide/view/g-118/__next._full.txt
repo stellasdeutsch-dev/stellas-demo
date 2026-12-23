@@ -1,8 +1,8 @@
 1:"$Sreact.fragment"
-2:"/stellas-demo/_next/static/chunks/01_795soxd_62.js"
-3:"/stellas-demo/_next/static/chunks/1z3kf6rvh31-y.js"
-4:"/stellas-demo/_next/static/chunks/3opnmx6myt6d_.js"
-5:"/stellas-demo/_next/static/chunks/44yjwb-r5m_p4.js"
+2:"/stellas-demo/_next/static/chunks/441en-bm2hag7.js"
+3:"/stellas-demo/_next/static/chunks/0qzywfngz-fsl.js"
+4:"/stellas-demo/_next/static/chunks/0gnxo17ouvyhl.js"
+5:"/stellas-demo/_next/static/chunks/1ecujyrwpuozb.js"
 6:I[32818,["$2","$3","$4","$5"],"TimeTracker"]
 7:I[47168,["$2","$3","$4","$5"],"LiveProvider"]
 8:I[77511,["$2","$3","$4","$5"],"default"]
@@ -20,178 +20,21 @@ d:I[45844,["$2","$3","$4","$5"],"SiteSearch"]
 1d:"/stellas-demo/_next/static/chunks/2_k8b0b3vhuty.js"
 1e:I[63491,["$2","$3","$4","$5","$1d"],"default"]
 :HL["/stellas-demo/_next/static/chunks/1-g1bichyt2uf.css","style"]
-:HL["/stellas-demo/_next/static/chunks/2h1v57pmg80rl.css","style"]
+:HL["/stellas-demo/_next/static/chunks/07_lr4c19xzp3.css","style"]
 :HC["/",""]
 f:X
-12:[["children",{"s":"__PAGE__","h":512,"d":{"r":["$","$1","c",{"children":["$L13",[["$","script","script-0",{"src":"/stellas-demo/_next/static/chunks/10whc6571vs1u.js","async":true,"nonce":"$undefined"}],["$","script","script-1",{"src":"/stellas-demo/_next/static/chunks/1ia-xk5q4kmim.js","async":true,"nonce":"$undefined"}],["$","script","script-2",{"src":"/stellas-demo/_next/static/chunks/18xzczm6sju71.js","async":true,"nonce":"$undefined"}]],["$","$L14",null,{"children":["$","$15",null,{"name":"Next.MetadataOutlet","children":"$@16"}]}]]}],"p":false,"v":null}}]]
+12:[["children",{"s":"__PAGE__","h":512,"d":{"r":["$","$1","c",{"children":["$L13",[["$","script","script-0",{"src":"/stellas-demo/_next/static/chunks/0ze9xb2t81h2h.js","async":true,"nonce":"$undefined"}],["$","script","script-1",{"src":"/stellas-demo/_next/static/chunks/0fw9jbqk9x4lr.js","async":true,"nonce":"$undefined"}],["$","script","script-2",{"src":"/stellas-demo/_next/static/chunks/2_-62zhylf8_r.js","async":true,"nonce":"$undefined"}]],["$","$L14",null,{"children":["$","$15",null,{"name":"Next.MetadataOutlet","children":"$@16"}]}]]}],"p":false,"v":null}}]]
 11:[["children",{"s":{"n":"id","t":"d","k":"g-118","s":[]},"h":512,"d":{"r":["$","$1","c",{"children":[null,["$","$L8",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$Lb",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":"$f"},"c":"$Q12"}]]
 10:[["children",{"s":"view","h":512,"d":{"r":["$","$1","c",{"children":[null,["$","$L8",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$Lb",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":"$f"},"c":"$Q11"}]]
 e:[["children",{"s":"guide","h":512,"d":{"r":["$","$1","c",{"children":[null,["$","$L8",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$Lb",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":"$f"},"c":"$Q10"}]]
-0:{"P":null,"c":["","guide","view","g-118",""],"q":"","i":false,"t":{"t":{"s":"","h":528,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/stellas-demo/_next/static/chunks/1-g1bichyt2uf.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","link","1",{"rel":"stylesheet","href":"/stellas-demo/_next/static/chunks/2h1v57pmg80rl.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","script","script-0",{"src":"/stellas-demo/_next/static/chunks/01_795soxd_62.js","async":true,"nonce":"$undefined"}],["$","script","script-1",{"src":"/stellas-demo/_next/static/chunks/1z3kf6rvh31-y.js","async":true,"nonce":"$undefined"}],["$","script","script-2",{"src":"/stellas-demo/_next/static/chunks/3opnmx6myt6d_.js","async":true,"nonce":"$undefined"}],["$","script","script-3",{"src":"/stellas-demo/_next/static/chunks/44yjwb-r5m_p4.js","async":true,"nonce":"$undefined"}]],["$","html",null,{"lang":"ru","data-brand":"stellas","children":["$","body",null,{"children":[["$","$L6",null,{}],["$","$L7",null,{"children":["$","$L8",null,{"parallelRouterKey":"children","error":"$a","errorStyles":[],"errorScripts":[["$","script","script-0",{"src":"/stellas-demo/_next/static/chunks/3zs1iga1tih_5.js","async":true,"nonce":"$undefined"}]],"template":["$","$Lb",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[["$","div",null,{"className":"relative flex min-h-dvh flex-col items-center justify-center gap-16 px-16 py-24","children":[["$","div",null,{"aria-hidden":true,"className":"fixed inset-0 -z-10 bg-(image:--gradient-app)"}],["$","main",null,{"className":"flex w-full max-w-(--grid-narrow) flex-col gap-16","children":[["$","div",null,{"className":"flex flex-wrap items-center justify-between gap-12","children":[["$","span",null,{"className":"flex items-center gap-12","children":[["$","span",null,{"aria-hidden":true,"className":"flex size-[30px] shrink-0 items-center justify-center rounded-sm bg-accent text-small-strong text-on-accent","children":"S"}],["$","span",null,{"className":"text-body-strong","children":"Stellas"}]]}],null]}],["$","section",null,{"className":"flex min-w-0 flex-col gap-12 rounded-lg p-20 md:p-24 bg-surface shadow-[inset_0_0_0_1px_var(--border-card)]","children":[["$","div",null,{"className":"flex flex-col gap-8","children":["$undefined",["$","h1",null,{"className":"text-h1","children":"Такой страницы нет"}],false,["$","p",null,{"className":"card-description text-body text-secondary","children":"Возможно, ссылка устарела."}]]}],["$","$Lc",null,{"href":"/plan","className":"inline-flex h-[46px] items-center justify-center gap-8 rounded-button text-center text-body-strong transition-[color,background-color,scale] active:scale-[0.97] btn-primary bg-accent px-20 text-on-accent hover:bg-accent-hover w-full","children":["$undefined","К плану"]}]]}]]}]]}],[]],"forbidden":"$undefined","unauthorized":"$undefined"}]}],["$","$Ld",null,{}]]}]}]]}],"p":false,"v":null},"c":"$Qe"},"h":{"r":["$","$1","h",{"children":[null,["$","$L18",null,{"children":"$L19"}],["$","$L1b",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$15",null,{"name":"Next.Metadata","children":"$L1c"}]}],null]}],null]}],"p":false,"v":null}},"m":"$undefined","G":["$1e",[["$","link","0",{"rel":"stylesheet","href":"/stellas-demo/_next/static/chunks/1-g1bichyt2uf.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","link","1",{"rel":"stylesheet","href":"/stellas-demo/_next/static/chunks/2h1v57pmg80rl.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]]],"S":true,"r":"$undefined","s":"$undefined","a":"$undefined","l":"$undefined","p":"$undefined","d":"$undefined","b":"O3UoYSt4Cok-hs8TSqFBY"}
-1f:"/stellas-demo/_next/static/chunks/10whc6571vs1u.js"
-20:"/stellas-demo/_next/static/chunks/1ia-xk5q4kmim.js"
-21:"/stellas-demo/_next/static/chunks/18xzczm6sju71.js"
+0:{"P":null,"c":["","guide","view","g-118",""],"q":"","i":false,"t":{"t":{"s":"","h":528,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/stellas-demo/_next/static/chunks/1-g1bichyt2uf.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","link","1",{"rel":"stylesheet","href":"/stellas-demo/_next/static/chunks/07_lr4c19xzp3.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","script","script-0",{"src":"/stellas-demo/_next/static/chunks/441en-bm2hag7.js","async":true,"nonce":"$undefined"}],["$","script","script-1",{"src":"/stellas-demo/_next/static/chunks/0qzywfngz-fsl.js","async":true,"nonce":"$undefined"}],["$","script","script-2",{"src":"/stellas-demo/_next/static/chunks/0gnxo17ouvyhl.js","async":true,"nonce":"$undefined"}],["$","script","script-3",{"src":"/stellas-demo/_next/static/chunks/1ecujyrwpuozb.js","async":true,"nonce":"$undefined"}]],["$","html",null,{"lang":"ru","data-brand":"stellas","children":["$","body",null,{"children":[["$","$L6",null,{}],["$","$L7",null,{"children":["$","$L8",null,{"parallelRouterKey":"children","error":"$a","errorStyles":[],"errorScripts":[["$","script","script-0",{"src":"/stellas-demo/_next/static/chunks/3zs1iga1tih_5.js","async":true,"nonce":"$undefined"}]],"template":["$","$Lb",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[["$","div",null,{"className":"relative flex min-h-dvh flex-col items-center justify-center gap-16 px-16 py-24","children":[["$","div",null,{"aria-hidden":true,"className":"fixed inset-0 -z-10 bg-(image:--gradient-app)"}],["$","main",null,{"className":"flex w-full max-w-(--grid-narrow) flex-col gap-16","children":[["$","div",null,{"className":"flex flex-wrap items-center justify-between gap-12","children":[["$","span",null,{"className":"flex items-center gap-12","children":[["$","span",null,{"aria-hidden":true,"className":"flex size-[30px] shrink-0 items-center justify-center rounded-sm bg-accent text-small-strong text-on-accent","children":"S"}],["$","span",null,{"className":"text-body-strong","children":"Stellas"}]]}],null]}],["$","section",null,{"className":"flex min-w-0 flex-col gap-12 rounded-lg p-20 md:p-24 bg-surface shadow-[inset_0_0_0_1px_var(--border-card)]","children":[["$","div",null,{"className":"flex flex-col gap-8","children":["$undefined",["$","h1",null,{"className":"text-h1","children":"Такой страницы нет"}],false,["$","p",null,{"className":"card-description text-body text-secondary","children":"Возможно, ссылка устарела."}]]}],["$","$Lc",null,{"href":"/plan","className":"inline-flex h-[46px] items-center justify-center gap-8 rounded-button text-center text-body-strong transition-[color,background-color,scale] active:scale-[0.97] btn-primary bg-accent px-20 text-on-accent hover:bg-accent-hover w-full","children":["$undefined","К плану"]}]]}]]}]]}],[]],"forbidden":"$undefined","unauthorized":"$undefined"}]}],["$","$Ld",null,{}]]}]}]]}],"p":false,"v":null},"c":"$Qe"},"h":{"r":["$","$1","h",{"children":[null,["$","$L18",null,{"children":"$L19"}],["$","$L1b",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$15",null,{"name":"Next.Metadata","children":"$L1c"}]}],null]}],null]}],"p":false,"v":null}},"m":"$undefined","G":["$1e",[["$","link","0",{"rel":"stylesheet","href":"/stellas-demo/_next/static/chunks/1-g1bichyt2uf.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","link","1",{"rel":"stylesheet","href":"/stellas-demo/_next/static/chunks/07_lr4c19xzp3.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]]],"S":true,"r":"$undefined","s":"$undefined","a":"$undefined","l":"$undefined","p":"$undefined","d":"$undefined","b":"2mFw7GLoQcn6nN4eLVKc-"}
+1f:"/stellas-demo/_next/static/chunks/0ze9xb2t81h2h.js"
+20:"/stellas-demo/_next/static/chunks/0fw9jbqk9x4lr.js"
+21:"/stellas-demo/_next/static/chunks/2_-62zhylf8_r.js"
 22:I[343,["$2","$3","$4","$5","$1f","$20","$21"],"GuideView"]
 f:C
-23:T1cc1,<div class="guide-media"><a href="https://gemini.google.com/share/12af1480a1cc" target="_blank" rel="noopener noreferrer">Разбор в чате Gemini</a></div>
-
-
-
-<p><b>DAMIT, DARAUF, WORAN…?</b></p>
-<p>Гайд по самым загадочным словам немецкого языка — <b>Pronominaladverbien</b> 💣</p>
-<p>Видел в тексте <b>&quot;darauf&quot;, &quot;womit&quot;, &quot;woran&quot;</b>, и мозг такой: <i>что за заклинания?</i></p>
-<p>Спокойно. Сейчас разложим всё <b>по полочкам</b>, и ты сам начнёшь их вставлять туда, где раньше просто повторял предложения.</p>
-<hr>
-<h2>🔍 Что такое <b>Pronominaladverbien</b>?</h2>
-<p>Это слияние:</p>
-<p><b>da + предлог</b> → <b>указание на объект</b></p>
-<p><b>wo + предлог</b> → <b>вопрос о предмете</b></p>
-<div class="guide-table"><table> <tr> <td> 📎 Формула </td> <td> 🔧 Пример </td> <td> 💬 Перевод </td> </tr> <tr> <td> <b>da + auf</b> </td> <td> <b>darauf</b> </td> <td> на этом / на это </td> </tr> <tr> <td> <b>da + mit</b> </td> <td> <b>damit</b> </td> <td> с этим </td> </tr> <tr> <td> <b>wo + auf</b> </td> <td> <b>worauf</b> </td> <td> на чём / на что? </td> </tr> <tr> <td> <b>wo + mit</b> </td> <td> <b>womit</b> </td> <td> с чем? </td> </tr> </table></div>
-
-
-
-<p>⚠️ Если предлог начинается с гласной → добавляется <b>-r-</b></p>
-<p>Пример: da + <i>an</i> = <b>daran</b></p>
-<hr>
-<h3>🛠 Когда это нужно?</h3>
-<p>💡 <i>Когда ты не хочешь повторять целое предложение или объект.</i></p>
-<div class="guide-table"><table> <tr> <td> Без наречия </td> <td> С наречием </td> </tr> <tr> <td> Ich warte auf <b>das Fest</b>. </td> <td> Ich warte <b>darauf</b>. </td> </tr> <tr> <td> Denkst du an <b>unser Treffen</b>? </td> <td> Denkst du <b>daran</b>? </td> </tr> <tr> <td> Ich spreche über <b>meine Probleme</b>. </td> <td> Ich spreche <b>darüber</b>. </td> </tr> </table></div>
-
-
-
-<p>📌 А если хочешь задать ВОПРОС:</p>
-<div class="guide-table"><table> <tr> <td> Вопрос </td> <td> С Pronominaladverb </td> </tr> <tr> <td> Worauf wartest du? </td> <td> На что ты ждёшь? </td> </tr> <tr> <td> Womit beginnst du? </td> <td> С чего начнёшь? </td> </tr> <tr> <td> Woran denkst du gerade? </td> <td> О чём ты думаешь? </td> </tr> </table></div>
-
-
-
-<hr>
-<h3>💣 ТОП глаголов с управлением и наречиями</h3>
-<div class="guide-table"><table> <tr> <td> Глагол </td> <td> Предлог </td> <td> Наречие (да + ...) </td> <td> Пример </td> </tr> <tr> <td> warten <b>auf</b> </td> <td> auf </td> <td> <b>darauf</b> </td> <td> Ich warte darauf. </td> </tr> <tr> <td> denken <b>an</b> </td> <td> an </td> <td> <b>daran</b> </td> <td> Ich denke oft daran. </td> </tr> <tr> <td> sich freuen <b>über</b> </td> <td> über </td> <td> <b>darüber</b> </td> <td> Ich freue mich darüber. </td> </tr> <tr> <td> sich interessieren <b>für</b> </td> <td> für </td> <td> <b>dafür</b> </td> <td> Ich interessiere mich dafür. </td> </tr> <tr> <td> sich erinnern <b>an</b> </td> <td> an </td> <td> <b>daran</b> </td> <td> Erinnerst du dich daran? </td> </tr> <tr> <td> sprechen <b>über</b> </td> <td> über </td> <td> <b>darüber</b> </td> <td> Darüber möchte ich nicht sprechen. </td> </tr> <tr> <td> Angst haben <b>vor</b> </td> <td> vor </td> <td> <b>davor</b> </td> <td> Ich habe Angst davor. </td> </tr> <tr> <td> anfangen <b>mit</b> </td> <td> mit </td> <td> <b>damit</b> </td> <td> Ich fange jetzt damit an. </td> </tr> </table></div>
-
-
-
-<hr>
-<h3>🎯 Pronominaladverb в сложных конструкциях</h3>
-<p>✅ Часто стоят <b>в главном предложении</b>, если смысл раскрывается в <b>придаточном</b>:</p>
-<blockquote>
-
-
-<p>Ich habe Angst davor, dass ich die Prüfung nicht bestehe.</p>
-<p>Я боюсь <b>того</b>, что не сдам экзамен.</p>
-</blockquote>
-
-
-
-<hr>
-<h3>💡 Сравнение с <b>das/dies</b></h3>
-<p>Иногда можно использовать и обычные указательные местоимения:</p>
-<blockquote>
-
-
-<p>Ich verstehe das nicht.</p>
-<p>→ Ich verstehe <b>das</b> nicht.</p>
-</blockquote>
-
-
-
-<p>НО если в предложении <b>глагол требует предлог</b>, лучше использовать <b>Pronominaladverb</b>:</p>
-<blockquote>
-
-
-<p>Ich interessiere mich nicht dafür.</p>
-<p>НЕ: <s>Ich interessiere mich das nicht.</s></p>
-</blockquote>
-
-
-
-<hr>
-<h3>📌 ИТОГ</h3>
-<p>✅ Pronominaladverbien = суперинструмент для сокращения и стиля</p>
-<p>✅ da- + предлог = указание</p>
-<p>✅ wo- + предлог = вопрос</p>
-<h3>Видео</h3>
-<div class="guide-media"><a href="https://www.youtube.com/watch?v=EHijWM-qs9U" target="_blank" rel="noopener noreferrer">Смотреть видео на YouTube</a></div>
-
-
-
-
-
-<h3>Упражнение. Выбери правильное <b>Pronominaladverb</b></h3>
-<p>Заполни пропуски словами из списка.</p>
-<p>Слова:</p>
-<p><b>darauf, daran, darüber, dafür, womit, worauf, woran, damit</b></p>
-<ol>
-<li>Ich warte schon seit einer Stunde ___ .</li>
-<li>___ denkst du gerade?</li>
-<li>Wir sprechen morgen ___ im Meeting.</li>
-<li>___ möchtest du anfangen?</li>
-<li>Ich interessiere mich sehr ___ .</li>
-<li>Erinnerst du dich noch ___ ?</li>
-<li>___ hast du so lange gewartet?</li>
-<li>Ich habe lange gearbeitet. Jetzt fange ich ___ an.</li>
-</ol>
-<hr>
-<h3>Ответы и объяснение</h3><details><summary>Показать ответы</summary>
-<ol>
-<li><b>darauf</b><p>
-Ich warte schon seit einer Stunde <b>darauf</b>.
-</p>
-
-<p>
-Глагол <b>warten auf</b> требует предлог <b>auf</b>, поэтому используется <b>darauf</b>.
-</p></li>
-<li><b>woran</b><p>
-<b>Woran</b> denkst du gerade?
-</p>
-
-<p>
-Глагол <b>denken an</b>, в вопросе используется <b>wo + an → woran</b>.
-</p></li>
-<li><b>darüber</b><p>
-Wir sprechen morgen <b>darüber</b> im Meeting.
-</p>
-
-<p>
-Глагол <b>sprechen über</b>, поэтому <b>darüber</b>.
-</p></li>
-<li><b>womit</b><p>
-<b>Womit</b> möchtest du anfangen?
-</p>
-
-<p>
-Глагол <b>anfangen mit</b>, в вопросе <b>wo + mit → womit</b>.
-</p></li>
-<li><b>dafür</b><p>
-Ich interessiere mich sehr <b>dafür</b>.
-</p>
-
-<p>
-Глагол <b>sich interessieren für</b>.
-</p></li>
-<li><b>daran</b><p>
-Erinnerst du dich noch <b>daran</b>?
-</p>
-
-<p>
-Глагол <b>sich erinnern an</b>.
-</p></li>
-<li><b>worauf</b><p>
-<b>Worauf</b> hast du so lange gewartet?
-</p>
-
-<p>
-Глагол <b>warten auf</b>, поэтому <b>worauf</b>.
-</p></li>
-<li><b>damit</b><p>
-Ich fange <b>damit</b> an.
-</p>
-
-<p>
-Глагол <b>anfangen mit</b>, поэтому используется <b>damit</b>.
-</p></li>
-</ol>
-</details>13:["$","$L22",null,{"id":"g-118","guide":{"title":"Отсылающие слова в тексте","kind":"grammar","level":"B2","html":"$23","materials":[],"meta":"Недели 33–37"}}]
+13:["$","$L22",null,{"id":"g-118","guide":{"title":"Отсылающие слова в тексте","kind":"grammar","level":"B2","url":"https://stellasdeutsch-dev.github.io/stellas-guides/b2-verweiswoerter/lesson/","materials":[],"meta":"Недели 33–37"},"next":{"title":"Относительные предложения и обобщающие wer ..., der ...","href":"/guide/view/g-119"}}]
 19:[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1, viewport-fit=cover"}]]
-24:I[5634,["$2","$3","$4","$5"],"IconMark"]
+23:I[5634,["$2","$3","$4","$5"],"IconMark"]
 16:null
-1c:[["$","title","0",{"children":"Отсылающие слова в тексте, B2 · Stellas"}],["$","meta","1",{"name":"description","content":"Отсылающие слова в тексте: разбор темы уровня B2 с примерами и проверкой. Немецкий для русскоязычных."}],["$","meta","2",{"name":"robots","content":"noindex, nofollow"}],["$","link","3",{"rel":"canonical","href":"https://stellasdeutsch-dev.github.io/stellas-demo/guide/view/g-118/"}],["$","meta","4",{"property":"og:title","content":"Отсылающие слова в тексте, B2 · Stellas"}],["$","meta","5",{"property":"og:description","content":"Отсылающие слова в тексте: разбор темы уровня B2 с примерами и проверкой. Немецкий для русскоязычных."}],["$","meta","6",{"property":"og:url","content":"https://stellasdeutsch-dev.github.io/stellas-demo/guide/view/g-118/"}],["$","meta","7",{"property":"og:image","content":"https://stellasdeutsch-dev.github.io/stellas-demo/og.png"}],["$","meta","8",{"property":"og:image:width","content":"1200"}],["$","meta","9",{"property":"og:image:height","content":"630"}],["$","meta","10",{"property":"og:image:alt","content":"Stellas"}],["$","meta","11",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","12",{"name":"twitter:title","content":"Отсылающие слова в тексте, B2 · Stellas"}],["$","meta","13",{"name":"twitter:description","content":"Отсылающие слова в тексте: разбор темы уровня B2 с примерами и проверкой. Немецкий для русскоязычных."}],["$","meta","14",{"name":"twitter:image","content":"https://stellasdeutsch-dev.github.io/stellas-demo/og.png"}],["$","meta","15",{"name":"twitter:image:alt","content":"Stellas"}],["$","meta","16",{"name":"twitter:image:width","content":"1200"}],["$","meta","17",{"name":"twitter:image:height","content":"630"}],["$","link","18",{"rel":"icon","href":"/stellas-demo/icon.svg"}],["$","link","19",{"rel":"apple-touch-icon","href":"/stellas-demo/apple-touch-icon.png"}],["$","$L24","20",{}]]
+1c:[["$","title","0",{"children":"Отсылающие слова в тексте, B2 · Stellas"}],["$","meta","1",{"name":"description","content":"Отсылающие слова в тексте: разбор темы уровня B2 с примерами и проверкой. Немецкий для русскоязычных."}],["$","meta","2",{"name":"robots","content":"noindex, nofollow"}],["$","link","3",{"rel":"canonical","href":"https://stellasdeutsch-dev.github.io/stellas-demo/guide/view/g-118/"}],["$","meta","4",{"property":"og:title","content":"Отсылающие слова в тексте, B2 · Stellas"}],["$","meta","5",{"property":"og:description","content":"Отсылающие слова в тексте: разбор темы уровня B2 с примерами и проверкой. Немецкий для русскоязычных."}],["$","meta","6",{"property":"og:url","content":"https://stellasdeutsch-dev.github.io/stellas-demo/guide/view/g-118/"}],["$","meta","7",{"property":"og:image","content":"https://stellasdeutsch-dev.github.io/stellas-demo/og.png"}],["$","meta","8",{"property":"og:image:width","content":"1200"}],["$","meta","9",{"property":"og:image:height","content":"630"}],["$","meta","10",{"property":"og:image:alt","content":"Stellas"}],["$","meta","11",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","12",{"name":"twitter:title","content":"Отсылающие слова в тексте, B2 · Stellas"}],["$","meta","13",{"name":"twitter:description","content":"Отсылающие слова в тексте: разбор темы уровня B2 с примерами и проверкой. Немецкий для русскоязычных."}],["$","meta","14",{"name":"twitter:image","content":"https://stellasdeutsch-dev.github.io/stellas-demo/og.png"}],["$","meta","15",{"name":"twitter:image:alt","content":"Stellas"}],["$","meta","16",{"name":"twitter:image:width","content":"1200"}],["$","meta","17",{"name":"twitter:image:height","content":"630"}],["$","link","18",{"rel":"icon","href":"/stellas-demo/icon.svg"}],["$","link","19",{"rel":"apple-touch-icon","href":"/stellas-demo/apple-touch-icon.png"}],["$","$L23","20",{}]]

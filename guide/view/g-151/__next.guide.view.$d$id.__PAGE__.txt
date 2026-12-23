@@ -1,8 +1,8 @@
 1:"$Sreact.fragment"
-2:"/stellas-demo/_next/static/chunks/01_795soxd_62.js"
-3:"/stellas-demo/_next/static/chunks/1z3kf6rvh31-y.js"
-4:"/stellas-demo/_next/static/chunks/3opnmx6myt6d_.js"
-5:"/stellas-demo/_next/static/chunks/44yjwb-r5m_p4.js"
+2:"/stellas-demo/_next/static/chunks/441en-bm2hag7.js"
+3:"/stellas-demo/_next/static/chunks/0qzywfngz-fsl.js"
+4:"/stellas-demo/_next/static/chunks/0gnxo17ouvyhl.js"
+5:"/stellas-demo/_next/static/chunks/1ecujyrwpuozb.js"
 6:I[32818,["$2","$3","$4","$5"],"TimeTracker"]
 7:I[47168,["$2","$3","$4","$5"],"LiveProvider"]
 8:I[77511,["$2","$3","$4","$5"],"default"]
@@ -11,9 +11,9 @@ a:I[58298,["$2","$3","$4","$5","$9"],"default"]
 b:I[82787,["$2","$3","$4","$5"],"default"]
 c:I[64482,["$2","$3","$4","$5"],""]
 d:I[45844,["$2","$3","$4","$5"],"SiteSearch"]
-18:"/stellas-demo/_next/static/chunks/10whc6571vs1u.js"
-19:"/stellas-demo/_next/static/chunks/1ia-xk5q4kmim.js"
-1a:"/stellas-demo/_next/static/chunks/18xzczm6sju71.js"
+18:"/stellas-demo/_next/static/chunks/0ze9xb2t81h2h.js"
+19:"/stellas-demo/_next/static/chunks/0fw9jbqk9x4lr.js"
+1a:"/stellas-demo/_next/static/chunks/2_-62zhylf8_r.js"
 1b:I[343,["$2","$3","$4","$5","$18","$19","$1a"],"GuideView"]
 22:"ViewportBoundary"
 23:I[26441,["$2","$3","$4","$5"],"$22"]
@@ -21,28 +21,26 @@ d:I[45844,["$2","$3","$4","$5"],"SiteSearch"]
 25:I[26441,["$2","$3","$4","$5"],"$24"]
 26:"$Sreact.suspense"
 :HL["/stellas-demo/_next/static/chunks/1-g1bichyt2uf.css","style"]
-:HL["/stellas-demo/_next/static/chunks/2h1v57pmg80rl.css","style"]
+:HL["/stellas-demo/_next/static/chunks/07_lr4c19xzp3.css","style"]
 f:X
 12:X
 12:C
-1c:T18e2,<div class="guide-media"><a href="https://gemini.google.com/share/abb883337a0a" target="_blank" rel="noopener noreferrer">Разбор в чате Gemini</a></div>
+1c:T198e,<div class="guide-media"><a href="https://gemini.google.com/share/abb883337a0a" target="_blank" rel="noopener noreferrer">Разбор в чате Gemini</a></div>
 
-
-
-<h2>Как из существительного сделать «умное» прилагательное</h2>
+<h2>Как из существительного сделать “умное” прилагательное</h2>
 <p><b>Суффиксы -(i)al, -(i)ell, -(a/i)bel, -(i)ös</b> в немецком</p>
 <hr>
-<p>Когда в немецком нужно звучать «по-научному» или «по-книжному», на помощь приходят <b>суффиксы прилагательных</b>. Они цепляются к основе слова и превращают его в прилагательное — часто с лёгким налётом академичности.</p>
+<p>Когда в немецком нужно звучать “по-научному” или “по-книжному”, на помощь приходят <b>суффиксы прилагательных</b>. Они цепляются к основе слова и превращают его в прилагательное: часто с лёгким налётом академичности.</p>
 <hr>
 <h3>1. <b>(i)al</b></h3>
-<p><b>Значение:</b> «относящийся к чему-то» (<i>entsprechend, betreffend</i>)</p>
-<p>📍 Часто в научном и официальном языке.</p>
-<div class="guide-table"><table>
+<p><b>Значение:</b> “относящийся к чему-то” (<i>entsprechend, betreffend</i>)</p>
+<p>Часто в научном и официальном языке.</p>
+<div class="guide-table" tabindex="0" role="region" aria-label="Таблица"><table>
 <thead>
 <tr>
 <th>Прилагательное</th>
 <th>Перевод</th>
-<th>От чего образовано</th>
+<th>От чего образовано</th>
 </tr>
 </thead>
 <tbody><tr>
@@ -66,17 +64,17 @@ f:X
 <td>Industrie</td>
 </tr>
 </tbody></table></div>
-<p>💡 Лайфхак: если в русском есть «-альный» или «-иональный», в немецком часто будет <b>-(i)al</b>.</p>
+<p>Лайфхак: если в русском есть “-альный” или “-иональный”, в немецком часто будет <b>-(i)al</b>.</p>
 <hr>
 <h3>2. <b>(i)ell</b></h3>
-<p><b>Значение:</b> «характерный для» / «по форме, внешне»</p>
-<p>📍 Похоже на -(i)al, но часто описывает <b>качество или внешний вид</b>.</p>
-<div class="guide-table"><table>
+<p><b>Значение:</b> “характерный для” / “по форме, внешне”</p>
+<p>Похоже на -(i)al, но часто описывает <b>качество или внешний вид</b>.</p>
+<div class="guide-table" tabindex="0" role="region" aria-label="Таблица"><table>
 <thead>
 <tr>
 <th>Прилагательное</th>
 <th>Перевод</th>
-<th>От чего образовано</th>
+<th>От чего образовано</th>
 </tr>
 </thead>
 <tbody><tr>
@@ -100,17 +98,17 @@ f:X
 <td>Essenz</td>
 </tr>
 </tbody></table></div>
-<p>💡 Отличие от -(i)al: <b>-(i)ell</b> чаще говорит о форме, сути или проявлении, а -(i)al — о принадлежности/сфере.</p>
+<p>Отличие от -(i)al: <b>-(i)ell</b> чаще говорит о форме, сути или проявлении, а -(i)al, о принадлежности/сфере.</p>
 <hr>
 <h3>3. <b>(a/i)bel</b></h3>
-<p><b>Значение:</b> «который можно…» (<i>fähig zu…</i>)</p>
-<p>📍 Часто описывает <b>возможность или способность</b>.</p>
-<div class="guide-table"><table>
+<p><b>Значение:</b> “который можно…” (<i>fähig zu…</i>)</p>
+<p>Часто описывает <b>возможность или способность</b>.</p>
+<div class="guide-table" tabindex="0" role="region" aria-label="Таблица"><table>
 <thead>
 <tr>
 <th>Прилагательное</th>
 <th>Перевод</th>
-<th>От чего образовано</th>
+<th>От чего образовано</th>
 </tr>
 </thead>
 <tbody><tr>
@@ -134,17 +132,17 @@ f:X
 <td>variieren</td>
 </tr>
 </tbody></table></div>
-<p>💡 Тонкий момент: <b>-abel</b> и <b>-ibel</b> — просто варианты написания, зависят от корня.</p>
+<p>Тонкий момент: <b>-abel</b> и <b>-ibel</b>, просто варианты написания, зависят от корня.</p>
 <hr>
 <h3>4. <b>(i)ös</b></h3>
-<p><b>Значение:</b> «полный чего-то / характеризующийся чем-то» (<i>voll von…</i>)</p>
-<p>📍 Часто придаёт слову эмоциональную окраску.</p>
-<div class="guide-table"><table>
+<p><b>Значение:</b> “полный чего-то / характеризующийся чем-то” (<i>voll von…</i>)</p>
+<p>Часто придаёт слову эмоциональную окраску.</p>
+<div class="guide-table" tabindex="0" role="region" aria-label="Таблица"><table>
 <thead>
 <tr>
 <th>Прилагательное</th>
 <th>Перевод</th>
-<th>От чего образовано</th>
+<th>От чего образовано</th>
 </tr>
 </thead>
 <tbody><tr>
@@ -154,7 +152,7 @@ f:X
 </tr>
 <tr>
 <td>humorös</td>
-<td>с чувством юмора</td>
+<td>с чувством юмора</td>
 <td>Humor</td>
 </tr>
 <tr>
@@ -164,18 +162,18 @@ f:X
 </tr>
 <tr>
 <td>gefährlich → gefährlich (но: gefährlich ≠ -ös, пример для сравнения)</td>
-<td>—</td>
-<td>—</td>
+<td>-</td>
+<td>-</td>
 </tr>
 </tbody></table></div>
-<p>💡 Иногда <b>-(i)ös</b> звучит чуть пафосно, особенно в разговоре.</p>
+<p>Иногда <b>-(i)ös</b> звучит чуть пафосно, особенно в разговоре.</p>
 <hr>
 <h3>Как запомнить</h3>
 <ul>
 <li><b>(i)al</b> → принадлежность к сфере (<i>national, regional</i>)</li>
 <li><b>(i)ell</b> → форма, суть, проявление (<i>materiell, spirituell</i>)</li>
 <li><b>(a/i)bel</b> → возможность (<i>akzeptabel, variabel</i>)</li>
-<li><b>(i)ös</b> → «полный чего-то» (<i>humorös, nervös</i>)</li>
+<li><b>(i)ös</b> → “полный чего-то” (<i>humorös, nervös</i>)</li>
 </ul>
 <hr>
 <h3>Формула:</h3>
@@ -186,10 +184,6 @@ f:X
 <p><i>Humor + ös = humorös</i></p>
 <h3>Видео</h3>
 <div class="guide-media"><a href="https://youtu.be/sbdl1y5XosI?si=RyfGLRaufVuZmxjM" target="_blank" rel="noopener noreferrer">Смотреть видео на YouTube</a></div>
-
-
-
-
 
 <h3>Упражнение</h3>
 <p>Образуйте прилагательные с правильным суффиксом.</p>
@@ -204,30 +198,30 @@ f:X
 <h3>Примеры</h3>
 <ol>
 <li><b>regional</b><p>
-👉 Суффикс <b>-al</b> = «относящийся к сфере/области».
+Суффикс <b>-al</b> = “относящийся к сфере/области”.
 </p></li>
 <li><b>formell</b><p>
-👉 Суффикс <b>-ell</b> = «по форме, внешне».
+Суффикс <b>-ell</b> = “по форме, внешне”.
 </p></li>
 <li><b>akzeptabel</b><p>
-👉 Суффикс <b>-abel</b> = «который можно… / приемлемый».
+Суффикс <b>-abel</b> = “который можно… / приемлемый”.
 </p></li>
 <li><b>emotional</b><p>
-👉 Суффикс <b>-al</b> = «относящийся к эмоциям».
+Суффикс <b>-al</b> = “относящийся к эмоциям”.
 </p></li>
 <li><b>humorös</b><p>
-👉 Суффикс <b>-ös</b> = «полный чего-то / с оттенком».
+Суффикс <b>-ös</b> = “полный чего-то / с оттенком”.
 </p></li>
-</ol>17:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[["$","$L1b",null,{"id":"g-151","guide":{"title":"Суффиксы прилагательных -al, -ell, -bel, -ös","kind":"grammar","level":"C1","html":"$1c","materials":[],"meta":"Недели 55–59"}}],["$L1d","$L1e","$L1f"],"$L20"]}],"p":"$@21","v":null,"s":"$f"}}]]
+</ol>17:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[["$","$L1b",null,{"id":"g-151","guide":{"title":"Суффиксы прилагательных -al, -ell, -bel, -ös","kind":"grammar","level":"C1","html":"$1c","materials":[],"meta":"Недели 55–59"},"next":{"title":"Суффиксы существительных -tion, -ie, -ität, -ur, -tum, -ium","href":"/guide/view/g-152"}}],["$L1d","$L1e","$L1f"],"$L20"]}],"p":"$@21","v":null,"s":"$f"}}]]
 15:[["children",{"s":{"n":"id","t":"d","k":"g-151","s":[]},"h":96,"d":{"r":["$","$1","c",{"children":[null,["$","$L8",null,{"parallelRouterKey":"children","template":["$","$Lb",null,{}]}]]}],"p":"$@16","v":"$12","s":"$f"},"c":"$Q17"}]]
 13:[["children",{"s":"view","h":96,"d":{"r":["$","$1","c",{"children":[null,["$","$L8",null,{"parallelRouterKey":"children","template":["$","$Lb",null,{}]}]]}],"p":"$@14","v":"$12","s":"$f"},"c":"$Q15"}]]
 10:[["children",{"s":"guide","h":96,"d":{"r":["$","$1","c",{"children":[null,["$","$L8",null,{"parallelRouterKey":"children","template":["$","$Lb",null,{}]}]]}],"p":"$@11","v":"$12","s":"$f"},"c":"$Q13"}]]
-0:{"t":{"t":{"s":"","h":80,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/stellas-demo/_next/static/chunks/1-g1bichyt2uf.css","precedence":"next"}],["$","link","1",{"rel":"stylesheet","href":"/stellas-demo/_next/static/chunks/2h1v57pmg80rl.css","precedence":"next"}],["$","script","script-0",{"src":"/stellas-demo/_next/static/chunks/01_795soxd_62.js","async":true}],["$","script","script-1",{"src":"/stellas-demo/_next/static/chunks/1z3kf6rvh31-y.js","async":true}],["$","script","script-2",{"src":"/stellas-demo/_next/static/chunks/3opnmx6myt6d_.js","async":true}],["$","script","script-3",{"src":"/stellas-demo/_next/static/chunks/44yjwb-r5m_p4.js","async":true}]],["$","html",null,{"lang":"ru","data-brand":"stellas","children":["$","body",null,{"children":[["$","$L6",null,{}],["$","$L7",null,{"children":["$","$L8",null,{"parallelRouterKey":"children","error":"$a","errorStyles":[],"errorScripts":[["$","script","script-0",{"src":"/stellas-demo/_next/static/chunks/3zs1iga1tih_5.js","async":true}]],"template":["$","$Lb",null,{}],"notFound":[["$","div",null,{"className":"relative flex min-h-dvh flex-col items-center justify-center gap-16 px-16 py-24","children":[["$","div",null,{"aria-hidden":true,"className":"fixed inset-0 -z-10 bg-(image:--gradient-app)"}],["$","main",null,{"className":"flex w-full max-w-(--grid-narrow) flex-col gap-16","children":[["$","div",null,{"className":"flex flex-wrap items-center justify-between gap-12","children":[["$","span",null,{"className":"flex items-center gap-12","children":[["$","span",null,{"aria-hidden":true,"className":"flex size-[30px] shrink-0 items-center justify-center rounded-sm bg-accent text-small-strong text-on-accent","children":"S"}],["$","span",null,{"className":"text-body-strong","children":"Stellas"}]]}],null]}],["$","section",null,{"className":"flex min-w-0 flex-col gap-12 rounded-lg p-20 md:p-24 bg-surface shadow-[inset_0_0_0_1px_var(--border-card)]","children":[["$","div",null,{"className":"flex flex-col gap-8","children":["$undefined",["$","h1",null,{"className":"text-h1","children":"Такой страницы нет"}],false,["$","p",null,{"className":"card-description text-body text-secondary","children":"Возможно, ссылка устарела."}]]}],["$","$Lc",null,{"href":"/plan","className":"inline-flex h-[46px] items-center justify-center gap-8 rounded-button text-center text-body-strong transition-[color,background-color,scale] active:scale-[0.97] btn-primary bg-accent px-20 text-on-accent hover:bg-accent-hover w-full","children":["$undefined","К плану"]}]]}]]}]]}],[]]}]}],["$","$Ld",null,{}]]}]}]]}],"p":"$@e","v":null,"s":"$f"},"c":"$Q10"},"h":{"r":["$","$1","h",{"children":[null,["$","$L23",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1, viewport-fit=cover"}]]}],["$","$L25",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$26",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Суффиксы прилагательных -al, -ell, -bel, -ös, C1 · Stellas"}],["$","meta","1",{"name":"description","content":"Суффиксы прилагательных -al, -ell, -bel, -ös: разбор темы уровня C1 с примерами и проверкой. Немецкий для русскоязычных."}],["$","meta","2",{"name":"robots","content":"noindex, nofollow"}],["$","link","3",{"rel":"canonical","href":"https://stellasdeutsch-dev.github.io/stellas-demo/guide/view/g-151/"}],["$","meta","4",{"property":"og:title","content":"Суффиксы прилагательных -al, -ell, -bel, -ös, C1 · Stellas"}],["$","meta","5",{"property":"og:description","content":"Суффиксы прилагательных -al, -ell, -bel, -ös: разбор темы уровня C1 с примерами и проверкой. Немецкий для русскоязычных."}],["$","meta","6",{"property":"og:url","content":"https://stellasdeutsch-dev.github.io/stellas-demo/guide/view/g-151/"}],["$","meta","7",{"property":"og:image","content":"https://stellasdeutsch-dev.github.io/stellas-demo/og.png"}],["$","meta","8",{"property":"og:image:width","content":"1200"}],["$","meta","9",{"property":"og:image:height","content":"630"}],["$","meta","10",{"property":"og:image:alt","content":"Stellas"}],["$","meta","11",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","12",{"name":"twitter:title","content":"Суффиксы прилагательных -al, -ell, -bel, -ös, C1 · Stellas"}],["$","meta","13",{"name":"twitter:description","content":"Суффиксы прилагательных -al, -ell, -bel, -ös: разбор темы уровня C1 с примерами и проверкой. Немецкий для русскоязычных."}],"$L27","$L28","$L29","$L2a","$L2b","$L2c","$L2d"]}]}],null]}],null]}],"p":"$@2e","v":null,"s":"$f"}},"a":"$@2f","u":"$@30","b":"O3UoYSt4Cok-hs8TSqFBY"}
+0:{"t":{"t":{"s":"","h":80,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/stellas-demo/_next/static/chunks/1-g1bichyt2uf.css","precedence":"next"}],["$","link","1",{"rel":"stylesheet","href":"/stellas-demo/_next/static/chunks/07_lr4c19xzp3.css","precedence":"next"}],["$","script","script-0",{"src":"/stellas-demo/_next/static/chunks/441en-bm2hag7.js","async":true}],["$","script","script-1",{"src":"/stellas-demo/_next/static/chunks/0qzywfngz-fsl.js","async":true}],["$","script","script-2",{"src":"/stellas-demo/_next/static/chunks/0gnxo17ouvyhl.js","async":true}],["$","script","script-3",{"src":"/stellas-demo/_next/static/chunks/1ecujyrwpuozb.js","async":true}]],["$","html",null,{"lang":"ru","data-brand":"stellas","children":["$","body",null,{"children":[["$","$L6",null,{}],["$","$L7",null,{"children":["$","$L8",null,{"parallelRouterKey":"children","error":"$a","errorStyles":[],"errorScripts":[["$","script","script-0",{"src":"/stellas-demo/_next/static/chunks/3zs1iga1tih_5.js","async":true}]],"template":["$","$Lb",null,{}],"notFound":[["$","div",null,{"className":"relative flex min-h-dvh flex-col items-center justify-center gap-16 px-16 py-24","children":[["$","div",null,{"aria-hidden":true,"className":"fixed inset-0 -z-10 bg-(image:--gradient-app)"}],["$","main",null,{"className":"flex w-full max-w-(--grid-narrow) flex-col gap-16","children":[["$","div",null,{"className":"flex flex-wrap items-center justify-between gap-12","children":[["$","span",null,{"className":"flex items-center gap-12","children":[["$","span",null,{"aria-hidden":true,"className":"flex size-[30px] shrink-0 items-center justify-center rounded-sm bg-accent text-small-strong text-on-accent","children":"S"}],["$","span",null,{"className":"text-body-strong","children":"Stellas"}]]}],null]}],["$","section",null,{"className":"flex min-w-0 flex-col gap-12 rounded-lg p-20 md:p-24 bg-surface shadow-[inset_0_0_0_1px_var(--border-card)]","children":[["$","div",null,{"className":"flex flex-col gap-8","children":["$undefined",["$","h1",null,{"className":"text-h1","children":"Такой страницы нет"}],false,["$","p",null,{"className":"card-description text-body text-secondary","children":"Возможно, ссылка устарела."}]]}],["$","$Lc",null,{"href":"/plan","className":"inline-flex h-[46px] items-center justify-center gap-8 rounded-button text-center text-body-strong transition-[color,background-color,scale] active:scale-[0.97] btn-primary bg-accent px-20 text-on-accent hover:bg-accent-hover w-full","children":["$undefined","К плану"]}]]}]]}]]}],[]]}]}],["$","$Ld",null,{}]]}]}]]}],"p":"$@e","v":null,"s":"$f"},"c":"$Q10"},"h":{"r":["$","$1","h",{"children":[null,["$","$L23",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1, viewport-fit=cover"}]]}],["$","$L25",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$26",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Суффиксы прилагательных -al, -ell, -bel, -ös, C1 · Stellas"}],["$","meta","1",{"name":"description","content":"Суффиксы прилагательных -al, -ell, -bel, -ös: разбор темы уровня C1 с примерами и проверкой. Немецкий для русскоязычных."}],["$","meta","2",{"name":"robots","content":"noindex, nofollow"}],["$","link","3",{"rel":"canonical","href":"https://stellasdeutsch-dev.github.io/stellas-demo/guide/view/g-151/"}],["$","meta","4",{"property":"og:title","content":"Суффиксы прилагательных -al, -ell, -bel, -ös, C1 · Stellas"}],["$","meta","5",{"property":"og:description","content":"Суффиксы прилагательных -al, -ell, -bel, -ös: разбор темы уровня C1 с примерами и проверкой. Немецкий для русскоязычных."}],["$","meta","6",{"property":"og:url","content":"https://stellasdeutsch-dev.github.io/stellas-demo/guide/view/g-151/"}],["$","meta","7",{"property":"og:image","content":"https://stellasdeutsch-dev.github.io/stellas-demo/og.png"}],["$","meta","8",{"property":"og:image:width","content":"1200"}],["$","meta","9",{"property":"og:image:height","content":"630"}],["$","meta","10",{"property":"og:image:alt","content":"Stellas"}],["$","meta","11",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","12",{"name":"twitter:title","content":"Суффиксы прилагательных -al, -ell, -bel, -ös, C1 · Stellas"}],["$","meta","13",{"name":"twitter:description","content":"Суффиксы прилагательных -al, -ell, -bel, -ös: разбор темы уровня C1 с примерами и проверкой. Немецкий для русскоязычных."}],"$L27","$L28","$L29","$L2a","$L2b","$L2c","$L2d"]}]}],null]}],null]}],"p":"$@2e","v":null,"s":"$f"}},"a":"$@2f","u":"$@30","b":"2mFw7GLoQcn6nN4eLVKc-"}
 31:I[26441,["$2","$3","$4","$5"],"OutletBoundary"]
 33:I[5634,["$2","$3","$4","$5"],"IconMark"]
-1d:["$","script","script-0",{"src":"/stellas-demo/_next/static/chunks/10whc6571vs1u.js","async":true}]
-1e:["$","script","script-1",{"src":"/stellas-demo/_next/static/chunks/1ia-xk5q4kmim.js","async":true}]
-1f:["$","script","script-2",{"src":"/stellas-demo/_next/static/chunks/18xzczm6sju71.js","async":true}]
+1d:["$","script","script-0",{"src":"/stellas-demo/_next/static/chunks/0ze9xb2t81h2h.js","async":true}]
+1e:["$","script","script-1",{"src":"/stellas-demo/_next/static/chunks/0fw9jbqk9x4lr.js","async":true}]
+1f:["$","script","script-2",{"src":"/stellas-demo/_next/static/chunks/2_-62zhylf8_r.js","async":true}]
 20:["$","$L31",null,{"children":["$","$26",null,{"name":"Next.MetadataOutlet","children":"$@32"}]}]
 27:["$","meta","14",{"name":"twitter:image","content":"https://stellasdeutsch-dev.github.io/stellas-demo/og.png"}]
 28:["$","meta","15",{"name":"twitter:image:alt","content":"Stellas"}]

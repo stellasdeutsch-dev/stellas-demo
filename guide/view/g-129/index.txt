@@ -1,8 +1,8 @@
 1:"$Sreact.fragment"
-2:"/stellas-demo/_next/static/chunks/01_795soxd_62.js"
-3:"/stellas-demo/_next/static/chunks/1z3kf6rvh31-y.js"
-4:"/stellas-demo/_next/static/chunks/3opnmx6myt6d_.js"
-5:"/stellas-demo/_next/static/chunks/44yjwb-r5m_p4.js"
+2:"/stellas-demo/_next/static/chunks/441en-bm2hag7.js"
+3:"/stellas-demo/_next/static/chunks/0qzywfngz-fsl.js"
+4:"/stellas-demo/_next/static/chunks/0gnxo17ouvyhl.js"
+5:"/stellas-demo/_next/static/chunks/1ecujyrwpuozb.js"
 6:I[32818,["$2","$3","$4","$5"],"TimeTracker"]
 7:I[47168,["$2","$3","$4","$5"],"LiveProvider"]
 8:I[77511,["$2","$3","$4","$5"],"default"]
@@ -20,150 +20,21 @@ d:I[45844,["$2","$3","$4","$5"],"SiteSearch"]
 1d:"/stellas-demo/_next/static/chunks/2_k8b0b3vhuty.js"
 1e:I[63491,["$2","$3","$4","$5","$1d"],"default"]
 :HL["/stellas-demo/_next/static/chunks/1-g1bichyt2uf.css","style"]
-:HL["/stellas-demo/_next/static/chunks/2h1v57pmg80rl.css","style"]
+:HL["/stellas-demo/_next/static/chunks/07_lr4c19xzp3.css","style"]
 :HC["/",""]
 f:X
-12:[["children",{"s":"__PAGE__","h":512,"d":{"r":["$","$1","c",{"children":["$L13",[["$","script","script-0",{"src":"/stellas-demo/_next/static/chunks/10whc6571vs1u.js","async":true,"nonce":"$undefined"}],["$","script","script-1",{"src":"/stellas-demo/_next/static/chunks/1ia-xk5q4kmim.js","async":true,"nonce":"$undefined"}],["$","script","script-2",{"src":"/stellas-demo/_next/static/chunks/18xzczm6sju71.js","async":true,"nonce":"$undefined"}]],["$","$L14",null,{"children":["$","$15",null,{"name":"Next.MetadataOutlet","children":"$@16"}]}]]}],"p":false,"v":null}}]]
+12:[["children",{"s":"__PAGE__","h":512,"d":{"r":["$","$1","c",{"children":["$L13",[["$","script","script-0",{"src":"/stellas-demo/_next/static/chunks/0ze9xb2t81h2h.js","async":true,"nonce":"$undefined"}],["$","script","script-1",{"src":"/stellas-demo/_next/static/chunks/0fw9jbqk9x4lr.js","async":true,"nonce":"$undefined"}],["$","script","script-2",{"src":"/stellas-demo/_next/static/chunks/2_-62zhylf8_r.js","async":true,"nonce":"$undefined"}]],["$","$L14",null,{"children":["$","$15",null,{"name":"Next.MetadataOutlet","children":"$@16"}]}]]}],"p":false,"v":null}}]]
 11:[["children",{"s":{"n":"id","t":"d","k":"g-129","s":[]},"h":512,"d":{"r":["$","$1","c",{"children":[null,["$","$L8",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$Lb",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":"$f"},"c":"$Q12"}]]
 10:[["children",{"s":"view","h":512,"d":{"r":["$","$1","c",{"children":[null,["$","$L8",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$Lb",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":"$f"},"c":"$Q11"}]]
 e:[["children",{"s":"guide","h":512,"d":{"r":["$","$1","c",{"children":[null,["$","$L8",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$Lb",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":"$f"},"c":"$Q10"}]]
-0:{"P":null,"c":["","guide","view","g-129",""],"q":"","i":false,"t":{"t":{"s":"","h":528,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/stellas-demo/_next/static/chunks/1-g1bichyt2uf.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","link","1",{"rel":"stylesheet","href":"/stellas-demo/_next/static/chunks/2h1v57pmg80rl.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","script","script-0",{"src":"/stellas-demo/_next/static/chunks/01_795soxd_62.js","async":true,"nonce":"$undefined"}],["$","script","script-1",{"src":"/stellas-demo/_next/static/chunks/1z3kf6rvh31-y.js","async":true,"nonce":"$undefined"}],["$","script","script-2",{"src":"/stellas-demo/_next/static/chunks/3opnmx6myt6d_.js","async":true,"nonce":"$undefined"}],["$","script","script-3",{"src":"/stellas-demo/_next/static/chunks/44yjwb-r5m_p4.js","async":true,"nonce":"$undefined"}]],["$","html",null,{"lang":"ru","data-brand":"stellas","children":["$","body",null,{"children":[["$","$L6",null,{}],["$","$L7",null,{"children":["$","$L8",null,{"parallelRouterKey":"children","error":"$a","errorStyles":[],"errorScripts":[["$","script","script-0",{"src":"/stellas-demo/_next/static/chunks/3zs1iga1tih_5.js","async":true,"nonce":"$undefined"}]],"template":["$","$Lb",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[["$","div",null,{"className":"relative flex min-h-dvh flex-col items-center justify-center gap-16 px-16 py-24","children":[["$","div",null,{"aria-hidden":true,"className":"fixed inset-0 -z-10 bg-(image:--gradient-app)"}],["$","main",null,{"className":"flex w-full max-w-(--grid-narrow) flex-col gap-16","children":[["$","div",null,{"className":"flex flex-wrap items-center justify-between gap-12","children":[["$","span",null,{"className":"flex items-center gap-12","children":[["$","span",null,{"aria-hidden":true,"className":"flex size-[30px] shrink-0 items-center justify-center rounded-sm bg-accent text-small-strong text-on-accent","children":"S"}],["$","span",null,{"className":"text-body-strong","children":"Stellas"}]]}],null]}],["$","section",null,{"className":"flex min-w-0 flex-col gap-12 rounded-lg p-20 md:p-24 bg-surface shadow-[inset_0_0_0_1px_var(--border-card)]","children":[["$","div",null,{"className":"flex flex-col gap-8","children":["$undefined",["$","h1",null,{"className":"text-h1","children":"Такой страницы нет"}],false,["$","p",null,{"className":"card-description text-body text-secondary","children":"Возможно, ссылка устарела."}]]}],["$","$Lc",null,{"href":"/plan","className":"inline-flex h-[46px] items-center justify-center gap-8 rounded-button text-center text-body-strong transition-[color,background-color,scale] active:scale-[0.97] btn-primary bg-accent px-20 text-on-accent hover:bg-accent-hover w-full","children":["$undefined","К плану"]}]]}]]}]]}],[]],"forbidden":"$undefined","unauthorized":"$undefined"}]}],["$","$Ld",null,{}]]}]}]]}],"p":false,"v":null},"c":"$Qe"},"h":{"r":["$","$1","h",{"children":[null,["$","$L18",null,{"children":"$L19"}],["$","$L1b",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$15",null,{"name":"Next.Metadata","children":"$L1c"}]}],null]}],null]}],"p":false,"v":null}},"m":"$undefined","G":["$1e",[["$","link","0",{"rel":"stylesheet","href":"/stellas-demo/_next/static/chunks/1-g1bichyt2uf.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","link","1",{"rel":"stylesheet","href":"/stellas-demo/_next/static/chunks/2h1v57pmg80rl.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]]],"S":true,"r":"$undefined","s":"$undefined","a":"$undefined","l":"$undefined","p":"$undefined","d":"$undefined","b":"O3UoYSt4Cok-hs8TSqFBY"}
-1f:"/stellas-demo/_next/static/chunks/10whc6571vs1u.js"
-20:"/stellas-demo/_next/static/chunks/1ia-xk5q4kmim.js"
-21:"/stellas-demo/_next/static/chunks/18xzczm6sju71.js"
+0:{"P":null,"c":["","guide","view","g-129",""],"q":"","i":false,"t":{"t":{"s":"","h":528,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/stellas-demo/_next/static/chunks/1-g1bichyt2uf.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","link","1",{"rel":"stylesheet","href":"/stellas-demo/_next/static/chunks/07_lr4c19xzp3.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","script","script-0",{"src":"/stellas-demo/_next/static/chunks/441en-bm2hag7.js","async":true,"nonce":"$undefined"}],["$","script","script-1",{"src":"/stellas-demo/_next/static/chunks/0qzywfngz-fsl.js","async":true,"nonce":"$undefined"}],["$","script","script-2",{"src":"/stellas-demo/_next/static/chunks/0gnxo17ouvyhl.js","async":true,"nonce":"$undefined"}],["$","script","script-3",{"src":"/stellas-demo/_next/static/chunks/1ecujyrwpuozb.js","async":true,"nonce":"$undefined"}]],["$","html",null,{"lang":"ru","data-brand":"stellas","children":["$","body",null,{"children":[["$","$L6",null,{}],["$","$L7",null,{"children":["$","$L8",null,{"parallelRouterKey":"children","error":"$a","errorStyles":[],"errorScripts":[["$","script","script-0",{"src":"/stellas-demo/_next/static/chunks/3zs1iga1tih_5.js","async":true,"nonce":"$undefined"}]],"template":["$","$Lb",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[["$","div",null,{"className":"relative flex min-h-dvh flex-col items-center justify-center gap-16 px-16 py-24","children":[["$","div",null,{"aria-hidden":true,"className":"fixed inset-0 -z-10 bg-(image:--gradient-app)"}],["$","main",null,{"className":"flex w-full max-w-(--grid-narrow) flex-col gap-16","children":[["$","div",null,{"className":"flex flex-wrap items-center justify-between gap-12","children":[["$","span",null,{"className":"flex items-center gap-12","children":[["$","span",null,{"aria-hidden":true,"className":"flex size-[30px] shrink-0 items-center justify-center rounded-sm bg-accent text-small-strong text-on-accent","children":"S"}],["$","span",null,{"className":"text-body-strong","children":"Stellas"}]]}],null]}],["$","section",null,{"className":"flex min-w-0 flex-col gap-12 rounded-lg p-20 md:p-24 bg-surface shadow-[inset_0_0_0_1px_var(--border-card)]","children":[["$","div",null,{"className":"flex flex-col gap-8","children":["$undefined",["$","h1",null,{"className":"text-h1","children":"Такой страницы нет"}],false,["$","p",null,{"className":"card-description text-body text-secondary","children":"Возможно, ссылка устарела."}]]}],["$","$Lc",null,{"href":"/plan","className":"inline-flex h-[46px] items-center justify-center gap-8 rounded-button text-center text-body-strong transition-[color,background-color,scale] active:scale-[0.97] btn-primary bg-accent px-20 text-on-accent hover:bg-accent-hover w-full","children":["$undefined","К плану"]}]]}]]}]]}],[]],"forbidden":"$undefined","unauthorized":"$undefined"}]}],["$","$Ld",null,{}]]}]}]]}],"p":false,"v":null},"c":"$Qe"},"h":{"r":["$","$1","h",{"children":[null,["$","$L18",null,{"children":"$L19"}],["$","$L1b",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$15",null,{"name":"Next.Metadata","children":"$L1c"}]}],null]}],null]}],"p":false,"v":null}},"m":"$undefined","G":["$1e",[["$","link","0",{"rel":"stylesheet","href":"/stellas-demo/_next/static/chunks/1-g1bichyt2uf.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","link","1",{"rel":"stylesheet","href":"/stellas-demo/_next/static/chunks/07_lr4c19xzp3.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]]],"S":true,"r":"$undefined","s":"$undefined","a":"$undefined","l":"$undefined","p":"$undefined","d":"$undefined","b":"2mFw7GLoQcn6nN4eLVKc-"}
+1f:"/stellas-demo/_next/static/chunks/0ze9xb2t81h2h.js"
+20:"/stellas-demo/_next/static/chunks/0fw9jbqk9x4lr.js"
+21:"/stellas-demo/_next/static/chunks/2_-62zhylf8_r.js"
 22:I[343,["$2","$3","$4","$5","$1f","$20","$21"],"GuideView"]
 f:C
-23:T2119,<div class="guide-media"><a href="https://gemini.google.com/share/00a1c7c21fa9" target="_blank" rel="noopener noreferrer">Разбор в чате Gemini</a></div>
-
-
-
-<p>Все о <b>противопоставлении в немецком языке</b>:</p>
-<p><b>aber</b>, <b>sondern</b>, <b>doch</b>, <b>während</b>, <b>dagegen</b>, <b>im Gegensatz dazu</b> — как расставить акценты и показать, что что-то происходит наоборот, наперекор, или вовсе иначе</p>
-<hr>
-<h2>📌 Что такое <b>Adversativsätze</b>?</h2>
-<p><b>Adversativsätze</b> — это <b>придаточные или сочинённые предложения</b>, выражающие <b>контраст</b>, <b>противоположность</b>, <b>альтернативу</b> или <b>неожиданный поворот</b>.</p>
-<p>❓ Когда использовать:</p>
-<ul>
-<li>когда хочешь сказать: «но», «а», «тем не менее», «в отличие от этого»</li>
-<li>когда сравниваешь два действия, мнения, состояния</li>
-</ul>
-<hr>
-<h3>Главное: два типа противопоставления</h3>
-<div class="guide-table"><table> <tr> <td> Тип </td> <td> Что выражает </td> <td> Пример </td> </tr> <tr> <td> <b>Контраст</b> </td> <td> два действия происходят <b>параллельно</b>, но по-разному </td> <td> Während sie arbeitet, schläft er. </td> </tr> <tr> <td> <b>Противоположность</b> </td> <td> одно исключает другое </td> <td> Nicht er, sondern sie war da. </td> </tr> </table></div>
-
-
-
-<hr>
-<h3>ТОП противительных союзов</h3>
-<div class="guide-table"><table> <tr> <td> Союз / фраза </td> <td> Перевод </td> <td> Особенности </td> </tr> <tr> <td> <b>aber</b> </td> <td> но </td> <td> классика, прямой порядок слов </td> </tr> <tr> <td> <b>sondern</b> </td> <td> а (в отрицании) </td> <td> после <b>nicht</b>, прямой порядок слов </td> </tr> <tr> <td> <b>doch</b> </td> <td> однако, тем не менее </td> <td> устно часто, как <i>aber</i> </td> </tr> <tr> <td> <b>jedoch / dennoch</b> </td> <td> однако, тем не менее </td> <td> формальные, письменная речь </td> </tr> <tr> <td> <b>während</b> </td> <td> в то время как </td> <td> подчинительный союз, глагол в конец </td> </tr> <tr> <td> <b>dagegen</b> </td> <td> зато, напротив </td> <td> наречие, глагол на 2 месте </td> </tr> <tr> <td> <b>im Gegensatz dazu</b> </td> <td> в отличие от этого </td> <td> вводное наречие, глагол на 2 месте </td> </tr> </table></div>
-
-
-
-<hr>
-<h3>Примеры и нюансы</h3>
-<h3>🟠 <b>aber</b> — классическое «НО»</h3>
-<p>Самый универсальный союз. Можно вставлять <b>в любое место</b>, не меняя порядок слов.</p>
-<ul>
-<li>Ich will helfen, <b>aber</b> ich habe keine Zeit.<p>
-(<i>Я хочу помочь, но у меня нет времени.</i>)
-</p></li>
-</ul>
-<hr>
-<h3>🟠 <b>sondern</b> — А (в значении «а не…»)</h3>
-<p>Работает ТОЛЬКО после отрицания.</p>
-<ul>
-<li>Er ist <b>nicht</b> dumm, <b>sondern</b> faul.<p>
-(<i>Он не глупый, а ленивый.</i>)
-</p></li>
-</ul>
-<hr>
-<h3>🟠 <b>doch</b> — тоже «НО», но мягче</h3>
-<p>Используется как альтернатива <b>aber</b>, чаще в устной речи.</p>
-<p>Можно ставить в начало предложения.</p>
-<ul>
-<li>Es regnet, <b>doch</b> wir gehen spazieren.</li>
-<li><b>Doch</b> er kam trotzdem.</li>
-</ul>
-<hr>
-<h3>🟠 <b>jedoch / dennoch</b> — формально, сильно, красиво</h3>
-<p>Обычно используются в письменной речи, в новостях, статьях, эссе.</p>
-<ul>
-<li>Sie wollte helfen, <b>jedoch</b> war sie verhindert.<p>
-(<i>Она хотела помочь, однако не смогла.</i>)
-</p></li>
-<li>Er war krank, <b>dennoch</b> kam er zur Arbeit.<p>
-(<i>Он был болен, но всё равно пришёл на работу.</i>)
-</p></li>
-</ul>
-<hr>
-<h3>🟠 <b>während</b> — в то время как</h3>
-<p>Противопоставляет <b>одновременные</b>, но <b>разные по смыслу</b> действия.</p>
-<p>📌 Подчинительный союз ⇒ глагол уходит в конец</p>
-<ul>
-<li><b>Während</b> ich arbeite, spielt mein Bruder am Handy.<p>
-(<i>Пока я работаю, мой брат играет в телефоне.</i>)
-</p></li>
-<li>Ich entspanne mich, <b>während</b> sie noch im Büro sitzt.<p>
-(<i>Я отдыхаю, в то время как она всё ещё в офисе.</i>)
-</p></li>
-</ul>
-<hr>
-<h3>🟠 <b>dagegen</b> — ЗАТО, НАПРОТИВ</h3>
-<p>Это не союз, а <b>наречие</b>.</p>
-<p>Стоит в начале или после подлежащего, требует <b>инверсии</b>.</p>
-<ul>
-<li>Ich mag Tee. <b>Dagegen</b> trinkt sie nur Kaffee.</li>
-<li><b>Sie</b> trinkt <b>dagegen</b> keinen Tee.<p>
-(<i>Она, напротив, чай не пьёт.</i>)
-</p></li>
-</ul>
-<hr>
-<h3>🟠 <b>im Gegensatz dazu</b> — в отличие от этого</h3>
-<p>Очень формальная и точная конструкция. Используется в эссе, аналитике, письмах.</p>
-<ul>
-<li>Viele Jugendliche leben in Städten. <b>Im Gegensatz dazu</b> wohnen die meisten Senioren auf dem Land.<p>
-(<i>Молодёжь живёт в городах. В отличие от этого, большинство пожилых — в деревне.</i>)
-</p></li>
-</ul>
-<hr>
-<h3>📊 Быстрый обзор: сравнение конструкций</h3>
-<div class="guide-table"><table> <tr> <td> Хочешь сказать… </td> <td> Используй… </td> <td> Порядок слов </td> </tr> <tr> <td> «но» </td> <td> <b>aber</b>, <b>doch</b> </td> <td> прямой </td> </tr> <tr> <td> «а не…» </td> <td> <b>sondern</b> </td> <td> после отрицания </td> </tr> <tr> <td> «однако» </td> <td> <b>doch</b>, <b>jedoch</b> </td> <td> формально / устно </td> </tr> <tr> <td> «в то время как…» </td> <td> <b>während</b> </td> <td> глагол в конец </td> </tr> <tr> <td> «зато / напротив» </td> <td> <b>dagegen</b> </td> <td> инверсия </td> </tr> <tr> <td> «в отличие от этого» </td> <td> <b>im Gegensatz dazu</b> </td> <td> вводная конструкция </td> </tr> </table></div>
-
-
-
-<hr>
-<h3>✅ Итог: как не запутаться</h3>
-<p>
-Если действия <b>одновременны</b> →  <b>während</b>, <b>doch</b>                    <br>Если действия <b>в противоположность</b> →  <b>aber</b>, <b>dagegen</b>, <b>im Gegensatz dazu</b> <br>Если одно действие <b>исключает</b> другое →  <b>sondern</b>                                  <br>Если нужна <b>формальность</b> →\| <b>jedoch</b>, <b>dennoch</b>, <b>im Gegensatz dazu</b> 
-</p>
-
-<hr>
-<h3>Видео</h3>
-<div class="guide-media"><a href="https://youtu.be/vBO_vx5P4P8?si=rG6pfQqM3iJqFWWh" target="_blank" rel="noopener noreferrer">Смотреть видео на YouTube</a></div>
-
-
-
-<h3>Мини-практика: соедини предложения</h3>
-<ol>
-<li>Ich arbeite. Mein Freund schläft.<p>
-→ Ich arbeite, <b>während</b> mein Freund schläft.
-</p></li>
-<li>Sie trinkt keinen Tee. Sie trinkt Kaffee.<p>
-→ Sie trinkt <b>nicht</b> Tee, <b>sondern</b> Kaffee.
-</p>
-
-<p>
-→ Sie trinkt keinen Tee. <b>Dagegen</b> liebt sie Kaffee.
-</p></li>
-<li>Es regnet. Wir gehen trotzdem raus.<p>
-→ Es regnet. <b>Dennoch</b> gehen wir raus.
-</p>
-
-<p>
-→ Es regnet, <b>doch</b> wir gehen raus.
-</p></li>
-</ol>13:["$","$L22",null,{"id":"g-129","guide":{"title":"Противопоставительные предложения","kind":"grammar","level":"B2","html":"$23","materials":[],"meta":"Недели 38–42"}}]
+13:["$","$L22",null,{"id":"g-129","guide":{"title":"Противопоставительные предложения","kind":"grammar","level":"B2","url":"https://stellasdeutsch-dev.github.io/stellas-guides/b2-adversativ/lesson/","materials":[],"meta":"Недели 38–42"},"next":{"title":"Субъективное значение модальных глаголов","href":"/guide/view/g-130"}}]
 19:[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1, viewport-fit=cover"}]]
-24:I[5634,["$2","$3","$4","$5"],"IconMark"]
+23:I[5634,["$2","$3","$4","$5"],"IconMark"]
 16:null
-1c:[["$","title","0",{"children":"Противопоставительные предложения, B2 · Stellas"}],["$","meta","1",{"name":"description","content":"Противопоставительные предложения: разбор темы уровня B2 с примерами и проверкой. Немецкий для русскоязычных."}],["$","meta","2",{"name":"robots","content":"noindex, nofollow"}],["$","link","3",{"rel":"canonical","href":"https://stellasdeutsch-dev.github.io/stellas-demo/guide/view/g-129/"}],["$","meta","4",{"property":"og:title","content":"Противопоставительные предложения, B2 · Stellas"}],["$","meta","5",{"property":"og:description","content":"Противопоставительные предложения: разбор темы уровня B2 с примерами и проверкой. Немецкий для русскоязычных."}],["$","meta","6",{"property":"og:url","content":"https://stellasdeutsch-dev.github.io/stellas-demo/guide/view/g-129/"}],["$","meta","7",{"property":"og:image","content":"https://stellasdeutsch-dev.github.io/stellas-demo/og.png"}],["$","meta","8",{"property":"og:image:width","content":"1200"}],["$","meta","9",{"property":"og:image:height","content":"630"}],["$","meta","10",{"property":"og:image:alt","content":"Stellas"}],["$","meta","11",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","12",{"name":"twitter:title","content":"Противопоставительные предложения, B2 · Stellas"}],["$","meta","13",{"name":"twitter:description","content":"Противопоставительные предложения: разбор темы уровня B2 с примерами и проверкой. Немецкий для русскоязычных."}],["$","meta","14",{"name":"twitter:image","content":"https://stellasdeutsch-dev.github.io/stellas-demo/og.png"}],["$","meta","15",{"name":"twitter:image:alt","content":"Stellas"}],["$","meta","16",{"name":"twitter:image:width","content":"1200"}],["$","meta","17",{"name":"twitter:image:height","content":"630"}],["$","link","18",{"rel":"icon","href":"/stellas-demo/icon.svg"}],["$","link","19",{"rel":"apple-touch-icon","href":"/stellas-demo/apple-touch-icon.png"}],["$","$L24","20",{}]]
+1c:[["$","title","0",{"children":"Противопоставительные предложения, B2 · Stellas"}],["$","meta","1",{"name":"description","content":"Противопоставительные предложения: разбор темы уровня B2 с примерами и проверкой. Немецкий для русскоязычных."}],["$","meta","2",{"name":"robots","content":"noindex, nofollow"}],["$","link","3",{"rel":"canonical","href":"https://stellasdeutsch-dev.github.io/stellas-demo/guide/view/g-129/"}],["$","meta","4",{"property":"og:title","content":"Противопоставительные предложения, B2 · Stellas"}],["$","meta","5",{"property":"og:description","content":"Противопоставительные предложения: разбор темы уровня B2 с примерами и проверкой. Немецкий для русскоязычных."}],["$","meta","6",{"property":"og:url","content":"https://stellasdeutsch-dev.github.io/stellas-demo/guide/view/g-129/"}],["$","meta","7",{"property":"og:image","content":"https://stellasdeutsch-dev.github.io/stellas-demo/og.png"}],["$","meta","8",{"property":"og:image:width","content":"1200"}],["$","meta","9",{"property":"og:image:height","content":"630"}],["$","meta","10",{"property":"og:image:alt","content":"Stellas"}],["$","meta","11",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","12",{"name":"twitter:title","content":"Противопоставительные предложения, B2 · Stellas"}],["$","meta","13",{"name":"twitter:description","content":"Противопоставительные предложения: разбор темы уровня B2 с примерами и проверкой. Немецкий для русскоязычных."}],["$","meta","14",{"name":"twitter:image","content":"https://stellasdeutsch-dev.github.io/stellas-demo/og.png"}],["$","meta","15",{"name":"twitter:image:alt","content":"Stellas"}],["$","meta","16",{"name":"twitter:image:width","content":"1200"}],["$","meta","17",{"name":"twitter:image:height","content":"630"}],["$","link","18",{"rel":"icon","href":"/stellas-demo/icon.svg"}],["$","link","19",{"rel":"apple-touch-icon","href":"/stellas-demo/apple-touch-icon.png"}],["$","$L23","20",{}]]

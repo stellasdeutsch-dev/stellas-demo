@@ -1,8 +1,8 @@
 1:"$Sreact.fragment"
-2:"/stellas-demo/_next/static/chunks/01_795soxd_62.js"
-3:"/stellas-demo/_next/static/chunks/1z3kf6rvh31-y.js"
-4:"/stellas-demo/_next/static/chunks/3opnmx6myt6d_.js"
-5:"/stellas-demo/_next/static/chunks/44yjwb-r5m_p4.js"
+2:"/stellas-demo/_next/static/chunks/441en-bm2hag7.js"
+3:"/stellas-demo/_next/static/chunks/0qzywfngz-fsl.js"
+4:"/stellas-demo/_next/static/chunks/0gnxo17ouvyhl.js"
+5:"/stellas-demo/_next/static/chunks/1ecujyrwpuozb.js"
 6:I[32818,["$2","$3","$4","$5"],"TimeTracker"]
 7:I[47168,["$2","$3","$4","$5"],"LiveProvider"]
 8:I[77511,["$2","$3","$4","$5"],"default"]
@@ -20,122 +20,21 @@ d:I[45844,["$2","$3","$4","$5"],"SiteSearch"]
 1d:"/stellas-demo/_next/static/chunks/2_k8b0b3vhuty.js"
 1e:I[63491,["$2","$3","$4","$5","$1d"],"default"]
 :HL["/stellas-demo/_next/static/chunks/1-g1bichyt2uf.css","style"]
-:HL["/stellas-demo/_next/static/chunks/2h1v57pmg80rl.css","style"]
+:HL["/stellas-demo/_next/static/chunks/07_lr4c19xzp3.css","style"]
 :HC["/",""]
 f:X
-12:[["children",{"s":"__PAGE__","h":512,"d":{"r":["$","$1","c",{"children":["$L13",[["$","script","script-0",{"src":"/stellas-demo/_next/static/chunks/10whc6571vs1u.js","async":true,"nonce":"$undefined"}],["$","script","script-1",{"src":"/stellas-demo/_next/static/chunks/1ia-xk5q4kmim.js","async":true,"nonce":"$undefined"}],["$","script","script-2",{"src":"/stellas-demo/_next/static/chunks/18xzczm6sju71.js","async":true,"nonce":"$undefined"}]],["$","$L14",null,{"children":["$","$15",null,{"name":"Next.MetadataOutlet","children":"$@16"}]}]]}],"p":false,"v":null}}]]
+12:[["children",{"s":"__PAGE__","h":512,"d":{"r":["$","$1","c",{"children":["$L13",[["$","script","script-0",{"src":"/stellas-demo/_next/static/chunks/0ze9xb2t81h2h.js","async":true,"nonce":"$undefined"}],["$","script","script-1",{"src":"/stellas-demo/_next/static/chunks/0fw9jbqk9x4lr.js","async":true,"nonce":"$undefined"}],["$","script","script-2",{"src":"/stellas-demo/_next/static/chunks/2_-62zhylf8_r.js","async":true,"nonce":"$undefined"}]],["$","$L14",null,{"children":["$","$15",null,{"name":"Next.MetadataOutlet","children":"$@16"}]}]]}],"p":false,"v":null}}]]
 11:[["children",{"s":{"n":"id","t":"d","k":"g-086","s":[]},"h":512,"d":{"r":["$","$1","c",{"children":[null,["$","$L8",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$Lb",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":"$f"},"c":"$Q12"}]]
 10:[["children",{"s":"view","h":512,"d":{"r":["$","$1","c",{"children":[null,["$","$L8",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$Lb",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":"$f"},"c":"$Q11"}]]
 e:[["children",{"s":"guide","h":512,"d":{"r":["$","$1","c",{"children":[null,["$","$L8",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$Lb",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":"$f"},"c":"$Q10"}]]
-0:{"P":null,"c":["","guide","view","g-086",""],"q":"","i":false,"t":{"t":{"s":"","h":528,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/stellas-demo/_next/static/chunks/1-g1bichyt2uf.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","link","1",{"rel":"stylesheet","href":"/stellas-demo/_next/static/chunks/2h1v57pmg80rl.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","script","script-0",{"src":"/stellas-demo/_next/static/chunks/01_795soxd_62.js","async":true,"nonce":"$undefined"}],["$","script","script-1",{"src":"/stellas-demo/_next/static/chunks/1z3kf6rvh31-y.js","async":true,"nonce":"$undefined"}],["$","script","script-2",{"src":"/stellas-demo/_next/static/chunks/3opnmx6myt6d_.js","async":true,"nonce":"$undefined"}],["$","script","script-3",{"src":"/stellas-demo/_next/static/chunks/44yjwb-r5m_p4.js","async":true,"nonce":"$undefined"}]],["$","html",null,{"lang":"ru","data-brand":"stellas","children":["$","body",null,{"children":[["$","$L6",null,{}],["$","$L7",null,{"children":["$","$L8",null,{"parallelRouterKey":"children","error":"$a","errorStyles":[],"errorScripts":[["$","script","script-0",{"src":"/stellas-demo/_next/static/chunks/3zs1iga1tih_5.js","async":true,"nonce":"$undefined"}]],"template":["$","$Lb",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[["$","div",null,{"className":"relative flex min-h-dvh flex-col items-center justify-center gap-16 px-16 py-24","children":[["$","div",null,{"aria-hidden":true,"className":"fixed inset-0 -z-10 bg-(image:--gradient-app)"}],["$","main",null,{"className":"flex w-full max-w-(--grid-narrow) flex-col gap-16","children":[["$","div",null,{"className":"flex flex-wrap items-center justify-between gap-12","children":[["$","span",null,{"className":"flex items-center gap-12","children":[["$","span",null,{"aria-hidden":true,"className":"flex size-[30px] shrink-0 items-center justify-center rounded-sm bg-accent text-small-strong text-on-accent","children":"S"}],["$","span",null,{"className":"text-body-strong","children":"Stellas"}]]}],null]}],["$","section",null,{"className":"flex min-w-0 flex-col gap-12 rounded-lg p-20 md:p-24 bg-surface shadow-[inset_0_0_0_1px_var(--border-card)]","children":[["$","div",null,{"className":"flex flex-col gap-8","children":["$undefined",["$","h1",null,{"className":"text-h1","children":"Такой страницы нет"}],false,["$","p",null,{"className":"card-description text-body text-secondary","children":"Возможно, ссылка устарела."}]]}],["$","$Lc",null,{"href":"/plan","className":"inline-flex h-[46px] items-center justify-center gap-8 rounded-button text-center text-body-strong transition-[color,background-color,scale] active:scale-[0.97] btn-primary bg-accent px-20 text-on-accent hover:bg-accent-hover w-full","children":["$undefined","К плану"]}]]}]]}]]}],[]],"forbidden":"$undefined","unauthorized":"$undefined"}]}],["$","$Ld",null,{}]]}]}]]}],"p":false,"v":null},"c":"$Qe"},"h":{"r":["$","$1","h",{"children":[null,["$","$L18",null,{"children":"$L19"}],["$","$L1b",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$15",null,{"name":"Next.Metadata","children":"$L1c"}]}],null]}],null]}],"p":false,"v":null}},"m":"$undefined","G":["$1e",[["$","link","0",{"rel":"stylesheet","href":"/stellas-demo/_next/static/chunks/1-g1bichyt2uf.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","link","1",{"rel":"stylesheet","href":"/stellas-demo/_next/static/chunks/2h1v57pmg80rl.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]]],"S":true,"r":"$undefined","s":"$undefined","a":"$undefined","l":"$undefined","p":"$undefined","d":"$undefined","b":"O3UoYSt4Cok-hs8TSqFBY"}
-1f:"/stellas-demo/_next/static/chunks/10whc6571vs1u.js"
-20:"/stellas-demo/_next/static/chunks/1ia-xk5q4kmim.js"
-21:"/stellas-demo/_next/static/chunks/18xzczm6sju71.js"
+0:{"P":null,"c":["","guide","view","g-086",""],"q":"","i":false,"t":{"t":{"s":"","h":528,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/stellas-demo/_next/static/chunks/1-g1bichyt2uf.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","link","1",{"rel":"stylesheet","href":"/stellas-demo/_next/static/chunks/07_lr4c19xzp3.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","script","script-0",{"src":"/stellas-demo/_next/static/chunks/441en-bm2hag7.js","async":true,"nonce":"$undefined"}],["$","script","script-1",{"src":"/stellas-demo/_next/static/chunks/0qzywfngz-fsl.js","async":true,"nonce":"$undefined"}],["$","script","script-2",{"src":"/stellas-demo/_next/static/chunks/0gnxo17ouvyhl.js","async":true,"nonce":"$undefined"}],["$","script","script-3",{"src":"/stellas-demo/_next/static/chunks/1ecujyrwpuozb.js","async":true,"nonce":"$undefined"}]],["$","html",null,{"lang":"ru","data-brand":"stellas","children":["$","body",null,{"children":[["$","$L6",null,{}],["$","$L7",null,{"children":["$","$L8",null,{"parallelRouterKey":"children","error":"$a","errorStyles":[],"errorScripts":[["$","script","script-0",{"src":"/stellas-demo/_next/static/chunks/3zs1iga1tih_5.js","async":true,"nonce":"$undefined"}]],"template":["$","$Lb",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[["$","div",null,{"className":"relative flex min-h-dvh flex-col items-center justify-center gap-16 px-16 py-24","children":[["$","div",null,{"aria-hidden":true,"className":"fixed inset-0 -z-10 bg-(image:--gradient-app)"}],["$","main",null,{"className":"flex w-full max-w-(--grid-narrow) flex-col gap-16","children":[["$","div",null,{"className":"flex flex-wrap items-center justify-between gap-12","children":[["$","span",null,{"className":"flex items-center gap-12","children":[["$","span",null,{"aria-hidden":true,"className":"flex size-[30px] shrink-0 items-center justify-center rounded-sm bg-accent text-small-strong text-on-accent","children":"S"}],["$","span",null,{"className":"text-body-strong","children":"Stellas"}]]}],null]}],["$","section",null,{"className":"flex min-w-0 flex-col gap-12 rounded-lg p-20 md:p-24 bg-surface shadow-[inset_0_0_0_1px_var(--border-card)]","children":[["$","div",null,{"className":"flex flex-col gap-8","children":["$undefined",["$","h1",null,{"className":"text-h1","children":"Такой страницы нет"}],false,["$","p",null,{"className":"card-description text-body text-secondary","children":"Возможно, ссылка устарела."}]]}],["$","$Lc",null,{"href":"/plan","className":"inline-flex h-[46px] items-center justify-center gap-8 rounded-button text-center text-body-strong transition-[color,background-color,scale] active:scale-[0.97] btn-primary bg-accent px-20 text-on-accent hover:bg-accent-hover w-full","children":["$undefined","К плану"]}]]}]]}]]}],[]],"forbidden":"$undefined","unauthorized":"$undefined"}]}],["$","$Ld",null,{}]]}]}]]}],"p":false,"v":null},"c":"$Qe"},"h":{"r":["$","$1","h",{"children":[null,["$","$L18",null,{"children":"$L19"}],["$","$L1b",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$15",null,{"name":"Next.Metadata","children":"$L1c"}]}],null]}],null]}],"p":false,"v":null}},"m":"$undefined","G":["$1e",[["$","link","0",{"rel":"stylesheet","href":"/stellas-demo/_next/static/chunks/1-g1bichyt2uf.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","link","1",{"rel":"stylesheet","href":"/stellas-demo/_next/static/chunks/07_lr4c19xzp3.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]]],"S":true,"r":"$undefined","s":"$undefined","a":"$undefined","l":"$undefined","p":"$undefined","d":"$undefined","b":"2mFw7GLoQcn6nN4eLVKc-"}
+1f:"/stellas-demo/_next/static/chunks/0ze9xb2t81h2h.js"
+20:"/stellas-demo/_next/static/chunks/0fw9jbqk9x4lr.js"
+21:"/stellas-demo/_next/static/chunks/2_-62zhylf8_r.js"
 22:I[343,["$2","$3","$4","$5","$1f","$20","$21"],"GuideView"]
 f:C
-23:T1ecb,<div class="guide-callout">
-
-
-<p><b>PDF-гайд для телефона:</b> <a href="https://drive.google.com/open?id=1xx3-UQpjeciasAmoTGvlDrBNwlEgMINi" target="_blank" rel="noopener noreferrer">Двойные союзы — скачать PDF</a></p>
-</div>
-
-
-
-
-
-<div class="guide-media"><a href="https://gemini.google.com/share/6240e87c3486" target="_blank" rel="noopener noreferrer">Разбор в чате Gemini</a></div>
-
-
-
-<p>Когда только начинаешь учить немецкий, кажется, что связки слов – это не то, о чём стоит переживать. Ну есть же <b>und, oder, aber</b> – чем не достаточно?</p>
-<p>Но потом ты встречаешь <b>не только…, но и…</b>, <b>ни…, ни…</b>, <b>или…, или…</b> и понимаешь, что одним словом тут не отделаешься. Немецкий, как всегда, усложнил жизнь и придумал <b>двойные союзы</b> (не просто союзы, а целые грамматические конструкции, где надо правильно ставить слова).</p>
-<h2><b>Как работают двойные союзы?</b></h2>
-<p>Они соединяют части предложения – либо выделяя что-то, либо противопоставляя. Причём неважно, что именно: существительные, глаголы, прилагательные – всё можно связать двойным союзом.</p>
-<h3><b>1. Отрицание с уточнением</b> – когда одно отрицаем, а другое уточняем</h3>
-<p>✔ <b>Nicht (kein)… sondern</b> (<i>не…, а…</i>)</p>
-<ul>
-<li><b>Das ist kein Sessel, sondern ein Sofa.</b> – Это не кресло, а диван.</li>
-<li><b>Er ist nicht in die Türkei, sondern nach Italien geflogen.</b> – Он полетел не в Турцию, а в Италию.</li>
-</ul>
-<p>Правило простое: сначала отрицаем что-то, потом говорим, как на самом деле.</p>
-<hr>
-<h3><b>2. Перечисление всего и сразу</b></h3>
-<p>✔ <b>Sowohl…, als/wie auch…</b> (<i>как…, так и…</i>)</p>
-<ul>
-<li><b>Diese Lebensmittel gibt es sowohl im Ausland, als auch in Deutschland.</b> – Эти продукты можно купить как за границей, так и в Германии.</li>
-<li><b>Wir fahren im Sommer sowohl nach Italien als auch in die Türkei.</b> – Мы поедем и в Италию, и в Турцию.</li>
-</ul>
-<p>✔ <b>Nicht nur…, sondern auch…</b> (<i>не только…, но и…</i>)</p>
-<ul>
-<li><b>Meine Freundin spricht nicht nur Englisch, sondern auch Deutsch.</b> – Моя подруга говорит не только на английском, но и на немецком.</li>
-<li><b>Sie kann dir nicht nur raten, sondern auch helfen.</b> – Она может не только дать совет, но и помочь.</li>
-</ul>
-<p>Если хочется звучать умнее и добавить немного пафоса – <b>sowohl… als auch</b> отлично подойдёт. Если просто перечислить что-то – <b>nicht nur… sondern auch</b> будет проще.</p>
-<hr>
-<h3><b>3. Полное отрицание</b> – когда ничего не подходит</h3>
-<p>✔ <b>Weder…, noch…</b> (<i>ни…, ни…</i>)</p>
-<ul>
-<li><b>Sein Vater trinkt weder Wein, noch Bier.</b> – Его отец не пьёт ни вино, ни пиво.</li>
-<li><b>Ihr gefällt weder Tee, noch Kaffee.</b> – Ей не нравится ни чай, ни кофе.</li>
-</ul>
-<p>Это когда хочется подчеркнуть, что выбор отсутствует вообще. Если переводить на язык эмоций – это «я не хочу ничего из предложенного».</p>
-<hr>
-<h3><b>4. Альтернатива</b> – когда выбор есть, но его как будто нет</h3>
-<p>✔ <b>Zwar…, aber…</b> (<i>хотя…, но…</i>)</p>
-<ul>
-<li><b>Er ist zwar klug, aber hat kein Buch gelesen.</b> – Он хоть и умный, но книг не читал.</li>
-<li><b>Mein Kollege wohnt zwar in England, aber spricht kein Englisch.</b> – Хотя мой коллега живёт в Англии, он не говорит по-английски.</li>
-</ul>
-<p>✔ <b>Entweder…, oder…</b> (<i>или…, или…</i>)</p>
-<ul>
-<li><b>Ich möchte entweder nach Deutschland, oder nach Frankreich fahren.</b> – Я хочу поехать либо в Германию, либо во Францию.</li>
-<li><b>Wir fahren entweder nach Italien oder in die Türkei.</b> – Мы поедем или в Италию, или в Турцию.</li>
-</ul>
-<p>Это про выбор, который всё равно надо сделать. Иногда звучит драматично – особенно когда встаёт вопрос, что заказать на ужин.</p>
-<hr>
-<h3><b>Как это всё запомнить и не сойти с ума?</b></h3>
-<p>1️⃣ <b>Если хочешь перечислить что-то хорошее →</b> <b>sowohl… als auch</b> / <b>nicht nur… sondern auch</b></p>
-<p>2️⃣ <b>Если хочешь полностью исключить варианты →</b> <b>weder… noch</b></p>
-<p>3️⃣ <b>Если хочешь уточнить, что было не так →</b> <b>nicht… sondern</b></p>
-<p>4️⃣ <b>Если хочешь сделать выбор →</b> <b>entweder… oder</b></p>
-<p>5️⃣ <b>Если хочешь сказать что-то с подвохом →</b> <b>zwar… aber</b></p>
-<h3>Видео</h3>
-<div class="guide-media"><a href="https://www.youtube.com/watch?v=neyskfjy65w&amp;amp;t=1s" target="_blank" rel="noopener noreferrer">Смотреть видео на YouTube</a></div>
-
-
-
-
-
-<h3><b>Упражнение</b></h3>
-<p>Вставь правильную двойную связку (<b>nicht… sondern</b>, <b>sowohl… als auch</b>, <b>nicht nur… sondern auch</b>, <b>weder… noch</b>, <b>entweder… oder</b>, <b>zwar… aber</b>).</p>
-<ol>
-<li>Er spricht <i><b>_ Deutsch </b></i>_ Englisch.</li>
-<li>Das ist <i><b>_ ein Fehler, </b></i>_ ein Versehen.</li>
-<li>Wir können <i><b>_ ins Kino gehen </b></i>_ zu Hause bleiben.</li>
-<li>Sie trinkt <i><b>_ Kaffee </b></i>_ Tee.</li>
-<li><i><b>_ habe ich Zeit, </b></i>_ ich habe keine Lust.</li>
-<li>Ich möchte <i><b>_ Pizza </b></i>_ Pasta essen.</li>
-<li>Maria kauft <i><b>_ Brot, </b></i>_ auch Käse.</li>
-<li>Dieses Buch ist <i><b>_ interessant, </b></i>_ schwierig zu lesen.</li>
-<li>Paul spielt <i><b>_ Fußball, </b></i>_ Tennis.</li>
-<li>Das war <i><b>_ einfach, </b></i>_ falsch gemacht.</li>
-</ol>
-<hr>
-<h3><b>Ответы</b></h3><details><summary>Показать ответы</summary>
-<ol>
-<li>Er spricht <b>sowohl Deutsch als auch Englisch</b>.</li>
-<li>Das ist <b>nicht ein Fehler, sondern ein Versehen</b>.</li>
-<li>Wir können <b>entweder ins Kino gehen oder zu Hause bleiben</b>.</li>
-<li>Sie trinkt <b>weder Kaffee noch Tee</b>.</li>
-<li><b>Zwar habe ich Zeit, aber ich habe keine Lust</b>.</li>
-<li>Ich möchte <b>entweder Pizza oder Pasta essen</b>.</li>
-<li>Maria kauft <b>nicht nur Brot, sondern auch Käse</b>.</li>
-<li>Dieses Buch ist <b>zwar interessant, aber schwierig zu lesen</b>.</li>
-<li>Paul spielt <b>weder Fußball noch Tennis</b>.</li>
-<li>Das war <b>nicht einfach, sondern falsch gemacht</b>.</li>
-</ol>
-</details>13:["$","$L22",null,{"id":"g-086","guide":{"title":"Двойные союзы","kind":"grammar","level":"B1","html":"$23","materials":[],"meta":"Недели 13–15"}}]
+13:["$","$L22",null,{"id":"g-086","guide":{"title":"Двойные союзы","kind":"grammar","level":"B1","url":"https://stellasdeutsch-dev.github.io/stellas-guides/doppelkonjunktionen/lesson/","materials":[],"meta":"Недели 13–15"},"next":{"title":"Глаголы с устойчивыми предлогами","href":"/guide/view/g-087"}}]
 19:[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1, viewport-fit=cover"}]]
-24:I[5634,["$2","$3","$4","$5"],"IconMark"]
+23:I[5634,["$2","$3","$4","$5"],"IconMark"]
 16:null
-1c:[["$","title","0",{"children":"Двойные союзы, B1 · Stellas"}],["$","meta","1",{"name":"description","content":"Двойные союзы: разбор темы уровня B1 с примерами и проверкой. Немецкий для русскоязычных."}],["$","meta","2",{"name":"robots","content":"noindex, nofollow"}],["$","link","3",{"rel":"canonical","href":"https://stellasdeutsch-dev.github.io/stellas-demo/guide/view/g-086/"}],["$","meta","4",{"property":"og:title","content":"Двойные союзы, B1 · Stellas"}],["$","meta","5",{"property":"og:description","content":"Двойные союзы: разбор темы уровня B1 с примерами и проверкой. Немецкий для русскоязычных."}],["$","meta","6",{"property":"og:url","content":"https://stellasdeutsch-dev.github.io/stellas-demo/guide/view/g-086/"}],["$","meta","7",{"property":"og:image","content":"https://stellasdeutsch-dev.github.io/stellas-demo/og.png"}],["$","meta","8",{"property":"og:image:width","content":"1200"}],["$","meta","9",{"property":"og:image:height","content":"630"}],["$","meta","10",{"property":"og:image:alt","content":"Stellas"}],["$","meta","11",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","12",{"name":"twitter:title","content":"Двойные союзы, B1 · Stellas"}],["$","meta","13",{"name":"twitter:description","content":"Двойные союзы: разбор темы уровня B1 с примерами и проверкой. Немецкий для русскоязычных."}],["$","meta","14",{"name":"twitter:image","content":"https://stellasdeutsch-dev.github.io/stellas-demo/og.png"}],["$","meta","15",{"name":"twitter:image:alt","content":"Stellas"}],["$","meta","16",{"name":"twitter:image:width","content":"1200"}],["$","meta","17",{"name":"twitter:image:height","content":"630"}],["$","link","18",{"rel":"icon","href":"/stellas-demo/icon.svg"}],["$","link","19",{"rel":"apple-touch-icon","href":"/stellas-demo/apple-touch-icon.png"}],["$","$L24","20",{}]]
+1c:[["$","title","0",{"children":"Двойные союзы, B1 · Stellas"}],["$","meta","1",{"name":"description","content":"Двойные союзы: разбор темы уровня B1 с примерами и проверкой. Немецкий для русскоязычных."}],["$","meta","2",{"name":"robots","content":"noindex, nofollow"}],["$","link","3",{"rel":"canonical","href":"https://stellasdeutsch-dev.github.io/stellas-demo/guide/view/g-086/"}],["$","meta","4",{"property":"og:title","content":"Двойные союзы, B1 · Stellas"}],["$","meta","5",{"property":"og:description","content":"Двойные союзы: разбор темы уровня B1 с примерами и проверкой. Немецкий для русскоязычных."}],["$","meta","6",{"property":"og:url","content":"https://stellasdeutsch-dev.github.io/stellas-demo/guide/view/g-086/"}],["$","meta","7",{"property":"og:image","content":"https://stellasdeutsch-dev.github.io/stellas-demo/og.png"}],["$","meta","8",{"property":"og:image:width","content":"1200"}],["$","meta","9",{"property":"og:image:height","content":"630"}],["$","meta","10",{"property":"og:image:alt","content":"Stellas"}],["$","meta","11",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","12",{"name":"twitter:title","content":"Двойные союзы, B1 · Stellas"}],["$","meta","13",{"name":"twitter:description","content":"Двойные союзы: разбор темы уровня B1 с примерами и проверкой. Немецкий для русскоязычных."}],["$","meta","14",{"name":"twitter:image","content":"https://stellasdeutsch-dev.github.io/stellas-demo/og.png"}],["$","meta","15",{"name":"twitter:image:alt","content":"Stellas"}],["$","meta","16",{"name":"twitter:image:width","content":"1200"}],["$","meta","17",{"name":"twitter:image:height","content":"630"}],["$","link","18",{"rel":"icon","href":"/stellas-demo/icon.svg"}],["$","link","19",{"rel":"apple-touch-icon","href":"/stellas-demo/apple-touch-icon.png"}],["$","$L23","20",{}]]

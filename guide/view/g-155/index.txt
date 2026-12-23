@@ -1,8 +1,8 @@
 1:"$Sreact.fragment"
-2:"/stellas-demo/_next/static/chunks/01_795soxd_62.js"
-3:"/stellas-demo/_next/static/chunks/1z3kf6rvh31-y.js"
-4:"/stellas-demo/_next/static/chunks/3opnmx6myt6d_.js"
-5:"/stellas-demo/_next/static/chunks/44yjwb-r5m_p4.js"
+2:"/stellas-demo/_next/static/chunks/441en-bm2hag7.js"
+3:"/stellas-demo/_next/static/chunks/0qzywfngz-fsl.js"
+4:"/stellas-demo/_next/static/chunks/0gnxo17ouvyhl.js"
+5:"/stellas-demo/_next/static/chunks/1ecujyrwpuozb.js"
 6:I[32818,["$2","$3","$4","$5"],"TimeTracker"]
 7:I[47168,["$2","$3","$4","$5"],"LiveProvider"]
 8:I[77511,["$2","$3","$4","$5"],"default"]
@@ -20,55 +20,50 @@ d:I[45844,["$2","$3","$4","$5"],"SiteSearch"]
 1d:"/stellas-demo/_next/static/chunks/2_k8b0b3vhuty.js"
 1e:I[63491,["$2","$3","$4","$5","$1d"],"default"]
 :HL["/stellas-demo/_next/static/chunks/1-g1bichyt2uf.css","style"]
-:HL["/stellas-demo/_next/static/chunks/2h1v57pmg80rl.css","style"]
+:HL["/stellas-demo/_next/static/chunks/07_lr4c19xzp3.css","style"]
 :HC["/",""]
 f:X
-12:[["children",{"s":"__PAGE__","h":512,"d":{"r":["$","$1","c",{"children":["$L13",[["$","script","script-0",{"src":"/stellas-demo/_next/static/chunks/10whc6571vs1u.js","async":true,"nonce":"$undefined"}],["$","script","script-1",{"src":"/stellas-demo/_next/static/chunks/1ia-xk5q4kmim.js","async":true,"nonce":"$undefined"}],["$","script","script-2",{"src":"/stellas-demo/_next/static/chunks/18xzczm6sju71.js","async":true,"nonce":"$undefined"}]],["$","$L14",null,{"children":["$","$15",null,{"name":"Next.MetadataOutlet","children":"$@16"}]}]]}],"p":false,"v":null}}]]
+12:[["children",{"s":"__PAGE__","h":512,"d":{"r":["$","$1","c",{"children":["$L13",[["$","script","script-0",{"src":"/stellas-demo/_next/static/chunks/0ze9xb2t81h2h.js","async":true,"nonce":"$undefined"}],["$","script","script-1",{"src":"/stellas-demo/_next/static/chunks/0fw9jbqk9x4lr.js","async":true,"nonce":"$undefined"}],["$","script","script-2",{"src":"/stellas-demo/_next/static/chunks/2_-62zhylf8_r.js","async":true,"nonce":"$undefined"}]],["$","$L14",null,{"children":["$","$15",null,{"name":"Next.MetadataOutlet","children":"$@16"}]}]]}],"p":false,"v":null}}]]
 11:[["children",{"s":{"n":"id","t":"d","k":"g-155","s":[]},"h":512,"d":{"r":["$","$1","c",{"children":[null,["$","$L8",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$Lb",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":"$f"},"c":"$Q12"}]]
 10:[["children",{"s":"view","h":512,"d":{"r":["$","$1","c",{"children":[null,["$","$L8",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$Lb",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":"$f"},"c":"$Q11"}]]
 e:[["children",{"s":"guide","h":512,"d":{"r":["$","$1","c",{"children":[null,["$","$L8",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$Lb",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":"$f"},"c":"$Q10"}]]
-0:{"P":null,"c":["","guide","view","g-155",""],"q":"","i":false,"t":{"t":{"s":"","h":528,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/stellas-demo/_next/static/chunks/1-g1bichyt2uf.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","link","1",{"rel":"stylesheet","href":"/stellas-demo/_next/static/chunks/2h1v57pmg80rl.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","script","script-0",{"src":"/stellas-demo/_next/static/chunks/01_795soxd_62.js","async":true,"nonce":"$undefined"}],["$","script","script-1",{"src":"/stellas-demo/_next/static/chunks/1z3kf6rvh31-y.js","async":true,"nonce":"$undefined"}],["$","script","script-2",{"src":"/stellas-demo/_next/static/chunks/3opnmx6myt6d_.js","async":true,"nonce":"$undefined"}],["$","script","script-3",{"src":"/stellas-demo/_next/static/chunks/44yjwb-r5m_p4.js","async":true,"nonce":"$undefined"}]],["$","html",null,{"lang":"ru","data-brand":"stellas","children":["$","body",null,{"children":[["$","$L6",null,{}],["$","$L7",null,{"children":["$","$L8",null,{"parallelRouterKey":"children","error":"$a","errorStyles":[],"errorScripts":[["$","script","script-0",{"src":"/stellas-demo/_next/static/chunks/3zs1iga1tih_5.js","async":true,"nonce":"$undefined"}]],"template":["$","$Lb",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[["$","div",null,{"className":"relative flex min-h-dvh flex-col items-center justify-center gap-16 px-16 py-24","children":[["$","div",null,{"aria-hidden":true,"className":"fixed inset-0 -z-10 bg-(image:--gradient-app)"}],["$","main",null,{"className":"flex w-full max-w-(--grid-narrow) flex-col gap-16","children":[["$","div",null,{"className":"flex flex-wrap items-center justify-between gap-12","children":[["$","span",null,{"className":"flex items-center gap-12","children":[["$","span",null,{"aria-hidden":true,"className":"flex size-[30px] shrink-0 items-center justify-center rounded-sm bg-accent text-small-strong text-on-accent","children":"S"}],["$","span",null,{"className":"text-body-strong","children":"Stellas"}]]}],null]}],["$","section",null,{"className":"flex min-w-0 flex-col gap-12 rounded-lg p-20 md:p-24 bg-surface shadow-[inset_0_0_0_1px_var(--border-card)]","children":[["$","div",null,{"className":"flex flex-col gap-8","children":["$undefined",["$","h1",null,{"className":"text-h1","children":"Такой страницы нет"}],false,["$","p",null,{"className":"card-description text-body text-secondary","children":"Возможно, ссылка устарела."}]]}],["$","$Lc",null,{"href":"/plan","className":"inline-flex h-[46px] items-center justify-center gap-8 rounded-button text-center text-body-strong transition-[color,background-color,scale] active:scale-[0.97] btn-primary bg-accent px-20 text-on-accent hover:bg-accent-hover w-full","children":["$undefined","К плану"]}]]}]]}]]}],[]],"forbidden":"$undefined","unauthorized":"$undefined"}]}],["$","$Ld",null,{}]]}]}]]}],"p":false,"v":null},"c":"$Qe"},"h":{"r":["$","$1","h",{"children":[null,["$","$L18",null,{"children":"$L19"}],["$","$L1b",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$15",null,{"name":"Next.Metadata","children":"$L1c"}]}],null]}],null]}],"p":false,"v":null}},"m":"$undefined","G":["$1e",[["$","link","0",{"rel":"stylesheet","href":"/stellas-demo/_next/static/chunks/1-g1bichyt2uf.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","link","1",{"rel":"stylesheet","href":"/stellas-demo/_next/static/chunks/2h1v57pmg80rl.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]]],"S":true,"r":"$undefined","s":"$undefined","a":"$undefined","l":"$undefined","p":"$undefined","d":"$undefined","b":"O3UoYSt4Cok-hs8TSqFBY"}
-1f:"/stellas-demo/_next/static/chunks/10whc6571vs1u.js"
-20:"/stellas-demo/_next/static/chunks/1ia-xk5q4kmim.js"
-21:"/stellas-demo/_next/static/chunks/18xzczm6sju71.js"
+0:{"P":null,"c":["","guide","view","g-155",""],"q":"","i":false,"t":{"t":{"s":"","h":528,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/stellas-demo/_next/static/chunks/1-g1bichyt2uf.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","link","1",{"rel":"stylesheet","href":"/stellas-demo/_next/static/chunks/07_lr4c19xzp3.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","script","script-0",{"src":"/stellas-demo/_next/static/chunks/441en-bm2hag7.js","async":true,"nonce":"$undefined"}],["$","script","script-1",{"src":"/stellas-demo/_next/static/chunks/0qzywfngz-fsl.js","async":true,"nonce":"$undefined"}],["$","script","script-2",{"src":"/stellas-demo/_next/static/chunks/0gnxo17ouvyhl.js","async":true,"nonce":"$undefined"}],["$","script","script-3",{"src":"/stellas-demo/_next/static/chunks/1ecujyrwpuozb.js","async":true,"nonce":"$undefined"}]],["$","html",null,{"lang":"ru","data-brand":"stellas","children":["$","body",null,{"children":[["$","$L6",null,{}],["$","$L7",null,{"children":["$","$L8",null,{"parallelRouterKey":"children","error":"$a","errorStyles":[],"errorScripts":[["$","script","script-0",{"src":"/stellas-demo/_next/static/chunks/3zs1iga1tih_5.js","async":true,"nonce":"$undefined"}]],"template":["$","$Lb",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[["$","div",null,{"className":"relative flex min-h-dvh flex-col items-center justify-center gap-16 px-16 py-24","children":[["$","div",null,{"aria-hidden":true,"className":"fixed inset-0 -z-10 bg-(image:--gradient-app)"}],["$","main",null,{"className":"flex w-full max-w-(--grid-narrow) flex-col gap-16","children":[["$","div",null,{"className":"flex flex-wrap items-center justify-between gap-12","children":[["$","span",null,{"className":"flex items-center gap-12","children":[["$","span",null,{"aria-hidden":true,"className":"flex size-[30px] shrink-0 items-center justify-center rounded-sm bg-accent text-small-strong text-on-accent","children":"S"}],["$","span",null,{"className":"text-body-strong","children":"Stellas"}]]}],null]}],["$","section",null,{"className":"flex min-w-0 flex-col gap-12 rounded-lg p-20 md:p-24 bg-surface shadow-[inset_0_0_0_1px_var(--border-card)]","children":[["$","div",null,{"className":"flex flex-col gap-8","children":["$undefined",["$","h1",null,{"className":"text-h1","children":"Такой страницы нет"}],false,["$","p",null,{"className":"card-description text-body text-secondary","children":"Возможно, ссылка устарела."}]]}],["$","$Lc",null,{"href":"/plan","className":"inline-flex h-[46px] items-center justify-center gap-8 rounded-button text-center text-body-strong transition-[color,background-color,scale] active:scale-[0.97] btn-primary bg-accent px-20 text-on-accent hover:bg-accent-hover w-full","children":["$undefined","К плану"]}]]}]]}]]}],[]],"forbidden":"$undefined","unauthorized":"$undefined"}]}],["$","$Ld",null,{}]]}]}]]}],"p":false,"v":null},"c":"$Qe"},"h":{"r":["$","$1","h",{"children":[null,["$","$L18",null,{"children":"$L19"}],["$","$L1b",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$15",null,{"name":"Next.Metadata","children":"$L1c"}]}],null]}],null]}],"p":false,"v":null}},"m":"$undefined","G":["$1e",[["$","link","0",{"rel":"stylesheet","href":"/stellas-demo/_next/static/chunks/1-g1bichyt2uf.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","link","1",{"rel":"stylesheet","href":"/stellas-demo/_next/static/chunks/07_lr4c19xzp3.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]]],"S":true,"r":"$undefined","s":"$undefined","a":"$undefined","l":"$undefined","p":"$undefined","d":"$undefined","b":"2mFw7GLoQcn6nN4eLVKc-"}
+1f:"/stellas-demo/_next/static/chunks/0ze9xb2t81h2h.js"
+20:"/stellas-demo/_next/static/chunks/0fw9jbqk9x4lr.js"
+21:"/stellas-demo/_next/static/chunks/2_-62zhylf8_r.js"
 22:I[343,["$2","$3","$4","$5","$1f","$20","$21"],"GuideView"]
 f:C
-23:T1ee7,<div class="guide-media"><a href="https://gemini.google.com/share/8658393bac02" target="_blank" rel="noopener noreferrer">Разбор в чате Gemini</a></div>
-
-
+23:T1f13,<div class="guide-media"><a href="https://gemini.google.com/share/8658393bac02" target="_blank" rel="noopener noreferrer">Разбор в чате Gemini</a></div>
 
 <hr>
-<h2>Zweiteilige restriktive Konnektoren — как вставить «но только если» по-немецки</h2>
+<h2>Zweiteilige restriktive Konnektoren: как вставить “но только если” по-немецки</h2>
 <blockquote>
 
-
 <p>Ты строишь условие. Казалось бы, всё логично.</p>
-<p>А потом тебе нужно добавить:</p>
-<p><b>«…если только не», «…за исключением того, что»</b>,</p>
-<p>И тут на арену выходят:</p>
+<p>А потом тебе нужно добавить:</p>
+<p><b>“…если только не”, “…за исключением того, что”</b>,</p>
+<p>И тут на арену выходят:</p>
 <p><b>es sei denn, außer wenn, außer dass, nur dass</b></p>
 </blockquote>
 
-
-
 <hr>
 <h2>Что это вообще?</h2>
-<p><b>Zweiteilige restriktive Konnektoren</b> — это связки, которые:</p>
+<p><b>Zweiteilige restriktive Konnektoren</b> это связки, которые:</p>
 <ul>
 <li>вводят <b>исключение</b> или <b>ограничение</b> к основному действию;</li>
-<li>работают как фильтр: <i>что-то происходит, НО только при определённом условии</i>;</li>
+<li>работают как фильтр: <i>что-то происходит, НО только при определённом условии</i>;</li>
 <li>стоят на стыке <b>логики и грамматики уровня C1</b>.</li>
 </ul>
 <hr>
 <h2>Главная цель: сократить действие</h2>
-<p>Сказать: «да, но…»</p>
-<p>«всё верно, кроме как...»</p>
-<p>«происходит, только если не...»</p>
+<p>Сказать: “да, но…”</p>
+<p>“всё верно, кроме как...”</p>
+<p>“происходит, только если не...”</p>
 <hr>
 <h2>Основные союзы:</h2>
 <h3>es sei denn (dass) …</h3>
 <p>= если только не</p>
-<p>Используется в Hauptsatz, вводит исключение из правила. После него — Nebensatz.</p>
+<p>Используется в Hauptsatz, вводит исключение из правила. После него - Nebensatz.</p>
 <p><b>Пример:</b></p>
 <p>Wir gehen heute wandern, es sei denn, es regnet.</p>
 <p>→ Мы идём в поход, если только не будет дождя.</p>
@@ -84,20 +79,20 @@ f:C
 <hr>
 <h3>außer dass …</h3>
 <p>= за исключением того, что</p>
-<p>Добавляет исключение <b>в содержании</b>, не в условии.</p>
+<p>Добавляет исключение <b>в содержании</b>, не в условии.</p>
 <p><b>Пример:</b></p>
 <p>Die beiden Wohnungen sind gleich, außer dass die eine größer ist.</p>
 <p>→ Обе квартиры одинаковы, за исключением того, что одна больше.</p>
 <hr>
 <h3>nur dass …</h3>
 <p>= только вот / только</p>
-<p>Используется, чтобы уточнить <b>единственное отличие</b>. Часто звучит как мягкое «но…».</p>
+<p>Используется, чтобы уточнить <b>единственное отличие</b>. Часто звучит как мягкое “но…”.</p>
 <p><b>Пример:</b></p>
 <p>Der Plan ist gut, nur dass er viel Geld kostet.</p>
 <p>→ План хороший, только он дорогой.</p>
 <hr>
 <h3>Сравнение конструкций:</h3>
-<div class="guide-table"><table>
+<div class="guide-table" tabindex="0" role="region" aria-label="Таблица"><table>
 <thead>
 <tr>
 <th>Коннектор</th>
@@ -136,10 +131,6 @@ f:C
 </ol>
 <h3>Видео</h3>
 <div class="guide-media"><a href="https://youtu.be/QgUxHZ4kOG0?si=meRvmzC3of7qQz5U" target="_blank" rel="noopener noreferrer">Смотреть видео на YouTube</a></div>
-
-
-
-
 
 <h3><b>Упражнения: Двухчастные ограничительные союзы</b></h3>
 <p><b>Задание 1: Выберите правильный союз</b></p>
@@ -180,7 +171,7 @@ f:C
 <p><b>Задание 1: Выберите правильный союз</b></p>
 <ol>
 <li><b>Правильный ответ: c) nur dass</b><ul>
-<li><b>Объяснение:</b> Союз <b>nur dass</b> используется для добавления единственного ограничения или уточнения. Здесь говорится, что человек может помочь, но есть одно &quot;но&quot; — ему нужно рано вставать. Это не исключение из правила, а скорее уточнение.</li>
+<li><b>Объяснение:</b> Союз <b>nur dass</b> используется для добавления единственного ограничения или уточнения. Здесь говорится, что человек может помочь, но есть одно &quot;но&quot;: ему нужно рано вставать. Это не исключение из правила, а скорее уточнение.</li>
 </ul>
 </li>
 <li><b>Правильный ответ: a) es sei denn</b><ul>
@@ -188,19 +179,19 @@ f:C
 </ul>
 </li>
 <li><b>Правильный ответ: b) nur dass</b><ul>
-<li><b>Объяснение:</b> Здесь, как и в первом примере, используется <b>nur dass</b>. Это уточнение к хорошему впечатлению от машины — единственное, что не нравится, это цвет.</li>
+<li><b>Объяснение:</b> Здесь, как и в первом примере, используется <b>nur dass</b>. Это уточнение к хорошему впечатлению от машины: единственное, что не нравится, это цвет.</li>
 </ul>
 </li>
 <li><b>Правильный ответ: b) außer wenn</b><ul>
-<li><b>Объяснение:</b> <b>außer wenn</b> вводит условное исключение, очень похожее на <b>es sei denn</b>, но более разговорное. Мы поедем на море, если только погода не будет плохой. Плохая погода — это условие, которое отменит поездку.</li>
+<li><b>Объяснение:</b> <b>außer wenn</b> вводит условное исключение, очень похожее на <b>es sei denn</b>, но более разговорное. Мы поедем на море, если только погода не будет плохой. Плохая погода это условие, которое отменит поездку.</li>
 </ul>
 </li>
 <li><b>Правильный ответ: c) nur dass</b><ul>
-<li><b>Объяснение:</b> <b>nur dass</b> снова используется для того, чтобы подчеркнуть одно-единственное отличие. Вечеринка была отличной, но есть одно уточнение — еда была невкусной. Это не отменяет того, что вечеринка была &quot;супер&quot;, а лишь добавляет к ней небольшое замечание.</li>
+<li><b>Объяснение:</b> <b>nur dass</b> снова используется для того, чтобы подчеркнуть одно-единственное отличие. Вечеринка была отличной, но есть одно уточнение: еда была невкусной. Это не отменяет того, что вечеринка была &quot;супер&quot;, а лишь добавляет к ней небольшое замечание.</li>
 </ul>
 </li>
 </ol>
-</details>13:["$","$L22",null,{"id":"g-155","guide":{"title":"Двухчастные ограничительные союзы","kind":"grammar","level":"C1","html":"$23","materials":[],"meta":"Недели 60–66"}}]
+</details>13:["$","$L22",null,{"id":"g-155","guide":{"title":"Двухчастные ограничительные союзы","kind":"grammar","level":"C1","html":"$23","materials":[],"meta":"Недели 60–66"},"next":{"title":"Нереальные следственные предложения","href":"/guide/view/g-156"}}]
 19:[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1, viewport-fit=cover"}]]
 24:I[5634,["$2","$3","$4","$5"],"IconMark"]
 16:null
