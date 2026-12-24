@@ -1,8 +1,8 @@
 1:"$Sreact.fragment"
-2:"/stellas-demo/_next/static/chunks/441en-bm2hag7.js"
-3:"/stellas-demo/_next/static/chunks/34520dfxjv4lw.js"
-4:"/stellas-demo/_next/static/chunks/22p1wzo2m3gdt.js"
-5:"/stellas-demo/_next/static/chunks/235aosi65qgm7.js"
+2:"/stellas-demo/_next/static/chunks/009buemm985f7.js"
+3:"/stellas-demo/_next/static/chunks/1wogn5k0n_chw.js"
+4:"/stellas-demo/_next/static/chunks/3bho5og-je0rk.js"
+5:"/stellas-demo/_next/static/chunks/0kupinq3zyggs.js"
 6:I[32818,["$2","$3","$4","$5"],"TimeTracker"]
 7:I[47168,["$2","$3","$4","$5"],"LiveProvider"]
 8:I[77511,["$2","$3","$4","$5"],"default"]
@@ -11,21 +11,21 @@ a:I[58298,["$2","$3","$4","$5","$9"],"default"]
 b:I[82787,["$2","$3","$4","$5"],"default"]
 c:I[64482,["$2","$3","$4","$5"],""]
 d:I[45844,["$2","$3","$4","$5"],"SiteSearch"]
-18:"/stellas-demo/_next/static/chunks/0ze9xb2t81h2h.js"
+18:"/stellas-demo/_next/static/chunks/3le6brafj52v6.js"
 19:"/stellas-demo/_next/static/chunks/0fw9jbqk9x4lr.js"
 1a:"/stellas-demo/_next/static/chunks/2_-62zhylf8_r.js"
 1b:I[343,["$2","$3","$4","$5","$18","$19","$1a"],"GuideView"]
-22:"ViewportBoundary"
-23:I[26441,["$2","$3","$4","$5"],"$22"]
-24:"MetadataBoundary"
-25:I[26441,["$2","$3","$4","$5"],"$24"]
-26:"$Sreact.suspense"
+23:"ViewportBoundary"
+24:I[26441,["$2","$3","$4","$5"],"$23"]
+25:"MetadataBoundary"
+26:I[26441,["$2","$3","$4","$5"],"$25"]
+27:"$Sreact.suspense"
 :HL["/stellas-demo/_next/static/chunks/1-g1bichyt2uf.css","style"]
-:HL["/stellas-demo/_next/static/chunks/07_lr4c19xzp3.css","style"]
+:HL["/stellas-demo/_next/static/chunks/1qijfe8r30mhs.css","style"]
 f:X
 12:X
 12:C
-1c:T1da4,<h2>Indirekte Rede: Fragen und Imperativ</h2>
+1c:T1e40,<h2>Indirekte Rede: Fragen und Imperativ</h2>
 <h2>как пересказать чужие слова: и звучать умнее, чем оригинал</h2>
 <blockquote>
 
@@ -61,9 +61,9 @@ f:X
 <p>Чтобы передать <b>вопрос</b>, нам нужно:</p>
 <ul>
 <li>глагол-сказуемое (fragen, wissen wollen, sich erkundigen…)</li>
-<li>вопросительное слово (ob, wann, warum, wie, wo...)</li>
+<li>связующее слово (ob, wann, warum, wie, wo...)</li>
 <li>порядок слов как в придаточном (глагол уходит в конец)</li>
-<li>чаще всего - <b>Konjunktiv I</b>, реже - II</li>
+<li>чаще всего - <b>Konjunktiv I</b>, а если он совпадает с Indikativ, то II (ich komme → ich käme)</li>
 </ul>
 <h3>Ja/Nein-Fragen → mit <b>ob</b></h3>
 <p><b>Пример:</b></p>
@@ -154,7 +154,7 @@ f:X
 <ul>
 <li>В письменной речи чаще Konjunktiv I</li>
 <li>В разговорной: можно использовать Indikativ, если понятно, что речь передаётся</li>
-<li>Важно сохранять лицо, время и контекст</li>
+<li>Меняй лицо под нового говорящего (du → ich, mich → ihn), а время и контекст сохраняй</li>
 </ul>
 <hr>
 <h2>Лайфхаки:</h2>
@@ -162,7 +162,7 @@ f:X
 <li>Вопрос без вопросительного слова → <b>ob</b></li>
 <li>Конец предложения = глагол</li>
 <li>Повелительное → <b>sollen/müssen/mögen</b> в Konjunktiv I</li>
-<li>Не забывай: <b>kein вопросительный порядок</b> в косвенном вопросе</li>
+<li>Не забывай: <b>никакого вопросительного порядка слов</b> в косвенном вопросе</li>
 </ul>
 <h3>Видео</h3>
 <div class="guide-media"><a href="https://youtu.be/fSntdA-DThI?si=ohMSxIFwBZtaktIM" target="_blank" rel="noopener noreferrer">Смотреть видео на YouTube</a></div>
@@ -174,7 +174,7 @@ f:X
 <li>Wann kommt der Zug an? – спросил один человек.</li>
 <li>Lassen Sie die Tür offen! – попросил другой.</li>
 <li>Warum bist du nicht zur Party gekommen? – поинтересовался третий.</li>
-<li>Können Sie mir bitte helfen? – спросила девушка.</li>
+<li>Können Sie mir bitte helfen? – спросила его девушка.</li>
 </ol>
 <hr>
 <h3><b>Правильные ответы и объяснения</b></h3><details><summary>Показать ответы</summary>
@@ -188,41 +188,212 @@ f:X
 </ul>
 </li>
 <li><b>Er wollte wissen, warum ich nicht zur Party gekommen sei.</b><ul>
-<li><b>Объяснение:</b> Здесь снова <b>W-Frage</b> (<b>warum</b>). Глагол-сказуемое (<b>sei</b>) уходит в конец. Мы используем <b>wollen wissen</b> для передачи &quot;поинтересовался&quot;.</li>
+<li><b>Объяснение:</b> Здесь снова <b>W-Frage</b> (<b>warum</b>). Глагол-сказуемое (<b>sei</b>) уходит в конец. Мы используем <b>wissen wollen</b> для передачи &quot;поинтересовался&quot;.</li>
 </ul>
 </li>
-<li><b>Sie fragte, ob er ihr bitte helfen könne.</b><ul>
+<li><b>Sie fragte, ob er ihr helfen könne.</b><ul>
 <li><b>Объяснение:</b> Это <b>Ja/Nein-Frage</b> (вопрос, на который можно ответить &quot;да&quot; или &quot;нет&quot;), поэтому мы используем союз <b>ob</b>. Глагол (<b>könne</b>) отправляем в конец предложения.</li>
 </ul>
 </li>
 </ol>
-</details>17:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[["$","$L1b",null,{"id":"g-157","guide":{"title":"Косвенная речь: вопросы и повелительное наклонение","kind":"grammar","level":"C1","html":"$1c","materials":[],"meta":"Недели 60–66"},"next":{"title":"Передача чужой речи с предлогами и wie","href":"/guide/view/g-158"}}],["$L1d","$L1e","$L1f"],"$L20"]}],"p":"$@21","v":null,"s":"$f"}}]]
+</details>1d:T1744,<h2>Indirekte Rede: Fragen und Imperativ</h2>
+<h2>how to pass on someone's words and sound smarter than the original</h2>
+<blockquote>
+
+<p>You want to say that somebody said something,</p>
+<p>but you don't want to just quote them.</p>
+<p>That's where <b>reported speech</b> comes in:</p>
+<p><b>„Sie fragte, ob...“</b>,</p>
+<p><b>„Er sagte, ich solle...“</b></p>
+<p>And now you're not just talking: you're passing on information at C1 level.</p>
+</blockquote>
+
+<hr>
+<h2>What is indirekte Rede?</h2>
+<p>Reported speech <b>retells</b> what was said without quoting it directly.</p>
+<div class="guide-table" tabindex="0" role="region" aria-label="Table"><table>
+<thead>
+<tr>
+<th>Direct speech</th>
+<th>Reported speech</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>„Kommst du morgen?“</td>
+<td>Sie fragte, <b>ob</b> ich morgen käme.</td>
+</tr>
+<tr>
+<td>„Lies das Buch!“</td>
+<td>Der Lehrer sagte, ich <b>solle</b> das Buch lesen.</td>
+</tr>
+</tbody></table></div>
+<hr>
+<h2>1. Indirekte Fragen</h2>
+<p>To pass on a <b>question</b> you need:</p>
+<ul>
+<li>a verb of asking (fragen, wissen wollen, sich erkundigen…)</li>
+<li>a linking word (ob, wann, warum, wie, wo...)</li>
+<li>subordinate clause word order (the verb goes to the end)</li>
+<li>usually <b>Konjunktiv I</b>, or II where I looks just like the Indikativ (ich komme → ich käme)</li>
+</ul>
+<h3>Ja/Nein-Fragen → mit <b>ob</b></h3>
+<p><b>Example:</b></p>
+<p>„Kommst du morgen?“</p>
+<p>→ Sie fragte, <b>ob ich morgen käme.</b></p>
+<hr>
+<h3>W-Fragen → mit Fragewort</h3>
+<p><b>Example:</b></p>
+<p>„Warum bist du müde?“</p>
+<p>→ Er wollte wissen, <b>warum ich müde sei.</b></p>
+<p>„Wann beginnt der Kurs?“</p>
+<p>→ Sie fragte, <b>wann der Kurs beginne.</b></p>
+<hr>
+<h2>The pattern:</h2>
+<blockquote>
+<p>Verb + , ob / wann / warum... + Subjekt + Rest + Verb (am Ende)</p>
+</blockquote>
+<p><b>Verbs it often goes with:</b></p>
+<div class="guide-table" tabindex="0" role="region" aria-label="Table"><table>
+<thead>
+<tr>
+<th>Verb</th>
+<th>Translation</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>fragen</td>
+<td>to ask</td>
+</tr>
+<tr>
+<td>wissen wollen</td>
+<td>to want to know</td>
+</tr>
+<tr>
+<td>sich erkundigen</td>
+<td>to inquire</td>
+</tr>
+<tr>
+<td>sich interessieren, wie</td>
+<td>to be interested in how</td>
+</tr>
+</tbody></table></div>
+<hr>
+<h2>2. Indirekter Imperativ</h2>
+<p>In reported speech a command is expressed with:</p>
+<ul>
+<li><b>sollen</b>: a neutral request</li>
+<li><b>mögen</b>: a polite request</li>
+<li><b>müssen</b>: an urgent demand</li>
+<li><b>nicht sollen / nicht dürfen</b>: a prohibition</li>
+</ul>
+<h3>Direct speech:</h3>
+<p>„Rufen Sie mich an!“</p>
+<p>→ Er bat mich, <b>ich solle ihn anrufen.</b></p>
+<hr>
+<h3>Formula:</h3>
+<blockquote>
+<p>Er sagte / meinte / forderte, ich solle / müsse / dürfe …</p>
+</blockquote>
+<hr>
+<h3>Examples:</h3>
+<div class="guide-table" tabindex="0" role="region" aria-label="Table"><table>
+<thead>
+<tr>
+<th>Direct speech</th>
+<th>Reported speech</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>„Schicken Sie die Bewerbung!“</td>
+<td>Sie sagte, <b>ich solle die Bewerbung schicken.</b></td>
+</tr>
+<tr>
+<td>„Lesen Sie die Studienordnung.“</td>
+<td>Sie riet mir, <b>ich möge die Studienordnung lesen.</b></td>
+</tr>
+<tr>
+<td>„Kommen Sie pünktlich!“</td>
+<td>Sie forderte, <b>ich müsse pünktlich kommen.</b></td>
+</tr>
+<tr>
+<td>„Lassen Sie sich nicht entmutigen!“</td>
+<td>Sie sagte, <b>ich solle mich nicht entmutigen lassen.</b></td>
+</tr>
+</tbody></table></div>
+<hr>
+<h2>What else should you know?</h2>
+<ul>
+<li>Written German prefers Konjunktiv I</li>
+<li>In conversation you can use the Indikativ if it's clear that you're reporting someone's words</li>
+<li>Change the person to fit the new speaker (du → ich, mich → ihn), but keep the time and the context</li>
+</ul>
+<hr>
+<h2>Hacks:</h2>
+<ul>
+<li>A question without a question word → <b>ob</b></li>
+<li>End of the sentence = verb</li>
+<li>Command → <b>sollen/müssen/mögen</b> in Konjunktiv I</li>
+<li>Don't forget: <b>no question word order</b> in an indirect question</li>
+</ul>
+<h3>Video</h3>
+<div class="guide-media"><a href="https://youtu.be/fSntdA-DThI?si=ohMSxIFwBZtaktIM" target="_blank" rel="noopener noreferrer">Watch the video on YouTube</a></div>
+
+<h3><b>Exercise: Passing on someone's words</b></h3>
+<p>Imagine you're sitting in a café, listening to the next table. Your job: retell what you hear in reported speech.</p>
+<p><b>Task:</b> Turn these phrases from direct into reported speech. Don't forget to use <b>Konjunktiv I</b>.</p>
+<ol>
+<li>“Wann kommt der Zug an?” one man asked.</li>
+<li>“Lassen Sie die Tür offen!” another requested.</li>
+<li>“Warum bist du nicht zur Party gekommen?” a third wanted to know.</li>
+<li>“Können Sie mir bitte helfen?” a young woman asked him.</li>
+</ol>
+<hr>
+<h3><b>Correct answers and explanations</b></h3><details><summary>Show answers</summary>
+<ol>
+<li><b>Er fragte, wann der Zug ankomme.</b><ul>
+<li><b>Explanation:</b> This is a <b>W-Frage</b> (a question with a question word), so we keep that word (<b>wann</b>). The verb (<b>ankomme</b>) goes to the end of the sentence.</li>
+</ul>
+</li>
+<li><b>Er bat, ich solle die Tür offen lassen.</b><ul>
+<li><b>Explanation:</b> This is an <b>Imperativ</b> (a command), so we use the modal verb <b>sollen</b> in <b>Konjunktiv I</b> to pass on the request.</li>
+</ul>
+</li>
+<li><b>Er wollte wissen, warum ich nicht zur Party gekommen sei.</b><ul>
+<li><b>Explanation:</b> Another <b>W-Frage</b> (<b>warum</b>). The conjugated verb (<b>sei</b>) goes to the end. We use <b>wissen wollen</b> for “wanted to know”.</li>
+</ul>
+</li>
+<li><b>Sie fragte, ob er ihr helfen könne.</b><ul>
+<li><b>Explanation:</b> This is a <b>Ja/Nein-Frage</b> (a question you can answer with “yes” or “no”), so we use the conjunction <b>ob</b>. The verb (<b>könne</b>) goes to the end of the sentence.</li>
+</ul>
+</li>
+</ol>
+</details>17:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[["$","$L1b",null,{"id":"g-157","guide":{"title":"Косвенная речь: вопросы и повелительное наклонение","kind":"grammar","level":"C1","html":"$1c","materials":[],"meta":"Недели 60–66","en":{"title":"Reported speech: questions and commands","html":"$1d"}},"next":{"title":"Передача чужой речи с предлогами и wie","href":"/guide/view/g-158"}}],["$L1e","$L1f","$L20"],"$L21"]}],"p":"$@22","v":null,"s":"$f"}}]]
 15:[["children",{"s":{"n":"id","t":"d","k":"g-157","s":[]},"h":96,"d":{"r":["$","$1","c",{"children":[null,["$","$L8",null,{"parallelRouterKey":"children","template":["$","$Lb",null,{}]}]]}],"p":"$@16","v":"$12","s":"$f"},"c":"$Q17"}]]
 13:[["children",{"s":"view","h":96,"d":{"r":["$","$1","c",{"children":[null,["$","$L8",null,{"parallelRouterKey":"children","template":["$","$Lb",null,{}]}]]}],"p":"$@14","v":"$12","s":"$f"},"c":"$Q15"}]]
 10:[["children",{"s":"guide","h":96,"d":{"r":["$","$1","c",{"children":[null,["$","$L8",null,{"parallelRouterKey":"children","template":["$","$Lb",null,{}]}]]}],"p":"$@11","v":"$12","s":"$f"},"c":"$Q13"}]]
-0:{"t":{"t":{"s":"","h":80,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/stellas-demo/_next/static/chunks/1-g1bichyt2uf.css","precedence":"next"}],["$","link","1",{"rel":"stylesheet","href":"/stellas-demo/_next/static/chunks/07_lr4c19xzp3.css","precedence":"next"}],["$","script","script-0",{"src":"/stellas-demo/_next/static/chunks/441en-bm2hag7.js","async":true}],["$","script","script-1",{"src":"/stellas-demo/_next/static/chunks/34520dfxjv4lw.js","async":true}],["$","script","script-2",{"src":"/stellas-demo/_next/static/chunks/22p1wzo2m3gdt.js","async":true}],["$","script","script-3",{"src":"/stellas-demo/_next/static/chunks/235aosi65qgm7.js","async":true}]],["$","html",null,{"lang":"ru","data-brand":"stellas","children":["$","body",null,{"children":[["$","$L6",null,{}],["$","$L7",null,{"children":["$","$L8",null,{"parallelRouterKey":"children","error":"$a","errorStyles":[],"errorScripts":[["$","script","script-0",{"src":"/stellas-demo/_next/static/chunks/3zs1iga1tih_5.js","async":true}]],"template":["$","$Lb",null,{}],"notFound":[["$","div",null,{"className":"relative flex min-h-dvh flex-col items-center justify-center gap-16 px-16 py-24","children":[["$","div",null,{"aria-hidden":true,"className":"fixed inset-0 -z-10 bg-(image:--gradient-app)"}],["$","main",null,{"className":"flex w-full max-w-(--grid-narrow) flex-col gap-16","children":[["$","div",null,{"className":"flex flex-wrap items-center justify-between gap-12","children":[["$","span",null,{"className":"flex items-center gap-12","children":[["$","span",null,{"aria-hidden":true,"className":"flex size-[30px] shrink-0 items-center justify-center rounded-sm bg-accent text-small-strong text-on-accent","children":"S"}],["$","span",null,{"className":"text-body-strong","children":"Stellas"}]]}],null]}],["$","section",null,{"className":"flex min-w-0 flex-col gap-12 rounded-lg p-20 md:p-24 bg-surface shadow-[inset_0_0_0_1px_var(--border-card)]","children":[["$","div",null,{"className":"flex flex-col gap-8","children":["$undefined",["$","h1",null,{"className":"text-h1","children":"Такой страницы нет"}],false,["$","p",null,{"className":"card-description text-body text-secondary","children":"Возможно, ссылка устарела."}]]}],["$","$Lc",null,{"href":"/plan","className":"inline-flex h-[46px] items-center justify-center gap-8 rounded-button text-center text-body-strong transition-[color,background-color,scale] active:scale-[0.97] btn-primary bg-accent px-20 text-on-accent hover:bg-accent-hover w-full","children":["$undefined","К плану"]}]]}]]}]]}],[]]}]}],["$","$Ld",null,{}]]}]}]]}],"p":"$@e","v":null,"s":"$f"},"c":"$Q10"},"h":{"r":["$","$1","h",{"children":[null,["$","$L23",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1, viewport-fit=cover"}]]}],["$","$L25",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$26",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Косвенная речь: вопросы и повелительное наклонение, C1 · Stellas"}],["$","meta","1",{"name":"description","content":"Косвенная речь: вопросы и повелительное наклонение: разбор темы уровня C1 с примерами и проверкой. Немецкий для русскоязычных."}],["$","meta","2",{"name":"robots","content":"noindex, nofollow"}],["$","link","3",{"rel":"canonical","href":"https://stellasdeutsch-dev.github.io/stellas-demo/guide/view/g-157/"}],["$","meta","4",{"property":"og:title","content":"Косвенная речь: вопросы и повелительное наклонение, C1 · Stellas"}],["$","meta","5",{"property":"og:description","content":"Косвенная речь: вопросы и повелительное наклонение: разбор темы уровня C1 с примерами и проверкой. Немецкий для русскоязычных."}],["$","meta","6",{"property":"og:url","content":"https://stellasdeutsch-dev.github.io/stellas-demo/guide/view/g-157/"}],["$","meta","7",{"property":"og:image","content":"https://stellasdeutsch-dev.github.io/stellas-demo/og.png"}],["$","meta","8",{"property":"og:image:width","content":"1200"}],["$","meta","9",{"property":"og:image:height","content":"630"}],["$","meta","10",{"property":"og:image:alt","content":"Stellas"}],["$","meta","11",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","12",{"name":"twitter:title","content":"Косвенная речь: вопросы и повелительное наклонение, C1 · Stellas"}],"$L27","$L28","$L29","$L2a","$L2b","$L2c","$L2d","$L2e"]}]}],null]}],null]}],"p":"$@2f","v":null,"s":"$f"}},"a":"$@30","u":"$@31","b":"pUqGkLYPXWW9O9GG2Qkfo"}
-32:I[26441,["$2","$3","$4","$5"],"OutletBoundary"]
-34:I[5634,["$2","$3","$4","$5"],"IconMark"]
-1d:["$","script","script-0",{"src":"/stellas-demo/_next/static/chunks/0ze9xb2t81h2h.js","async":true}]
-1e:["$","script","script-1",{"src":"/stellas-demo/_next/static/chunks/0fw9jbqk9x4lr.js","async":true}]
-1f:["$","script","script-2",{"src":"/stellas-demo/_next/static/chunks/2_-62zhylf8_r.js","async":true}]
-20:["$","$L32",null,{"children":["$","$26",null,{"name":"Next.MetadataOutlet","children":"$@33"}]}]
-27:["$","meta","13",{"name":"twitter:description","content":"Косвенная речь: вопросы и повелительное наклонение: разбор темы уровня C1 с примерами и проверкой. Немецкий для русскоязычных."}]
-28:["$","meta","14",{"name":"twitter:image","content":"https://stellasdeutsch-dev.github.io/stellas-demo/og.png"}]
-29:["$","meta","15",{"name":"twitter:image:alt","content":"Stellas"}]
-2a:["$","meta","16",{"name":"twitter:image:width","content":"1200"}]
-2b:["$","meta","17",{"name":"twitter:image:height","content":"630"}]
-2c:["$","link","18",{"rel":"icon","href":"/stellas-demo/icon.svg"}]
-2d:["$","link","19",{"rel":"apple-touch-icon","href":"/stellas-demo/apple-touch-icon.png"}]
-2e:["$","$L34","20",{}]
+0:{"t":{"t":{"s":"","h":80,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/stellas-demo/_next/static/chunks/1-g1bichyt2uf.css","precedence":"next"}],["$","link","1",{"rel":"stylesheet","href":"/stellas-demo/_next/static/chunks/1qijfe8r30mhs.css","precedence":"next"}],["$","script","script-0",{"src":"/stellas-demo/_next/static/chunks/009buemm985f7.js","async":true}],["$","script","script-1",{"src":"/stellas-demo/_next/static/chunks/1wogn5k0n_chw.js","async":true}],["$","script","script-2",{"src":"/stellas-demo/_next/static/chunks/3bho5og-je0rk.js","async":true}],["$","script","script-3",{"src":"/stellas-demo/_next/static/chunks/0kupinq3zyggs.js","async":true}]],["$","html",null,{"lang":"ru","data-brand":"stellas","children":["$","body",null,{"children":[["$","$L6",null,{}],["$","$L7",null,{"children":["$","$L8",null,{"parallelRouterKey":"children","error":"$a","errorStyles":[],"errorScripts":[["$","script","script-0",{"src":"/stellas-demo/_next/static/chunks/3zs1iga1tih_5.js","async":true}]],"template":["$","$Lb",null,{}],"notFound":[["$","div",null,{"className":"relative flex min-h-dvh flex-col items-center justify-center gap-16 px-16 py-24","children":[["$","div",null,{"aria-hidden":true,"className":"fixed inset-0 -z-10 bg-(image:--gradient-app)"}],["$","main",null,{"className":"flex w-full max-w-(--grid-narrow) flex-col gap-16","children":[["$","div",null,{"className":"flex flex-wrap items-center justify-between gap-12","children":[["$","span",null,{"className":"flex items-center gap-12","children":[["$","span",null,{"aria-hidden":true,"className":"flex size-[30px] shrink-0 items-center justify-center rounded-sm bg-accent text-small-strong text-on-accent","children":"S"}],["$","span",null,{"className":"text-body-strong","children":"Stellas"}]]}],null]}],["$","section",null,{"className":"flex min-w-0 flex-col gap-12 rounded-lg p-20 md:p-24 bg-surface shadow-[inset_0_0_0_1px_var(--border-card)]","children":[["$","div",null,{"className":"flex flex-col gap-8","children":["$undefined",["$","h1",null,{"className":"text-h1","children":"Такой страницы нет"}],false,["$","p",null,{"className":"card-description text-body text-secondary","children":"Возможно, ссылка устарела."}]]}],["$","$Lc",null,{"href":"/plan","className":"inline-flex h-[46px] items-center justify-center gap-8 rounded-button text-center text-body-strong transition-[color,background-color,scale] active:scale-[0.97] btn-primary bg-accent px-20 text-on-accent hover:bg-accent-hover w-full","children":["$undefined","К плану"]}]]}]]}]]}],[]]}]}],["$","$Ld",null,{}]]}]}]]}],"p":"$@e","v":null,"s":"$f"},"c":"$Q10"},"h":{"r":["$","$1","h",{"children":[null,["$","$L24",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1, viewport-fit=cover"}]]}],["$","$L26",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$27",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Косвенная речь: вопросы и повелительное наклонение, C1 · Stellas"}],["$","meta","1",{"name":"description","content":"Косвенная речь: вопросы и повелительное наклонение: разбор темы уровня C1 с примерами и проверкой. Немецкий для русскоязычных."}],["$","meta","2",{"name":"robots","content":"noindex, nofollow"}],["$","link","3",{"rel":"canonical","href":"https://stellasdeutsch-dev.github.io/stellas-demo/guide/view/g-157/"}],["$","meta","4",{"property":"og:title","content":"Косвенная речь: вопросы и повелительное наклонение, C1 · Stellas"}],["$","meta","5",{"property":"og:description","content":"Косвенная речь: вопросы и повелительное наклонение: разбор темы уровня C1 с примерами и проверкой. Немецкий для русскоязычных."}],["$","meta","6",{"property":"og:url","content":"https://stellasdeutsch-dev.github.io/stellas-demo/guide/view/g-157/"}],["$","meta","7",{"property":"og:image","content":"https://stellasdeutsch-dev.github.io/stellas-demo/og.png"}],["$","meta","8",{"property":"og:image:width","content":"1200"}],["$","meta","9",{"property":"og:image:height","content":"630"}],["$","meta","10",{"property":"og:image:alt","content":"Stellas"}],["$","meta","11",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","12",{"name":"twitter:title","content":"Косвенная речь: вопросы и повелительное наклонение, C1 · Stellas"}],"$L28","$L29","$L2a","$L2b","$L2c","$L2d","$L2e","$L2f"]}]}],null]}],null]}],"p":"$@30","v":null,"s":"$f"}},"a":"$@31","u":"$@32","b":"Y1rfTOqDI5VDSEKsdzLRI"}
+33:I[26441,["$2","$3","$4","$5"],"OutletBoundary"]
+35:I[5634,["$2","$3","$4","$5"],"IconMark"]
+1e:["$","script","script-0",{"src":"/stellas-demo/_next/static/chunks/3le6brafj52v6.js","async":true}]
+1f:["$","script","script-1",{"src":"/stellas-demo/_next/static/chunks/0fw9jbqk9x4lr.js","async":true}]
+20:["$","script","script-2",{"src":"/stellas-demo/_next/static/chunks/2_-62zhylf8_r.js","async":true}]
+21:["$","$L33",null,{"children":["$","$27",null,{"name":"Next.MetadataOutlet","children":"$@34"}]}]
+28:["$","meta","13",{"name":"twitter:description","content":"Косвенная речь: вопросы и повелительное наклонение: разбор темы уровня C1 с примерами и проверкой. Немецкий для русскоязычных."}]
+29:["$","meta","14",{"name":"twitter:image","content":"https://stellasdeutsch-dev.github.io/stellas-demo/og.png"}]
+2a:["$","meta","15",{"name":"twitter:image:alt","content":"Stellas"}]
+2b:["$","meta","16",{"name":"twitter:image:width","content":"1200"}]
+2c:["$","meta","17",{"name":"twitter:image:height","content":"630"}]
+2d:["$","link","18",{"rel":"icon","href":"/stellas-demo/icon.svg"}]
+2e:["$","link","19",{"rel":"apple-touch-icon","href":"/stellas-demo/apple-touch-icon.png"}]
+2f:["$","$L35","20",{}]
 f:300
-33:null
-31:true
+34:null
+32:true
 f:C
-30:0
+31:0
 16:"$undefined"
 14:"$undefined"
 11:"$undefined"
 e:"$undefined"
-2f:"$undefined"
-21:"$undefined"
+30:"$undefined"
+22:"$undefined"

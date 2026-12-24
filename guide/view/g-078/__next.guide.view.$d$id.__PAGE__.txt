@@ -1,8 +1,8 @@
 1:"$Sreact.fragment"
-2:"/stellas-demo/_next/static/chunks/441en-bm2hag7.js"
-3:"/stellas-demo/_next/static/chunks/34520dfxjv4lw.js"
-4:"/stellas-demo/_next/static/chunks/22p1wzo2m3gdt.js"
-5:"/stellas-demo/_next/static/chunks/235aosi65qgm7.js"
+2:"/stellas-demo/_next/static/chunks/009buemm985f7.js"
+3:"/stellas-demo/_next/static/chunks/1wogn5k0n_chw.js"
+4:"/stellas-demo/_next/static/chunks/3bho5og-je0rk.js"
+5:"/stellas-demo/_next/static/chunks/0kupinq3zyggs.js"
 6:I[32818,["$2","$3","$4","$5"],"TimeTracker"]
 7:I[47168,["$2","$3","$4","$5"],"LiveProvider"]
 8:I[77511,["$2","$3","$4","$5"],"default"]
@@ -11,21 +11,21 @@ a:I[58298,["$2","$3","$4","$5","$9"],"default"]
 b:I[82787,["$2","$3","$4","$5"],"default"]
 c:I[64482,["$2","$3","$4","$5"],""]
 d:I[45844,["$2","$3","$4","$5"],"SiteSearch"]
-18:"/stellas-demo/_next/static/chunks/0ze9xb2t81h2h.js"
+18:"/stellas-demo/_next/static/chunks/3le6brafj52v6.js"
 19:"/stellas-demo/_next/static/chunks/0fw9jbqk9x4lr.js"
 1a:"/stellas-demo/_next/static/chunks/2_-62zhylf8_r.js"
 1b:I[343,["$2","$3","$4","$5","$18","$19","$1a"],"GuideView"]
-22:"ViewportBoundary"
-23:I[26441,["$2","$3","$4","$5"],"$22"]
-24:"MetadataBoundary"
-25:I[26441,["$2","$3","$4","$5"],"$24"]
-26:"$Sreact.suspense"
+23:"ViewportBoundary"
+24:I[26441,["$2","$3","$4","$5"],"$23"]
+25:"MetadataBoundary"
+26:I[26441,["$2","$3","$4","$5"],"$25"]
+27:"$Sreact.suspense"
 :HL["/stellas-demo/_next/static/chunks/1-g1bichyt2uf.css","style"]
-:HL["/stellas-demo/_next/static/chunks/07_lr4c19xzp3.css","style"]
+:HL["/stellas-demo/_next/static/chunks/1qijfe8r30mhs.css","style"]
 f:X
 12:X
 12:C
-1c:T2c54,<div class="guide-callout">
+1c:T2d56,<div class="guide-callout">
 
 <p><b>Короткий гайд в PDF:</b> <a href="https://drive.google.com/file/d/1D5iEMH585tIGZ7nstKoMSKMFTgY-Zids/view" target="_blank" rel="noopener noreferrer">Adjektivdeklination - открыть</a></p>
 </div>
@@ -53,7 +53,7 @@ f:X
 <p>Примеры:</p>
 <ul>
 <li><i>Guter Wein ist teuer.</i> – Хорошее вино дорогое.</li>
-<li><i>Ich lese deutsches Buch.</i> – Я читаю немецкую книгу.</li>
+<li><i>Ich lese deutsche Bücher.</i> – Я читаю немецкие книги.</li>
 <li><i>Mit klugen Freunden lernt man schneller.</i> – С умными друзьями учиться быстрее.</li>
 </ul>
 <hr>
@@ -67,10 +67,10 @@ f:X
 <li><i>Die schöne Frau liest ein Buch.</i> – Красивая женщина читает книгу.</li>
 <li><i>Mit den neuen Schuhen laufe ich schneller.</i> – В новых ботинках я бегаю быстрее.</li>
 </ul>
-<p><b>Запомни:</b> Во всех падежах <b>кроме именительного и винительного в ед. числе</b> прилагательное получает <b>-en</b>.</p>
+<p><b>Запомни:</b> Во всех падежах <b>кроме именительного и винительного в ед. числе</b> прилагательное получает <b>-en</b>. В мужском Akkusativ тоже -en: den großen Mann.</p>
 <hr>
 <h3><b>Смешанное склонение</b> (если перед прилагательным неопределённый артикль)</h3>
-<p><b>Признак:</b> Неопределённый артикль (<b>ein, eine</b>) или притяжательное местоимение (<b>mein, dein, sein</b>) не всегда чётко указывает род, число и падеж. Прилагательное получает окончания <b>как у сильного склонения в Nominativ/Akkusativ</b>, а во всех остальных - <b>-en</b>.</p>
+<p><b>Признак:</b> Неопределённый артикль (<b>ein, eine</b>) или притяжательное местоимение (<b>mein, dein, sein</b>) не всегда чётко указывает род, число и падеж. Прилагательное получает окончания <b>как у сильного склонения в Nominativ/Akkusativ ед. числа</b>, а во всех остальных случаях - <b>-en</b>.</p>
 <div class="guide-table" tabindex="0" role="region" aria-label="Таблица"><table> <tr> <td> Падеж </td> <td> Мужской род </td> <td> Средний род </td> <td> Женский род </td> <td> Множественное число </td> </tr> <tr> <td> Nominativ </td> <td> ein großer Mann </td> <td> ein großes Kind </td> <td> eine schöne Frau </td> <td> meine schönen Kinder </td> </tr> <tr> <td> Akkusativ </td> <td> einen großen Mann </td> <td> ein großes Kind </td> <td> eine schöne Frau </td> <td> meine schönen Kinder </td> </tr> <tr> <td> Dativ </td> <td> einem großen Mann </td> <td> einem großen Kind </td> <td> einer schönen Frau </td> <td> meinen schönen Kindern </td> </tr> <tr> <td> Genitiv </td> <td> eines großen Mannes </td> <td> eines großen Kindes </td> <td> einer schönen Frau </td> <td> meiner schönen Kinder </td> </tr> </table></div>
 
 <p>Примеры:</p>
@@ -79,7 +79,7 @@ f:X
 <li><i>Mein kleiner Bruder spielt Fußball.</i> – Мой младший брат играет в футбол.</li>
 <li><i>Ich spreche mit einer klugen Frau.</i> – Я говорю с умной женщиной.</li>
 </ul>
-<p><b>Фишка:</b> Неопределённый артикль ein</b> во множественном числе</b> не используется, поэтому там просто <b>слабое склонение</b>.</p>
+<p><b>Фишка:</b> Неопределённый артикль ein</b> во множественном числе</b> не используется, поэтому там <b>сильное склонение</b>: neue Bücher. После meine и keine окончание -en: meine neuen Bücher.</p>
 <hr>
 <h3><b>Как быстро определить нужное склонение?</b></h3>
 <p>1. <b>Есть ли артикль?</b></p>
@@ -90,7 +90,7 @@ f:X
 </ul>
 <p>2. <b>Проверяем таблицу</b></p>
 <ul>
-<li>В <b>Nominativ и Akkusativ</b> прилагательное может получить окончание <b>e</b> или <b>es</b>.</li>
+<li>В <b>Nominativ и Akkusativ</b> ед. числа прилагательное может получить окончание <b>-e</b>, -er или <b>-es</b>, а в мужском Akkusativ -en.</li>
 <li>В <b>остальных случаях</b> (особенно в Dativ и Genitiv) <b>чаще всего -en</b>.</li>
 </ul>
 <hr>
@@ -102,16 +102,16 @@ f:X
 <h3><b>Упражнение</b></h3>
 <p>Вставь правильную форму прилагательного в скобках. Определи тип склонения (сильное, слабое, смешанное) и добавь нужное окончание.</p>
 <ol>
-<li>Ich habe  (neu) Auto gekauft.</li>
+<li>Ich habe ein  (neu) Auto gekauft.</li>
 <li>Er liest <b>das</b>  (interessant) Buch.</li>
 <li>Sie spricht mit <b>einem</b>  (alt) Mann.</li>
-<li><b>Groß</b>  (Haus) steht am See.</li>
+<li><b>___</b>  (groß) Haus am See zu verkaufen.</li>
 <li>Ich sehe <b>die</b>  (schön) Blumen.</li>
 <li>Er wohnt in <b>einer</b>  (klein) Wohnung.</li>
 <li>Wir helfen <b>dem</b>  (jung) Lehrer.</li>
-<li><b>Frisch</b>  (Brot) schmeckt am besten.</li>
+<li><b>___</b>  (frisch) Brot schmeckt am besten.</li>
 <li>Das ist <b>mein</b>  (gut) Freund.</li>
-<li>Ich habe keine <b>rot</b>  (Jacke) gefunden.</li>
+<li>Ich habe <b>keine</b>  (rot) Jacke gefunden.</li>
 </ol>
 <hr>
 <h3><b>Ответы</b></h3><details><summary>Показать ответы</summary>
@@ -119,7 +119,7 @@ f:X
 <li>Ich habe <b>ein neues</b> Auto gekauft. <i>(смешанное склонение)</i></li>
 <li>Er liest <b>das interessante</b> Buch. <i>(слабое склонение)</i></li>
 <li>Sie spricht mit <b>einem alten</b> Mann. <i>(смешанное склонение)</i></li>
-<li><b>Großes</b> Haus steht am See. <i>(сильное склонение)</i></li>
+<li><b>Großes</b> Haus am See zu verkaufen. <i>(сильное склонение)</i></li>
 <li>Ich sehe <b>die schönen</b> Blumen. <i>(слабое склонение)</i></li>
 <li>Er wohnt in <b>einer kleinen</b> Wohnung. <i>(смешанное склонение)</i></li>
 <li>Wir helfen <b>dem jungen</b> Lehrer. <i>(слабое склонение)</i></li>
@@ -127,32 +127,134 @@ f:X
 <li>Das ist <b>mein guter</b> Freund. <i>(смешанное склонение)</i></li>
 <li>Ich habe keine <b>rote</b> Jacke gefunden. <i>(смешанное склонение)</i></li>
 </ol>
-</details>17:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[["$","$L1b",null,{"id":"g-078","guide":{"title":"Типы склонения прилагательных","kind":"grammar","level":"B1","html":"$1c","materials":[],"meta":"Недели 10–12"},"next":{"title":"Слабое склонение существительных","href":"/guide/view/g-079"}}],["$L1d","$L1e","$L1f"],"$L20"]}],"p":"$@21","v":null,"s":"$f"}}]]
+</details>1d:T21af,<div class="guide-callout">
+
+<p><b>Short PDF guide:</b> <a href="https://drive.google.com/file/d/1D5iEMH585tIGZ7nstKoMSKMFTgY-Zids/view" target="_blank" rel="noopener noreferrer">Adjektivdeklination: open</a></p>
+</div>
+
+<div class="guide-media"><a href="https://gemini.google.com/share/39df43b67129" target="_blank" rel="noopener noreferrer">Walkthrough in a Gemini chat (in Russian)</a></div>
+
+<p><b>German adjective declension is something else!</b> In English a red table is always just red. In German that one word can be roter, roten or rotem. If you've ever tried to figure out why the endings keep changing, this guide is for you! Let's see how it all works.</p>
+<hr>
+<h2><b>When does an adjective change?</b></h2>
+<p><b>Important:</b> an adjective declines <b>ONLY when it stands before a noun</b>.</p>
+<p><i>Roter Tisch</i> (red table): declines.<br> <i>Der Tisch ist rot</i> (the table is red): does NOT decline.</p>
+<p><b>There are three types of declension:</b></p>
+<ol>
+<li><b>Strong declension</b>, when there's no article or other determiner.</li>
+<li><b>Weak declension</b>, when a definite article stands before the adjective.</li>
+<li><b>Mixed declension</b>, when there's an indefinite article or a possessive.</li>
+</ol>
+<p><b>What's it all for?</b> In a German noun phrase, <b>the gender, number and case of the noun are spelled out only once</b>: either by the article or by the adjective.</p>
+<hr>
+<h3><b>Strong declension</b> (no article)</h3>
+<p><b>How to spot it:</b> There's no article or other determiner before the noun. The adjective takes over the article's job and gets the same kind of ending as the definite article.</p>
+<div class="guide-table" tabindex="0" role="region" aria-label="Table"><table> <tr> <td> Case </td> <td> Masculine </td> <td> Neuter </td> <td> Feminine </td> <td> Plural </td> </tr> <tr> <td> Nominativ </td> <td> roter Tisch </td> <td> rotes Buch </td> <td> rote Blume </td> <td> rote Bücher </td> </tr> <tr> <td> Akkusativ </td> <td> roten Tisch </td> <td> rotes Buch </td> <td> rote Blume </td> <td> rote Bücher </td> </tr> <tr> <td> Dativ </td> <td> rotem Tisch </td> <td> rotem Buch </td> <td> roter Blume </td> <td> roten Büchern </td> </tr> <tr> <td> Genitiv </td> <td> roten Tisches </td> <td> roten Buches </td> <td> roter Blume </td> <td> roter Bücher </td> </tr> </table></div>
+
+<p><b>Exception:</b> In <b>Genitiv</b> (genitive case), masculine and neuter take the ending <b>-en</b>.</p>
+<p>Examples:</p>
+<ul>
+<li><i>Guter Wein ist teuer.</i> Good wine is expensive.</li>
+<li><i>Ich lese deutsche Bücher.</i> I read German books.</li>
+<li><i>Mit klugen Freunden lernt man schneller.</i> With smart friends you learn faster.</li>
+</ul>
+<hr>
+<h3><b>Weak declension</b> (definite article before the adjective)</h3>
+<p><b>How to spot it:</b> The definite article (<b>der, die, das</b>) already shows the gender, number and case of the noun, so the adjective gets the <b>ending -e or -en</b>.</p>
+<div class="guide-table" tabindex="0" role="region" aria-label="Table"><table> <tr> <td> Case </td> <td> Masculine </td> <td> Neuter </td> <td> Feminine </td> <td> Plural </td> </tr> <tr> <td> Nominativ </td> <td> der große Mann </td> <td> das große Kind </td> <td> die schöne Frau </td> <td> die schönen Kinder </td> </tr> <tr> <td> Akkusativ </td> <td> den großen Mann </td> <td> das große Kind </td> <td> die schöne Frau </td> <td> die schönen Kinder </td> </tr> <tr> <td> Dativ </td> <td> dem großen Mann </td> <td> dem großen Kind </td> <td> der schönen Frau </td> <td> den schönen Kindern </td> </tr> <tr> <td> Genitiv </td> <td> des großen Mannes </td> <td> des großen Kindes </td> <td> der schönen Frau </td> <td> der schönen Kinder </td> </tr> </table></div>
+
+<p>Examples:</p>
+<ul>
+<li><i>Der große Mann hilft mir.</i> The tall man is helping me.</li>
+<li><i>Die schöne Frau liest ein Buch.</i> The beautiful woman is reading a book.</li>
+<li><i>Mit den neuen Schuhen laufe ich schneller.</i> I run faster in the new shoes.</li>
+</ul>
+<p><b>Remember:</b> In every case <b>except Nominativ and Akkusativ singular</b>, the adjective takes <b>-en</b>. Masculine Akkusativ takes it too: den großen Mann.</p>
+<hr>
+<h3><b>Mixed declension</b> (indefinite article before the adjective)</h3>
+<p><b>How to spot it:</b> The indefinite article (<b>ein, eine</b>) or a possessive (<b>mein, dein, sein</b>) doesn't always clearly show gender, number and case. The adjective takes <b>strong endings in Nominativ/Akkusativ singular</b>, and everywhere else <b>-en</b>.</p>
+<div class="guide-table" tabindex="0" role="region" aria-label="Table"><table> <tr> <td> Case </td> <td> Masculine </td> <td> Neuter </td> <td> Feminine </td> <td> Plural </td> </tr> <tr> <td> Nominativ </td> <td> ein großer Mann </td> <td> ein großes Kind </td> <td> eine schöne Frau </td> <td> meine schönen Kinder </td> </tr> <tr> <td> Akkusativ </td> <td> einen großen Mann </td> <td> ein großes Kind </td> <td> eine schöne Frau </td> <td> meine schönen Kinder </td> </tr> <tr> <td> Dativ </td> <td> einem großen Mann </td> <td> einem großen Kind </td> <td> einer schönen Frau </td> <td> meinen schönen Kindern </td> </tr> <tr> <td> Genitiv </td> <td> eines großen Mannes </td> <td> eines großen Kindes </td> <td> einer schönen Frau </td> <td> meiner schönen Kinder </td> </tr> </table></div>
+
+<p>Examples:</p>
+<ul>
+<li><i>Ein neuer Tag beginnt.</i> A new day begins.</li>
+<li><i>Mein kleiner Bruder spielt Fußball.</i> My little brother plays soccer.</li>
+<li><i>Ich spreche mit einer klugen Frau.</i> I'm talking to a smart woman.</li>
+</ul>
+<p><b>The trick:</b> The indefinite article ein</b> isn't used in the plural</b>, so a plural without an article simply takes the <b>strong declension</b>: neue Bücher. After meine and keine it's -en: meine neuen Bücher.</p>
+<hr>
+<h3><b>How do you quickly find the right declension?</b></h3>
+<p>1. <b>Is there an article?</b></p>
+<ul>
+<li><b>No article → strong declension.</b></li>
+<li><b>Definite article (der, die, das) → weak declension.</b></li>
+<li><b>Indefinite article (ein, mein, kein) → mixed declension.</b></li>
+</ul>
+<p>2. <b>Check the table</b></p>
+<ul>
+<li>In <b>Nominativ and Akkusativ</b> singular, the adjective can end in <b>-e</b>, -er or <b>-es</b>, and in masculine Akkusativ in -en.</li>
+<li>In <b>the other cases</b> (especially Dativ and Genitiv), it's <b>usually -en</b>.</li>
+</ul>
+<hr>
+<h3><b>Conclusion: how do you stay sane?</b></h3>
+<p>If there's <b>no article</b> before the noun, the adjective declines <b>strong</b> (roter Tisch).<br> If there's a <b>definite article</b>, the declension is <b>weak</b> (der große Tisch).<br> If there's an <b>indefinite article</b> before the noun, the declension is <b>mixed</b> (ein großer Tisch).<br> In Genitiv, <b>masculine and neuter</b> always take <b>-en</b>.<br> If in doubt, go with <b>-en</b>. You'll be right 80% of the time!</p>
+<h3>Video</h3>
+<div class="guide-media"><a href="https://www.youtube.com/watch?v=TgtvouwpIW4" target="_blank" rel="noopener noreferrer">Watch the video on YouTube (in Russian)</a></div>
+
+<h3><b>Exercise</b></h3>
+<p>Put the adjective in brackets into the right form. Decide on the type of declension (strong, weak, mixed) and add the ending.</p>
+<ol>
+<li>Ich habe ein  (neu) Auto gekauft.</li>
+<li>Er liest <b>das</b>  (interessant) Buch.</li>
+<li>Sie spricht mit <b>einem</b>  (alt) Mann.</li>
+<li><b>___</b>  (groß) Haus am See zu verkaufen.</li>
+<li>Ich sehe <b>die</b>  (schön) Blumen.</li>
+<li>Er wohnt in <b>einer</b>  (klein) Wohnung.</li>
+<li>Wir helfen <b>dem</b>  (jung) Lehrer.</li>
+<li><b>___</b>  (frisch) Brot schmeckt am besten.</li>
+<li>Das ist <b>mein</b>  (gut) Freund.</li>
+<li>Ich habe <b>keine</b>  (rot) Jacke gefunden.</li>
+</ol>
+<hr>
+<h3><b>Answers</b></h3><details><summary>Show answers</summary>
+<ol>
+<li>Ich habe <b>ein neues</b> Auto gekauft. <i>(mixed declension)</i></li>
+<li>Er liest <b>das interessante</b> Buch. <i>(weak declension)</i></li>
+<li>Sie spricht mit <b>einem alten</b> Mann. <i>(mixed declension)</i></li>
+<li><b>Großes</b> Haus am See zu verkaufen. <i>(strong declension)</i></li>
+<li>Ich sehe <b>die schönen</b> Blumen. <i>(weak declension)</i></li>
+<li>Er wohnt in <b>einer kleinen</b> Wohnung. <i>(mixed declension)</i></li>
+<li>Wir helfen <b>dem jungen</b> Lehrer. <i>(weak declension)</i></li>
+<li><b>Frisches</b> Brot schmeckt am besten. <i>(strong declension)</i></li>
+<li>Das ist <b>mein guter</b> Freund. <i>(mixed declension)</i></li>
+<li>Ich habe keine <b>rote</b> Jacke gefunden. <i>(mixed declension)</i></li>
+</ol>
+</details>17:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[["$","$L1b",null,{"id":"g-078","guide":{"title":"Типы склонения прилагательных","kind":"grammar","level":"B1","html":"$1c","materials":[],"meta":"Недели 10–12","en":{"title":"Types of adjective declension","html":"$1d"}},"next":{"title":"Слабое склонение существительных","href":"/guide/view/g-079"}}],["$L1e","$L1f","$L20"],"$L21"]}],"p":"$@22","v":null,"s":"$f"}}]]
 15:[["children",{"s":{"n":"id","t":"d","k":"g-078","s":[]},"h":96,"d":{"r":["$","$1","c",{"children":[null,["$","$L8",null,{"parallelRouterKey":"children","template":["$","$Lb",null,{}]}]]}],"p":"$@16","v":"$12","s":"$f"},"c":"$Q17"}]]
 13:[["children",{"s":"view","h":96,"d":{"r":["$","$1","c",{"children":[null,["$","$L8",null,{"parallelRouterKey":"children","template":["$","$Lb",null,{}]}]]}],"p":"$@14","v":"$12","s":"$f"},"c":"$Q15"}]]
 10:[["children",{"s":"guide","h":96,"d":{"r":["$","$1","c",{"children":[null,["$","$L8",null,{"parallelRouterKey":"children","template":["$","$Lb",null,{}]}]]}],"p":"$@11","v":"$12","s":"$f"},"c":"$Q13"}]]
-0:{"t":{"t":{"s":"","h":80,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/stellas-demo/_next/static/chunks/1-g1bichyt2uf.css","precedence":"next"}],["$","link","1",{"rel":"stylesheet","href":"/stellas-demo/_next/static/chunks/07_lr4c19xzp3.css","precedence":"next"}],["$","script","script-0",{"src":"/stellas-demo/_next/static/chunks/441en-bm2hag7.js","async":true}],["$","script","script-1",{"src":"/stellas-demo/_next/static/chunks/34520dfxjv4lw.js","async":true}],["$","script","script-2",{"src":"/stellas-demo/_next/static/chunks/22p1wzo2m3gdt.js","async":true}],["$","script","script-3",{"src":"/stellas-demo/_next/static/chunks/235aosi65qgm7.js","async":true}]],["$","html",null,{"lang":"ru","data-brand":"stellas","children":["$","body",null,{"children":[["$","$L6",null,{}],["$","$L7",null,{"children":["$","$L8",null,{"parallelRouterKey":"children","error":"$a","errorStyles":[],"errorScripts":[["$","script","script-0",{"src":"/stellas-demo/_next/static/chunks/3zs1iga1tih_5.js","async":true}]],"template":["$","$Lb",null,{}],"notFound":[["$","div",null,{"className":"relative flex min-h-dvh flex-col items-center justify-center gap-16 px-16 py-24","children":[["$","div",null,{"aria-hidden":true,"className":"fixed inset-0 -z-10 bg-(image:--gradient-app)"}],["$","main",null,{"className":"flex w-full max-w-(--grid-narrow) flex-col gap-16","children":[["$","div",null,{"className":"flex flex-wrap items-center justify-between gap-12","children":[["$","span",null,{"className":"flex items-center gap-12","children":[["$","span",null,{"aria-hidden":true,"className":"flex size-[30px] shrink-0 items-center justify-center rounded-sm bg-accent text-small-strong text-on-accent","children":"S"}],["$","span",null,{"className":"text-body-strong","children":"Stellas"}]]}],null]}],["$","section",null,{"className":"flex min-w-0 flex-col gap-12 rounded-lg p-20 md:p-24 bg-surface shadow-[inset_0_0_0_1px_var(--border-card)]","children":[["$","div",null,{"className":"flex flex-col gap-8","children":["$undefined",["$","h1",null,{"className":"text-h1","children":"Такой страницы нет"}],false,["$","p",null,{"className":"card-description text-body text-secondary","children":"Возможно, ссылка устарела."}]]}],["$","$Lc",null,{"href":"/plan","className":"inline-flex h-[46px] items-center justify-center gap-8 rounded-button text-center text-body-strong transition-[color,background-color,scale] active:scale-[0.97] btn-primary bg-accent px-20 text-on-accent hover:bg-accent-hover w-full","children":["$undefined","К плану"]}]]}]]}]]}],[]]}]}],["$","$Ld",null,{}]]}]}]]}],"p":"$@e","v":null,"s":"$f"},"c":"$Q10"},"h":{"r":["$","$1","h",{"children":[null,["$","$L23",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1, viewport-fit=cover"}]]}],["$","$L25",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$26",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Типы склонения прилагательных, B1 · Stellas"}],["$","meta","1",{"name":"description","content":"Типы склонения прилагательных: разбор темы уровня B1 с примерами и проверкой. Немецкий для русскоязычных."}],["$","meta","2",{"name":"robots","content":"noindex, nofollow"}],["$","link","3",{"rel":"canonical","href":"https://stellasdeutsch-dev.github.io/stellas-demo/guide/view/g-078/"}],["$","meta","4",{"property":"og:title","content":"Типы склонения прилагательных, B1 · Stellas"}],["$","meta","5",{"property":"og:description","content":"Типы склонения прилагательных: разбор темы уровня B1 с примерами и проверкой. Немецкий для русскоязычных."}],["$","meta","6",{"property":"og:url","content":"https://stellasdeutsch-dev.github.io/stellas-demo/guide/view/g-078/"}],["$","meta","7",{"property":"og:image","content":"https://stellasdeutsch-dev.github.io/stellas-demo/og.png"}],["$","meta","8",{"property":"og:image:width","content":"1200"}],["$","meta","9",{"property":"og:image:height","content":"630"}],["$","meta","10",{"property":"og:image:alt","content":"Stellas"}],["$","meta","11",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","12",{"name":"twitter:title","content":"Типы склонения прилагательных, B1 · Stellas"}],["$","meta","13",{"name":"twitter:description","content":"Типы склонения прилагательных: разбор темы уровня B1 с примерами и проверкой. Немецкий для русскоязычных."}],"$L27","$L28","$L29","$L2a","$L2b","$L2c","$L2d"]}]}],null]}],null]}],"p":"$@2e","v":null,"s":"$f"}},"a":"$@2f","u":"$@30","b":"pUqGkLYPXWW9O9GG2Qkfo"}
-31:I[26441,["$2","$3","$4","$5"],"OutletBoundary"]
-33:I[5634,["$2","$3","$4","$5"],"IconMark"]
-1d:["$","script","script-0",{"src":"/stellas-demo/_next/static/chunks/0ze9xb2t81h2h.js","async":true}]
-1e:["$","script","script-1",{"src":"/stellas-demo/_next/static/chunks/0fw9jbqk9x4lr.js","async":true}]
-1f:["$","script","script-2",{"src":"/stellas-demo/_next/static/chunks/2_-62zhylf8_r.js","async":true}]
-20:["$","$L31",null,{"children":["$","$26",null,{"name":"Next.MetadataOutlet","children":"$@32"}]}]
-27:["$","meta","14",{"name":"twitter:image","content":"https://stellasdeutsch-dev.github.io/stellas-demo/og.png"}]
-28:["$","meta","15",{"name":"twitter:image:alt","content":"Stellas"}]
-29:["$","meta","16",{"name":"twitter:image:width","content":"1200"}]
-2a:["$","meta","17",{"name":"twitter:image:height","content":"630"}]
-2b:["$","link","18",{"rel":"icon","href":"/stellas-demo/icon.svg"}]
-2c:["$","link","19",{"rel":"apple-touch-icon","href":"/stellas-demo/apple-touch-icon.png"}]
-2d:["$","$L33","20",{}]
+0:{"t":{"t":{"s":"","h":80,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/stellas-demo/_next/static/chunks/1-g1bichyt2uf.css","precedence":"next"}],["$","link","1",{"rel":"stylesheet","href":"/stellas-demo/_next/static/chunks/1qijfe8r30mhs.css","precedence":"next"}],["$","script","script-0",{"src":"/stellas-demo/_next/static/chunks/009buemm985f7.js","async":true}],["$","script","script-1",{"src":"/stellas-demo/_next/static/chunks/1wogn5k0n_chw.js","async":true}],["$","script","script-2",{"src":"/stellas-demo/_next/static/chunks/3bho5og-je0rk.js","async":true}],["$","script","script-3",{"src":"/stellas-demo/_next/static/chunks/0kupinq3zyggs.js","async":true}]],["$","html",null,{"lang":"ru","data-brand":"stellas","children":["$","body",null,{"children":[["$","$L6",null,{}],["$","$L7",null,{"children":["$","$L8",null,{"parallelRouterKey":"children","error":"$a","errorStyles":[],"errorScripts":[["$","script","script-0",{"src":"/stellas-demo/_next/static/chunks/3zs1iga1tih_5.js","async":true}]],"template":["$","$Lb",null,{}],"notFound":[["$","div",null,{"className":"relative flex min-h-dvh flex-col items-center justify-center gap-16 px-16 py-24","children":[["$","div",null,{"aria-hidden":true,"className":"fixed inset-0 -z-10 bg-(image:--gradient-app)"}],["$","main",null,{"className":"flex w-full max-w-(--grid-narrow) flex-col gap-16","children":[["$","div",null,{"className":"flex flex-wrap items-center justify-between gap-12","children":[["$","span",null,{"className":"flex items-center gap-12","children":[["$","span",null,{"aria-hidden":true,"className":"flex size-[30px] shrink-0 items-center justify-center rounded-sm bg-accent text-small-strong text-on-accent","children":"S"}],["$","span",null,{"className":"text-body-strong","children":"Stellas"}]]}],null]}],["$","section",null,{"className":"flex min-w-0 flex-col gap-12 rounded-lg p-20 md:p-24 bg-surface shadow-[inset_0_0_0_1px_var(--border-card)]","children":[["$","div",null,{"className":"flex flex-col gap-8","children":["$undefined",["$","h1",null,{"className":"text-h1","children":"Такой страницы нет"}],false,["$","p",null,{"className":"card-description text-body text-secondary","children":"Возможно, ссылка устарела."}]]}],["$","$Lc",null,{"href":"/plan","className":"inline-flex h-[46px] items-center justify-center gap-8 rounded-button text-center text-body-strong transition-[color,background-color,scale] active:scale-[0.97] btn-primary bg-accent px-20 text-on-accent hover:bg-accent-hover w-full","children":["$undefined","К плану"]}]]}]]}]]}],[]]}]}],["$","$Ld",null,{}]]}]}]]}],"p":"$@e","v":null,"s":"$f"},"c":"$Q10"},"h":{"r":["$","$1","h",{"children":[null,["$","$L24",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1, viewport-fit=cover"}]]}],["$","$L26",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$27",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Типы склонения прилагательных, B1 · Stellas"}],["$","meta","1",{"name":"description","content":"Типы склонения прилагательных: разбор темы уровня B1 с примерами и проверкой. Немецкий для русскоязычных."}],["$","meta","2",{"name":"robots","content":"noindex, nofollow"}],["$","link","3",{"rel":"canonical","href":"https://stellasdeutsch-dev.github.io/stellas-demo/guide/view/g-078/"}],["$","meta","4",{"property":"og:title","content":"Типы склонения прилагательных, B1 · Stellas"}],["$","meta","5",{"property":"og:description","content":"Типы склонения прилагательных: разбор темы уровня B1 с примерами и проверкой. Немецкий для русскоязычных."}],["$","meta","6",{"property":"og:url","content":"https://stellasdeutsch-dev.github.io/stellas-demo/guide/view/g-078/"}],["$","meta","7",{"property":"og:image","content":"https://stellasdeutsch-dev.github.io/stellas-demo/og.png"}],["$","meta","8",{"property":"og:image:width","content":"1200"}],["$","meta","9",{"property":"og:image:height","content":"630"}],["$","meta","10",{"property":"og:image:alt","content":"Stellas"}],["$","meta","11",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","12",{"name":"twitter:title","content":"Типы склонения прилагательных, B1 · Stellas"}],["$","meta","13",{"name":"twitter:description","content":"Типы склонения прилагательных: разбор темы уровня B1 с примерами и проверкой. Немецкий для русскоязычных."}],"$L28","$L29","$L2a","$L2b","$L2c","$L2d","$L2e"]}]}],null]}],null]}],"p":"$@2f","v":null,"s":"$f"}},"a":"$@30","u":"$@31","b":"Y1rfTOqDI5VDSEKsdzLRI"}
+32:I[26441,["$2","$3","$4","$5"],"OutletBoundary"]
+34:I[5634,["$2","$3","$4","$5"],"IconMark"]
+1e:["$","script","script-0",{"src":"/stellas-demo/_next/static/chunks/3le6brafj52v6.js","async":true}]
+1f:["$","script","script-1",{"src":"/stellas-demo/_next/static/chunks/0fw9jbqk9x4lr.js","async":true}]
+20:["$","script","script-2",{"src":"/stellas-demo/_next/static/chunks/2_-62zhylf8_r.js","async":true}]
+21:["$","$L32",null,{"children":["$","$27",null,{"name":"Next.MetadataOutlet","children":"$@33"}]}]
+28:["$","meta","14",{"name":"twitter:image","content":"https://stellasdeutsch-dev.github.io/stellas-demo/og.png"}]
+29:["$","meta","15",{"name":"twitter:image:alt","content":"Stellas"}]
+2a:["$","meta","16",{"name":"twitter:image:width","content":"1200"}]
+2b:["$","meta","17",{"name":"twitter:image:height","content":"630"}]
+2c:["$","link","18",{"rel":"icon","href":"/stellas-demo/icon.svg"}]
+2d:["$","link","19",{"rel":"apple-touch-icon","href":"/stellas-demo/apple-touch-icon.png"}]
+2e:["$","$L34","20",{}]
 f:300
-32:null
-30:true
+33:null
+31:true
 f:C
-2f:0
+30:0
 16:"$undefined"
 14:"$undefined"
 11:"$undefined"
 e:"$undefined"
-2e:"$undefined"
-21:"$undefined"
+2f:"$undefined"
+22:"$undefined"

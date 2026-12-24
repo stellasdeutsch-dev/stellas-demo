@@ -1,8 +1,8 @@
 1:"$Sreact.fragment"
-2:"/stellas-demo/_next/static/chunks/441en-bm2hag7.js"
-3:"/stellas-demo/_next/static/chunks/34520dfxjv4lw.js"
-4:"/stellas-demo/_next/static/chunks/22p1wzo2m3gdt.js"
-5:"/stellas-demo/_next/static/chunks/235aosi65qgm7.js"
+2:"/stellas-demo/_next/static/chunks/009buemm985f7.js"
+3:"/stellas-demo/_next/static/chunks/1wogn5k0n_chw.js"
+4:"/stellas-demo/_next/static/chunks/3bho5og-je0rk.js"
+5:"/stellas-demo/_next/static/chunks/0kupinq3zyggs.js"
 6:I[32818,["$2","$3","$4","$5"],"TimeTracker"]
 7:I[47168,["$2","$3","$4","$5"],"LiveProvider"]
 8:I[77511,["$2","$3","$4","$5"],"default"]
@@ -11,21 +11,21 @@ a:I[58298,["$2","$3","$4","$5","$9"],"default"]
 b:I[82787,["$2","$3","$4","$5"],"default"]
 c:I[64482,["$2","$3","$4","$5"],""]
 d:I[45844,["$2","$3","$4","$5"],"SiteSearch"]
-18:"/stellas-demo/_next/static/chunks/0ze9xb2t81h2h.js"
+18:"/stellas-demo/_next/static/chunks/3le6brafj52v6.js"
 19:"/stellas-demo/_next/static/chunks/0fw9jbqk9x4lr.js"
 1a:"/stellas-demo/_next/static/chunks/2_-62zhylf8_r.js"
 1b:I[343,["$2","$3","$4","$5","$18","$19","$1a"],"GuideView"]
-22:"ViewportBoundary"
-23:I[26441,["$2","$3","$4","$5"],"$22"]
-24:"MetadataBoundary"
-25:I[26441,["$2","$3","$4","$5"],"$24"]
-26:"$Sreact.suspense"
+23:"ViewportBoundary"
+24:I[26441,["$2","$3","$4","$5"],"$23"]
+25:"MetadataBoundary"
+26:I[26441,["$2","$3","$4","$5"],"$25"]
+27:"$Sreact.suspense"
 :HL["/stellas-demo/_next/static/chunks/1-g1bichyt2uf.css","style"]
-:HL["/stellas-demo/_next/static/chunks/07_lr4c19xzp3.css","style"]
+:HL["/stellas-demo/_next/static/chunks/1qijfe8r30mhs.css","style"]
 f:X
 12:X
 12:C
-1c:T2061,<div class="guide-media"><a href="https://gemini.google.com/share/70580e9173cd" target="_blank" rel="noopener noreferrer">Разбор в чате Gemini</a></div>
+1c:T2164,<div class="guide-media"><a href="https://gemini.google.com/share/70580e9173cd" target="_blank" rel="noopener noreferrer">Разбор в чате Gemini</a></div>
 
 <p>Ты уже знаешь, что есть прилагательные, которые стоят просто так:</p>
 <blockquote>
@@ -169,7 +169,7 @@ f:X
 <li>Bist du <b>____</b> <b>(diese Aufgabe)</b> bereit?</li>
 <li>Sie ist <b>____</b> <b>(die deutsche Sprache)</b> interessiert.</li>
 <li>Die Stadt ist <b>____</b> <b>(ihr Nachtleben)</b> bekannt.</li>
-<li>Die an <b>____</b> <b>(diese Arbeit)</b> gewohnte Person macht es schneller.</li>
+<li>Die an <b>____</b> <b>(diese Arbeit)</b> gewöhnte Person macht es schneller.</li>
 <li>Wir sind <b>____</b> <b>(dich)</b> sehr dankbar.</li>
 </ol>
 <hr>
@@ -200,40 +200,223 @@ f:X
 </ul>
 </li>
 <li><b>an diese Arbeit</b><ul>
-<li><b>Объяснение:</b> Причастие <b>gewohnt</b> (привыкший к чему-то) используется с предлогом <b>an</b>, который в этом случае требует Akkusativ.</li>
+<li><b>Объяснение:</b> Причастие <b>gewöhnt</b> (привыкший к чему-то) используется с предлогом <b>an</b>, который в этом случае требует Akkusativ. Не путайте с gewohnt: там Akkusativ без предлога (diese Arbeit gewohnt).</li>
 </ul>
 </li>
 <li><b>für dich</b><ul>
-<li><b>Объяснение:</b> Прилагательное <b>dankbar</b> всегда используется с предлогом <b>für</b>, который требует Akkusativ.</li>
+<li><b>Объяснение:</b> Прилагательное <b>dankbar</b> используется с предлогом <b>für</b> + Akkusativ: здесь мы благодарны за то, что ты есть. А если благодарят самого человека, нужен Dativ без предлога: Wir sind dir dankbar.</li>
 </ul>
 </li>
 </ol>
-</details>17:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[["$","$L1b",null,{"id":"g-140","guide":{"title":"Прилагательные и причастия с предлогами","kind":"grammar","level":"C1","html":"$1c","materials":[],"meta":"Недели 50–54"},"next":{"title":"Расширенные причастия как определение","href":"/guide/view/g-141"}}],["$L1d","$L1e","$L1f"],"$L20"]}],"p":"$@21","v":null,"s":"$f"}}]]
+</details>1d:T1ad6,<div class="guide-media"><a href="https://gemini.google.com/share/70580e9173cd" target="_blank" rel="noopener noreferrer">Walkthrough in a Gemini chat (in Russian)</a></div>
+
+<p>You already know that some adjectives happily stand on their own:</p>
+<blockquote>
+
+<p>Das Haus ist alt.</p>
+<p>Der Kaffee ist heiß.</p>
+</blockquote>
+
+<p>But there's <b>a special breed of adjectives</b>: they <i>don't go anywhere without a preposition</i>.</p>
+<p>They're like twins, always with a companion: <b>abhängig von</b>, <b>interessiert an</b>, <b>stolz auf</b> and so on.</p>
+<p>Forget the preposition and the meaning falls apart.</p>
+<hr>
+<h2><b>1. Why this matters</b></h2>
+<p>In conversation these pairs give you <b>a clear meaning</b> and <b>natural-sounding German</b>.</p>
+<p><i>„Ich bin interessiert.“</i> is okay, more or less, but a native speaker will say:</p>
+<blockquote>
+
+<p>„Ich bin interessiert an neuen Technologien.“</p>
+<p>And that sounds <b>like German</b>, not like homework.</p>
+</blockquote>
+
+<hr>
+<h3><b>2. Mini table: always together</b></h3>
+<div class="guide-table" tabindex="0" role="region" aria-label="Table"><table>
+<thead>
+<tr>
+<th>Adjective + Präp.</th>
+<th>Case</th>
+<th>Example</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><b>abhängig von</b></td>
+<td>Dat</td>
+<td>Ich bin vom Wetter abhängig.</td>
+</tr>
+<tr>
+<td><b>stolz auf</b></td>
+<td>Akk</td>
+<td>Wir sind stolz auf dich.</td>
+</tr>
+<tr>
+<td><b>interessiert an</b></td>
+<td>Dat</td>
+<td>Er ist an Sprachen interessiert.</td>
+</tr>
+<tr>
+<td><b>bereit zu</b></td>
+<td>Dat</td>
+<td>Sie ist zu allem bereit.</td>
+</tr>
+<tr>
+<td><b>bekannt für</b></td>
+<td>Akk</td>
+<td>Berlin ist bekannt für Currywurst.</td>
+</tr>
+<tr>
+<td><b>zufrieden mit</b></td>
+<td>Dat</td>
+<td>Ich bin mit dem Ergebnis zufrieden.</td>
+</tr>
+</tbody></table></div>
+<p><b>Remember:</b> the preposition is fixed, and the case depends on the preposition. English has pairs like this too (proud of, interested in), just with different prepositions.</p>
+<hr>
+<h3><b>3. How to practice</b></h3>
+<ul>
+<li>Take a list (see below).</li>
+<li>Pick 5 of them.</li>
+<li>Make up <b>personal sentences</b> about yourself.</li>
+<li>Say them out loud 10 times.</li>
+</ul>
+<p>Example:</p>
+<blockquote>
+
+<p>„Ich bin abhängig von gutem Kaffee.“</p>
+<p>„Ich bin <b>stolz auf</b> meinen kleinen Garten.“</p>
+</blockquote>
+
+<hr>
+<h2><b>Participles (Partizipien) with prepositions</b></h2>
+<p>Participles are verbs dressed up as adjectives. There are two kinds:</p>
+<ul>
+<li><b>Partizip I</b> (laufend, singend): the action is in progress.</li>
+<li><b>Partizip II</b> (gelaufen, gesungen): the action is finished.</li>
+</ul>
+<hr>
+<h3><b>4. Partizip I with prepositions</b></h3>
+<p>You use it when something is happening <b>right now</b> or <b>alongside</b> something else.</p>
+<blockquote>
+
+<p>Der lachende Mann trinkt Kaffee. (The laughing man is drinking coffee.)</p>
+<p><b>Die an einer Lösung arbeitende Gruppe</b> findet schnell Ideen.</p>
+</blockquote>
+
+<p>Together with prepositions:</p>
+<blockquote>
+
+<p>Der an einer Lösung arbeitende Mann hat viel Erfahrung.</p>
+<p><i>(The man working on a solution has a lot of experience.)</i></p>
+</blockquote>
+
+<hr>
+<h3><b>5. Partizip II with prepositions</b></h3>
+<p>Here the action is already done. It often describes a result or a state.</p>
+<blockquote>
+
+<p>Die geschlossene Tür blockiert den Weg.</p>
+<p><b>Der von allen bewunderte Schauspieler</b> kommt aus Wien.</p>
+<p><b>Die in Deutschland geborene Schriftstellerin</b> lebt jetzt in Paris.</p>
+</blockquote>
+
+<hr>
+<h3><b>6. Partizipialkonstruktionen</b></h3>
+<p>German loves to pack whole sentences into one compact parcel in front of the noun.</p>
+<p>The longer the construction, the smarter it sounds.</p>
+<blockquote>
+
+<p>Der vor einem Jahr eröffnete Laden boomt.</p>
+<p><i>(The store that opened a year ago is booming.)</i></p>
+</blockquote>
+
+<blockquote>
+
+<p>Die seit Wochen auf das Ergebnis wartenden Studenten werden langsam ungeduldig.</p>
+<p><i>(The students, who have been waiting for the result for weeks, are slowly getting impatient.)</i></p>
+</blockquote>
+
+<p>In everyday speech you can use a <b>Relativsatz</b> instead:</p>
+<blockquote>
+<p>Die Studenten, die seit Wochen auf das Ergebnis warten, …</p>
+</blockquote>
+<hr>
+<h3>Video</h3>
+<div class="guide-media"><a href="https://youtu.be/hSiBwCUvyls?si=L2G6W0aFYwCadiqS" target="_blank" rel="noopener noreferrer">Watch the video on YouTube (in Russian)</a></div>
+
+<h3>Exercise: Complete the sentences with the right preposition and put the noun in brackets into the right case.</h3>
+<ol>
+<li>Wir sind sehr stolz <b>____</b> <b>(unsere Mannschaft)</b>.</li>
+<li>Er ist nicht mehr <b>____</b> <b>(seine Eltern)</b> abhängig.</li>
+<li>Ich bin <b>____</b> <b>(das Ergebnis)</b> zufrieden.</li>
+<li>Bist du <b>____</b> <b>(diese Aufgabe)</b> bereit?</li>
+<li>Sie ist <b>____</b> <b>(die deutsche Sprache)</b> interessiert.</li>
+<li>Die Stadt ist <b>____</b> <b>(ihr Nachtleben)</b> bekannt.</li>
+<li>Die an <b>____</b> <b>(diese Arbeit)</b> gewöhnte Person macht es schneller.</li>
+<li>Wir sind <b>____</b> <b>(dich)</b> sehr dankbar.</li>
+</ol>
+<hr>
+<h3>Answers and explanations</h3><details><summary>Show answers</summary>
+<ol>
+<li><b>auf unsere Mannschaft</b><ul>
+<li><b>Explanation:</b> The adjective <b>stolz</b> always goes with the preposition <b>auf</b>, which takes the Akkusativ here.</li>
+</ul>
+</li>
+<li><b>von seinen Eltern</b><ul>
+<li><b>Explanation:</b> The adjective <b>abhängig</b> always goes with the preposition <b>von</b>, which takes the Dativ.</li>
+</ul>
+</li>
+<li><b>mit dem Ergebnis</b><ul>
+<li><b>Explanation:</b> The adjective <b>zufrieden</b> always goes with the preposition <b>mit</b>, which takes the Dativ.</li>
+</ul>
+</li>
+<li><b>zu dieser Aufgabe</b><ul>
+<li><b>Explanation:</b> The adjective <b>bereit</b> goes with the preposition <b>zu</b>, which takes the Dativ.</li>
+</ul>
+</li>
+<li><b>an der deutschen Sprache</b><ul>
+<li><b>Explanation:</b> The adjective <b>interessiert</b> always goes with the preposition <b>an</b>, which takes the Dativ here.</li>
+</ul>
+</li>
+<li><b>für ihr Nachtleben</b><ul>
+<li><b>Explanation:</b> The adjective <b>bekannt</b> in the sense of “known for something” always goes with the preposition <b>für</b>, which takes the Akkusativ.</li>
+</ul>
+</li>
+<li><b>an diese Arbeit</b><ul>
+<li><b>Explanation:</b> The participle <b>gewöhnt</b> (used to something) goes with the preposition <b>an</b>, which takes the Akkusativ here. Don't mix it up with gewohnt, which takes a plain Akkusativ: diese Arbeit gewohnt.</li>
+</ul>
+</li>
+<li><b>für dich</b><ul>
+<li><b>Explanation:</b> The adjective <b>dankbar</b> goes with the preposition <b>für</b> + Akkusativ: grateful to have you. If you're thanking the person, use the plain Dativ: Wir sind dir dankbar.</li>
+</ul>
+</li>
+</ol>
+</details>17:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[["$","$L1b",null,{"id":"g-140","guide":{"title":"Прилагательные и причастия с предлогами","kind":"grammar","level":"C1","html":"$1c","materials":[],"meta":"Недели 50–54","en":{"title":"Adjectives and participles with prepositions","html":"$1d"}},"next":{"title":"Расширенные причастия как определение","href":"/guide/view/g-141"}}],["$L1e","$L1f","$L20"],"$L21"]}],"p":"$@22","v":null,"s":"$f"}}]]
 15:[["children",{"s":{"n":"id","t":"d","k":"g-140","s":[]},"h":96,"d":{"r":["$","$1","c",{"children":[null,["$","$L8",null,{"parallelRouterKey":"children","template":["$","$Lb",null,{}]}]]}],"p":"$@16","v":"$12","s":"$f"},"c":"$Q17"}]]
 13:[["children",{"s":"view","h":96,"d":{"r":["$","$1","c",{"children":[null,["$","$L8",null,{"parallelRouterKey":"children","template":["$","$Lb",null,{}]}]]}],"p":"$@14","v":"$12","s":"$f"},"c":"$Q15"}]]
 10:[["children",{"s":"guide","h":96,"d":{"r":["$","$1","c",{"children":[null,["$","$L8",null,{"parallelRouterKey":"children","template":["$","$Lb",null,{}]}]]}],"p":"$@11","v":"$12","s":"$f"},"c":"$Q13"}]]
-0:{"t":{"t":{"s":"","h":80,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/stellas-demo/_next/static/chunks/1-g1bichyt2uf.css","precedence":"next"}],["$","link","1",{"rel":"stylesheet","href":"/stellas-demo/_next/static/chunks/07_lr4c19xzp3.css","precedence":"next"}],["$","script","script-0",{"src":"/stellas-demo/_next/static/chunks/441en-bm2hag7.js","async":true}],["$","script","script-1",{"src":"/stellas-demo/_next/static/chunks/34520dfxjv4lw.js","async":true}],["$","script","script-2",{"src":"/stellas-demo/_next/static/chunks/22p1wzo2m3gdt.js","async":true}],["$","script","script-3",{"src":"/stellas-demo/_next/static/chunks/235aosi65qgm7.js","async":true}]],["$","html",null,{"lang":"ru","data-brand":"stellas","children":["$","body",null,{"children":[["$","$L6",null,{}],["$","$L7",null,{"children":["$","$L8",null,{"parallelRouterKey":"children","error":"$a","errorStyles":[],"errorScripts":[["$","script","script-0",{"src":"/stellas-demo/_next/static/chunks/3zs1iga1tih_5.js","async":true}]],"template":["$","$Lb",null,{}],"notFound":[["$","div",null,{"className":"relative flex min-h-dvh flex-col items-center justify-center gap-16 px-16 py-24","children":[["$","div",null,{"aria-hidden":true,"className":"fixed inset-0 -z-10 bg-(image:--gradient-app)"}],["$","main",null,{"className":"flex w-full max-w-(--grid-narrow) flex-col gap-16","children":[["$","div",null,{"className":"flex flex-wrap items-center justify-between gap-12","children":[["$","span",null,{"className":"flex items-center gap-12","children":[["$","span",null,{"aria-hidden":true,"className":"flex size-[30px] shrink-0 items-center justify-center rounded-sm bg-accent text-small-strong text-on-accent","children":"S"}],["$","span",null,{"className":"text-body-strong","children":"Stellas"}]]}],null]}],["$","section",null,{"className":"flex min-w-0 flex-col gap-12 rounded-lg p-20 md:p-24 bg-surface shadow-[inset_0_0_0_1px_var(--border-card)]","children":[["$","div",null,{"className":"flex flex-col gap-8","children":["$undefined",["$","h1",null,{"className":"text-h1","children":"Такой страницы нет"}],false,["$","p",null,{"className":"card-description text-body text-secondary","children":"Возможно, ссылка устарела."}]]}],["$","$Lc",null,{"href":"/plan","className":"inline-flex h-[46px] items-center justify-center gap-8 rounded-button text-center text-body-strong transition-[color,background-color,scale] active:scale-[0.97] btn-primary bg-accent px-20 text-on-accent hover:bg-accent-hover w-full","children":["$undefined","К плану"]}]]}]]}]]}],[]]}]}],["$","$Ld",null,{}]]}]}]]}],"p":"$@e","v":null,"s":"$f"},"c":"$Q10"},"h":{"r":["$","$1","h",{"children":[null,["$","$L23",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1, viewport-fit=cover"}]]}],["$","$L25",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$26",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Прилагательные и причастия с предлогами, C1 · Stellas"}],["$","meta","1",{"name":"description","content":"Прилагательные и причастия с предлогами: разбор темы уровня C1 с примерами и проверкой. Немецкий для русскоязычных."}],["$","meta","2",{"name":"robots","content":"noindex, nofollow"}],["$","link","3",{"rel":"canonical","href":"https://stellasdeutsch-dev.github.io/stellas-demo/guide/view/g-140/"}],["$","meta","4",{"property":"og:title","content":"Прилагательные и причастия с предлогами, C1 · Stellas"}],["$","meta","5",{"property":"og:description","content":"Прилагательные и причастия с предлогами: разбор темы уровня C1 с примерами и проверкой. Немецкий для русскоязычных."}],["$","meta","6",{"property":"og:url","content":"https://stellasdeutsch-dev.github.io/stellas-demo/guide/view/g-140/"}],["$","meta","7",{"property":"og:image","content":"https://stellasdeutsch-dev.github.io/stellas-demo/og.png"}],["$","meta","8",{"property":"og:image:width","content":"1200"}],["$","meta","9",{"property":"og:image:height","content":"630"}],["$","meta","10",{"property":"og:image:alt","content":"Stellas"}],["$","meta","11",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","12",{"name":"twitter:title","content":"Прилагательные и причастия с предлогами, C1 · Stellas"}],["$","meta","13",{"name":"twitter:description","content":"Прилагательные и причастия с предлогами: разбор темы уровня C1 с примерами и проверкой. Немецкий для русскоязычных."}],"$L27","$L28","$L29","$L2a","$L2b","$L2c","$L2d"]}]}],null]}],null]}],"p":"$@2e","v":null,"s":"$f"}},"a":"$@2f","u":"$@30","b":"pUqGkLYPXWW9O9GG2Qkfo"}
-31:I[26441,["$2","$3","$4","$5"],"OutletBoundary"]
-33:I[5634,["$2","$3","$4","$5"],"IconMark"]
-1d:["$","script","script-0",{"src":"/stellas-demo/_next/static/chunks/0ze9xb2t81h2h.js","async":true}]
-1e:["$","script","script-1",{"src":"/stellas-demo/_next/static/chunks/0fw9jbqk9x4lr.js","async":true}]
-1f:["$","script","script-2",{"src":"/stellas-demo/_next/static/chunks/2_-62zhylf8_r.js","async":true}]
-20:["$","$L31",null,{"children":["$","$26",null,{"name":"Next.MetadataOutlet","children":"$@32"}]}]
-27:["$","meta","14",{"name":"twitter:image","content":"https://stellasdeutsch-dev.github.io/stellas-demo/og.png"}]
-28:["$","meta","15",{"name":"twitter:image:alt","content":"Stellas"}]
-29:["$","meta","16",{"name":"twitter:image:width","content":"1200"}]
-2a:["$","meta","17",{"name":"twitter:image:height","content":"630"}]
-2b:["$","link","18",{"rel":"icon","href":"/stellas-demo/icon.svg"}]
-2c:["$","link","19",{"rel":"apple-touch-icon","href":"/stellas-demo/apple-touch-icon.png"}]
-2d:["$","$L33","20",{}]
+0:{"t":{"t":{"s":"","h":80,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/stellas-demo/_next/static/chunks/1-g1bichyt2uf.css","precedence":"next"}],["$","link","1",{"rel":"stylesheet","href":"/stellas-demo/_next/static/chunks/1qijfe8r30mhs.css","precedence":"next"}],["$","script","script-0",{"src":"/stellas-demo/_next/static/chunks/009buemm985f7.js","async":true}],["$","script","script-1",{"src":"/stellas-demo/_next/static/chunks/1wogn5k0n_chw.js","async":true}],["$","script","script-2",{"src":"/stellas-demo/_next/static/chunks/3bho5og-je0rk.js","async":true}],["$","script","script-3",{"src":"/stellas-demo/_next/static/chunks/0kupinq3zyggs.js","async":true}]],["$","html",null,{"lang":"ru","data-brand":"stellas","children":["$","body",null,{"children":[["$","$L6",null,{}],["$","$L7",null,{"children":["$","$L8",null,{"parallelRouterKey":"children","error":"$a","errorStyles":[],"errorScripts":[["$","script","script-0",{"src":"/stellas-demo/_next/static/chunks/3zs1iga1tih_5.js","async":true}]],"template":["$","$Lb",null,{}],"notFound":[["$","div",null,{"className":"relative flex min-h-dvh flex-col items-center justify-center gap-16 px-16 py-24","children":[["$","div",null,{"aria-hidden":true,"className":"fixed inset-0 -z-10 bg-(image:--gradient-app)"}],["$","main",null,{"className":"flex w-full max-w-(--grid-narrow) flex-col gap-16","children":[["$","div",null,{"className":"flex flex-wrap items-center justify-between gap-12","children":[["$","span",null,{"className":"flex items-center gap-12","children":[["$","span",null,{"aria-hidden":true,"className":"flex size-[30px] shrink-0 items-center justify-center rounded-sm bg-accent text-small-strong text-on-accent","children":"S"}],["$","span",null,{"className":"text-body-strong","children":"Stellas"}]]}],null]}],["$","section",null,{"className":"flex min-w-0 flex-col gap-12 rounded-lg p-20 md:p-24 bg-surface shadow-[inset_0_0_0_1px_var(--border-card)]","children":[["$","div",null,{"className":"flex flex-col gap-8","children":["$undefined",["$","h1",null,{"className":"text-h1","children":"Такой страницы нет"}],false,["$","p",null,{"className":"card-description text-body text-secondary","children":"Возможно, ссылка устарела."}]]}],["$","$Lc",null,{"href":"/plan","className":"inline-flex h-[46px] items-center justify-center gap-8 rounded-button text-center text-body-strong transition-[color,background-color,scale] active:scale-[0.97] btn-primary bg-accent px-20 text-on-accent hover:bg-accent-hover w-full","children":["$undefined","К плану"]}]]}]]}]]}],[]]}]}],["$","$Ld",null,{}]]}]}]]}],"p":"$@e","v":null,"s":"$f"},"c":"$Q10"},"h":{"r":["$","$1","h",{"children":[null,["$","$L24",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1, viewport-fit=cover"}]]}],["$","$L26",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$27",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Прилагательные и причастия с предлогами, C1 · Stellas"}],["$","meta","1",{"name":"description","content":"Прилагательные и причастия с предлогами: разбор темы уровня C1 с примерами и проверкой. Немецкий для русскоязычных."}],["$","meta","2",{"name":"robots","content":"noindex, nofollow"}],["$","link","3",{"rel":"canonical","href":"https://stellasdeutsch-dev.github.io/stellas-demo/guide/view/g-140/"}],["$","meta","4",{"property":"og:title","content":"Прилагательные и причастия с предлогами, C1 · Stellas"}],["$","meta","5",{"property":"og:description","content":"Прилагательные и причастия с предлогами: разбор темы уровня C1 с примерами и проверкой. Немецкий для русскоязычных."}],["$","meta","6",{"property":"og:url","content":"https://stellasdeutsch-dev.github.io/stellas-demo/guide/view/g-140/"}],["$","meta","7",{"property":"og:image","content":"https://stellasdeutsch-dev.github.io/stellas-demo/og.png"}],["$","meta","8",{"property":"og:image:width","content":"1200"}],["$","meta","9",{"property":"og:image:height","content":"630"}],["$","meta","10",{"property":"og:image:alt","content":"Stellas"}],["$","meta","11",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","12",{"name":"twitter:title","content":"Прилагательные и причастия с предлогами, C1 · Stellas"}],["$","meta","13",{"name":"twitter:description","content":"Прилагательные и причастия с предлогами: разбор темы уровня C1 с примерами и проверкой. Немецкий для русскоязычных."}],"$L28","$L29","$L2a","$L2b","$L2c","$L2d","$L2e"]}]}],null]}],null]}],"p":"$@2f","v":null,"s":"$f"}},"a":"$@30","u":"$@31","b":"Y1rfTOqDI5VDSEKsdzLRI"}
+32:I[26441,["$2","$3","$4","$5"],"OutletBoundary"]
+34:I[5634,["$2","$3","$4","$5"],"IconMark"]
+1e:["$","script","script-0",{"src":"/stellas-demo/_next/static/chunks/3le6brafj52v6.js","async":true}]
+1f:["$","script","script-1",{"src":"/stellas-demo/_next/static/chunks/0fw9jbqk9x4lr.js","async":true}]
+20:["$","script","script-2",{"src":"/stellas-demo/_next/static/chunks/2_-62zhylf8_r.js","async":true}]
+21:["$","$L32",null,{"children":["$","$27",null,{"name":"Next.MetadataOutlet","children":"$@33"}]}]
+28:["$","meta","14",{"name":"twitter:image","content":"https://stellasdeutsch-dev.github.io/stellas-demo/og.png"}]
+29:["$","meta","15",{"name":"twitter:image:alt","content":"Stellas"}]
+2a:["$","meta","16",{"name":"twitter:image:width","content":"1200"}]
+2b:["$","meta","17",{"name":"twitter:image:height","content":"630"}]
+2c:["$","link","18",{"rel":"icon","href":"/stellas-demo/icon.svg"}]
+2d:["$","link","19",{"rel":"apple-touch-icon","href":"/stellas-demo/apple-touch-icon.png"}]
+2e:["$","$L34","20",{}]
 f:300
-32:null
-30:true
+33:null
+31:true
 f:C
-2f:0
+30:0
 16:"$undefined"
 14:"$undefined"
 11:"$undefined"
 e:"$undefined"
-2e:"$undefined"
-21:"$undefined"
+2f:"$undefined"
+22:"$undefined"

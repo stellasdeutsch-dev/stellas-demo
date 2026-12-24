@@ -1,8 +1,8 @@
 1:"$Sreact.fragment"
-2:"/stellas-demo/_next/static/chunks/441en-bm2hag7.js"
-3:"/stellas-demo/_next/static/chunks/34520dfxjv4lw.js"
-4:"/stellas-demo/_next/static/chunks/22p1wzo2m3gdt.js"
-5:"/stellas-demo/_next/static/chunks/235aosi65qgm7.js"
+2:"/stellas-demo/_next/static/chunks/009buemm985f7.js"
+3:"/stellas-demo/_next/static/chunks/1wogn5k0n_chw.js"
+4:"/stellas-demo/_next/static/chunks/3bho5og-je0rk.js"
+5:"/stellas-demo/_next/static/chunks/0kupinq3zyggs.js"
 6:I[32818,["$2","$3","$4","$5"],"TimeTracker"]
 7:I[47168,["$2","$3","$4","$5"],"LiveProvider"]
 8:I[77511,["$2","$3","$4","$5"],"default"]
@@ -20,25 +20,25 @@ d:I[45844,["$2","$3","$4","$5"],"SiteSearch"]
 1d:"/stellas-demo/_next/static/chunks/2_k8b0b3vhuty.js"
 1e:I[63491,["$2","$3","$4","$5","$1d"],"default"]
 :HL["/stellas-demo/_next/static/chunks/1-g1bichyt2uf.css","style"]
-:HL["/stellas-demo/_next/static/chunks/07_lr4c19xzp3.css","style"]
+:HL["/stellas-demo/_next/static/chunks/1qijfe8r30mhs.css","style"]
 :HC["/",""]
 f:X
-12:[["children",{"s":"__PAGE__","h":512,"d":{"r":["$","$1","c",{"children":["$L13",[["$","script","script-0",{"src":"/stellas-demo/_next/static/chunks/0ze9xb2t81h2h.js","async":true,"nonce":"$undefined"}],["$","script","script-1",{"src":"/stellas-demo/_next/static/chunks/0fw9jbqk9x4lr.js","async":true,"nonce":"$undefined"}],["$","script","script-2",{"src":"/stellas-demo/_next/static/chunks/2_-62zhylf8_r.js","async":true,"nonce":"$undefined"}]],["$","$L14",null,{"children":["$","$15",null,{"name":"Next.MetadataOutlet","children":"$@16"}]}]]}],"p":false,"v":null}}]]
+12:[["children",{"s":"__PAGE__","h":512,"d":{"r":["$","$1","c",{"children":["$L13",[["$","script","script-0",{"src":"/stellas-demo/_next/static/chunks/3le6brafj52v6.js","async":true,"nonce":"$undefined"}],["$","script","script-1",{"src":"/stellas-demo/_next/static/chunks/0fw9jbqk9x4lr.js","async":true,"nonce":"$undefined"}],["$","script","script-2",{"src":"/stellas-demo/_next/static/chunks/2_-62zhylf8_r.js","async":true,"nonce":"$undefined"}]],["$","$L14",null,{"children":["$","$15",null,{"name":"Next.MetadataOutlet","children":"$@16"}]}]]}],"p":false,"v":null}}]]
 11:[["children",{"s":{"n":"id","t":"d","k":"g-148","s":[]},"h":512,"d":{"r":["$","$1","c",{"children":[null,["$","$L8",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$Lb",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":"$f"},"c":"$Q12"}]]
 10:[["children",{"s":"view","h":512,"d":{"r":["$","$1","c",{"children":[null,["$","$L8",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$Lb",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":"$f"},"c":"$Q11"}]]
 e:[["children",{"s":"guide","h":512,"d":{"r":["$","$1","c",{"children":[null,["$","$L8",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$Lb",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":"$f"},"c":"$Q10"}]]
-0:{"P":null,"c":["","guide","view","g-148",""],"q":"","i":false,"t":{"t":{"s":"","h":528,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/stellas-demo/_next/static/chunks/1-g1bichyt2uf.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","link","1",{"rel":"stylesheet","href":"/stellas-demo/_next/static/chunks/07_lr4c19xzp3.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","script","script-0",{"src":"/stellas-demo/_next/static/chunks/441en-bm2hag7.js","async":true,"nonce":"$undefined"}],["$","script","script-1",{"src":"/stellas-demo/_next/static/chunks/34520dfxjv4lw.js","async":true,"nonce":"$undefined"}],["$","script","script-2",{"src":"/stellas-demo/_next/static/chunks/22p1wzo2m3gdt.js","async":true,"nonce":"$undefined"}],["$","script","script-3",{"src":"/stellas-demo/_next/static/chunks/235aosi65qgm7.js","async":true,"nonce":"$undefined"}]],["$","html",null,{"lang":"ru","data-brand":"stellas","children":["$","body",null,{"children":[["$","$L6",null,{}],["$","$L7",null,{"children":["$","$L8",null,{"parallelRouterKey":"children","error":"$a","errorStyles":[],"errorScripts":[["$","script","script-0",{"src":"/stellas-demo/_next/static/chunks/3zs1iga1tih_5.js","async":true,"nonce":"$undefined"}]],"template":["$","$Lb",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[["$","div",null,{"className":"relative flex min-h-dvh flex-col items-center justify-center gap-16 px-16 py-24","children":[["$","div",null,{"aria-hidden":true,"className":"fixed inset-0 -z-10 bg-(image:--gradient-app)"}],["$","main",null,{"className":"flex w-full max-w-(--grid-narrow) flex-col gap-16","children":[["$","div",null,{"className":"flex flex-wrap items-center justify-between gap-12","children":[["$","span",null,{"className":"flex items-center gap-12","children":[["$","span",null,{"aria-hidden":true,"className":"flex size-[30px] shrink-0 items-center justify-center rounded-sm bg-accent text-small-strong text-on-accent","children":"S"}],["$","span",null,{"className":"text-body-strong","children":"Stellas"}]]}],null]}],["$","section",null,{"className":"flex min-w-0 flex-col gap-12 rounded-lg p-20 md:p-24 bg-surface shadow-[inset_0_0_0_1px_var(--border-card)]","children":[["$","div",null,{"className":"flex flex-col gap-8","children":["$undefined",["$","h1",null,{"className":"text-h1","children":"Такой страницы нет"}],false,["$","p",null,{"className":"card-description text-body text-secondary","children":"Возможно, ссылка устарела."}]]}],["$","$Lc",null,{"href":"/plan","className":"inline-flex h-[46px] items-center justify-center gap-8 rounded-button text-center text-body-strong transition-[color,background-color,scale] active:scale-[0.97] btn-primary bg-accent px-20 text-on-accent hover:bg-accent-hover w-full","children":["$undefined","К плану"]}]]}]]}]]}],[]],"forbidden":"$undefined","unauthorized":"$undefined"}]}],["$","$Ld",null,{}]]}]}]]}],"p":false,"v":null},"c":"$Qe"},"h":{"r":["$","$1","h",{"children":[null,["$","$L18",null,{"children":"$L19"}],["$","$L1b",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$15",null,{"name":"Next.Metadata","children":"$L1c"}]}],null]}],null]}],"p":false,"v":null}},"m":"$undefined","G":["$1e",[["$","link","0",{"rel":"stylesheet","href":"/stellas-demo/_next/static/chunks/1-g1bichyt2uf.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","link","1",{"rel":"stylesheet","href":"/stellas-demo/_next/static/chunks/07_lr4c19xzp3.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]]],"S":true,"r":"$undefined","s":"$undefined","a":"$undefined","l":"$undefined","p":"$undefined","d":"$undefined","b":"pUqGkLYPXWW9O9GG2Qkfo"}
-1f:"/stellas-demo/_next/static/chunks/0ze9xb2t81h2h.js"
+0:{"P":null,"c":["","guide","view","g-148",""],"q":"","i":false,"t":{"t":{"s":"","h":528,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/stellas-demo/_next/static/chunks/1-g1bichyt2uf.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","link","1",{"rel":"stylesheet","href":"/stellas-demo/_next/static/chunks/1qijfe8r30mhs.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","script","script-0",{"src":"/stellas-demo/_next/static/chunks/009buemm985f7.js","async":true,"nonce":"$undefined"}],["$","script","script-1",{"src":"/stellas-demo/_next/static/chunks/1wogn5k0n_chw.js","async":true,"nonce":"$undefined"}],["$","script","script-2",{"src":"/stellas-demo/_next/static/chunks/3bho5og-je0rk.js","async":true,"nonce":"$undefined"}],["$","script","script-3",{"src":"/stellas-demo/_next/static/chunks/0kupinq3zyggs.js","async":true,"nonce":"$undefined"}]],["$","html",null,{"lang":"ru","data-brand":"stellas","children":["$","body",null,{"children":[["$","$L6",null,{}],["$","$L7",null,{"children":["$","$L8",null,{"parallelRouterKey":"children","error":"$a","errorStyles":[],"errorScripts":[["$","script","script-0",{"src":"/stellas-demo/_next/static/chunks/3zs1iga1tih_5.js","async":true,"nonce":"$undefined"}]],"template":["$","$Lb",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[["$","div",null,{"className":"relative flex min-h-dvh flex-col items-center justify-center gap-16 px-16 py-24","children":[["$","div",null,{"aria-hidden":true,"className":"fixed inset-0 -z-10 bg-(image:--gradient-app)"}],["$","main",null,{"className":"flex w-full max-w-(--grid-narrow) flex-col gap-16","children":[["$","div",null,{"className":"flex flex-wrap items-center justify-between gap-12","children":[["$","span",null,{"className":"flex items-center gap-12","children":[["$","span",null,{"aria-hidden":true,"className":"flex size-[30px] shrink-0 items-center justify-center rounded-sm bg-accent text-small-strong text-on-accent","children":"S"}],["$","span",null,{"className":"text-body-strong","children":"Stellas"}]]}],null]}],["$","section",null,{"className":"flex min-w-0 flex-col gap-12 rounded-lg p-20 md:p-24 bg-surface shadow-[inset_0_0_0_1px_var(--border-card)]","children":[["$","div",null,{"className":"flex flex-col gap-8","children":["$undefined",["$","h1",null,{"className":"text-h1","children":"Такой страницы нет"}],false,["$","p",null,{"className":"card-description text-body text-secondary","children":"Возможно, ссылка устарела."}]]}],["$","$Lc",null,{"href":"/plan","className":"inline-flex h-[46px] items-center justify-center gap-8 rounded-button text-center text-body-strong transition-[color,background-color,scale] active:scale-[0.97] btn-primary bg-accent px-20 text-on-accent hover:bg-accent-hover w-full","children":["$undefined","К плану"]}]]}]]}]]}],[]],"forbidden":"$undefined","unauthorized":"$undefined"}]}],["$","$Ld",null,{}]]}]}]]}],"p":false,"v":null},"c":"$Qe"},"h":{"r":["$","$1","h",{"children":[null,["$","$L18",null,{"children":"$L19"}],["$","$L1b",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$15",null,{"name":"Next.Metadata","children":"$L1c"}]}],null]}],null]}],"p":false,"v":null}},"m":"$undefined","G":["$1e",[["$","link","0",{"rel":"stylesheet","href":"/stellas-demo/_next/static/chunks/1-g1bichyt2uf.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","link","1",{"rel":"stylesheet","href":"/stellas-demo/_next/static/chunks/1qijfe8r30mhs.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]]],"S":true,"r":"$undefined","s":"$undefined","a":"$undefined","l":"$undefined","p":"$undefined","d":"$undefined","b":"Y1rfTOqDI5VDSEKsdzLRI"}
+1f:"/stellas-demo/_next/static/chunks/3le6brafj52v6.js"
 20:"/stellas-demo/_next/static/chunks/0fw9jbqk9x4lr.js"
 21:"/stellas-demo/_next/static/chunks/2_-62zhylf8_r.js"
 22:I[343,["$2","$3","$4","$5","$1f","$20","$21"],"GuideView"]
 f:C
-23:T194d,<div class="guide-media"><a href="https://gemini.google.com/share/b9d12e5fbe00" target="_blank" rel="noopener noreferrer">Разбор в чате Gemini</a></div>
+23:T19ad,<div class="guide-media"><a href="https://gemini.google.com/share/b9d12e5fbe00" target="_blank" rel="noopener noreferrer">Разбор в чате Gemini</a></div>
 
 <h2>Nachsilben bei Nomen: как по-немецки сказать “абстрактная интеллектуальность”</h2>
 <h2>ismus / -asmus</h2>
 <p><b>Функция</b>: обозначает систему, идеологию, направление, поведение, явление</p>
-<p><b>Часто используются с глагольными или прилагательными корнями. Всегда мужского рода (der).</b></p>
+<p><b>Часто присоединяются к корням существительных и прилагательных. Всегда мужского рода (der).</b></p>
 <p><b>Примеры:</b></p>
 <div class="guide-table" tabindex="0" role="region" aria-label="Таблица"><table>
 <thead>
@@ -214,7 +214,7 @@ f:C
 </tbody></table></div>
 <p><b>Как использовать:</b></p>
 <p>Подходит для делового, юридического и политического контекста</p>
-<p>Часто образует существительные от глаголов: kommentieren → Kommentator</p>
+<p>Обычно образуется от существительных: Million → Millionär. А в Kommentator и Doktor родственный суффикс -(at)or: kommentieren → Kommentator</p>
 <h3>Видео</h3>
 <div class="guide-media"><a href="https://youtu.be/k-9IIDon0pY?si=0dMXKsaUkkb-jNWG" target="_blank" rel="noopener noreferrer">Смотреть видео на YouTube</a></div>
 
@@ -236,8 +236,211 @@ f:C
 <li>dokument → <b>das Dokument</b></li>
 <li>engagieren → <b>das Engagement</b></li>
 </ol>
-</details>13:["$","$L22",null,{"id":"g-148","guide":{"title":"Суффиксы существительных","kind":"grammar","level":"C1","html":"$23","materials":[],"meta":"Недели 55–59"},"next":{"title":"Verbalstil и Nominalstil","href":"/guide/view/g-149"}}]
+</details>24:T1342,<div class="guide-media"><a href="https://gemini.google.com/share/b9d12e5fbe00" target="_blank" rel="noopener noreferrer">Walkthrough in a Gemini chat (in Russian)</a></div>
+
+<h2>Nachsilben bei Nomen: how to sound abstractly intellectual in German</h2>
+<h2>ismus / -asmus</h2>
+<p><b>What it does</b>: names a system, an ideology, a movement, a behavior, a phenomenon</p>
+<p><b>Often attached to noun and adjective stems. Always masculine (der).</b></p>
+<p><b>Examples:</b></p>
+<div class="guide-table" tabindex="0" role="region" aria-label="Table"><table>
+<thead>
+<tr>
+<th>Word</th>
+<th>Meaning</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>der Kapitalismus</td>
+<td>capitalism</td>
+</tr>
+<tr>
+<td>der Realismus</td>
+<td>realism</td>
+</tr>
+<tr>
+<td>der Rassismus</td>
+<td>racism</td>
+</tr>
+<tr>
+<td>der Egoismus</td>
+<td>egoism</td>
+</tr>
+<tr>
+<td>der Alkoholismus</td>
+<td>alcoholism</td>
+</tr>
+</tbody></table></div>
+<p><b>How to use it:</b></p>
+<p>Great in essays, analyses and articles.</p>
+<p>Goes well with verbs like <i>existieren, kritisieren, analysieren, bekämpfen</i></p>
+<hr>
+<h2>ment</h2>
+<p><b>What it does</b>: names the result of an action, a process, a state, a tool</p>
+<p><b>Borrowed from French and Latin. Almost always neuter (das).</b></p>
+<p><b>Examples:</b></p>
+<div class="guide-table" tabindex="0" role="region" aria-label="Table"><table>
+<thead>
+<tr>
+<th>Word</th>
+<th>Meaning</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>das Dokument</td>
+<td>document</td>
+</tr>
+<tr>
+<td>das Instrument</td>
+<td>instrument</td>
+</tr>
+<tr>
+<td>das Argument</td>
+<td>argument</td>
+</tr>
+<tr>
+<td>das Management</td>
+<td>management</td>
+</tr>
+<tr>
+<td>das Engagement</td>
+<td>commitment</td>
+</tr>
+</tbody></table></div>
+<p><b>How to use it:</b></p>
+<p>For formal and business German</p>
+<p>Common in economics, law and culture</p>
+<hr>
+<h2>anz</h2>
+<p><b>What it does</b>: names an abstract quality or state</p>
+<p><b>As a rule, feminine (die).</b></p>
+<p><b>Examples:</b></p>
+<div class="guide-table" tabindex="0" role="region" aria-label="Table"><table>
+<thead>
+<tr>
+<th>Word</th>
+<th>Meaning</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>die Toleranz</td>
+<td>tolerance</td>
+</tr>
+<tr>
+<td>die Distanz</td>
+<td>distance</td>
+</tr>
+<tr>
+<td>die Arroganz</td>
+<td>arrogance</td>
+</tr>
+<tr>
+<td>die Eleganz</td>
+<td>elegance</td>
+</tr>
+<tr>
+<td>die Relevanz</td>
+<td>relevance</td>
+</tr>
+</tbody></table></div>
+<p><b>How to use it:</b></p>
+<p>Common in academic, analytical and psychological vocabulary</p>
+<p>Often paired with an adjective: tolerant → Toleranz</p>
+<hr>
+<h2>enz</h2>
+<p><b>What it does</b>: names an abstract concept, property or quality</p>
+<p><b>Feminine (die). There's often a matching adjective or verb.</b></p>
+<p><b>Examples:</b></p>
+<div class="guide-table" tabindex="0" role="region" aria-label="Table"><table>
+<thead>
+<tr>
+<th>Word</th>
+<th>Meaning</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>die Intelligenz</td>
+<td>intelligence</td>
+</tr>
+<tr>
+<td>die Effizienz</td>
+<td>efficiency</td>
+</tr>
+<tr>
+<td>die Existenz</td>
+<td>existence</td>
+</tr>
+<tr>
+<td>die Frequenz</td>
+<td>frequency</td>
+</tr>
+<tr>
+<td>die Differenz</td>
+<td>difference</td>
+</tr>
+</tbody></table></div>
+<p><b>How to use it:</b></p>
+<p>Common in scientific, philosophical and technical texts</p>
+<p>Good for abstract states and logical concepts</p>
+<hr>
+<h2>ar / -är</h2>
+<p><b>What it does</b>: names professions, roles, titles</p>
+<p><b>Masculine (der) when it names a person, common in business, law and administration.</b></p>
+<p><b>Examples:</b></p>
+<div class="guide-table" tabindex="0" role="region" aria-label="Table"><table>
+<thead>
+<tr>
+<th>Word</th>
+<th>Meaning</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>der Sekretär</td>
+<td>secretary</td>
+</tr>
+<tr>
+<td>der Millionär</td>
+<td>millionaire</td>
+</tr>
+<tr>
+<td>der Kommentator</td>
+<td>commentator</td>
+</tr>
+<tr>
+<td>der Doktor</td>
+<td>doctor</td>
+</tr>
+<tr>
+<td>der Aktionär</td>
+<td>shareholder</td>
+</tr>
+</tbody></table></div>
+<p><b>How to use it:</b></p>
+<p>Fits business, legal and political contexts</p>
+<p>Usually grows out of a noun: Million → Millionär. Kommentator and Doktor belong to the sister suffix -(at)or: kommentieren → Kommentator</p>
+<h3>Video</h3>
+<div class="guide-media"><a href="https://youtu.be/k-9IIDon0pY?si=0dMXKsaUkkb-jNWG" target="_blank" rel="noopener noreferrer">Watch the video on YouTube</a></div>
+
+<h3>Exercise</h3>
+<p>Pick the right <b>Nachsilbe</b> for each word and form the noun.</p>
+<ol>
+<li>tolerant → die ___</li>
+<li>effizient → die ___</li>
+<li>kapital → der ___</li>
+<li>dokument → das ___</li>
+<li>engagieren → das ___</li>
+</ol>
+<hr>
+<h3>Answers</h3><details><summary>Show answers</summary>
+<ol>
+<li>tolerant → <b>die Toleranz</b></li>
+<li>effizient → <b>die Effizienz</b></li>
+<li>kapital → <b>der Kapitalismus</b></li>
+<li>dokument → <b>das Dokument</b></li>
+<li>engagieren → <b>das Engagement</b></li>
+</ol>
+</details>13:["$","$L22",null,{"id":"g-148","guide":{"title":"Суффиксы существительных","kind":"grammar","level":"C1","html":"$23","materials":[],"meta":"Недели 55–59","en":{"title":"Noun suffixes","html":"$24"}},"next":{"title":"Verbalstil и Nominalstil","href":"/guide/view/g-149"}}]
 19:[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1, viewport-fit=cover"}]]
-24:I[5634,["$2","$3","$4","$5"],"IconMark"]
+25:I[5634,["$2","$3","$4","$5"],"IconMark"]
 16:null
-1c:[["$","title","0",{"children":"Суффиксы существительных, C1 · Stellas"}],["$","meta","1",{"name":"description","content":"Суффиксы существительных: разбор темы уровня C1 с примерами и проверкой. Немецкий для русскоязычных."}],["$","meta","2",{"name":"robots","content":"noindex, nofollow"}],["$","link","3",{"rel":"canonical","href":"https://stellasdeutsch-dev.github.io/stellas-demo/guide/view/g-148/"}],["$","meta","4",{"property":"og:title","content":"Суффиксы существительных, C1 · Stellas"}],["$","meta","5",{"property":"og:description","content":"Суффиксы существительных: разбор темы уровня C1 с примерами и проверкой. Немецкий для русскоязычных."}],["$","meta","6",{"property":"og:url","content":"https://stellasdeutsch-dev.github.io/stellas-demo/guide/view/g-148/"}],["$","meta","7",{"property":"og:image","content":"https://stellasdeutsch-dev.github.io/stellas-demo/og.png"}],["$","meta","8",{"property":"og:image:width","content":"1200"}],["$","meta","9",{"property":"og:image:height","content":"630"}],["$","meta","10",{"property":"og:image:alt","content":"Stellas"}],["$","meta","11",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","12",{"name":"twitter:title","content":"Суффиксы существительных, C1 · Stellas"}],["$","meta","13",{"name":"twitter:description","content":"Суффиксы существительных: разбор темы уровня C1 с примерами и проверкой. Немецкий для русскоязычных."}],["$","meta","14",{"name":"twitter:image","content":"https://stellasdeutsch-dev.github.io/stellas-demo/og.png"}],["$","meta","15",{"name":"twitter:image:alt","content":"Stellas"}],["$","meta","16",{"name":"twitter:image:width","content":"1200"}],["$","meta","17",{"name":"twitter:image:height","content":"630"}],["$","link","18",{"rel":"icon","href":"/stellas-demo/icon.svg"}],["$","link","19",{"rel":"apple-touch-icon","href":"/stellas-demo/apple-touch-icon.png"}],["$","$L24","20",{}]]
+1c:[["$","title","0",{"children":"Суффиксы существительных, C1 · Stellas"}],["$","meta","1",{"name":"description","content":"Суффиксы существительных: разбор темы уровня C1 с примерами и проверкой. Немецкий для русскоязычных."}],["$","meta","2",{"name":"robots","content":"noindex, nofollow"}],["$","link","3",{"rel":"canonical","href":"https://stellasdeutsch-dev.github.io/stellas-demo/guide/view/g-148/"}],["$","meta","4",{"property":"og:title","content":"Суффиксы существительных, C1 · Stellas"}],["$","meta","5",{"property":"og:description","content":"Суффиксы существительных: разбор темы уровня C1 с примерами и проверкой. Немецкий для русскоязычных."}],["$","meta","6",{"property":"og:url","content":"https://stellasdeutsch-dev.github.io/stellas-demo/guide/view/g-148/"}],["$","meta","7",{"property":"og:image","content":"https://stellasdeutsch-dev.github.io/stellas-demo/og.png"}],["$","meta","8",{"property":"og:image:width","content":"1200"}],["$","meta","9",{"property":"og:image:height","content":"630"}],["$","meta","10",{"property":"og:image:alt","content":"Stellas"}],["$","meta","11",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","12",{"name":"twitter:title","content":"Суффиксы существительных, C1 · Stellas"}],["$","meta","13",{"name":"twitter:description","content":"Суффиксы существительных: разбор темы уровня C1 с примерами и проверкой. Немецкий для русскоязычных."}],["$","meta","14",{"name":"twitter:image","content":"https://stellasdeutsch-dev.github.io/stellas-demo/og.png"}],["$","meta","15",{"name":"twitter:image:alt","content":"Stellas"}],["$","meta","16",{"name":"twitter:image:width","content":"1200"}],["$","meta","17",{"name":"twitter:image:height","content":"630"}],["$","link","18",{"rel":"icon","href":"/stellas-demo/icon.svg"}],["$","link","19",{"rel":"apple-touch-icon","href":"/stellas-demo/apple-touch-icon.png"}],["$","$L25","20",{}]]

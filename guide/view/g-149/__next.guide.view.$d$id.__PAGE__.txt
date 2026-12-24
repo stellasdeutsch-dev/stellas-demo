@@ -1,8 +1,8 @@
 1:"$Sreact.fragment"
-2:"/stellas-demo/_next/static/chunks/441en-bm2hag7.js"
-3:"/stellas-demo/_next/static/chunks/34520dfxjv4lw.js"
-4:"/stellas-demo/_next/static/chunks/22p1wzo2m3gdt.js"
-5:"/stellas-demo/_next/static/chunks/235aosi65qgm7.js"
+2:"/stellas-demo/_next/static/chunks/009buemm985f7.js"
+3:"/stellas-demo/_next/static/chunks/1wogn5k0n_chw.js"
+4:"/stellas-demo/_next/static/chunks/3bho5og-je0rk.js"
+5:"/stellas-demo/_next/static/chunks/0kupinq3zyggs.js"
 6:I[32818,["$2","$3","$4","$5"],"TimeTracker"]
 7:I[47168,["$2","$3","$4","$5"],"LiveProvider"]
 8:I[77511,["$2","$3","$4","$5"],"default"]
@@ -11,21 +11,21 @@ a:I[58298,["$2","$3","$4","$5","$9"],"default"]
 b:I[82787,["$2","$3","$4","$5"],"default"]
 c:I[64482,["$2","$3","$4","$5"],""]
 d:I[45844,["$2","$3","$4","$5"],"SiteSearch"]
-18:"/stellas-demo/_next/static/chunks/0ze9xb2t81h2h.js"
+18:"/stellas-demo/_next/static/chunks/3le6brafj52v6.js"
 19:"/stellas-demo/_next/static/chunks/0fw9jbqk9x4lr.js"
 1a:"/stellas-demo/_next/static/chunks/2_-62zhylf8_r.js"
 1b:I[343,["$2","$3","$4","$5","$18","$19","$1a"],"GuideView"]
-22:"ViewportBoundary"
-23:I[26441,["$2","$3","$4","$5"],"$22"]
-24:"MetadataBoundary"
-25:I[26441,["$2","$3","$4","$5"],"$24"]
-26:"$Sreact.suspense"
+23:"ViewportBoundary"
+24:I[26441,["$2","$3","$4","$5"],"$23"]
+25:"MetadataBoundary"
+26:I[26441,["$2","$3","$4","$5"],"$25"]
+27:"$Sreact.suspense"
 :HL["/stellas-demo/_next/static/chunks/1-g1bichyt2uf.css","style"]
-:HL["/stellas-demo/_next/static/chunks/07_lr4c19xzp3.css","style"]
+:HL["/stellas-demo/_next/static/chunks/1qijfe8r30mhs.css","style"]
 f:X
 12:X
 12:C
-1c:T1a81,<div class="guide-media"><a href="https://gemini.google.com/share/172e122f912e" target="_blank" rel="noopener noreferrer">Разбор в чате Gemini</a></div>
+1c:T1a63,<div class="guide-media"><a href="https://gemini.google.com/share/172e122f912e" target="_blank" rel="noopener noreferrer">Разбор в чате Gemini</a></div>
 
 <h2>Как “живое” превратить в “официальное”</h2>
 <p><b>Verbalstil → Nominalstil</b>: секретный язык бюрократии и научных статей</p>
@@ -83,8 +83,8 @@ f:X
 <h3>5. <b>Личное местоимение → Притяжательное</b></h3>
 <blockquote>
 
-<p>Verbalstil: Er verfasste am Abend einen Bericht.</p>
-<p>Nominalstil: <i><b>Sein</b></i><i> Bericht wurde am Abend verfasst.</i></p>
+<p>Verbalstil: Er reiste am Abend ab.</p>
+<p>Nominalstil: <i><b>Seine</b></i><i> Abreise am Abend…</i></p>
 </blockquote>
 
 <hr>
@@ -125,7 +125,7 @@ f:X
 <h3>Ответы + объяснения</h3><details><summary>Показать ответы</summary>
 <ol>
 <li><b>Die intensive Vorbereitung der Studenten auf die Prüfung.</b><p>
-<i>Наречие</i> (<b>intensiv</b>) превратили в прилагательное (<b>intensive</b>), глагол <b>vorbereiten</b> → существительное <b>Vorbereitung</b>, объект (<b>Prüfung</b>) стал дополнением с <b>auf</b>.
+<i>Наречие</i> (<b>intensiv</b>) превратили в прилагательное (<b>intensive</b>), глагол <b>vorbereiten</b> → существительное <b>Vorbereitung</b>, а <b>Prüfung</b> сохранила свой предлог <b>auf</b>.
 </p></li>
 <li><b>Die Förderung der Entwicklung neuer Technologien durch die Regierung.</b><p>
 Глагол <b>fördern</b> → существительное <b>Förderung</b>, дополнение (<b>Entwicklung neuer Technologien</b>) в Genitiv, “кто делает” (<b>Regierung</b>) - через <b>durch</b>.
@@ -140,32 +140,147 @@ f:X
 Глагол <b>überprüfen</b> → существительное <b>Überprüfung</b>, объект (<b>Einhaltung der Sicherheitsregeln</b>) превратили в Genitiv, “кто выполняет действие” (<b>Behörden</b>) - через <b>durch</b>.
 </p></li>
 </ol>
-</details>17:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[["$","$L1b",null,{"id":"g-149","guide":{"title":"Verbalstil и Nominalstil","kind":"grammar","level":"C1","html":"$1c","materials":[],"meta":"Недели 55–59"},"next":{"title":"Суффикс -ig у наречий","href":"/guide/view/g-150"}}],["$L1d","$L1e","$L1f"],"$L20"]}],"p":"$@21","v":null,"s":"$f"}}]]
+</details>1d:T15a3,<div class="guide-media"><a href="https://gemini.google.com/share/172e122f912e" target="_blank" rel="noopener noreferrer">Walkthrough in a Gemini chat (in Russian)</a></div>
+
+<h2>How to turn “alive” into “official”</h2>
+<p><b>Verbalstil → Nominalstil</b>: the secret language of bureaucrats and academic papers</p>
+<hr>
+<p>German has two worlds:</p>
+<ul>
+<li><b>Verbalstil</b>: <i>lively, dynamic</i>. Everything revolves around verbs, as in a conversation or a novel.<blockquote>
+<p>Die Teilnehmer diskutierten heftig über das Thema.</p>
+</blockquote>
+</li>
+<li><b>Nominalstil</b>: <i>official, dry</i>. Actions turn into nouns that drag a tail of attributes behind them.<blockquote>
+<p>Die heftige Diskussion der Teilnehmer über das Thema…</p>
+</blockquote>
+</li>
+</ul>
+<p>The second style is a favorite of civil servants, university professors and anyone who writes texts you can only read with a coffee in hand. It makes the language more compact, but also harder to digest.</p>
+<hr>
+<h3>How to turn Verbalstil into Nominalstil</h3>
+<h3>1. <b>Adverb → Adjektiv</b></h3>
+<blockquote>
+
+<p>Verbalstil: Die Teilnehmer diskutierten heftig über das Thema.</p>
+<p>Nominalstil: <i>Die </i><i><b>heftige</b></i><i> Diskussion der Teilnehmer über das Thema…</i></p>
+</blockquote>
+
+<p>The adverb latches onto the noun as an adjective and takes the matching ending.</p>
+<hr>
+<h3>2. <b>Object → Genitivattribut</b></h3>
+<blockquote>
+
+<p>Verbalstil: Die Wissenschaftler analysierten die Ursachen der Krise.</p>
+<p>Nominalstil: <i>Die Analyse </i><i><b>der Ursachen der Krise</b></i><i> durch die Wissenschaftler…</i></p>
+</blockquote>
+
+<p>Classic Nominalstil: the object turns into a genitive attribute.</p>
+<hr>
+<h3>3. <b>von + Dativ instead of a direct object</b></h3>
+<blockquote>
+
+<p>Verbalstil: Man übergab den Bewohnern Lebensmittel.</p>
+<p>Nominalstil: <i>Die Übergabe </i><i><b>von Lebensmitteln an die Bewohner</b></i><i>…</i></p>
+</blockquote>
+
+<p>You need it when the noun has no article to show the genitive. Typical for handing over, receiving and allocating things.</p>
+<hr>
+<h3>4. <b>Verb + Präposition → Nomen + Präposition</b></h3>
+<blockquote>
+
+<p>Verbalstil: Viele Jugendliche träumen von einer besseren Zukunft.</p>
+<p>Nominalstil: <i>Der Traum vieler Jugendlicher </i><i><b>von einer besseren Zukunft</b></i><i>…</i></p>
+</blockquote>
+
+<p>The preposition stays, but now the noun plays the lead.</p>
+<hr>
+<h3>5. <b>Personal pronoun → possessive</b></h3>
+<blockquote>
+
+<p>Verbalstil: Er reiste am Abend ab.</p>
+<p>Nominalstil: <i><b>Seine</b></i><i> Abreise am Abend…</i></p>
+</blockquote>
+
+<hr>
+<h3>6. <b>The doer → durch + Akkusativ</b></h3>
+<blockquote>
+
+<p>Verbalstil: Die Behörden kontrollierten die Einhaltung der Regeln.</p>
+<p>Nominalstil: <i>Die Kontrolle der Einhaltung der Regeln </i><i><b>durch die Behörden</b></i><i>…</i></p>
+</blockquote>
+
+<hr>
+<h3>7. <b>The receiver → für + Akkusativ</b></h3>
+<blockquote>
+
+<p>Verbalstil: Der Arzt erklärte dem Patienten den Behandlungsplan.</p>
+<p>Nominalstil: <i>Die Erklärung des Behandlungsplans </i><i><b>für den Patienten</b></i><i> durch den Arzt…</i></p>
+</blockquote>
+
+<hr>
+<h3>The Nominalstil formula:</h3>
+<p><b>Verb → noun + attributes (Genitiv / Präpositionen) + durch / für / von</b></p>
+<hr>
+<p><b>Warning</b>:</p>
+<p>In conversation Nominalstil sounds like <i>“officialese”</i>, but in formal writing it's your ticket to the world of “serious” texts.</p>
+<h3>Video</h3>
+<div class="guide-media"><a href="https://youtu.be/QkQ9VLWFPdg?si=z6c0or1IGHPMj4kQ" target="_blank" rel="noopener noreferrer">Watch the video on YouTube</a></div>
+
+<h3>Exercise</h3>
+<p>Turn these <b>Verbalstil</b> sentences into <b>Nominalstil</b>.</p>
+<ol>
+<li>Die Studenten bereiteten sich intensiv auf die Prüfung vor.</li>
+<li>Die Regierung fördert die Entwicklung neuer Technologien.</li>
+<li>Man übergab den Opfern warme Kleidung.</li>
+<li>Der Lehrer erklärte den Schülern die Grammatik.</li>
+<li>Die Behörden überprüften die Einhaltung der Sicherheitsregeln.</li>
+</ol>
+<hr>
+<h3>Answers + explanations</h3><details><summary>Show answers</summary>
+<ol>
+<li><b>Die intensive Vorbereitung der Studenten auf die Prüfung.</b><p>
+The <i>adverb</i> (<b>intensiv</b>) became an adjective (<b>intensive</b>), the verb <b>vorbereiten</b> → the noun <b>Vorbereitung</b>, and <b>Prüfung</b> kept its preposition <b>auf</b>.
+</p></li>
+<li><b>Die Förderung der Entwicklung neuer Technologien durch die Regierung.</b><p>
+The verb <b>fördern</b> → the noun <b>Förderung</b>, the object (<b>Entwicklung neuer Technologien</b>) goes into the Genitiv, and the doer (<b>Regierung</b>) comes in with <b>durch</b>.
+</p></li>
+<li><b>Die Übergabe von warmer Kleidung an die Opfer.</b><p>
+The action <b>übergeben</b> became the noun <b>Übergabe</b>, the object became <b>von + Dativ</b>, and the receiver comes in with <b>an</b>.
+</p></li>
+<li><b>Die Erklärung der Grammatik für die Schüler durch den Lehrer.</b><p>
+The verb <b>erklären</b> → the noun <b>Erklärung</b>, the object (<b>Grammatik</b>) went into the Genitiv, the receiver comes in with <b>für</b> and the doer with <b>durch</b>.
+</p></li>
+<li><b>Die Überprüfung der Einhaltung der Sicherheitsregeln durch die Behörden.</b><p>
+The verb <b>überprüfen</b> → the noun <b>Überprüfung</b>, the object (<b>Einhaltung der Sicherheitsregeln</b>) went into the Genitiv, and the doer (<b>Behörden</b>) comes in with <b>durch</b>.
+</p></li>
+</ol>
+</details>17:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[["$","$L1b",null,{"id":"g-149","guide":{"title":"Verbalstil и Nominalstil","kind":"grammar","level":"C1","html":"$1c","materials":[],"meta":"Недели 55–59","en":{"title":"Verbalstil and Nominalstil","html":"$1d"}},"next":{"title":"Суффикс -ig у наречий","href":"/guide/view/g-150"}}],["$L1e","$L1f","$L20"],"$L21"]}],"p":"$@22","v":null,"s":"$f"}}]]
 15:[["children",{"s":{"n":"id","t":"d","k":"g-149","s":[]},"h":96,"d":{"r":["$","$1","c",{"children":[null,["$","$L8",null,{"parallelRouterKey":"children","template":["$","$Lb",null,{}]}]]}],"p":"$@16","v":"$12","s":"$f"},"c":"$Q17"}]]
 13:[["children",{"s":"view","h":96,"d":{"r":["$","$1","c",{"children":[null,["$","$L8",null,{"parallelRouterKey":"children","template":["$","$Lb",null,{}]}]]}],"p":"$@14","v":"$12","s":"$f"},"c":"$Q15"}]]
 10:[["children",{"s":"guide","h":96,"d":{"r":["$","$1","c",{"children":[null,["$","$L8",null,{"parallelRouterKey":"children","template":["$","$Lb",null,{}]}]]}],"p":"$@11","v":"$12","s":"$f"},"c":"$Q13"}]]
-0:{"t":{"t":{"s":"","h":80,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/stellas-demo/_next/static/chunks/1-g1bichyt2uf.css","precedence":"next"}],["$","link","1",{"rel":"stylesheet","href":"/stellas-demo/_next/static/chunks/07_lr4c19xzp3.css","precedence":"next"}],["$","script","script-0",{"src":"/stellas-demo/_next/static/chunks/441en-bm2hag7.js","async":true}],["$","script","script-1",{"src":"/stellas-demo/_next/static/chunks/34520dfxjv4lw.js","async":true}],["$","script","script-2",{"src":"/stellas-demo/_next/static/chunks/22p1wzo2m3gdt.js","async":true}],["$","script","script-3",{"src":"/stellas-demo/_next/static/chunks/235aosi65qgm7.js","async":true}]],["$","html",null,{"lang":"ru","data-brand":"stellas","children":["$","body",null,{"children":[["$","$L6",null,{}],["$","$L7",null,{"children":["$","$L8",null,{"parallelRouterKey":"children","error":"$a","errorStyles":[],"errorScripts":[["$","script","script-0",{"src":"/stellas-demo/_next/static/chunks/3zs1iga1tih_5.js","async":true}]],"template":["$","$Lb",null,{}],"notFound":[["$","div",null,{"className":"relative flex min-h-dvh flex-col items-center justify-center gap-16 px-16 py-24","children":[["$","div",null,{"aria-hidden":true,"className":"fixed inset-0 -z-10 bg-(image:--gradient-app)"}],["$","main",null,{"className":"flex w-full max-w-(--grid-narrow) flex-col gap-16","children":[["$","div",null,{"className":"flex flex-wrap items-center justify-between gap-12","children":[["$","span",null,{"className":"flex items-center gap-12","children":[["$","span",null,{"aria-hidden":true,"className":"flex size-[30px] shrink-0 items-center justify-center rounded-sm bg-accent text-small-strong text-on-accent","children":"S"}],["$","span",null,{"className":"text-body-strong","children":"Stellas"}]]}],null]}],["$","section",null,{"className":"flex min-w-0 flex-col gap-12 rounded-lg p-20 md:p-24 bg-surface shadow-[inset_0_0_0_1px_var(--border-card)]","children":[["$","div",null,{"className":"flex flex-col gap-8","children":["$undefined",["$","h1",null,{"className":"text-h1","children":"Такой страницы нет"}],false,["$","p",null,{"className":"card-description text-body text-secondary","children":"Возможно, ссылка устарела."}]]}],["$","$Lc",null,{"href":"/plan","className":"inline-flex h-[46px] items-center justify-center gap-8 rounded-button text-center text-body-strong transition-[color,background-color,scale] active:scale-[0.97] btn-primary bg-accent px-20 text-on-accent hover:bg-accent-hover w-full","children":["$undefined","К плану"]}]]}]]}]]}],[]]}]}],["$","$Ld",null,{}]]}]}]]}],"p":"$@e","v":null,"s":"$f"},"c":"$Q10"},"h":{"r":["$","$1","h",{"children":[null,["$","$L23",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1, viewport-fit=cover"}]]}],["$","$L25",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$26",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Verbalstil и Nominalstil, C1 · Stellas"}],["$","meta","1",{"name":"description","content":"Verbalstil и Nominalstil: разбор темы уровня C1 с примерами и проверкой. Немецкий для русскоязычных."}],["$","meta","2",{"name":"robots","content":"noindex, nofollow"}],["$","link","3",{"rel":"canonical","href":"https://stellasdeutsch-dev.github.io/stellas-demo/guide/view/g-149/"}],["$","meta","4",{"property":"og:title","content":"Verbalstil и Nominalstil, C1 · Stellas"}],["$","meta","5",{"property":"og:description","content":"Verbalstil и Nominalstil: разбор темы уровня C1 с примерами и проверкой. Немецкий для русскоязычных."}],["$","meta","6",{"property":"og:url","content":"https://stellasdeutsch-dev.github.io/stellas-demo/guide/view/g-149/"}],["$","meta","7",{"property":"og:image","content":"https://stellasdeutsch-dev.github.io/stellas-demo/og.png"}],["$","meta","8",{"property":"og:image:width","content":"1200"}],["$","meta","9",{"property":"og:image:height","content":"630"}],["$","meta","10",{"property":"og:image:alt","content":"Stellas"}],["$","meta","11",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","12",{"name":"twitter:title","content":"Verbalstil и Nominalstil, C1 · Stellas"}],["$","meta","13",{"name":"twitter:description","content":"Verbalstil и Nominalstil: разбор темы уровня C1 с примерами и проверкой. Немецкий для русскоязычных."}],"$L27","$L28","$L29","$L2a","$L2b","$L2c","$L2d"]}]}],null]}],null]}],"p":"$@2e","v":null,"s":"$f"}},"a":"$@2f","u":"$@30","b":"pUqGkLYPXWW9O9GG2Qkfo"}
-31:I[26441,["$2","$3","$4","$5"],"OutletBoundary"]
-33:I[5634,["$2","$3","$4","$5"],"IconMark"]
-1d:["$","script","script-0",{"src":"/stellas-demo/_next/static/chunks/0ze9xb2t81h2h.js","async":true}]
-1e:["$","script","script-1",{"src":"/stellas-demo/_next/static/chunks/0fw9jbqk9x4lr.js","async":true}]
-1f:["$","script","script-2",{"src":"/stellas-demo/_next/static/chunks/2_-62zhylf8_r.js","async":true}]
-20:["$","$L31",null,{"children":["$","$26",null,{"name":"Next.MetadataOutlet","children":"$@32"}]}]
-27:["$","meta","14",{"name":"twitter:image","content":"https://stellasdeutsch-dev.github.io/stellas-demo/og.png"}]
-28:["$","meta","15",{"name":"twitter:image:alt","content":"Stellas"}]
-29:["$","meta","16",{"name":"twitter:image:width","content":"1200"}]
-2a:["$","meta","17",{"name":"twitter:image:height","content":"630"}]
-2b:["$","link","18",{"rel":"icon","href":"/stellas-demo/icon.svg"}]
-2c:["$","link","19",{"rel":"apple-touch-icon","href":"/stellas-demo/apple-touch-icon.png"}]
-2d:["$","$L33","20",{}]
+0:{"t":{"t":{"s":"","h":80,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/stellas-demo/_next/static/chunks/1-g1bichyt2uf.css","precedence":"next"}],["$","link","1",{"rel":"stylesheet","href":"/stellas-demo/_next/static/chunks/1qijfe8r30mhs.css","precedence":"next"}],["$","script","script-0",{"src":"/stellas-demo/_next/static/chunks/009buemm985f7.js","async":true}],["$","script","script-1",{"src":"/stellas-demo/_next/static/chunks/1wogn5k0n_chw.js","async":true}],["$","script","script-2",{"src":"/stellas-demo/_next/static/chunks/3bho5og-je0rk.js","async":true}],["$","script","script-3",{"src":"/stellas-demo/_next/static/chunks/0kupinq3zyggs.js","async":true}]],["$","html",null,{"lang":"ru","data-brand":"stellas","children":["$","body",null,{"children":[["$","$L6",null,{}],["$","$L7",null,{"children":["$","$L8",null,{"parallelRouterKey":"children","error":"$a","errorStyles":[],"errorScripts":[["$","script","script-0",{"src":"/stellas-demo/_next/static/chunks/3zs1iga1tih_5.js","async":true}]],"template":["$","$Lb",null,{}],"notFound":[["$","div",null,{"className":"relative flex min-h-dvh flex-col items-center justify-center gap-16 px-16 py-24","children":[["$","div",null,{"aria-hidden":true,"className":"fixed inset-0 -z-10 bg-(image:--gradient-app)"}],["$","main",null,{"className":"flex w-full max-w-(--grid-narrow) flex-col gap-16","children":[["$","div",null,{"className":"flex flex-wrap items-center justify-between gap-12","children":[["$","span",null,{"className":"flex items-center gap-12","children":[["$","span",null,{"aria-hidden":true,"className":"flex size-[30px] shrink-0 items-center justify-center rounded-sm bg-accent text-small-strong text-on-accent","children":"S"}],["$","span",null,{"className":"text-body-strong","children":"Stellas"}]]}],null]}],["$","section",null,{"className":"flex min-w-0 flex-col gap-12 rounded-lg p-20 md:p-24 bg-surface shadow-[inset_0_0_0_1px_var(--border-card)]","children":[["$","div",null,{"className":"flex flex-col gap-8","children":["$undefined",["$","h1",null,{"className":"text-h1","children":"Такой страницы нет"}],false,["$","p",null,{"className":"card-description text-body text-secondary","children":"Возможно, ссылка устарела."}]]}],["$","$Lc",null,{"href":"/plan","className":"inline-flex h-[46px] items-center justify-center gap-8 rounded-button text-center text-body-strong transition-[color,background-color,scale] active:scale-[0.97] btn-primary bg-accent px-20 text-on-accent hover:bg-accent-hover w-full","children":["$undefined","К плану"]}]]}]]}]]}],[]]}]}],["$","$Ld",null,{}]]}]}]]}],"p":"$@e","v":null,"s":"$f"},"c":"$Q10"},"h":{"r":["$","$1","h",{"children":[null,["$","$L24",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1, viewport-fit=cover"}]]}],["$","$L26",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$27",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Verbalstil и Nominalstil, C1 · Stellas"}],["$","meta","1",{"name":"description","content":"Verbalstil и Nominalstil: разбор темы уровня C1 с примерами и проверкой. Немецкий для русскоязычных."}],["$","meta","2",{"name":"robots","content":"noindex, nofollow"}],["$","link","3",{"rel":"canonical","href":"https://stellasdeutsch-dev.github.io/stellas-demo/guide/view/g-149/"}],["$","meta","4",{"property":"og:title","content":"Verbalstil и Nominalstil, C1 · Stellas"}],["$","meta","5",{"property":"og:description","content":"Verbalstil и Nominalstil: разбор темы уровня C1 с примерами и проверкой. Немецкий для русскоязычных."}],["$","meta","6",{"property":"og:url","content":"https://stellasdeutsch-dev.github.io/stellas-demo/guide/view/g-149/"}],["$","meta","7",{"property":"og:image","content":"https://stellasdeutsch-dev.github.io/stellas-demo/og.png"}],["$","meta","8",{"property":"og:image:width","content":"1200"}],["$","meta","9",{"property":"og:image:height","content":"630"}],["$","meta","10",{"property":"og:image:alt","content":"Stellas"}],["$","meta","11",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","12",{"name":"twitter:title","content":"Verbalstil и Nominalstil, C1 · Stellas"}],["$","meta","13",{"name":"twitter:description","content":"Verbalstil и Nominalstil: разбор темы уровня C1 с примерами и проверкой. Немецкий для русскоязычных."}],"$L28","$L29","$L2a","$L2b","$L2c","$L2d","$L2e"]}]}],null]}],null]}],"p":"$@2f","v":null,"s":"$f"}},"a":"$@30","u":"$@31","b":"Y1rfTOqDI5VDSEKsdzLRI"}
+32:I[26441,["$2","$3","$4","$5"],"OutletBoundary"]
+34:I[5634,["$2","$3","$4","$5"],"IconMark"]
+1e:["$","script","script-0",{"src":"/stellas-demo/_next/static/chunks/3le6brafj52v6.js","async":true}]
+1f:["$","script","script-1",{"src":"/stellas-demo/_next/static/chunks/0fw9jbqk9x4lr.js","async":true}]
+20:["$","script","script-2",{"src":"/stellas-demo/_next/static/chunks/2_-62zhylf8_r.js","async":true}]
+21:["$","$L32",null,{"children":["$","$27",null,{"name":"Next.MetadataOutlet","children":"$@33"}]}]
+28:["$","meta","14",{"name":"twitter:image","content":"https://stellasdeutsch-dev.github.io/stellas-demo/og.png"}]
+29:["$","meta","15",{"name":"twitter:image:alt","content":"Stellas"}]
+2a:["$","meta","16",{"name":"twitter:image:width","content":"1200"}]
+2b:["$","meta","17",{"name":"twitter:image:height","content":"630"}]
+2c:["$","link","18",{"rel":"icon","href":"/stellas-demo/icon.svg"}]
+2d:["$","link","19",{"rel":"apple-touch-icon","href":"/stellas-demo/apple-touch-icon.png"}]
+2e:["$","$L34","20",{}]
 f:300
-32:null
-30:true
+33:null
+31:true
 f:C
-2f:0
+30:0
 16:"$undefined"
 14:"$undefined"
 11:"$undefined"
 e:"$undefined"
-2e:"$undefined"
-21:"$undefined"
+2f:"$undefined"
+22:"$undefined"

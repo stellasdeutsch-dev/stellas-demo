@@ -1,8 +1,8 @@
 1:"$Sreact.fragment"
-2:"/stellas-demo/_next/static/chunks/441en-bm2hag7.js"
-3:"/stellas-demo/_next/static/chunks/34520dfxjv4lw.js"
-4:"/stellas-demo/_next/static/chunks/22p1wzo2m3gdt.js"
-5:"/stellas-demo/_next/static/chunks/235aosi65qgm7.js"
+2:"/stellas-demo/_next/static/chunks/009buemm985f7.js"
+3:"/stellas-demo/_next/static/chunks/1wogn5k0n_chw.js"
+4:"/stellas-demo/_next/static/chunks/3bho5og-je0rk.js"
+5:"/stellas-demo/_next/static/chunks/0kupinq3zyggs.js"
 6:I[32818,["$2","$3","$4","$5"],"TimeTracker"]
 7:I[47168,["$2","$3","$4","$5"],"LiveProvider"]
 8:I[77511,["$2","$3","$4","$5"],"default"]
@@ -11,21 +11,21 @@ a:I[58298,["$2","$3","$4","$5","$9"],"default"]
 b:I[82787,["$2","$3","$4","$5"],"default"]
 c:I[64482,["$2","$3","$4","$5"],""]
 d:I[45844,["$2","$3","$4","$5"],"SiteSearch"]
-18:"/stellas-demo/_next/static/chunks/0ze9xb2t81h2h.js"
+18:"/stellas-demo/_next/static/chunks/3le6brafj52v6.js"
 19:"/stellas-demo/_next/static/chunks/0fw9jbqk9x4lr.js"
 1a:"/stellas-demo/_next/static/chunks/2_-62zhylf8_r.js"
 1b:I[343,["$2","$3","$4","$5","$18","$19","$1a"],"GuideView"]
-22:"ViewportBoundary"
-23:I[26441,["$2","$3","$4","$5"],"$22"]
-24:"MetadataBoundary"
-25:I[26441,["$2","$3","$4","$5"],"$24"]
-26:"$Sreact.suspense"
+23:"ViewportBoundary"
+24:I[26441,["$2","$3","$4","$5"],"$23"]
+25:"MetadataBoundary"
+26:I[26441,["$2","$3","$4","$5"],"$25"]
+27:"$Sreact.suspense"
 :HL["/stellas-demo/_next/static/chunks/1-g1bichyt2uf.css","style"]
-:HL["/stellas-demo/_next/static/chunks/07_lr4c19xzp3.css","style"]
+:HL["/stellas-demo/_next/static/chunks/1qijfe8r30mhs.css","style"]
 f:X
 12:X
 12:C
-1c:T2142,<div class="guide-media"><a href="https://gemini.google.com/share/8250fb354199" target="_blank" rel="noopener noreferrer">Разбор в чате Gemini</a></div>
+1c:T2143,<div class="guide-media"><a href="https://gemini.google.com/share/8250fb354199" target="_blank" rel="noopener noreferrer">Разбор в чате Gemini</a></div>
 
 <p>Классический пассив в немецком это <b>werden + Partizip II</b>.</p>
 <p>Но немцы любят изобретать велосипеды, и часто вместо этого используют <b>bekommen / kriegen + Partizip II</b>.</p>
@@ -90,7 +90,7 @@ f:X
 <ul>
 <li>Звучит <b>живее и понятнее</b> в разговорной речи.</li>
 <li>Подчёркивает, что <b>получатель</b> важнее, чем исполнитель.</li>
-<li>Часто звучит <b>естественнее</b>, чем <i>werden</i>пассив в быту.</li>
+<li>Часто звучит <b>естественнее</b>, чем <i>werden</i>-пассив в быту.</li>
 </ul>
 <hr>
 <h3><b>5. Как запомнить?</b></h3>
@@ -104,10 +104,10 @@ f:X
 <hr>
 <h3>Задание 1. Переведите предложения на немецкий язык, используя конструкцию <b>bekommen + Partizip II</b>.</h3>
 <ol>
-<li>Мне починили велосипед.</li>
-<li>Мы получили счета отправленными.</li>
-<li>Тебе покрасят стены.</li>
-<li>Ей принесут кофе в постель.</li>
+<li>Мне чинят велосипед.</li>
+<li>Нам присылают счета.</li>
+<li>Тебе красят стены.</li>
+<li>Ей приносят кофе в постель.</li>
 <li>Мне завтра доставят посылку.</li>
 </ol>
 <hr>
@@ -165,7 +165,7 @@ f:X
 </li>
 <li><b>Der Text wird von der Lehrerin korrigiert.</b><ul>
 <li><b>Ответ:</b> Замена невозможна.</li>
-<li><b>Объяснение:</b> В этом предложении акцент сделан на исполнителе действия (<b>von der Lehrerin</b>). Конструкция с <b>bekommen</b> используется, когда исполнитель неизвестен или не важен, а важен именно получатель.</li>
+<li><b>Объяснение:</b> В этом предложении назван исполнитель (<b>von der Lehrerin</b>), но нет получателя, поэтому подлежащим при <b>bekommen</b> стать некому. С получателем всё работает, и исполнитель не мешает: Ich bekomme den Text von der Lehrerin korrigiert.</li>
 </ul>
 </li>
 <li><b>Die Aufgabe wird mir erklärt.</b><ul>
@@ -173,32 +173,180 @@ f:X
 <li><b>Объяснение:</b> Как и во втором примере, здесь есть четкий получатель действия (&quot;mir&quot; - мне), поэтому мы можем использовать <b>bekommen-Passiv</b>, чтобы подчеркнуть, что именно я получаю объяснение.</li>
 </ul>
 </li>
-</ol>17:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[["$","$L1b",null,{"id":"g-132","guide":{"title":"Замена пассива с bekommen + Partizip II","kind":"grammar","level":"C1","html":"$1c","materials":[],"meta":"Недели 45–49"},"next":{"title":"Альтернативные формы пассива","href":"/guide/view/g-133"}}],["$L1d","$L1e","$L1f"],"$L20"]}],"p":"$@21","v":null,"s":"$f"}}]]
+</ol>1d:T1884,<div class="guide-media"><a href="https://gemini.google.com/share/8250fb354199" target="_blank" rel="noopener noreferrer">Walkthrough in a Gemini chat (in Russian)</a></div>
+
+<p>The classic German passive is <b>werden + Partizip II</b>.</p>
+<p>But Germans love reinventing the wheel, so they often use <b>bekommen / kriegen + Partizip II</b> instead.</p>
+<p>This isn't just showing off: the construction has its own flavor and its own meaning.</p>
+<hr>
+<h2><b>1. When do you use it?</b></h2>
+<p><b>bekommen + Partizip II</b> = <b>to get something done for you</b>.</p>
+<p>You use it when <b>someone is on the receiving end of the action</b>.</p>
+<p><i>bekommen</i> = more neutral.</p>
+<p><i>kriegen</i> = colloquial.</p>
+<hr>
+<h3><b>2. The pattern</b></h3>
+<div class="guide-callout">
+
+<p><code>Subjekt + bekommen/kriegen + Akkusativobjekt + Partizip II</code></p>
+</div>
+
+<p>or simply:</p>
+<p><b>Someone gets something done for them</b>.</p>
+<hr>
+<h3><b>3. Examples</b></h3>
+<p><b>Regular passive:</b></p>
+<ul>
+<li><i>Der Brief wird zugeschickt.</i><p>
+→ The letter is being sent.
+</p></li>
+</ul>
+<p><b>Passive with </b><i><b>bekommen</b></i><b>:</b></p>
+<ul>
+<li><i>Ich bekomme den Brief zugeschickt.</i><p>
+→ The letter is being sent to me. (Literally: <i>I get the letter sent</i>.)
+</p></li>
+</ul>
+<hr>
+<p><b>Regular passive:</b></p>
+<ul>
+<li><i>Die Fenster werden geputzt.</i><p>
+→ The windows are being cleaned.
+</p></li>
+</ul>
+<p><b>Passive with </b><i><b>bekommen</b></i><b>:</b></p>
+<ul>
+<li><i>Wir bekommen die Fenster geputzt.</i><p>
+→ Our windows are being cleaned for us. (Literally: <i>We get the windows cleaned</i>.)
+</p></li>
+</ul>
+<hr>
+<p><b>Regular passive:</b></p>
+<ul>
+<li><i>Das Auto wird repariert.</i><p>
+→ The car is being repaired.
+</p></li>
+</ul>
+<p><b>Passive with </b><i><b>bekommen</b></i><b>:</b></p>
+<ul>
+<li><i>Er bekommt das Auto repariert.</i><p>
+→ He's getting the car repaired.
+</p></li>
+</ul>
+<hr>
+<h3><b>4. Why is it cooler than the regular passive?</b></h3>
+<ul>
+<li>It sounds <b>livelier and clearer</b> in conversation.</li>
+<li>It shows that the <b>receiver</b> matters more than the doer.</li>
+<li>In everyday talk it often sounds <b>more natural</b> than the <i>werden</i> passive.</li>
+</ul>
+<hr>
+<h3><b>5. How do you remember it?</b></h3>
+<p>Think of it this way: <b>bekommen</b> is about you, not about the action.</p>
+<p>Not “something is being done” but “I'm getting it done for me”.</p>
+<hr>
+<h3>Video</h3>
+<div class="guide-media"><a href="https://youtu.be/fnP9AVSqv1g?si=i55rAIJHsx98FKZg" target="_blank" rel="noopener noreferrer">Watch the video on YouTube (in Russian)</a></div>
+
+<h3>Exercises: replacing the passive with bekommen</h3>
+<hr>
+<h3>Task 1. Translate the sentences into German using <b>bekommen + Partizip II</b>.</h3>
+<ol>
+<li>The bike is being repaired for me.</li>
+<li>The invoices are being sent to us.</li>
+<li>The walls are being painted for you (informal).</li>
+<li>Someone brings her the coffee in bed.</li>
+<li>The package is being delivered to me tomorrow.</li>
+</ol>
+<hr>
+<h3>Task 2. Replace the regular passive (werden + Partizip II) with <b>bekommen + Partizip II</b> where possible. If it isn't possible, explain why.</h3>
+<ol>
+<li>Die Blumen werden gegossen. (The flowers are being watered.)</li>
+<li>Das Buch wird mir zurückgegeben. (The book is being returned to me.)</li>
+<li>Die Prüfung wird bestanden. (The exam is being passed.)</li>
+<li>Der Text wird von der Lehrerin korrigiert. (The text is being corrected by the teacher.)</li>
+<li>Die Aufgabe wird mir erklärt. (The task is being explained to me.)</li>
+</ol>
+<hr>
+<h3>Answers and explanations</h3><details><summary>Show answers</summary>
+<hr>
+</details><h3>Task 1.</h3>
+<ol>
+<li><b>Ich bekomme das Fahrrad repariert.</b> (I'm getting the bike repaired.)<ul>
+<li><b>Explanation:</b> The construction puts you in the spotlight as the one who benefits from the action.</li>
+</ul>
+</li>
+<li><b>Wir bekommen die Rechnungen zugeschickt.</b> (We're getting the invoices sent to us.)<ul>
+<li><b>Explanation:</b> Same thing here: the focus is on us, the people receiving the invoices.</li>
+</ul>
+</li>
+<li><b>Du bekommst die Wände gestrichen.</b> (You're getting the walls painted.)<ul>
+<li><b>Explanation:</b> The sentence sounds livelier and more conversational, with the focus on what you get out of it.</li>
+</ul>
+</li>
+<li><b>Sie bekommt den Kaffee ans Bett gebracht.</b> (She gets the coffee brought to her in bed.)<ul>
+<li><b>Explanation:</b> A normal everyday situation, and the <b>bekommen-Passiv</b> fits right in.</li>
+</ul>
+</li>
+<li><b>Ich bekomme das Paket morgen geliefert.</b> (I'm getting the package delivered tomorrow.)<ul>
+<li><b>Explanation:</b> A perfect example of the construction: you are the one receiving the package.</li>
+</ul>
+</li>
+</ol>
+<hr>
+<h3>Task 2.</h3>
+<ol>
+<li><b>Die Blumen werden gegossen.</b><ul>
+<li><b>Answer:</b> Not possible.</li>
+<li><b>Explanation:</b> The construction with <b>bekommen</b> always needs a receiver. This sentence is about the action itself, and nobody is getting the flowers watered for them.</li>
+</ul>
+</li>
+<li><b>Das Buch wird mir zurückgegeben.</b><ul>
+<li><b>Answer:</b> <b>Ich bekomme das Buch zurückgegeben.</b></li>
+<li><b>Explanation:</b> There's a clear receiver here, “mir” (to me), so the swap is easy: “Ich” moves into first place.</li>
+</ul>
+</li>
+<li><b>Die Prüfung wird bestanden.</b><ul>
+<li><b>Answer:</b> Not possible.</li>
+<li><b>Explanation:</b> There's no receiver. Passing an exam isn't something anyone “gets” done for them.</li>
+</ul>
+</li>
+<li><b>Der Text wird von der Lehrerin korrigiert.</b><ul>
+<li><b>Answer:</b> Not possible.</li>
+<li><b>Explanation:</b> The sentence names the doer (<b>von der Lehrerin</b>) but no receiver, so nobody can become the subject of <b>bekommen</b>. Add a receiver and it works, doer included: Ich bekomme den Text von der Lehrerin korrigiert.</li>
+</ul>
+</li>
+<li><b>Die Aufgabe wird mir erklärt.</b><ul>
+<li><b>Answer:</b> <b>Ich bekomme die Aufgabe erklärt.</b></li>
+<li><b>Explanation:</b> As in the second example, there's a clear receiver (“mir”, to me), so the <b>bekommen-Passiv</b> works and shows that I'm the one getting the explanation.</li>
+</ul>
+</li>
+</ol>17:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[["$","$L1b",null,{"id":"g-132","guide":{"title":"Замена пассива с bekommen + Partizip II","kind":"grammar","level":"C1","html":"$1c","materials":[],"meta":"Недели 45–49","en":{"title":"Bekommen + Partizip II instead of the passive","html":"$1d"}},"next":{"title":"Альтернативные формы пассива","href":"/guide/view/g-133"}}],["$L1e","$L1f","$L20"],"$L21"]}],"p":"$@22","v":null,"s":"$f"}}]]
 15:[["children",{"s":{"n":"id","t":"d","k":"g-132","s":[]},"h":96,"d":{"r":["$","$1","c",{"children":[null,["$","$L8",null,{"parallelRouterKey":"children","template":["$","$Lb",null,{}]}]]}],"p":"$@16","v":"$12","s":"$f"},"c":"$Q17"}]]
 13:[["children",{"s":"view","h":96,"d":{"r":["$","$1","c",{"children":[null,["$","$L8",null,{"parallelRouterKey":"children","template":["$","$Lb",null,{}]}]]}],"p":"$@14","v":"$12","s":"$f"},"c":"$Q15"}]]
 10:[["children",{"s":"guide","h":96,"d":{"r":["$","$1","c",{"children":[null,["$","$L8",null,{"parallelRouterKey":"children","template":["$","$Lb",null,{}]}]]}],"p":"$@11","v":"$12","s":"$f"},"c":"$Q13"}]]
-0:{"t":{"t":{"s":"","h":80,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/stellas-demo/_next/static/chunks/1-g1bichyt2uf.css","precedence":"next"}],["$","link","1",{"rel":"stylesheet","href":"/stellas-demo/_next/static/chunks/07_lr4c19xzp3.css","precedence":"next"}],["$","script","script-0",{"src":"/stellas-demo/_next/static/chunks/441en-bm2hag7.js","async":true}],["$","script","script-1",{"src":"/stellas-demo/_next/static/chunks/34520dfxjv4lw.js","async":true}],["$","script","script-2",{"src":"/stellas-demo/_next/static/chunks/22p1wzo2m3gdt.js","async":true}],["$","script","script-3",{"src":"/stellas-demo/_next/static/chunks/235aosi65qgm7.js","async":true}]],["$","html",null,{"lang":"ru","data-brand":"stellas","children":["$","body",null,{"children":[["$","$L6",null,{}],["$","$L7",null,{"children":["$","$L8",null,{"parallelRouterKey":"children","error":"$a","errorStyles":[],"errorScripts":[["$","script","script-0",{"src":"/stellas-demo/_next/static/chunks/3zs1iga1tih_5.js","async":true}]],"template":["$","$Lb",null,{}],"notFound":[["$","div",null,{"className":"relative flex min-h-dvh flex-col items-center justify-center gap-16 px-16 py-24","children":[["$","div",null,{"aria-hidden":true,"className":"fixed inset-0 -z-10 bg-(image:--gradient-app)"}],["$","main",null,{"className":"flex w-full max-w-(--grid-narrow) flex-col gap-16","children":[["$","div",null,{"className":"flex flex-wrap items-center justify-between gap-12","children":[["$","span",null,{"className":"flex items-center gap-12","children":[["$","span",null,{"aria-hidden":true,"className":"flex size-[30px] shrink-0 items-center justify-center rounded-sm bg-accent text-small-strong text-on-accent","children":"S"}],["$","span",null,{"className":"text-body-strong","children":"Stellas"}]]}],null]}],["$","section",null,{"className":"flex min-w-0 flex-col gap-12 rounded-lg p-20 md:p-24 bg-surface shadow-[inset_0_0_0_1px_var(--border-card)]","children":[["$","div",null,{"className":"flex flex-col gap-8","children":["$undefined",["$","h1",null,{"className":"text-h1","children":"Такой страницы нет"}],false,["$","p",null,{"className":"card-description text-body text-secondary","children":"Возможно, ссылка устарела."}]]}],["$","$Lc",null,{"href":"/plan","className":"inline-flex h-[46px] items-center justify-center gap-8 rounded-button text-center text-body-strong transition-[color,background-color,scale] active:scale-[0.97] btn-primary bg-accent px-20 text-on-accent hover:bg-accent-hover w-full","children":["$undefined","К плану"]}]]}]]}]]}],[]]}]}],["$","$Ld",null,{}]]}]}]]}],"p":"$@e","v":null,"s":"$f"},"c":"$Q10"},"h":{"r":["$","$1","h",{"children":[null,["$","$L23",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1, viewport-fit=cover"}]]}],["$","$L25",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$26",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Замена пассива с bekommen + Partizip II, C1 · Stellas"}],["$","meta","1",{"name":"description","content":"Замена пассива с bekommen + Partizip II: разбор темы уровня C1 с примерами и проверкой. Немецкий для русскоязычных."}],["$","meta","2",{"name":"robots","content":"noindex, nofollow"}],["$","link","3",{"rel":"canonical","href":"https://stellasdeutsch-dev.github.io/stellas-demo/guide/view/g-132/"}],["$","meta","4",{"property":"og:title","content":"Замена пассива с bekommen + Partizip II, C1 · Stellas"}],["$","meta","5",{"property":"og:description","content":"Замена пассива с bekommen + Partizip II: разбор темы уровня C1 с примерами и проверкой. Немецкий для русскоязычных."}],["$","meta","6",{"property":"og:url","content":"https://stellasdeutsch-dev.github.io/stellas-demo/guide/view/g-132/"}],["$","meta","7",{"property":"og:image","content":"https://stellasdeutsch-dev.github.io/stellas-demo/og.png"}],["$","meta","8",{"property":"og:image:width","content":"1200"}],["$","meta","9",{"property":"og:image:height","content":"630"}],["$","meta","10",{"property":"og:image:alt","content":"Stellas"}],["$","meta","11",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","12",{"name":"twitter:title","content":"Замена пассива с bekommen + Partizip II, C1 · Stellas"}],["$","meta","13",{"name":"twitter:description","content":"Замена пассива с bekommen + Partizip II: разбор темы уровня C1 с примерами и проверкой. Немецкий для русскоязычных."}],"$L27","$L28","$L29","$L2a","$L2b","$L2c","$L2d"]}]}],null]}],null]}],"p":"$@2e","v":null,"s":"$f"}},"a":"$@2f","u":"$@30","b":"pUqGkLYPXWW9O9GG2Qkfo"}
-31:I[26441,["$2","$3","$4","$5"],"OutletBoundary"]
-33:I[5634,["$2","$3","$4","$5"],"IconMark"]
-1d:["$","script","script-0",{"src":"/stellas-demo/_next/static/chunks/0ze9xb2t81h2h.js","async":true}]
-1e:["$","script","script-1",{"src":"/stellas-demo/_next/static/chunks/0fw9jbqk9x4lr.js","async":true}]
-1f:["$","script","script-2",{"src":"/stellas-demo/_next/static/chunks/2_-62zhylf8_r.js","async":true}]
-20:["$","$L31",null,{"children":["$","$26",null,{"name":"Next.MetadataOutlet","children":"$@32"}]}]
-27:["$","meta","14",{"name":"twitter:image","content":"https://stellasdeutsch-dev.github.io/stellas-demo/og.png"}]
-28:["$","meta","15",{"name":"twitter:image:alt","content":"Stellas"}]
-29:["$","meta","16",{"name":"twitter:image:width","content":"1200"}]
-2a:["$","meta","17",{"name":"twitter:image:height","content":"630"}]
-2b:["$","link","18",{"rel":"icon","href":"/stellas-demo/icon.svg"}]
-2c:["$","link","19",{"rel":"apple-touch-icon","href":"/stellas-demo/apple-touch-icon.png"}]
-2d:["$","$L33","20",{}]
+0:{"t":{"t":{"s":"","h":80,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/stellas-demo/_next/static/chunks/1-g1bichyt2uf.css","precedence":"next"}],["$","link","1",{"rel":"stylesheet","href":"/stellas-demo/_next/static/chunks/1qijfe8r30mhs.css","precedence":"next"}],["$","script","script-0",{"src":"/stellas-demo/_next/static/chunks/009buemm985f7.js","async":true}],["$","script","script-1",{"src":"/stellas-demo/_next/static/chunks/1wogn5k0n_chw.js","async":true}],["$","script","script-2",{"src":"/stellas-demo/_next/static/chunks/3bho5og-je0rk.js","async":true}],["$","script","script-3",{"src":"/stellas-demo/_next/static/chunks/0kupinq3zyggs.js","async":true}]],["$","html",null,{"lang":"ru","data-brand":"stellas","children":["$","body",null,{"children":[["$","$L6",null,{}],["$","$L7",null,{"children":["$","$L8",null,{"parallelRouterKey":"children","error":"$a","errorStyles":[],"errorScripts":[["$","script","script-0",{"src":"/stellas-demo/_next/static/chunks/3zs1iga1tih_5.js","async":true}]],"template":["$","$Lb",null,{}],"notFound":[["$","div",null,{"className":"relative flex min-h-dvh flex-col items-center justify-center gap-16 px-16 py-24","children":[["$","div",null,{"aria-hidden":true,"className":"fixed inset-0 -z-10 bg-(image:--gradient-app)"}],["$","main",null,{"className":"flex w-full max-w-(--grid-narrow) flex-col gap-16","children":[["$","div",null,{"className":"flex flex-wrap items-center justify-between gap-12","children":[["$","span",null,{"className":"flex items-center gap-12","children":[["$","span",null,{"aria-hidden":true,"className":"flex size-[30px] shrink-0 items-center justify-center rounded-sm bg-accent text-small-strong text-on-accent","children":"S"}],["$","span",null,{"className":"text-body-strong","children":"Stellas"}]]}],null]}],["$","section",null,{"className":"flex min-w-0 flex-col gap-12 rounded-lg p-20 md:p-24 bg-surface shadow-[inset_0_0_0_1px_var(--border-card)]","children":[["$","div",null,{"className":"flex flex-col gap-8","children":["$undefined",["$","h1",null,{"className":"text-h1","children":"Такой страницы нет"}],false,["$","p",null,{"className":"card-description text-body text-secondary","children":"Возможно, ссылка устарела."}]]}],["$","$Lc",null,{"href":"/plan","className":"inline-flex h-[46px] items-center justify-center gap-8 rounded-button text-center text-body-strong transition-[color,background-color,scale] active:scale-[0.97] btn-primary bg-accent px-20 text-on-accent hover:bg-accent-hover w-full","children":["$undefined","К плану"]}]]}]]}]]}],[]]}]}],["$","$Ld",null,{}]]}]}]]}],"p":"$@e","v":null,"s":"$f"},"c":"$Q10"},"h":{"r":["$","$1","h",{"children":[null,["$","$L24",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1, viewport-fit=cover"}]]}],["$","$L26",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$27",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Замена пассива с bekommen + Partizip II, C1 · Stellas"}],["$","meta","1",{"name":"description","content":"Замена пассива с bekommen + Partizip II: разбор темы уровня C1 с примерами и проверкой. Немецкий для русскоязычных."}],["$","meta","2",{"name":"robots","content":"noindex, nofollow"}],["$","link","3",{"rel":"canonical","href":"https://stellasdeutsch-dev.github.io/stellas-demo/guide/view/g-132/"}],["$","meta","4",{"property":"og:title","content":"Замена пассива с bekommen + Partizip II, C1 · Stellas"}],["$","meta","5",{"property":"og:description","content":"Замена пассива с bekommen + Partizip II: разбор темы уровня C1 с примерами и проверкой. Немецкий для русскоязычных."}],["$","meta","6",{"property":"og:url","content":"https://stellasdeutsch-dev.github.io/stellas-demo/guide/view/g-132/"}],["$","meta","7",{"property":"og:image","content":"https://stellasdeutsch-dev.github.io/stellas-demo/og.png"}],["$","meta","8",{"property":"og:image:width","content":"1200"}],["$","meta","9",{"property":"og:image:height","content":"630"}],["$","meta","10",{"property":"og:image:alt","content":"Stellas"}],["$","meta","11",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","12",{"name":"twitter:title","content":"Замена пассива с bekommen + Partizip II, C1 · Stellas"}],["$","meta","13",{"name":"twitter:description","content":"Замена пассива с bekommen + Partizip II: разбор темы уровня C1 с примерами и проверкой. Немецкий для русскоязычных."}],"$L28","$L29","$L2a","$L2b","$L2c","$L2d","$L2e"]}]}],null]}],null]}],"p":"$@2f","v":null,"s":"$f"}},"a":"$@30","u":"$@31","b":"Y1rfTOqDI5VDSEKsdzLRI"}
+32:I[26441,["$2","$3","$4","$5"],"OutletBoundary"]
+34:I[5634,["$2","$3","$4","$5"],"IconMark"]
+1e:["$","script","script-0",{"src":"/stellas-demo/_next/static/chunks/3le6brafj52v6.js","async":true}]
+1f:["$","script","script-1",{"src":"/stellas-demo/_next/static/chunks/0fw9jbqk9x4lr.js","async":true}]
+20:["$","script","script-2",{"src":"/stellas-demo/_next/static/chunks/2_-62zhylf8_r.js","async":true}]
+21:["$","$L32",null,{"children":["$","$27",null,{"name":"Next.MetadataOutlet","children":"$@33"}]}]
+28:["$","meta","14",{"name":"twitter:image","content":"https://stellasdeutsch-dev.github.io/stellas-demo/og.png"}]
+29:["$","meta","15",{"name":"twitter:image:alt","content":"Stellas"}]
+2a:["$","meta","16",{"name":"twitter:image:width","content":"1200"}]
+2b:["$","meta","17",{"name":"twitter:image:height","content":"630"}]
+2c:["$","link","18",{"rel":"icon","href":"/stellas-demo/icon.svg"}]
+2d:["$","link","19",{"rel":"apple-touch-icon","href":"/stellas-demo/apple-touch-icon.png"}]
+2e:["$","$L34","20",{}]
 f:300
-32:null
-30:true
+33:null
+31:true
 f:C
-2f:0
+30:0
 16:"$undefined"
 14:"$undefined"
 11:"$undefined"
 e:"$undefined"
-2e:"$undefined"
-21:"$undefined"
+2f:"$undefined"
+22:"$undefined"

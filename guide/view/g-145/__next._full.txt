@@ -1,8 +1,8 @@
 1:"$Sreact.fragment"
-2:"/stellas-demo/_next/static/chunks/441en-bm2hag7.js"
-3:"/stellas-demo/_next/static/chunks/34520dfxjv4lw.js"
-4:"/stellas-demo/_next/static/chunks/22p1wzo2m3gdt.js"
-5:"/stellas-demo/_next/static/chunks/235aosi65qgm7.js"
+2:"/stellas-demo/_next/static/chunks/009buemm985f7.js"
+3:"/stellas-demo/_next/static/chunks/1wogn5k0n_chw.js"
+4:"/stellas-demo/_next/static/chunks/3bho5og-je0rk.js"
+5:"/stellas-demo/_next/static/chunks/0kupinq3zyggs.js"
 6:I[32818,["$2","$3","$4","$5"],"TimeTracker"]
 7:I[47168,["$2","$3","$4","$5"],"LiveProvider"]
 8:I[77511,["$2","$3","$4","$5"],"default"]
@@ -20,20 +20,20 @@ d:I[45844,["$2","$3","$4","$5"],"SiteSearch"]
 1d:"/stellas-demo/_next/static/chunks/2_k8b0b3vhuty.js"
 1e:I[63491,["$2","$3","$4","$5","$1d"],"default"]
 :HL["/stellas-demo/_next/static/chunks/1-g1bichyt2uf.css","style"]
-:HL["/stellas-demo/_next/static/chunks/07_lr4c19xzp3.css","style"]
+:HL["/stellas-demo/_next/static/chunks/1qijfe8r30mhs.css","style"]
 :HC["/",""]
 f:X
-12:[["children",{"s":"__PAGE__","h":512,"d":{"r":["$","$1","c",{"children":["$L13",[["$","script","script-0",{"src":"/stellas-demo/_next/static/chunks/0ze9xb2t81h2h.js","async":true,"nonce":"$undefined"}],["$","script","script-1",{"src":"/stellas-demo/_next/static/chunks/0fw9jbqk9x4lr.js","async":true,"nonce":"$undefined"}],["$","script","script-2",{"src":"/stellas-demo/_next/static/chunks/2_-62zhylf8_r.js","async":true,"nonce":"$undefined"}]],["$","$L14",null,{"children":["$","$15",null,{"name":"Next.MetadataOutlet","children":"$@16"}]}]]}],"p":false,"v":null}}]]
+12:[["children",{"s":"__PAGE__","h":512,"d":{"r":["$","$1","c",{"children":["$L13",[["$","script","script-0",{"src":"/stellas-demo/_next/static/chunks/3le6brafj52v6.js","async":true,"nonce":"$undefined"}],["$","script","script-1",{"src":"/stellas-demo/_next/static/chunks/0fw9jbqk9x4lr.js","async":true,"nonce":"$undefined"}],["$","script","script-2",{"src":"/stellas-demo/_next/static/chunks/2_-62zhylf8_r.js","async":true,"nonce":"$undefined"}]],["$","$L14",null,{"children":["$","$15",null,{"name":"Next.MetadataOutlet","children":"$@16"}]}]]}],"p":false,"v":null}}]]
 11:[["children",{"s":{"n":"id","t":"d","k":"g-145","s":[]},"h":512,"d":{"r":["$","$1","c",{"children":[null,["$","$L8",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$Lb",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":"$f"},"c":"$Q12"}]]
 10:[["children",{"s":"view","h":512,"d":{"r":["$","$1","c",{"children":[null,["$","$L8",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$Lb",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":"$f"},"c":"$Q11"}]]
 e:[["children",{"s":"guide","h":512,"d":{"r":["$","$1","c",{"children":[null,["$","$L8",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$Lb",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":"$f"},"c":"$Q10"}]]
-0:{"P":null,"c":["","guide","view","g-145",""],"q":"","i":false,"t":{"t":{"s":"","h":528,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/stellas-demo/_next/static/chunks/1-g1bichyt2uf.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","link","1",{"rel":"stylesheet","href":"/stellas-demo/_next/static/chunks/07_lr4c19xzp3.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","script","script-0",{"src":"/stellas-demo/_next/static/chunks/441en-bm2hag7.js","async":true,"nonce":"$undefined"}],["$","script","script-1",{"src":"/stellas-demo/_next/static/chunks/34520dfxjv4lw.js","async":true,"nonce":"$undefined"}],["$","script","script-2",{"src":"/stellas-demo/_next/static/chunks/22p1wzo2m3gdt.js","async":true,"nonce":"$undefined"}],["$","script","script-3",{"src":"/stellas-demo/_next/static/chunks/235aosi65qgm7.js","async":true,"nonce":"$undefined"}]],["$","html",null,{"lang":"ru","data-brand":"stellas","children":["$","body",null,{"children":[["$","$L6",null,{}],["$","$L7",null,{"children":["$","$L8",null,{"parallelRouterKey":"children","error":"$a","errorStyles":[],"errorScripts":[["$","script","script-0",{"src":"/stellas-demo/_next/static/chunks/3zs1iga1tih_5.js","async":true,"nonce":"$undefined"}]],"template":["$","$Lb",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[["$","div",null,{"className":"relative flex min-h-dvh flex-col items-center justify-center gap-16 px-16 py-24","children":[["$","div",null,{"aria-hidden":true,"className":"fixed inset-0 -z-10 bg-(image:--gradient-app)"}],["$","main",null,{"className":"flex w-full max-w-(--grid-narrow) flex-col gap-16","children":[["$","div",null,{"className":"flex flex-wrap items-center justify-between gap-12","children":[["$","span",null,{"className":"flex items-center gap-12","children":[["$","span",null,{"aria-hidden":true,"className":"flex size-[30px] shrink-0 items-center justify-center rounded-sm bg-accent text-small-strong text-on-accent","children":"S"}],["$","span",null,{"className":"text-body-strong","children":"Stellas"}]]}],null]}],["$","section",null,{"className":"flex min-w-0 flex-col gap-12 rounded-lg p-20 md:p-24 bg-surface shadow-[inset_0_0_0_1px_var(--border-card)]","children":[["$","div",null,{"className":"flex flex-col gap-8","children":["$undefined",["$","h1",null,{"className":"text-h1","children":"Такой страницы нет"}],false,["$","p",null,{"className":"card-description text-body text-secondary","children":"Возможно, ссылка устарела."}]]}],["$","$Lc",null,{"href":"/plan","className":"inline-flex h-[46px] items-center justify-center gap-8 rounded-button text-center text-body-strong transition-[color,background-color,scale] active:scale-[0.97] btn-primary bg-accent px-20 text-on-accent hover:bg-accent-hover w-full","children":["$undefined","К плану"]}]]}]]}]]}],[]],"forbidden":"$undefined","unauthorized":"$undefined"}]}],["$","$Ld",null,{}]]}]}]]}],"p":false,"v":null},"c":"$Qe"},"h":{"r":["$","$1","h",{"children":[null,["$","$L18",null,{"children":"$L19"}],["$","$L1b",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$15",null,{"name":"Next.Metadata","children":"$L1c"}]}],null]}],null]}],"p":false,"v":null}},"m":"$undefined","G":["$1e",[["$","link","0",{"rel":"stylesheet","href":"/stellas-demo/_next/static/chunks/1-g1bichyt2uf.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","link","1",{"rel":"stylesheet","href":"/stellas-demo/_next/static/chunks/07_lr4c19xzp3.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]]],"S":true,"r":"$undefined","s":"$undefined","a":"$undefined","l":"$undefined","p":"$undefined","d":"$undefined","b":"pUqGkLYPXWW9O9GG2Qkfo"}
-1f:"/stellas-demo/_next/static/chunks/0ze9xb2t81h2h.js"
+0:{"P":null,"c":["","guide","view","g-145",""],"q":"","i":false,"t":{"t":{"s":"","h":528,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/stellas-demo/_next/static/chunks/1-g1bichyt2uf.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","link","1",{"rel":"stylesheet","href":"/stellas-demo/_next/static/chunks/1qijfe8r30mhs.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","script","script-0",{"src":"/stellas-demo/_next/static/chunks/009buemm985f7.js","async":true,"nonce":"$undefined"}],["$","script","script-1",{"src":"/stellas-demo/_next/static/chunks/1wogn5k0n_chw.js","async":true,"nonce":"$undefined"}],["$","script","script-2",{"src":"/stellas-demo/_next/static/chunks/3bho5og-je0rk.js","async":true,"nonce":"$undefined"}],["$","script","script-3",{"src":"/stellas-demo/_next/static/chunks/0kupinq3zyggs.js","async":true,"nonce":"$undefined"}]],["$","html",null,{"lang":"ru","data-brand":"stellas","children":["$","body",null,{"children":[["$","$L6",null,{}],["$","$L7",null,{"children":["$","$L8",null,{"parallelRouterKey":"children","error":"$a","errorStyles":[],"errorScripts":[["$","script","script-0",{"src":"/stellas-demo/_next/static/chunks/3zs1iga1tih_5.js","async":true,"nonce":"$undefined"}]],"template":["$","$Lb",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[["$","div",null,{"className":"relative flex min-h-dvh flex-col items-center justify-center gap-16 px-16 py-24","children":[["$","div",null,{"aria-hidden":true,"className":"fixed inset-0 -z-10 bg-(image:--gradient-app)"}],["$","main",null,{"className":"flex w-full max-w-(--grid-narrow) flex-col gap-16","children":[["$","div",null,{"className":"flex flex-wrap items-center justify-between gap-12","children":[["$","span",null,{"className":"flex items-center gap-12","children":[["$","span",null,{"aria-hidden":true,"className":"flex size-[30px] shrink-0 items-center justify-center rounded-sm bg-accent text-small-strong text-on-accent","children":"S"}],["$","span",null,{"className":"text-body-strong","children":"Stellas"}]]}],null]}],["$","section",null,{"className":"flex min-w-0 flex-col gap-12 rounded-lg p-20 md:p-24 bg-surface shadow-[inset_0_0_0_1px_var(--border-card)]","children":[["$","div",null,{"className":"flex flex-col gap-8","children":["$undefined",["$","h1",null,{"className":"text-h1","children":"Такой страницы нет"}],false,["$","p",null,{"className":"card-description text-body text-secondary","children":"Возможно, ссылка устарела."}]]}],["$","$Lc",null,{"href":"/plan","className":"inline-flex h-[46px] items-center justify-center gap-8 rounded-button text-center text-body-strong transition-[color,background-color,scale] active:scale-[0.97] btn-primary bg-accent px-20 text-on-accent hover:bg-accent-hover w-full","children":["$undefined","К плану"]}]]}]]}]]}],[]],"forbidden":"$undefined","unauthorized":"$undefined"}]}],["$","$Ld",null,{}]]}]}]]}],"p":false,"v":null},"c":"$Qe"},"h":{"r":["$","$1","h",{"children":[null,["$","$L18",null,{"children":"$L19"}],["$","$L1b",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$15",null,{"name":"Next.Metadata","children":"$L1c"}]}],null]}],null]}],"p":false,"v":null}},"m":"$undefined","G":["$1e",[["$","link","0",{"rel":"stylesheet","href":"/stellas-demo/_next/static/chunks/1-g1bichyt2uf.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","link","1",{"rel":"stylesheet","href":"/stellas-demo/_next/static/chunks/1qijfe8r30mhs.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]]],"S":true,"r":"$undefined","s":"$undefined","a":"$undefined","l":"$undefined","p":"$undefined","d":"$undefined","b":"Y1rfTOqDI5VDSEKsdzLRI"}
+1f:"/stellas-demo/_next/static/chunks/3le6brafj52v6.js"
 20:"/stellas-demo/_next/static/chunks/0fw9jbqk9x4lr.js"
 21:"/stellas-demo/_next/static/chunks/2_-62zhylf8_r.js"
 22:I[343,["$2","$3","$4","$5","$1f","$20","$21"],"GuideView"]
 f:C
-23:T1796,<div class="guide-media"><a href="https://gemini.google.com/share/86340b55f4c6" target="_blank" rel="noopener noreferrer">Разбор в чате Gemini</a></div>
+23:T17aa,<div class="guide-media"><a href="https://gemini.google.com/share/86340b55f4c6" target="_blank" rel="noopener noreferrer">Разбор в чате Gemini</a></div>
 
 <h2>Präzisierende Verbindungsadverbien: когда нужно сказать точнее</h2>
 <blockquote>
@@ -57,7 +57,7 @@ f:C
 <h3>1. <b>beziehungsweise</b> - точнее говоря / или же</h3>
 <p>Используется, когда нужно <b>исправить</b>, <b>уточнить</b> или <b>расширить</b> предыдущее слово.</p>
 <p><b>Пример:</b></p>
-<p>Wir fahren mit meinem Bruder, <b>beziehungsweise</b> mit meinem Stiefbruder.</p>
+<p>Wir fahren mit meinem Bruder <b>beziehungsweise</b> mit meinem Stiefbruder.</p>
 <p>→ <i>Мы едем с моим братом: точнее, с моим сводным братом.</i></p>
 <p><i>Часто переводится как “или, точнее”, “а именно”, “соответственно”.</i></p>
 <hr>
@@ -67,14 +67,14 @@ f:C
 <p>Die Erwachsenen, respektive die Eltern, tragen die Verantwortung.</p>
 <p>→ <i>Взрослые, то есть родители, несут ответственность.</i></p>
 <p>Или:</p>
-<p>Die Tickets kosten 15 und 10 Euro, <b>respektive</b> für Erwachsene und Kinder.</p>
+<p>Die Tickets kosten für Erwachsene und Kinder 15 <b>respektive</b> 10 Euro.</p>
 <p>→ <i>Билеты стоят 15 и 10 евро: соответственно для взрослых и детей.</i></p>
 <p>Часто используется в формальной письменной речи.</p>
 <hr>
 <h3>3. <b>und zwar</b>: а именно / точнее</h3>
 <p>Это король уточнений. Сразу после общей фразы добавляет <b>ударную конкретику</b>.</p>
 <p><b>Пример:</b></p>
-<p>Wir haben ein Problem: <b>und zwar</b> ein großes.</p>
+<p>Wir haben ein Problem, <b>und zwar</b> ein großes.</p>
 <p>→ <i>У нас проблема, и притом большая.</i></p>
 <p><b>Формула:</b></p>
 <blockquote>
@@ -100,11 +100,11 @@ f:C
 </thead>
 <tbody><tr>
 <td><b>beziehungsweise</b></td>
-<td>X, beziehungsweise Y. (точнее, Y)</td>
+<td>X beziehungsweise Y. (точнее, Y)</td>
 </tr>
 <tr>
 <td><b>respektive</b></td>
-<td>A, B, respektive C, D. (A=C, B=D)</td>
+<td>A und B: C respektive D. (A=C, B=D)</td>
 </tr>
 <tr>
 <td><b>und zwar</b></td>
@@ -131,13 +131,116 @@ f:C
 <hr>
 <h3>Ответы</h3><details><summary>Показать ответы</summary>
 <ol>
-<li>Wir fahren nach Italien, <b>beziehungsweise</b> nach Rom. <i>(точнее говоря)</i></li>
+<li>Wir fahren nach Italien <b>beziehungsweise</b> nach Rom. <i>(точнее говоря; und zwar тоже подходит)</i></li>
 <li>Das ist kein Problem, <b>vielmehr</b> ein Vorteil. <i>(наоборот)</i></li>
 <li>Ich habe ein Haustier, <b>und zwar</b> eine Katze. <i>(а именно)</i></li>
-<li>Die Preise sind 50 Euro und 30 Euro, <b>respektive</b> für Erwachsene und Kinder. <i>(соответственно)</i></li>
+<li>Die Preise für Erwachsene und Kinder sind 50 <b>respektive</b> 30 Euro. <i>(соответственно)</i></li>
 </ol>
-</details>13:["$","$L22",null,{"id":"g-145","guide":{"title":"Уточняющие соединительные наречия","kind":"grammar","level":"C1","html":"$23","materials":[],"meta":"Недели 55–59"},"next":{"title":"Modalpartikeln","href":"/guide/view/g-146"}}]
+</details>24:T1291,<div class="guide-media"><a href="https://gemini.google.com/share/86340b55f4c6" target="_blank" rel="noopener noreferrer">Walkthrough in a Gemini chat (in Russian)</a></div>
+
+<h2>Präzisierende Verbindungsadverbien: for when you need to be more exact</h2>
+<blockquote>
+
+<p>First you say something general.</p>
+<p>Then you drop in <b>und zwar</b>… and your opponent is out of arguments.</p>
+<p>That's how <b>clarifying linking adverbs</b> work. No filler. No “um...”. Just facts.</p>
+</blockquote>
+
+<hr>
+<h3>What are they, anyway?</h3>
+<p><b>Präzisierende Verbindungsadverbien</b> are adverbs that:</p>
+<ul>
+<li><b>clarify</b> or <b>rephrase</b> what was just said;</li>
+<li><b>pin down</b> or <b>narrow</b> the information;</li>
+<li>usually <b>introduce the second part of the sentence</b> and give the exact explanation;</li>
+<li>belong to written and formal German, but also work in speech as a rhetorical weapon</li>
+</ul>
+<hr>
+<h3>The TOP 4 Präzisierende Verbindungsadverbien:</h3>
+<h3>1. <b>beziehungsweise</b>: or rather / or</h3>
+<p>Use it to <b>correct</b>, <b>clarify</b> or <b>expand</b> the word before it.</p>
+<p><b>Example:</b></p>
+<p>Wir fahren mit meinem Bruder <b>beziehungsweise</b> mit meinem Stiefbruder.</p>
+<p>→ <i>We're going with my brother, or rather, my stepbrother.</i></p>
+<p><i>Usually translated as “or rather”, “or more precisely”, “respectively”.</i></p>
+<hr>
+<h3>2. <b>respektive</b>: or rather / respectively</h3>
+<p>→ A formal twin of beziehungsweise. It can also show that <b>one thing belongs to one</b> and the other to the other.</p>
+<p><b>Example:</b></p>
+<p>Die Erwachsenen, respektive die Eltern, tragen die Verantwortung.</p>
+<p>→ <i>The adults, or more precisely the parents, are responsible.</i></p>
+<p>Or:</p>
+<p>Die Tickets kosten für Erwachsene und Kinder 15 <b>respektive</b> 10 Euro.</p>
+<p>→ <i>Tickets cost 15 and 10 euros for adults and children respectively.</i></p>
+<p>Common in formal writing. Careful, it doesn't sit where “respectively” does: it goes between the two items.</p>
+<hr>
+<h3>3. <b>und zwar</b>: namely / to be exact</h3>
+<p>The king of precision. Right after a general statement it adds <b>the punchy detail</b>.</p>
+<p><b>Example:</b></p>
+<p>Wir haben ein Problem, <b>und zwar</b> ein großes.</p>
+<p>→ <i>We have a problem, and a big one.</i></p>
+<p><b>Formula:</b></p>
+<blockquote>
+<p>[General statement]. Und zwar + [detail].</p>
+</blockquote>
+<p><b>Example:</b></p>
+<p>Ich habe etwas Neues gelernt. <b>Und zwar</b>, wie man irreale Folgesätze bildet.</p>
+<p>→ <i>I learned something new. Namely, how to form unreal result clauses.</i></p>
+<hr>
+<h3>4. <b>vielmehr</b>: rather / on the contrary</h3>
+<p>For when you need to <b>refute</b> or <b>correct</b> what was said. A gentle “not that, but this”.</p>
+<p><b>Example:</b></p>
+<p>Das ist kein Rückschritt, <b>vielmehr</b> ein Fortschritt.</p>
+<p>→ <i>It's not a step back, but rather a step forward.</i></p>
+<hr>
+<h3>Formulas and patterns</h3>
+<div class="guide-table" tabindex="0" role="region" aria-label="Table"><table>
+<thead>
+<tr>
+<th>Adverb</th>
+<th>How to use it</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><b>beziehungsweise</b></td>
+<td>X beziehungsweise Y. (or rather, Y)</td>
+</tr>
+<tr>
+<td><b>respektive</b></td>
+<td>A und B: C respektive D. (A=C, B=D)</td>
+</tr>
+<tr>
+<td><b>und zwar</b></td>
+<td>Hauptsatz. Und zwar + Ergänzung.</td>
+</tr>
+<tr>
+<td><b>vielmehr</b></td>
+<td>Aussage 1. Vielmehr + Gegenteil / Korrektur.</td>
+</tr>
+</tbody></table></div>
+<h3>Video</h3>
+<div class="guide-media"><a href="https://youtu.be/1m85AuvB7os?si=C8pxX1QfZ0uqBa00" target="_blank" rel="noopener noreferrer">Watch the video on YouTube (in Russian)</a></div>
+
+<h3>Exercise: Präzisierende Verbindungsadverbien</h3>
+<p><b>Task:</b> Connect the sentences with the right <b>Präzisierende Verbindungsadverb</b> from the list (use each one once):</p>
+<p>(<b>beziehungsweise, respektive, und zwar, vielmehr</b>)</p>
+<p>Keep the word order correct.</p>
+<ol>
+<li>Wir fahren nach Italien. Wir fahren nach Rom.</li>
+<li>Das ist kein Problem. On the contrary, it's an advantage.</li>
+<li>Ich habe ein Haustier. It's a cat.</li>
+<li>Die Preise sind 50 Euro und 30 Euro. The first is for adults, the second for children.</li>
+</ol>
+<hr>
+<h3>Answers</h3><details><summary>Show answers</summary>
+<ol>
+<li>Wir fahren nach Italien <b>beziehungsweise</b> nach Rom. <i>(or more precisely; “und zwar” works here too)</i></li>
+<li>Das ist kein Problem, <b>vielmehr</b> ein Vorteil. <i>(on the contrary)</i></li>
+<li>Ich habe ein Haustier, <b>und zwar</b> eine Katze. <i>(namely)</i></li>
+<li>Die Preise für Erwachsene und Kinder sind 50 <b>respektive</b> 30 Euro. <i>(respectively)</i></li>
+</ol>
+</details>13:["$","$L22",null,{"id":"g-145","guide":{"title":"Уточняющие соединительные наречия","kind":"grammar","level":"C1","html":"$23","materials":[],"meta":"Недели 55–59","en":{"title":"Linking adverbs that clarify","html":"$24"}},"next":{"title":"Modalpartikeln","href":"/guide/view/g-146"}}]
 19:[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1, viewport-fit=cover"}]]
-24:I[5634,["$2","$3","$4","$5"],"IconMark"]
+25:I[5634,["$2","$3","$4","$5"],"IconMark"]
 16:null
-1c:[["$","title","0",{"children":"Уточняющие соединительные наречия, C1 · Stellas"}],["$","meta","1",{"name":"description","content":"Уточняющие соединительные наречия: разбор темы уровня C1 с примерами и проверкой. Немецкий для русскоязычных."}],["$","meta","2",{"name":"robots","content":"noindex, nofollow"}],["$","link","3",{"rel":"canonical","href":"https://stellasdeutsch-dev.github.io/stellas-demo/guide/view/g-145/"}],["$","meta","4",{"property":"og:title","content":"Уточняющие соединительные наречия, C1 · Stellas"}],["$","meta","5",{"property":"og:description","content":"Уточняющие соединительные наречия: разбор темы уровня C1 с примерами и проверкой. Немецкий для русскоязычных."}],["$","meta","6",{"property":"og:url","content":"https://stellasdeutsch-dev.github.io/stellas-demo/guide/view/g-145/"}],["$","meta","7",{"property":"og:image","content":"https://stellasdeutsch-dev.github.io/stellas-demo/og.png"}],["$","meta","8",{"property":"og:image:width","content":"1200"}],["$","meta","9",{"property":"og:image:height","content":"630"}],["$","meta","10",{"property":"og:image:alt","content":"Stellas"}],["$","meta","11",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","12",{"name":"twitter:title","content":"Уточняющие соединительные наречия, C1 · Stellas"}],["$","meta","13",{"name":"twitter:description","content":"Уточняющие соединительные наречия: разбор темы уровня C1 с примерами и проверкой. Немецкий для русскоязычных."}],["$","meta","14",{"name":"twitter:image","content":"https://stellasdeutsch-dev.github.io/stellas-demo/og.png"}],["$","meta","15",{"name":"twitter:image:alt","content":"Stellas"}],["$","meta","16",{"name":"twitter:image:width","content":"1200"}],["$","meta","17",{"name":"twitter:image:height","content":"630"}],["$","link","18",{"rel":"icon","href":"/stellas-demo/icon.svg"}],["$","link","19",{"rel":"apple-touch-icon","href":"/stellas-demo/apple-touch-icon.png"}],["$","$L24","20",{}]]
+1c:[["$","title","0",{"children":"Уточняющие соединительные наречия, C1 · Stellas"}],["$","meta","1",{"name":"description","content":"Уточняющие соединительные наречия: разбор темы уровня C1 с примерами и проверкой. Немецкий для русскоязычных."}],["$","meta","2",{"name":"robots","content":"noindex, nofollow"}],["$","link","3",{"rel":"canonical","href":"https://stellasdeutsch-dev.github.io/stellas-demo/guide/view/g-145/"}],["$","meta","4",{"property":"og:title","content":"Уточняющие соединительные наречия, C1 · Stellas"}],["$","meta","5",{"property":"og:description","content":"Уточняющие соединительные наречия: разбор темы уровня C1 с примерами и проверкой. Немецкий для русскоязычных."}],["$","meta","6",{"property":"og:url","content":"https://stellasdeutsch-dev.github.io/stellas-demo/guide/view/g-145/"}],["$","meta","7",{"property":"og:image","content":"https://stellasdeutsch-dev.github.io/stellas-demo/og.png"}],["$","meta","8",{"property":"og:image:width","content":"1200"}],["$","meta","9",{"property":"og:image:height","content":"630"}],["$","meta","10",{"property":"og:image:alt","content":"Stellas"}],["$","meta","11",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","12",{"name":"twitter:title","content":"Уточняющие соединительные наречия, C1 · Stellas"}],["$","meta","13",{"name":"twitter:description","content":"Уточняющие соединительные наречия: разбор темы уровня C1 с примерами и проверкой. Немецкий для русскоязычных."}],["$","meta","14",{"name":"twitter:image","content":"https://stellasdeutsch-dev.github.io/stellas-demo/og.png"}],["$","meta","15",{"name":"twitter:image:alt","content":"Stellas"}],["$","meta","16",{"name":"twitter:image:width","content":"1200"}],["$","meta","17",{"name":"twitter:image:height","content":"630"}],["$","link","18",{"rel":"icon","href":"/stellas-demo/icon.svg"}],["$","link","19",{"rel":"apple-touch-icon","href":"/stellas-demo/apple-touch-icon.png"}],["$","$L25","20",{}]]

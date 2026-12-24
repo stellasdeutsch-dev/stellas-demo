@@ -1,8 +1,8 @@
 1:"$Sreact.fragment"
-2:"/stellas-demo/_next/static/chunks/441en-bm2hag7.js"
-3:"/stellas-demo/_next/static/chunks/34520dfxjv4lw.js"
-4:"/stellas-demo/_next/static/chunks/22p1wzo2m3gdt.js"
-5:"/stellas-demo/_next/static/chunks/235aosi65qgm7.js"
+2:"/stellas-demo/_next/static/chunks/009buemm985f7.js"
+3:"/stellas-demo/_next/static/chunks/1wogn5k0n_chw.js"
+4:"/stellas-demo/_next/static/chunks/3bho5og-je0rk.js"
+5:"/stellas-demo/_next/static/chunks/0kupinq3zyggs.js"
 6:I[32818,["$2","$3","$4","$5"],"TimeTracker"]
 7:I[47168,["$2","$3","$4","$5"],"LiveProvider"]
 8:I[77511,["$2","$3","$4","$5"],"default"]
@@ -20,20 +20,20 @@ d:I[45844,["$2","$3","$4","$5"],"SiteSearch"]
 1d:"/stellas-demo/_next/static/chunks/2_k8b0b3vhuty.js"
 1e:I[63491,["$2","$3","$4","$5","$1d"],"default"]
 :HL["/stellas-demo/_next/static/chunks/1-g1bichyt2uf.css","style"]
-:HL["/stellas-demo/_next/static/chunks/07_lr4c19xzp3.css","style"]
+:HL["/stellas-demo/_next/static/chunks/1qijfe8r30mhs.css","style"]
 :HC["/",""]
 f:X
-12:[["children",{"s":"__PAGE__","h":512,"d":{"r":["$","$1","c",{"children":["$L13",[["$","script","script-0",{"src":"/stellas-demo/_next/static/chunks/0ze9xb2t81h2h.js","async":true,"nonce":"$undefined"}],["$","script","script-1",{"src":"/stellas-demo/_next/static/chunks/0fw9jbqk9x4lr.js","async":true,"nonce":"$undefined"}],["$","script","script-2",{"src":"/stellas-demo/_next/static/chunks/2_-62zhylf8_r.js","async":true,"nonce":"$undefined"}]],["$","$L14",null,{"children":["$","$15",null,{"name":"Next.MetadataOutlet","children":"$@16"}]}]]}],"p":false,"v":null}}]]
+12:[["children",{"s":"__PAGE__","h":512,"d":{"r":["$","$1","c",{"children":["$L13",[["$","script","script-0",{"src":"/stellas-demo/_next/static/chunks/3le6brafj52v6.js","async":true,"nonce":"$undefined"}],["$","script","script-1",{"src":"/stellas-demo/_next/static/chunks/0fw9jbqk9x4lr.js","async":true,"nonce":"$undefined"}],["$","script","script-2",{"src":"/stellas-demo/_next/static/chunks/2_-62zhylf8_r.js","async":true,"nonce":"$undefined"}]],["$","$L14",null,{"children":["$","$15",null,{"name":"Next.MetadataOutlet","children":"$@16"}]}]]}],"p":false,"v":null}}]]
 11:[["children",{"s":{"n":"id","t":"d","k":"g-059","s":[]},"h":512,"d":{"r":["$","$1","c",{"children":[null,["$","$L8",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$Lb",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":"$f"},"c":"$Q12"}]]
 10:[["children",{"s":"view","h":512,"d":{"r":["$","$1","c",{"children":[null,["$","$L8",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$Lb",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":"$f"},"c":"$Q11"}]]
 e:[["children",{"s":"guide","h":512,"d":{"r":["$","$1","c",{"children":[null,["$","$L8",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$Lb",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":"$f"},"c":"$Q10"}]]
-0:{"P":null,"c":["","guide","view","g-059",""],"q":"","i":false,"t":{"t":{"s":"","h":528,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/stellas-demo/_next/static/chunks/1-g1bichyt2uf.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","link","1",{"rel":"stylesheet","href":"/stellas-demo/_next/static/chunks/07_lr4c19xzp3.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","script","script-0",{"src":"/stellas-demo/_next/static/chunks/441en-bm2hag7.js","async":true,"nonce":"$undefined"}],["$","script","script-1",{"src":"/stellas-demo/_next/static/chunks/34520dfxjv4lw.js","async":true,"nonce":"$undefined"}],["$","script","script-2",{"src":"/stellas-demo/_next/static/chunks/22p1wzo2m3gdt.js","async":true,"nonce":"$undefined"}],["$","script","script-3",{"src":"/stellas-demo/_next/static/chunks/235aosi65qgm7.js","async":true,"nonce":"$undefined"}]],["$","html",null,{"lang":"ru","data-brand":"stellas","children":["$","body",null,{"children":[["$","$L6",null,{}],["$","$L7",null,{"children":["$","$L8",null,{"parallelRouterKey":"children","error":"$a","errorStyles":[],"errorScripts":[["$","script","script-0",{"src":"/stellas-demo/_next/static/chunks/3zs1iga1tih_5.js","async":true,"nonce":"$undefined"}]],"template":["$","$Lb",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[["$","div",null,{"className":"relative flex min-h-dvh flex-col items-center justify-center gap-16 px-16 py-24","children":[["$","div",null,{"aria-hidden":true,"className":"fixed inset-0 -z-10 bg-(image:--gradient-app)"}],["$","main",null,{"className":"flex w-full max-w-(--grid-narrow) flex-col gap-16","children":[["$","div",null,{"className":"flex flex-wrap items-center justify-between gap-12","children":[["$","span",null,{"className":"flex items-center gap-12","children":[["$","span",null,{"aria-hidden":true,"className":"flex size-[30px] shrink-0 items-center justify-center rounded-sm bg-accent text-small-strong text-on-accent","children":"S"}],["$","span",null,{"className":"text-body-strong","children":"Stellas"}]]}],null]}],["$","section",null,{"className":"flex min-w-0 flex-col gap-12 rounded-lg p-20 md:p-24 bg-surface shadow-[inset_0_0_0_1px_var(--border-card)]","children":[["$","div",null,{"className":"flex flex-col gap-8","children":["$undefined",["$","h1",null,{"className":"text-h1","children":"Такой страницы нет"}],false,["$","p",null,{"className":"card-description text-body text-secondary","children":"Возможно, ссылка устарела."}]]}],["$","$Lc",null,{"href":"/plan","className":"inline-flex h-[46px] items-center justify-center gap-8 rounded-button text-center text-body-strong transition-[color,background-color,scale] active:scale-[0.97] btn-primary bg-accent px-20 text-on-accent hover:bg-accent-hover w-full","children":["$undefined","К плану"]}]]}]]}]]}],[]],"forbidden":"$undefined","unauthorized":"$undefined"}]}],["$","$Ld",null,{}]]}]}]]}],"p":false,"v":null},"c":"$Qe"},"h":{"r":["$","$1","h",{"children":[null,["$","$L18",null,{"children":"$L19"}],["$","$L1b",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$15",null,{"name":"Next.Metadata","children":"$L1c"}]}],null]}],null]}],"p":false,"v":null}},"m":"$undefined","G":["$1e",[["$","link","0",{"rel":"stylesheet","href":"/stellas-demo/_next/static/chunks/1-g1bichyt2uf.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","link","1",{"rel":"stylesheet","href":"/stellas-demo/_next/static/chunks/07_lr4c19xzp3.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]]],"S":true,"r":"$undefined","s":"$undefined","a":"$undefined","l":"$undefined","p":"$undefined","d":"$undefined","b":"pUqGkLYPXWW9O9GG2Qkfo"}
-1f:"/stellas-demo/_next/static/chunks/0ze9xb2t81h2h.js"
+0:{"P":null,"c":["","guide","view","g-059",""],"q":"","i":false,"t":{"t":{"s":"","h":528,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/stellas-demo/_next/static/chunks/1-g1bichyt2uf.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","link","1",{"rel":"stylesheet","href":"/stellas-demo/_next/static/chunks/1qijfe8r30mhs.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","script","script-0",{"src":"/stellas-demo/_next/static/chunks/009buemm985f7.js","async":true,"nonce":"$undefined"}],["$","script","script-1",{"src":"/stellas-demo/_next/static/chunks/1wogn5k0n_chw.js","async":true,"nonce":"$undefined"}],["$","script","script-2",{"src":"/stellas-demo/_next/static/chunks/3bho5og-je0rk.js","async":true,"nonce":"$undefined"}],["$","script","script-3",{"src":"/stellas-demo/_next/static/chunks/0kupinq3zyggs.js","async":true,"nonce":"$undefined"}]],["$","html",null,{"lang":"ru","data-brand":"stellas","children":["$","body",null,{"children":[["$","$L6",null,{}],["$","$L7",null,{"children":["$","$L8",null,{"parallelRouterKey":"children","error":"$a","errorStyles":[],"errorScripts":[["$","script","script-0",{"src":"/stellas-demo/_next/static/chunks/3zs1iga1tih_5.js","async":true,"nonce":"$undefined"}]],"template":["$","$Lb",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[["$","div",null,{"className":"relative flex min-h-dvh flex-col items-center justify-center gap-16 px-16 py-24","children":[["$","div",null,{"aria-hidden":true,"className":"fixed inset-0 -z-10 bg-(image:--gradient-app)"}],["$","main",null,{"className":"flex w-full max-w-(--grid-narrow) flex-col gap-16","children":[["$","div",null,{"className":"flex flex-wrap items-center justify-between gap-12","children":[["$","span",null,{"className":"flex items-center gap-12","children":[["$","span",null,{"aria-hidden":true,"className":"flex size-[30px] shrink-0 items-center justify-center rounded-sm bg-accent text-small-strong text-on-accent","children":"S"}],["$","span",null,{"className":"text-body-strong","children":"Stellas"}]]}],null]}],["$","section",null,{"className":"flex min-w-0 flex-col gap-12 rounded-lg p-20 md:p-24 bg-surface shadow-[inset_0_0_0_1px_var(--border-card)]","children":[["$","div",null,{"className":"flex flex-col gap-8","children":["$undefined",["$","h1",null,{"className":"text-h1","children":"Такой страницы нет"}],false,["$","p",null,{"className":"card-description text-body text-secondary","children":"Возможно, ссылка устарела."}]]}],["$","$Lc",null,{"href":"/plan","className":"inline-flex h-[46px] items-center justify-center gap-8 rounded-button text-center text-body-strong transition-[color,background-color,scale] active:scale-[0.97] btn-primary bg-accent px-20 text-on-accent hover:bg-accent-hover w-full","children":["$undefined","К плану"]}]]}]]}]]}],[]],"forbidden":"$undefined","unauthorized":"$undefined"}]}],["$","$Ld",null,{}]]}]}]]}],"p":false,"v":null},"c":"$Qe"},"h":{"r":["$","$1","h",{"children":[null,["$","$L18",null,{"children":"$L19"}],["$","$L1b",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$15",null,{"name":"Next.Metadata","children":"$L1c"}]}],null]}],null]}],"p":false,"v":null}},"m":"$undefined","G":["$1e",[["$","link","0",{"rel":"stylesheet","href":"/stellas-demo/_next/static/chunks/1-g1bichyt2uf.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","link","1",{"rel":"stylesheet","href":"/stellas-demo/_next/static/chunks/1qijfe8r30mhs.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]]],"S":true,"r":"$undefined","s":"$undefined","a":"$undefined","l":"$undefined","p":"$undefined","d":"$undefined","b":"Y1rfTOqDI5VDSEKsdzLRI"}
+1f:"/stellas-demo/_next/static/chunks/3le6brafj52v6.js"
 20:"/stellas-demo/_next/static/chunks/0fw9jbqk9x4lr.js"
 21:"/stellas-demo/_next/static/chunks/2_-62zhylf8_r.js"
 22:I[343,["$2","$3","$4","$5","$1f","$20","$21"],"GuideView"]
 f:C
-23:T3fe3,<div class="guide-media"><a href="https://gemini.google.com/share/0239daecef17" target="_blank" rel="noopener noreferrer">Разбор в чате Gemini</a></div>
+23:T4012,<div class="guide-media"><a href="https://gemini.google.com/share/0239daecef17" target="_blank" rel="noopener noreferrer">Разбор в чате Gemini</a></div>
 
 <p>Genitiv пугает новичка сильнее остальных падежей. Зря. Предлогов тут немного, окончание всего одно, а главный секрет в конце сэкономит тебе половину нервов.</p>
 <p>Строим тему по шагам. Сначала зачем. Потом четыре главных предлога, которые покрывают почти всё. Потом редкие. Потом окончание. И в финале секрет, который превращает Genitiv в Dativ.</p>
@@ -103,14 +103,14 @@ f:C
 <td><b>statt</b></td>
 <td>вместо</td>
 <td>Statt <b>eines</b> Mantels kaufe ich eine Hose.</td>
-<td>Вместо пальто беру штаны</td>
+<td>Вместо пальто покупаю штаны</td>
 </tr>
 </tbody></table></div>
 <blockquote>
 <p><b>Лайфхак.</b> Запоминай парами по смыслу. während и wegen на оба w, время и причина. trotz и statt на резкий слом, несмотря и вместо. Четыре слова, две пары, держится крепко.</p>
 </blockquote>
 <hr>
-<h2>Шаг 2. У каждого главного предлога есть двойник</h2>
+<h2>Шаг 2. У трёх главных предлогов есть двойник</h2>
 <p>Полезно знать сразу. Три из четырёх ядровых имеют брата с тем же смыслом, только более книжного. В газете и в законе встретишь именно их.</p>
 <div class="guide-table" tabindex="0" role="region" aria-label="Таблица"><table>
 <thead>
@@ -295,7 +295,7 @@ f:C
 <td>во время еды</td>
 </tr>
 </tbody></table></div>
-<p>Есть даже немецкая поговорка про это. Dem Genitiv sein Tod ist der Dativ, дательный это смерть родительного. Сами носители шутят, что Genitiv потихоньку умирает в разговоре.</p>
+<p>Есть даже немецкая поговорка про это. Der Dativ ist dem Genitiv sein Tod, дательный это смерть родительного. Сами носители шутят, что Genitiv потихоньку умирает в разговоре.</p>
 <blockquote>
 <p><b>Лайфхак.</b> Стратегия для новичка. В письме и на экзамене держи Genitiv, des Wetters. В болтовне спокойно используй Dativ, wegen dem Wetter, тебя поймут и никто не поморщится. Знаешь обе формы - выбираешь по ситуации. Это снимает половину страха перед падежом.</p>
 </blockquote>
@@ -416,7 +416,7 @@ f:C
 <div class="guide-media"><a href="https://www.youtube.com/watch?v=EnMRABuYapo" target="_blank" rel="noopener noreferrer">Смотреть видео на YouTube</a></div>
 
 <h3><b>Упражнение: Предлоги с Genitiv</b></h3>
-<p>Вставь подходящий предлог из списка:</p>
+<p>Вставь подходящий предлог из списка (иногда подходит не один):</p>
 <p><b>während</b>, <b>wegen</b>, <b>aufgrund</b>, <b>statt</b>, <b>trotz</b>, <b>außerhalb</b>, <b>innerhalb</b>, <b>infolge</b>, <b>laut</b>, <b>angesichts</b>, <b>unweit</b>.</p>
 <ol>
 <li>___ des starken Regens wurde das Spiel abgesagt.</li>
@@ -434,7 +434,7 @@ f:C
 <h3><b>Ответы</b></h3><details><summary>Показать ответы</summary>
 <ol>
 <li>Wegen</li>
-<li>Innerhalb</li>
+<li>innerhalb</li>
 <li>Während</li>
 <li>Aufgrund</li>
 <li>statt</li>
@@ -444,8 +444,419 @@ f:C
 <li>Infolge</li>
 <li>Aufgrund / Angesichts</li>
 </ol>
-</details>13:["$","$L22",null,{"id":"g-059","guide":{"title":"Предлоги Genitiv","kind":"grammar","level":"A2","html":"$23","materials":[],"meta":"Недели 22–24"},"next":{"title":"Относительные местоимения","href":"/guide/view/g-060"}}]
+</details>24:T3258,<div class="guide-media"><a href="https://gemini.google.com/share/0239daecef17" target="_blank" rel="noopener noreferrer">Walkthrough in a Gemini chat (in Russian)</a></div>
+
+<p>Genitiv scares beginners more than any other case. It shouldn't. There aren't many prepositions here, there's just one ending, and the big secret at the end will save half your nerves.</p>
+<p>We'll build this step by step. First, what it's for. Then the four main prepositions that cover almost everything. Then the rare ones. Then the ending. And for the finale, the secret that turns Genitiv into Dativ.</p>
+<hr>
+<h2>Step 0. Why prepositions need this case at all</h2>
+<p>These prepositions answer three types of questions. When, why, and where in relation to something. Time, reason, location. That's it.</p>
+<div class="guide-table" tabindex="0" role="region" aria-label="Table"><table>
+<thead>
+<tr>
+<th>What you're expressing</th>
+<th>Which preposition answers</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Time. During what</td>
+<td>während</td>
+</tr>
+<tr>
+<td>Reason. Because of what</td>
+<td>wegen</td>
+</tr>
+<tr>
+<td>Concession. Despite what</td>
+<td>trotz</td>
+</tr>
+<tr>
+<td>Replacement. Instead of what</td>
+<td>statt</td>
+</tr>
+<tr>
+<td>Place. Inside, outside, nearby</td>
+<td>innerhalb, außerhalb, unweit</td>
+</tr>
+</tbody></table></div>
+<p>See a preposition from the list below? The next noun goes into Genitiv automatically. No questions needed. An iron rule, just like with the Akkusativ prepositions.</p>
+<hr>
+<h2>Step 1. The core. Four prepositions for every day</h2>
+<p>Learn just these four and you've covered about eighty percent of real speech. The rest are rare, you'll come back to them later.</p>
+<div class="guide-table" tabindex="0" role="region" aria-label="Table"><table>
+<thead>
+<tr>
+<th>Preposition</th>
+<th>Meaning</th>
+<th>Example</th>
+<th>Translation</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><b>während</b></td>
+<td>during</td>
+<td>Während <b>des</b> Gewitters blitzt es.</td>
+<td>During the thunderstorm there's lightning</td>
+</tr>
+<tr>
+<td><b>wegen</b></td>
+<td>because of</td>
+<td>Wegen <b>meiner</b> Krankheit gehe ich nicht zur Schule.</td>
+<td>Because of my illness, I'm not going to school</td>
+</tr>
+<tr>
+<td><b>trotz</b></td>
+<td>despite</td>
+<td>Trotz <b>seiner</b> schlechten Leistung bestand er die Prüfung.</td>
+<td>Despite his poor performance, he passed the exam</td>
+</tr>
+<tr>
+<td><b>statt</b></td>
+<td>instead of</td>
+<td>Statt <b>eines</b> Mantels kaufe ich eine Hose.</td>
+<td>Instead of a coat, I'm buying pants</td>
+</tr>
+</tbody></table></div>
+<blockquote>
+<p><b>Life hack.</b> Learn them in pairs. während and wegen both start with w: time and reason. trotz and statt mark a sharp break: despite and instead. Four words, two pairs, it holds tight.</p>
+</blockquote>
+<hr>
+<h2>Step 2. Three of the main prepositions have a double</h2>
+<p>Good to know right away. Three of the four core ones have a brother with the same meaning, only more bookish. That's the one you'll meet in newspapers and laws.</p>
+<div class="guide-table" tabindex="0" role="region" aria-label="Table"><table>
+<thead>
+<tr>
+<th>Simple preposition</th>
+<th>Bookish double</th>
+<th>Shared meaning</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>wegen</td>
+<td>aufgrund, infolge</td>
+<td>because of, as a result of</td>
+</tr>
+<tr>
+<td>trotz</td>
+<td>ungeachtet</td>
+<td>despite</td>
+</tr>
+<tr>
+<td>statt</td>
+<td>anstatt</td>
+<td>instead of</td>
+</tr>
+</tbody></table></div>
+<div class="guide-table" tabindex="0" role="region" aria-label="Table"><table>
+<thead>
+<tr>
+<th>Example</th>
+<th>Translation</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><b>Aufgrund eines</b> Unglücks hatte der Zug Verspätung.</td>
+<td>Because of an accident, the train was late</td>
+</tr>
+<tr>
+<td><b>Infolge starker</b> Schneefälle wurde die Straße gesperrt.</td>
+<td>As a result of heavy snowfall, the road was closed</td>
+</tr>
+</tbody></table></div>
+<blockquote>
+<p><b>Life hack.</b> In conversation say wegen and trotz, the simple forms. As for the bookish aufgrund, infolge, ungeachtet, just recognize them in texts, don't stick them in yourself. Too many of them in speech and you sound like you're reading a manual out loud.</p>
+</blockquote>
+<hr>
+<h2>Step 3. Prepositions of place. Where in relation to what</h2>
+<p>A separate group, united by the idea of a boundary. Inside, outside, not far away. They're all built the same way, so they go together.</p>
+<div class="guide-table" tabindex="0" role="region" aria-label="Table"><table>
+<thead>
+<tr>
+<th>Preposition</th>
+<th>Meaning</th>
+<th>Example</th>
+<th>Translation</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><b>innerhalb</b></td>
+<td>inside, within</td>
+<td>Bezahlen Sie <b>innerhalb einer</b> Woche.</td>
+<td>Please pay within a week</td>
+</tr>
+<tr>
+<td><b>außerhalb</b></td>
+<td>outside</td>
+<td><b>Außerhalb der</b> Stadt gibt es viel Wald.</td>
+<td>There's a lot of forest outside the city</td>
+</tr>
+<tr>
+<td><b>unweit</b></td>
+<td>not far from</td>
+<td><b>Unweit dieses</b> Parks gibt es ein Schloss.</td>
+<td>Not far from this park there's a castle</td>
+</tr>
+</tbody></table></div>
+<blockquote>
+<p><b>Life hack.</b> innerhalb and außerhalb work for both place and time. Within the city and within a week. One preposition for space and for deadlines. Notice the root halb and the opposite prefixes inner and außer, inside and outside. Half the word is shared, only the direction changes.</p>
+</blockquote>
+<hr>
+<h2>Step 4. Rare but useful</h2>
+<p>These come up less often, but they surface in the news and in smart talk. Worth knowing by sight.</p>
+<div class="guide-table" tabindex="0" role="region" aria-label="Table"><table>
+<thead>
+<tr>
+<th>Preposition</th>
+<th>Meaning</th>
+<th>Example</th>
+<th>Translation</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><b>laut</b></td>
+<td>according to</td>
+<td><b>Laut einer</b> Studie sind 50 Prozent glücklich.</td>
+<td>According to a study, 50 percent are happy</td>
+</tr>
+<tr>
+<td><b>angesichts</b></td>
+<td>in view of, given</td>
+<td><b>Angesichts wachsender</b> Vorurteile wird es schwieriger.</td>
+<td>In view of growing prejudice, things are getting harder</td>
+</tr>
+</tbody></table></div>
+<blockquote>
+<p><b>Life hack.</b> laut is special. With an article it takes Genitiv, laut einer Studie. But with a bare word and no article, it's usually Dativ, laut Plan. A small quirk that people stumble over.</p>
+</blockquote>
+<hr>
+<h2>Step 5. The ending. What to add to the noun</h2>
+<p>The main mechanics of Genitiv. The noun itself changes too, not just the article.</p>
+<p>Masculine and neuter nouns in the singular get <b>-s</b> or <b>-es</b> at the end.</p>
+<div class="guide-table" tabindex="0" role="region" aria-label="Table"><table>
+<thead>
+<tr>
+<th>Word</th>
+<th>In Genitiv</th>
+<th>Translation</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>der Mantel</td>
+<td>des Mantel<b>s</b></td>
+<td>coat</td>
+</tr>
+<tr>
+<td>das Gewitter</td>
+<td>des Gewitter<b>s</b></td>
+<td>thunderstorm</td>
+</tr>
+<tr>
+<td>der Mann</td>
+<td>des Mann<b>es</b></td>
+<td>man</td>
+</tr>
+</tbody></table></div>
+<p>Feminine and plural nouns add nothing. Only the article changes.</p>
+<div class="guide-table" tabindex="0" role="region" aria-label="Table"><table>
+<thead>
+<tr>
+<th>Word</th>
+<th>In Genitiv</th>
+<th>Translation</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>die Woche</td>
+<td>der Woche</td>
+<td>week</td>
+</tr>
+<tr>
+<td>die Stadt</td>
+<td>der Stadt</td>
+<td>city</td>
+</tr>
+</tbody></table></div>
+<blockquote>
+<p><b>Life hack.</b> A short word takes the long -es, a long word takes the short -s. des Mannes, but des Gewitters. The language balances the length so the word doesn't trip over its consonants. Say both out loud and you'll hear why it's easier that way.</p>
+</blockquote>
+<hr>
+<h2>Step 6. The big secret. In conversation, Genitiv turns into Dativ</h2>
+<p>The most important thing in this topic, and you won't find it in the usual tables. In everyday speech, Germans constantly replace Genitiv after wegen, trotz, statt with Dativ. It's not a street mistake, it's a recognized colloquial norm.</p>
+<div class="guide-table" tabindex="0" role="region" aria-label="Table"><table>
+<thead>
+<tr>
+<th>Bookish, Genitiv</th>
+<th>Colloquial, Dativ</th>
+<th>Translation</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>wegen <b>des</b> Wetter<b>s</b></td>
+<td>wegen <b>dem</b> Wetter</td>
+<td>because of the weather</td>
+</tr>
+<tr>
+<td>trotz <b>des</b> Regen<b>s</b></td>
+<td>trotz <b>dem</b> Regen</td>
+<td>despite the rain</td>
+</tr>
+<tr>
+<td>während <b>des</b> Essen<b>s</b></td>
+<td>während <b>dem</b> Essen</td>
+<td>during the meal</td>
+</tr>
+</tbody></table></div>
+<p>There's even a German saying about it. Der Dativ ist dem Genitiv sein Tod, the dative is the death of the genitive. Native speakers themselves joke that Genitiv is slowly dying out in conversation.</p>
+<blockquote>
+<p><b>Life hack.</b> A strategy for beginners. In writing and in exams, stick with Genitiv, des Wetters. In casual chat, feel free to use Dativ, wegen dem Wetter: people will understand you and nobody will wince. Know both forms and pick one to fit the situation. That takes away half the fear of this case.</p>
+</blockquote>
+<hr>
+<h2>The whole cheat sheet</h2>
+<div class="guide-table" tabindex="0" role="region" aria-label="Table"><table>
+<thead>
+<tr>
+<th>Preposition</th>
+<th>Meaning</th>
+<th>Group</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>während</td>
+<td>during</td>
+<td>core, time</td>
+</tr>
+<tr>
+<td>wegen</td>
+<td>because of</td>
+<td>core, reason</td>
+</tr>
+<tr>
+<td>trotz</td>
+<td>despite</td>
+<td>core, concession</td>
+</tr>
+<tr>
+<td>statt</td>
+<td>instead of</td>
+<td>core, replacement</td>
+</tr>
+<tr>
+<td>aufgrund, infolge</td>
+<td>as a result of</td>
+<td>bookish doubles of wegen</td>
+</tr>
+<tr>
+<td>ungeachtet</td>
+<td>despite</td>
+<td>bookish double of trotz</td>
+</tr>
+<tr>
+<td>anstatt</td>
+<td>instead of</td>
+<td>bookish double of statt</td>
+</tr>
+<tr>
+<td>innerhalb</td>
+<td>inside, within</td>
+<td>place and time</td>
+</tr>
+<tr>
+<td>außerhalb</td>
+<td>outside</td>
+<td>place</td>
+</tr>
+<tr>
+<td>unweit</td>
+<td>not far from</td>
+<td>place</td>
+</tr>
+<tr>
+<td>laut</td>
+<td>according to</td>
+<td>rare, Genitiv with an article</td>
+</tr>
+<tr>
+<td>angesichts</td>
+<td>in view of</td>
+<td>rare</td>
+</tr>
+</tbody></table></div>
+<hr>
+<h2>Study plan. What to learn in what order</h2>
+<p>So you don't drown, take the topic in layers.</p>
+<div class="guide-table" tabindex="0" role="region" aria-label="Table"><table>
+<thead>
+<tr>
+<th>Stage</th>
+<th>What to learn</th>
+<th>Why</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>1</td>
+<td>während, wegen, trotz, statt</td>
+<td>they cover almost all speech</td>
+</tr>
+<tr>
+<td>2</td>
+<td>the endings -s and -es for m and n</td>
+<td>without them Genitiv isn't Genitiv</td>
+</tr>
+<tr>
+<td>3</td>
+<td>the secret with Dativ in conversation</td>
+<td>takes away the fear of speaking</td>
+</tr>
+<tr>
+<td>4</td>
+<td>innerhalb, außerhalb, unweit</td>
+<td>the place group</td>
+</tr>
+<tr>
+<td>5</td>
+<td>the bookish doubles and the rare ones</td>
+<td>for reading and understanding</td>
+</tr>
+</tbody></table></div>
+<hr>
+<h2>Summary</h2>
+<p>Genitiv after prepositions rests on four words. während, wegen, trotz, statt. Time, reason, concession, replacement.</p>
+<p>You add -s or -es to masculine and neuter nouns, and leave feminine and plural as they are.</p>
+<p>And here's the big secret. In conversation, Genitiv happily lives as Dativ, and native speakers talk that way themselves. So write strictly, speak freely, and the scary case will turn out to be the easiest of them all.</p>
+<h3>Video</h3>
+<div class="guide-media"><a href="https://www.youtube.com/watch?v=EnMRABuYapo" target="_blank" rel="noopener noreferrer">Watch the video on YouTube (in Russian)</a></div>
+
+<h3><b>Exercise: Genitiv prepositions</b></h3>
+<p>Fill in the right preposition from the list (sometimes more than one fits):</p>
+<p><b>während</b>, <b>wegen</b>, <b>aufgrund</b>, <b>statt</b>, <b>trotz</b>, <b>außerhalb</b>, <b>innerhalb</b>, <b>infolge</b>, <b>laut</b>, <b>angesichts</b>, <b>unweit</b>.</p>
+<ol>
+<li>___ des starken Regens wurde das Spiel abgesagt.</li>
+<li>Wir bleiben ___ der Öffnungszeiten im Gebäude.</li>
+<li>___ der Ferien ist die Schule geschlossen.</li>
+<li>___ technischer Probleme fährt der Zug nicht weiter.</li>
+<li>Er kaufte ein Fahrrad ___ eines Autos.</li>
+<li>___ der Gefahr mussten alle das Gebäude verlassen.</li>
+<li>___ einer aktuellen Umfrage sind viele Menschen unzufrieden.</li>
+<li>Es gibt viele schöne Seen ___ der Stadt.</li>
+<li>___ des Nebels kam es zu mehreren Unfällen.</li>
+<li>___ neuer Regeln wird das Projekt verschoben.</li>
+</ol>
+<hr>
+<h3><b>Answers</b></h3><details><summary>Show answers</summary>
+<ol>
+<li>Wegen</li>
+<li>innerhalb</li>
+<li>Während</li>
+<li>Aufgrund</li>
+<li>statt</li>
+<li>Angesichts</li>
+<li>Laut</li>
+<li>außerhalb</li>
+<li>Infolge</li>
+<li>Aufgrund / Angesichts</li>
+</ol>
+</details>13:["$","$L22",null,{"id":"g-059","guide":{"title":"Предлоги Genitiv","kind":"grammar","level":"A2","html":"$23","materials":[],"meta":"Недели 22–24","en":{"title":"Genitiv prepositions","html":"$24"}},"next":{"title":"Относительные местоимения","href":"/guide/view/g-060"}}]
 19:[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1, viewport-fit=cover"}]]
-24:I[5634,["$2","$3","$4","$5"],"IconMark"]
+25:I[5634,["$2","$3","$4","$5"],"IconMark"]
 16:null
-1c:[["$","title","0",{"children":"Предлоги Genitiv, A2 · Stellas"}],["$","meta","1",{"name":"description","content":"Предлоги Genitiv: разбор темы уровня A2 с примерами и проверкой. Немецкий для русскоязычных."}],["$","meta","2",{"name":"robots","content":"noindex, nofollow"}],["$","link","3",{"rel":"canonical","href":"https://stellasdeutsch-dev.github.io/stellas-demo/guide/view/g-059/"}],["$","meta","4",{"property":"og:title","content":"Предлоги Genitiv, A2 · Stellas"}],["$","meta","5",{"property":"og:description","content":"Предлоги Genitiv: разбор темы уровня A2 с примерами и проверкой. Немецкий для русскоязычных."}],["$","meta","6",{"property":"og:url","content":"https://stellasdeutsch-dev.github.io/stellas-demo/guide/view/g-059/"}],["$","meta","7",{"property":"og:image","content":"https://stellasdeutsch-dev.github.io/stellas-demo/og.png"}],["$","meta","8",{"property":"og:image:width","content":"1200"}],["$","meta","9",{"property":"og:image:height","content":"630"}],["$","meta","10",{"property":"og:image:alt","content":"Stellas"}],["$","meta","11",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","12",{"name":"twitter:title","content":"Предлоги Genitiv, A2 · Stellas"}],["$","meta","13",{"name":"twitter:description","content":"Предлоги Genitiv: разбор темы уровня A2 с примерами и проверкой. Немецкий для русскоязычных."}],["$","meta","14",{"name":"twitter:image","content":"https://stellasdeutsch-dev.github.io/stellas-demo/og.png"}],["$","meta","15",{"name":"twitter:image:alt","content":"Stellas"}],["$","meta","16",{"name":"twitter:image:width","content":"1200"}],["$","meta","17",{"name":"twitter:image:height","content":"630"}],["$","link","18",{"rel":"icon","href":"/stellas-demo/icon.svg"}],["$","link","19",{"rel":"apple-touch-icon","href":"/stellas-demo/apple-touch-icon.png"}],["$","$L24","20",{}]]
+1c:[["$","title","0",{"children":"Предлоги Genitiv, A2 · Stellas"}],["$","meta","1",{"name":"description","content":"Предлоги Genitiv: разбор темы уровня A2 с примерами и проверкой. Немецкий для русскоязычных."}],["$","meta","2",{"name":"robots","content":"noindex, nofollow"}],["$","link","3",{"rel":"canonical","href":"https://stellasdeutsch-dev.github.io/stellas-demo/guide/view/g-059/"}],["$","meta","4",{"property":"og:title","content":"Предлоги Genitiv, A2 · Stellas"}],["$","meta","5",{"property":"og:description","content":"Предлоги Genitiv: разбор темы уровня A2 с примерами и проверкой. Немецкий для русскоязычных."}],["$","meta","6",{"property":"og:url","content":"https://stellasdeutsch-dev.github.io/stellas-demo/guide/view/g-059/"}],["$","meta","7",{"property":"og:image","content":"https://stellasdeutsch-dev.github.io/stellas-demo/og.png"}],["$","meta","8",{"property":"og:image:width","content":"1200"}],["$","meta","9",{"property":"og:image:height","content":"630"}],["$","meta","10",{"property":"og:image:alt","content":"Stellas"}],["$","meta","11",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","12",{"name":"twitter:title","content":"Предлоги Genitiv, A2 · Stellas"}],["$","meta","13",{"name":"twitter:description","content":"Предлоги Genitiv: разбор темы уровня A2 с примерами и проверкой. Немецкий для русскоязычных."}],["$","meta","14",{"name":"twitter:image","content":"https://stellasdeutsch-dev.github.io/stellas-demo/og.png"}],["$","meta","15",{"name":"twitter:image:alt","content":"Stellas"}],["$","meta","16",{"name":"twitter:image:width","content":"1200"}],["$","meta","17",{"name":"twitter:image:height","content":"630"}],["$","link","18",{"rel":"icon","href":"/stellas-demo/icon.svg"}],["$","link","19",{"rel":"apple-touch-icon","href":"/stellas-demo/apple-touch-icon.png"}],["$","$L25","20",{}]]

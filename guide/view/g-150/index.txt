@@ -1,8 +1,8 @@
 1:"$Sreact.fragment"
-2:"/stellas-demo/_next/static/chunks/441en-bm2hag7.js"
-3:"/stellas-demo/_next/static/chunks/34520dfxjv4lw.js"
-4:"/stellas-demo/_next/static/chunks/22p1wzo2m3gdt.js"
-5:"/stellas-demo/_next/static/chunks/235aosi65qgm7.js"
+2:"/stellas-demo/_next/static/chunks/009buemm985f7.js"
+3:"/stellas-demo/_next/static/chunks/1wogn5k0n_chw.js"
+4:"/stellas-demo/_next/static/chunks/3bho5og-je0rk.js"
+5:"/stellas-demo/_next/static/chunks/0kupinq3zyggs.js"
 6:I[32818,["$2","$3","$4","$5"],"TimeTracker"]
 7:I[47168,["$2","$3","$4","$5"],"LiveProvider"]
 8:I[77511,["$2","$3","$4","$5"],"default"]
@@ -20,27 +20,27 @@ d:I[45844,["$2","$3","$4","$5"],"SiteSearch"]
 1d:"/stellas-demo/_next/static/chunks/2_k8b0b3vhuty.js"
 1e:I[63491,["$2","$3","$4","$5","$1d"],"default"]
 :HL["/stellas-demo/_next/static/chunks/1-g1bichyt2uf.css","style"]
-:HL["/stellas-demo/_next/static/chunks/07_lr4c19xzp3.css","style"]
+:HL["/stellas-demo/_next/static/chunks/1qijfe8r30mhs.css","style"]
 :HC["/",""]
 f:X
-12:[["children",{"s":"__PAGE__","h":512,"d":{"r":["$","$1","c",{"children":["$L13",[["$","script","script-0",{"src":"/stellas-demo/_next/static/chunks/0ze9xb2t81h2h.js","async":true,"nonce":"$undefined"}],["$","script","script-1",{"src":"/stellas-demo/_next/static/chunks/0fw9jbqk9x4lr.js","async":true,"nonce":"$undefined"}],["$","script","script-2",{"src":"/stellas-demo/_next/static/chunks/2_-62zhylf8_r.js","async":true,"nonce":"$undefined"}]],["$","$L14",null,{"children":["$","$15",null,{"name":"Next.MetadataOutlet","children":"$@16"}]}]]}],"p":false,"v":null}}]]
+12:[["children",{"s":"__PAGE__","h":512,"d":{"r":["$","$1","c",{"children":["$L13",[["$","script","script-0",{"src":"/stellas-demo/_next/static/chunks/3le6brafj52v6.js","async":true,"nonce":"$undefined"}],["$","script","script-1",{"src":"/stellas-demo/_next/static/chunks/0fw9jbqk9x4lr.js","async":true,"nonce":"$undefined"}],["$","script","script-2",{"src":"/stellas-demo/_next/static/chunks/2_-62zhylf8_r.js","async":true,"nonce":"$undefined"}]],["$","$L14",null,{"children":["$","$15",null,{"name":"Next.MetadataOutlet","children":"$@16"}]}]]}],"p":false,"v":null}}]]
 11:[["children",{"s":{"n":"id","t":"d","k":"g-150","s":[]},"h":512,"d":{"r":["$","$1","c",{"children":[null,["$","$L8",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$Lb",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":"$f"},"c":"$Q12"}]]
 10:[["children",{"s":"view","h":512,"d":{"r":["$","$1","c",{"children":[null,["$","$L8",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$Lb",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":"$f"},"c":"$Q11"}]]
 e:[["children",{"s":"guide","h":512,"d":{"r":["$","$1","c",{"children":[null,["$","$L8",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$Lb",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":"$f"},"c":"$Q10"}]]
-0:{"P":null,"c":["","guide","view","g-150",""],"q":"","i":false,"t":{"t":{"s":"","h":528,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/stellas-demo/_next/static/chunks/1-g1bichyt2uf.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","link","1",{"rel":"stylesheet","href":"/stellas-demo/_next/static/chunks/07_lr4c19xzp3.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","script","script-0",{"src":"/stellas-demo/_next/static/chunks/441en-bm2hag7.js","async":true,"nonce":"$undefined"}],["$","script","script-1",{"src":"/stellas-demo/_next/static/chunks/34520dfxjv4lw.js","async":true,"nonce":"$undefined"}],["$","script","script-2",{"src":"/stellas-demo/_next/static/chunks/22p1wzo2m3gdt.js","async":true,"nonce":"$undefined"}],["$","script","script-3",{"src":"/stellas-demo/_next/static/chunks/235aosi65qgm7.js","async":true,"nonce":"$undefined"}]],["$","html",null,{"lang":"ru","data-brand":"stellas","children":["$","body",null,{"children":[["$","$L6",null,{}],["$","$L7",null,{"children":["$","$L8",null,{"parallelRouterKey":"children","error":"$a","errorStyles":[],"errorScripts":[["$","script","script-0",{"src":"/stellas-demo/_next/static/chunks/3zs1iga1tih_5.js","async":true,"nonce":"$undefined"}]],"template":["$","$Lb",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[["$","div",null,{"className":"relative flex min-h-dvh flex-col items-center justify-center gap-16 px-16 py-24","children":[["$","div",null,{"aria-hidden":true,"className":"fixed inset-0 -z-10 bg-(image:--gradient-app)"}],["$","main",null,{"className":"flex w-full max-w-(--grid-narrow) flex-col gap-16","children":[["$","div",null,{"className":"flex flex-wrap items-center justify-between gap-12","children":[["$","span",null,{"className":"flex items-center gap-12","children":[["$","span",null,{"aria-hidden":true,"className":"flex size-[30px] shrink-0 items-center justify-center rounded-sm bg-accent text-small-strong text-on-accent","children":"S"}],["$","span",null,{"className":"text-body-strong","children":"Stellas"}]]}],null]}],["$","section",null,{"className":"flex min-w-0 flex-col gap-12 rounded-lg p-20 md:p-24 bg-surface shadow-[inset_0_0_0_1px_var(--border-card)]","children":[["$","div",null,{"className":"flex flex-col gap-8","children":["$undefined",["$","h1",null,{"className":"text-h1","children":"Такой страницы нет"}],false,["$","p",null,{"className":"card-description text-body text-secondary","children":"Возможно, ссылка устарела."}]]}],["$","$Lc",null,{"href":"/plan","className":"inline-flex h-[46px] items-center justify-center gap-8 rounded-button text-center text-body-strong transition-[color,background-color,scale] active:scale-[0.97] btn-primary bg-accent px-20 text-on-accent hover:bg-accent-hover w-full","children":["$undefined","К плану"]}]]}]]}]]}],[]],"forbidden":"$undefined","unauthorized":"$undefined"}]}],["$","$Ld",null,{}]]}]}]]}],"p":false,"v":null},"c":"$Qe"},"h":{"r":["$","$1","h",{"children":[null,["$","$L18",null,{"children":"$L19"}],["$","$L1b",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$15",null,{"name":"Next.Metadata","children":"$L1c"}]}],null]}],null]}],"p":false,"v":null}},"m":"$undefined","G":["$1e",[["$","link","0",{"rel":"stylesheet","href":"/stellas-demo/_next/static/chunks/1-g1bichyt2uf.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","link","1",{"rel":"stylesheet","href":"/stellas-demo/_next/static/chunks/07_lr4c19xzp3.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]]],"S":true,"r":"$undefined","s":"$undefined","a":"$undefined","l":"$undefined","p":"$undefined","d":"$undefined","b":"pUqGkLYPXWW9O9GG2Qkfo"}
-1f:"/stellas-demo/_next/static/chunks/0ze9xb2t81h2h.js"
+0:{"P":null,"c":["","guide","view","g-150",""],"q":"","i":false,"t":{"t":{"s":"","h":528,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/stellas-demo/_next/static/chunks/1-g1bichyt2uf.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","link","1",{"rel":"stylesheet","href":"/stellas-demo/_next/static/chunks/1qijfe8r30mhs.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","script","script-0",{"src":"/stellas-demo/_next/static/chunks/009buemm985f7.js","async":true,"nonce":"$undefined"}],["$","script","script-1",{"src":"/stellas-demo/_next/static/chunks/1wogn5k0n_chw.js","async":true,"nonce":"$undefined"}],["$","script","script-2",{"src":"/stellas-demo/_next/static/chunks/3bho5og-je0rk.js","async":true,"nonce":"$undefined"}],["$","script","script-3",{"src":"/stellas-demo/_next/static/chunks/0kupinq3zyggs.js","async":true,"nonce":"$undefined"}]],["$","html",null,{"lang":"ru","data-brand":"stellas","children":["$","body",null,{"children":[["$","$L6",null,{}],["$","$L7",null,{"children":["$","$L8",null,{"parallelRouterKey":"children","error":"$a","errorStyles":[],"errorScripts":[["$","script","script-0",{"src":"/stellas-demo/_next/static/chunks/3zs1iga1tih_5.js","async":true,"nonce":"$undefined"}]],"template":["$","$Lb",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[["$","div",null,{"className":"relative flex min-h-dvh flex-col items-center justify-center gap-16 px-16 py-24","children":[["$","div",null,{"aria-hidden":true,"className":"fixed inset-0 -z-10 bg-(image:--gradient-app)"}],["$","main",null,{"className":"flex w-full max-w-(--grid-narrow) flex-col gap-16","children":[["$","div",null,{"className":"flex flex-wrap items-center justify-between gap-12","children":[["$","span",null,{"className":"flex items-center gap-12","children":[["$","span",null,{"aria-hidden":true,"className":"flex size-[30px] shrink-0 items-center justify-center rounded-sm bg-accent text-small-strong text-on-accent","children":"S"}],["$","span",null,{"className":"text-body-strong","children":"Stellas"}]]}],null]}],["$","section",null,{"className":"flex min-w-0 flex-col gap-12 rounded-lg p-20 md:p-24 bg-surface shadow-[inset_0_0_0_1px_var(--border-card)]","children":[["$","div",null,{"className":"flex flex-col gap-8","children":["$undefined",["$","h1",null,{"className":"text-h1","children":"Такой страницы нет"}],false,["$","p",null,{"className":"card-description text-body text-secondary","children":"Возможно, ссылка устарела."}]]}],["$","$Lc",null,{"href":"/plan","className":"inline-flex h-[46px] items-center justify-center gap-8 rounded-button text-center text-body-strong transition-[color,background-color,scale] active:scale-[0.97] btn-primary bg-accent px-20 text-on-accent hover:bg-accent-hover w-full","children":["$undefined","К плану"]}]]}]]}]]}],[]],"forbidden":"$undefined","unauthorized":"$undefined"}]}],["$","$Ld",null,{}]]}]}]]}],"p":false,"v":null},"c":"$Qe"},"h":{"r":["$","$1","h",{"children":[null,["$","$L18",null,{"children":"$L19"}],["$","$L1b",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$15",null,{"name":"Next.Metadata","children":"$L1c"}]}],null]}],null]}],"p":false,"v":null}},"m":"$undefined","G":["$1e",[["$","link","0",{"rel":"stylesheet","href":"/stellas-demo/_next/static/chunks/1-g1bichyt2uf.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","link","1",{"rel":"stylesheet","href":"/stellas-demo/_next/static/chunks/1qijfe8r30mhs.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]]],"S":true,"r":"$undefined","s":"$undefined","a":"$undefined","l":"$undefined","p":"$undefined","d":"$undefined","b":"Y1rfTOqDI5VDSEKsdzLRI"}
+1f:"/stellas-demo/_next/static/chunks/3le6brafj52v6.js"
 20:"/stellas-demo/_next/static/chunks/0fw9jbqk9x4lr.js"
 21:"/stellas-demo/_next/static/chunks/2_-62zhylf8_r.js"
 22:I[343,["$2","$3","$4","$5","$1f","$20","$21"],"GuideView"]
 f:C
-23:T1e6c,<div class="guide-media"><a href="https://gemini.google.com/share/21e5ec406213" target="_blank" rel="noopener noreferrer">Разбор в чате Gemini</a></div>
+23:T1f77,<div class="guide-media"><a href="https://gemini.google.com/share/21e5ec406213" target="_blank" rel="noopener noreferrer">Разбор в чате Gemini</a></div>
 
 <h2>-ig + Adverb = немецкий на C1-стероидах</h2>
 <blockquote>
 
 <p>Немецкий - язык конструкций.</p>
-<p>Даже обычные наречия можно апгрейдить, просто прикрутив к ним суффикс <b>-ig</b>.</p>
-<p>И ты уже не говоришь <i>mit Angst</i>, а говоришь <b>ängstlich</b>, <b>vorsichtig</b>, <b>regelmäßig</b>, <b>einheitlich</b>.</p>
+<p>Даже обычные наречия можно апгрейдить, просто прикрутив к ним суффикс <b>-ig</b> (heute → heutig, dort → dortig).</p>
+<p>И ты уже не говоришь <i>mit Angst</i>, а говоришь <b>ängstlich</b>, <b>vorsichtig</b>, <b>regelmäßig</b>, <b>einheitlich</b>. У одних слов -ig, у других его близнец -lich.</p>
 <p>Это не просто лексика. Это - <b>стиль и точность</b>.</p>
 </blockquote>
 
@@ -48,7 +48,7 @@ f:C
 <h2>Что делает суффикс <b>ig</b>?</h2>
 <p>Он превращает:</p>
 <ul>
-<li><b>наречие → прилагательное/причастие</b></li>
+<li><b>наречие или существительное → прилагательное</b></li>
 <li>делает его <b>описывающим</b> → <b>“в каком виде / как / каким образом”</b></li>
 <li>добавляет оттенок <b>модальности, регулярности, конкретики</b></li>
 </ul>
@@ -122,7 +122,7 @@ f:C
 </tbody></table></div>
 <p><b>Пример:</b></p>
 <p><i>Die unterseitige Fläche ist beschädigt.</i></p>
-<p><i>Die Schule ist </i><i><b>nahegelegen</b></i> → <i>рядом расположенная школа</i></p>
+<p><i>die </i><i><b>nahegelegene Schule</b></i> → <i>рядом расположенная школа</i></p>
 <hr>
 <h3>3.  Modale Adverbien + -ig</h3>
 <p><i>(Как? Каким образом? В каком стиле?)</i></p>
@@ -142,12 +142,12 @@ f:C
 <tr>
 <td><b>freundlich</b></td>
 <td>-</td>
-<td>дружелюбно</td>
+<td>дружелюбно (это -lich)</td>
 </tr>
 <tr>
 <td><b>plötzlich</b></td>
 <td>-</td>
-<td>внезапно</td>
+<td>внезапно (это -lich)</td>
 </tr>
 <tr>
 <td><b>sicher</b></td>
@@ -174,7 +174,7 @@ f:C
 <thead>
 <tr>
 <th>Основа</th>
-<th>+ -ig → прилагательное</th>
+<th>+ -ig / -lich → прилагательное</th>
 <th>Пример</th>
 </tr>
 </thead>
@@ -201,11 +201,11 @@ f:C
 </li>
 <li><p>Заменяет описания из 2–3 слов:</p>
 <p>
-<i>mit Vorsicht → “vorsichtig</i>
+<i>mit Vorsicht → “vorsichtig”</i>
 </p>
 
 <p>
-<i>in regelmäßigen Abständen→ “regelmäßig</i>
+<i>in regelmäßigen Abständen → “regelmäßig”</i>
 </p></li>
 </ul>
 <hr>
@@ -219,17 +219,17 @@ f:C
 <li><b>ig</b> ≠ <b>lich</b>, хотя оба образуют прилагательные<p>
 <i>freundlich</i> (дружелюбный) ≠ <i>freundig</i> (не существует)
 </p></li>
-<li>Некоторые формы уже включают -ig в основе (z. B. <b>häufig</b>, <b>plötzlich</b>, <b>vorsichtig</b>)</li>
+<li>Некоторые формы уже включают -ig в основе (z. B. <b>häufig</b>, <b>vorsichtig</b>). А вот <b>plötzlich</b> заканчивается на -lich</li>
 </ul>
 <hr>
 <h2>Твоя новая суперспособность:</h2>
 <p>Перефразируй как носитель:</p>
 <p>✗ <i>Er handelt mit Vorsicht.</i></p>
-<p><i>Er handelt</i><i><b>vorsichtig</b></i><i>.</i></p>
+<p><i>Er handelt </i><i><b>vorsichtig</b></i><i>.</i></p>
 <p>✗ <i>Sie arbeitet immer zur selben Zeit.</i></p>
-<p><i>Sie arbeitet</i><i><b>regelmäßig</b></i>.</p>
+<p><i>Sie arbeitet </i><i><b>regelmäßig</b></i>.</p>
 <hr>
-<h2>Бонус: Чеклист слов с -ig, которые стоит знать</h2>
+<h2>Бонус: Чеклист слов с -ig и -lich, которые стоит знать</h2>
 <div class="guide-table" tabindex="0" role="region" aria-label="Таблица"><table>
 <thead>
 <tr>
@@ -270,7 +270,7 @@ f:C
 <div class="guide-media"><a href="https://youtu.be/s6G3FEFdR98?si=q-7njNXaahPcuYf7" target="_blank" rel="noopener noreferrer">Смотреть видео на YouTube</a></div>
 
 <h3>Упражнение</h3>
-<p>Перепиши предложения, используя форму с <b>-ig</b>.</p>
+<p>Перепиши предложения, используя форму с <b>-ig</b> или -lich.</p>
 <ol>
 <li>Er arbeitet <b>mit Regelmäßigkeit</b>.</li>
 <li>Sie spricht <b>mit Deutlichkeit</b>.</li>
@@ -285,7 +285,7 @@ f:C
 <i>mit Regelmäßigkeit → regelmäßig</i> (упрощение, звучит естественно).
 </p></li>
 <li>Sie spricht <b>deutlich</b>.<p>
-<i>mit Deutlichkeit → deutlich</i> (понятнее и короче).
+<i>mit Deutlichkeit → deutlich</i> (понятнее и короче, суффикс -lich).
 </p></li>
 <li>Er fährt <b>gefährlich</b>.<p>
 <i>mit Gefahr → gefährlich</i> (через корень <i>Gefahr</i> + -lich).
@@ -297,8 +297,272 @@ f:C
 <i>mit Vorsicht → vorsichtig</i> (классический пример).
 </p></li>
 </ol>
-</details>13:["$","$L22",null,{"id":"g-150","guide":{"title":"Суффикс -ig у наречий","kind":"grammar","level":"C1","html":"$23","materials":[],"meta":"Недели 55–59"},"next":{"title":"Суффиксы прилагательных -al, -ell, -bel, -ös","href":"/guide/view/g-151"}}]
+</details>24:T19f8,<div class="guide-media"><a href="https://gemini.google.com/share/21e5ec406213" target="_blank" rel="noopener noreferrer">Walkthrough in a Gemini chat (in Russian)</a></div>
+
+<h2>-ig + adverb = German on C1 steroids</h2>
+<blockquote>
+
+<p>German is a construction kit.</p>
+<p>Even an ordinary adverb can get an upgrade: just screw on the suffix <b>-ig</b> (heute → heutig, dort → dortig).</p>
+<p>So instead of <i>mit Angst</i> you say <b>ängstlich</b>, and you get words like <b>vorsichtig</b>, <b>regelmäßig</b>, <b>einheitlich</b>. Some take -ig, some its twin -lich.</p>
+<p>This isn't just vocabulary. It's <b>style and precision</b>.</p>
+</blockquote>
+
+<hr>
+<h2>What does the suffix <b>ig</b> do?</h2>
+<p>It turns:</p>
+<ul>
+<li><b>an adverb or a noun → into an adjective</b></li>
+<li>makes it <b>descriptive</b> → <b>“what kind / how / in what way”</b></li>
+<li>adds a shade of <b>manner, regularity, detail</b></li>
+</ul>
+<hr>
+<h2>The main types of adverbs:</h2>
+<h3>1. 🕰 Temporale Adverbien + -ig</h3>
+<p><i>(When? How often? How long?)</i></p>
+<div class="guide-table" tabindex="0" role="region" aria-label="Table"><table>
+<thead>
+<tr>
+<th>Adverb</th>
+<th>-ig-Form</th>
+<th>Translation</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><b>oft</b></td>
+<td><b>häufig</b></td>
+<td>often</td>
+</tr>
+<tr>
+<td><b>regelmäßig</b></td>
+<td>-</td>
+<td>regularly (<i>already has -ig</i>)</td>
+</tr>
+<tr>
+<td><b>gelegentlich</b></td>
+<td>-</td>
+<td>occasionally</td>
+</tr>
+<tr>
+<td><b>immer</b></td>
+<td><i>(no -ig form)</i></td>
+<td>always</td>
+</tr>
+</tbody></table></div>
+<p><b>Example:</b></p>
+<p><i>Er trainiert regelmäßig.</i></p>
+<p><i>Die Treffen finden häufig statt.</i></p>
+<hr>
+<h3>2. Lokale Adverbien + -ig</h3>
+<p><i>(Where? Where to? Where from?)</i></p>
+<div class="guide-table" tabindex="0" role="region" aria-label="Table"><table>
+<thead>
+<tr>
+<th>Adverb</th>
+<th>-ig-Form</th>
+<th>Translation</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><b>nahe</b></td>
+<td><b>nahegelegen</b> / <b>naheliegend</b></td>
+<td>located nearby</td>
+</tr>
+<tr>
+<td><b>oben</b></td>
+<td><b>oberseitig</b></td>
+<td>on top / on the upper side</td>
+</tr>
+<tr>
+<td><b>unten</b></td>
+<td><b>unterseitig</b></td>
+<td>on the underside</td>
+</tr>
+<tr>
+<td><b>innen</b></td>
+<td><b>innerlich / innenseitig</b></td>
+<td>inwardly, on the inside</td>
+</tr>
+</tbody></table></div>
+<p><b>Example:</b></p>
+<p><i>Die unterseitige Fläche ist beschädigt.</i></p>
+<p><i>die </i><i><b>nahegelegene Schule</b></i> → <i>the nearby school</i></p>
+<hr>
+<h3>3.  Modale Adverbien + -ig</h3>
+<p><i>(How? In what way? In what style?)</i></p>
+<div class="guide-table" tabindex="0" role="region" aria-label="Table"><table>
+<thead>
+<tr>
+<th>Adverb</th>
+<th>-ig-Form</th>
+<th>Translation</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><b>vorsichtig</b></td>
+<td>-</td>
+<td>carefully</td>
+</tr>
+<tr>
+<td><b>freundlich</b></td>
+<td>-</td>
+<td>in a friendly way (this one is -lich)</td>
+</tr>
+<tr>
+<td><b>plötzlich</b></td>
+<td>-</td>
+<td>suddenly (this one is -lich)</td>
+</tr>
+<tr>
+<td><b>sicher</b></td>
+<td><b>sicherlich</b></td>
+<td>definitely</td>
+</tr>
+<tr>
+<td><b>ruhig</b></td>
+<td>-</td>
+<td>calmly</td>
+</tr>
+<tr>
+<td><b>schwierig</b></td>
+<td>-</td>
+<td>difficult</td>
+</tr>
+</tbody></table></div>
+<blockquote>
+<p>Here -ig is often built in already: vorsichtig = with caution</p>
+</blockquote>
+<hr>
+<h2>How it's formed:</h2>
+<div class="guide-table" tabindex="0" role="region" aria-label="Table"><table>
+<thead>
+<tr>
+<th>Base</th>
+<th>+ -ig / -lich → adjective</th>
+<th>Example</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><i>Gefahr</i></td>
+<td><b>gefährlich</b></td>
+<td>dangerous (→ <i>Er fährt gefährlich.</i>)</td>
+</tr>
+<tr>
+<td><i>Angst</i></td>
+<td><b>ängstlich</b></td>
+<td>anxious</td>
+</tr>
+<tr>
+<td><i>Regel</i></td>
+<td><b>regelmäßig</b></td>
+<td>regular</td>
+</tr>
+</tbody></table></div>
+<hr>
+<h2>What -ig does in adverbs and adjectives:</h2>
+<ul>
+<li><p>Makes the statement <b>specific and descriptive</b></p>
+</li>
+<li><p>Replaces descriptions of 2–3 words:</p>
+<p>
+<i>mit Vorsicht → “vorsichtig”</i>
+</p>
+
+<p>
+<i>in regelmäßigen Abständen → “regelmäßig”</i>
+</p></li>
+</ul>
+<hr>
+<h2>The simplified formula:</h2>
+<blockquote>
+<p>[Abstraktes Nomen / Adverb] + -ig = Adjektiv / Adverb mit Bedeutung „so beschaffen“</p>
+</blockquote>
+<hr>
+<h3>Don't mix them up:</h3>
+<ul>
+<li><b>ig</b> ≠ <b>lich</b>, although both form adjectives<p>
+<i>freundlich</i> (friendly) ≠ <i>freundig</i> (doesn't exist)
+</p></li>
+<li>Some words already have -ig built in (e.g. <b>häufig</b>, <b>vorsichtig</b>). But <b>plötzlich</b> ends in -lich</li>
+</ul>
+<hr>
+<h2>Your new superpower:</h2>
+<p>Rephrase like a native speaker:</p>
+<p>✗ <i>Er handelt mit Vorsicht.</i></p>
+<p><i>Er handelt </i><i><b>vorsichtig</b></i><i>.</i></p>
+<p>✗ <i>Sie arbeitet immer zur selben Zeit.</i></p>
+<p><i>Sie arbeitet </i><i><b>regelmäßig</b></i>.</p>
+<hr>
+<h2>Bonus: a checklist of -ig and -lich words worth knowing</h2>
+<div class="guide-table" tabindex="0" role="region" aria-label="Table"><table>
+<thead>
+<tr>
+<th>Wort</th>
+<th>Bedeutung</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>vorsichtig</td>
+<td>careful</td>
+</tr>
+<tr>
+<td>häufig</td>
+<td>often</td>
+</tr>
+<tr>
+<td>möglich</td>
+<td>possible</td>
+</tr>
+<tr>
+<td>deutlich</td>
+<td>clear</td>
+</tr>
+<tr>
+<td>regelmäßig</td>
+<td>regular</td>
+</tr>
+<tr>
+<td>plötzlich</td>
+<td>sudden</td>
+</tr>
+<tr>
+<td>täglich</td>
+<td>daily</td>
+</tr>
+</tbody></table></div>
+<h3>Video</h3>
+<div class="guide-media"><a href="https://youtu.be/s6G3FEFdR98?si=q-7njNXaahPcuYf7" target="_blank" rel="noopener noreferrer">Watch the video on YouTube</a></div>
+
+<h3>Exercise</h3>
+<p>Rewrite the sentences using a form with <b>-ig</b> or -lich.</p>
+<ol>
+<li>Er arbeitet <b>mit Regelmäßigkeit</b>.</li>
+<li>Sie spricht <b>mit Deutlichkeit</b>.</li>
+<li>Er fährt <b>mit Gefahr</b>.</li>
+<li>Die Kinder spielen <b>mit Freude</b>.</li>
+<li>Sie reagiert <b>mit Vorsicht</b>.</li>
+</ol>
+<hr>
+<h3>Answers + explanations</h3><details><summary>Show answers</summary>
+<ol>
+<li>Er arbeitet <b>regelmäßig</b>.<p>
+<i>mit Regelmäßigkeit → regelmäßig</i> (simpler, sounds natural).
+</p></li>
+<li>Sie spricht <b>deutlich</b>.<p>
+<i>mit Deutlichkeit → deutlich</i> (clearer and shorter, with -lich).
+</p></li>
+<li>Er fährt <b>gefährlich</b>.<p>
+<i>mit Gefahr → gefährlich</i> (from the root <i>Gefahr</i> + -lich).
+</p></li>
+<li>Die Kinder spielen <b>freudig</b>.<p>
+<i>mit Freude → freudig</i> (adds emotion).
+</p></li>
+<li>Sie reagiert <b>vorsichtig</b>.<p>
+<i>mit Vorsicht → vorsichtig</i> (a classic example).
+</p></li>
+</ol>
+</details>13:["$","$L22",null,{"id":"g-150","guide":{"title":"Суффикс -ig у наречий","kind":"grammar","level":"C1","html":"$23","materials":[],"meta":"Недели 55–59","en":{"title":"Adverbs with -ig","html":"$24"}},"next":{"title":"Суффиксы прилагательных -al, -ell, -bel, -ös","href":"/guide/view/g-151"}}]
 19:[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1, viewport-fit=cover"}]]
-24:I[5634,["$2","$3","$4","$5"],"IconMark"]
+25:I[5634,["$2","$3","$4","$5"],"IconMark"]
 16:null
-1c:[["$","title","0",{"children":"Суффикс -ig у наречий, C1 · Stellas"}],["$","meta","1",{"name":"description","content":"Суффикс -ig у наречий: разбор темы уровня C1 с примерами и проверкой. Немецкий для русскоязычных."}],["$","meta","2",{"name":"robots","content":"noindex, nofollow"}],["$","link","3",{"rel":"canonical","href":"https://stellasdeutsch-dev.github.io/stellas-demo/guide/view/g-150/"}],["$","meta","4",{"property":"og:title","content":"Суффикс -ig у наречий, C1 · Stellas"}],["$","meta","5",{"property":"og:description","content":"Суффикс -ig у наречий: разбор темы уровня C1 с примерами и проверкой. Немецкий для русскоязычных."}],["$","meta","6",{"property":"og:url","content":"https://stellasdeutsch-dev.github.io/stellas-demo/guide/view/g-150/"}],["$","meta","7",{"property":"og:image","content":"https://stellasdeutsch-dev.github.io/stellas-demo/og.png"}],["$","meta","8",{"property":"og:image:width","content":"1200"}],["$","meta","9",{"property":"og:image:height","content":"630"}],["$","meta","10",{"property":"og:image:alt","content":"Stellas"}],["$","meta","11",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","12",{"name":"twitter:title","content":"Суффикс -ig у наречий, C1 · Stellas"}],["$","meta","13",{"name":"twitter:description","content":"Суффикс -ig у наречий: разбор темы уровня C1 с примерами и проверкой. Немецкий для русскоязычных."}],["$","meta","14",{"name":"twitter:image","content":"https://stellasdeutsch-dev.github.io/stellas-demo/og.png"}],["$","meta","15",{"name":"twitter:image:alt","content":"Stellas"}],["$","meta","16",{"name":"twitter:image:width","content":"1200"}],["$","meta","17",{"name":"twitter:image:height","content":"630"}],["$","link","18",{"rel":"icon","href":"/stellas-demo/icon.svg"}],["$","link","19",{"rel":"apple-touch-icon","href":"/stellas-demo/apple-touch-icon.png"}],["$","$L24","20",{}]]
+1c:[["$","title","0",{"children":"Суффикс -ig у наречий, C1 · Stellas"}],["$","meta","1",{"name":"description","content":"Суффикс -ig у наречий: разбор темы уровня C1 с примерами и проверкой. Немецкий для русскоязычных."}],["$","meta","2",{"name":"robots","content":"noindex, nofollow"}],["$","link","3",{"rel":"canonical","href":"https://stellasdeutsch-dev.github.io/stellas-demo/guide/view/g-150/"}],["$","meta","4",{"property":"og:title","content":"Суффикс -ig у наречий, C1 · Stellas"}],["$","meta","5",{"property":"og:description","content":"Суффикс -ig у наречий: разбор темы уровня C1 с примерами и проверкой. Немецкий для русскоязычных."}],["$","meta","6",{"property":"og:url","content":"https://stellasdeutsch-dev.github.io/stellas-demo/guide/view/g-150/"}],["$","meta","7",{"property":"og:image","content":"https://stellasdeutsch-dev.github.io/stellas-demo/og.png"}],["$","meta","8",{"property":"og:image:width","content":"1200"}],["$","meta","9",{"property":"og:image:height","content":"630"}],["$","meta","10",{"property":"og:image:alt","content":"Stellas"}],["$","meta","11",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","12",{"name":"twitter:title","content":"Суффикс -ig у наречий, C1 · Stellas"}],["$","meta","13",{"name":"twitter:description","content":"Суффикс -ig у наречий: разбор темы уровня C1 с примерами и проверкой. Немецкий для русскоязычных."}],["$","meta","14",{"name":"twitter:image","content":"https://stellasdeutsch-dev.github.io/stellas-demo/og.png"}],["$","meta","15",{"name":"twitter:image:alt","content":"Stellas"}],["$","meta","16",{"name":"twitter:image:width","content":"1200"}],["$","meta","17",{"name":"twitter:image:height","content":"630"}],["$","link","18",{"rel":"icon","href":"/stellas-demo/icon.svg"}],["$","link","19",{"rel":"apple-touch-icon","href":"/stellas-demo/apple-touch-icon.png"}],["$","$L25","20",{}]]

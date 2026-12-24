@@ -1,8 +1,8 @@
 1:"$Sreact.fragment"
-2:"/stellas-demo/_next/static/chunks/441en-bm2hag7.js"
-3:"/stellas-demo/_next/static/chunks/34520dfxjv4lw.js"
-4:"/stellas-demo/_next/static/chunks/22p1wzo2m3gdt.js"
-5:"/stellas-demo/_next/static/chunks/235aosi65qgm7.js"
+2:"/stellas-demo/_next/static/chunks/009buemm985f7.js"
+3:"/stellas-demo/_next/static/chunks/1wogn5k0n_chw.js"
+4:"/stellas-demo/_next/static/chunks/3bho5og-je0rk.js"
+5:"/stellas-demo/_next/static/chunks/0kupinq3zyggs.js"
 6:I[32818,["$2","$3","$4","$5"],"TimeTracker"]
 7:I[47168,["$2","$3","$4","$5"],"LiveProvider"]
 8:I[77511,["$2","$3","$4","$5"],"default"]
@@ -20,26 +20,26 @@ d:I[45844,["$2","$3","$4","$5"],"SiteSearch"]
 1d:"/stellas-demo/_next/static/chunks/2_k8b0b3vhuty.js"
 1e:I[63491,["$2","$3","$4","$5","$1d"],"default"]
 :HL["/stellas-demo/_next/static/chunks/1-g1bichyt2uf.css","style"]
-:HL["/stellas-demo/_next/static/chunks/07_lr4c19xzp3.css","style"]
+:HL["/stellas-demo/_next/static/chunks/1qijfe8r30mhs.css","style"]
 :HC["/",""]
 f:X
-12:[["children",{"s":"__PAGE__","h":512,"d":{"r":["$","$1","c",{"children":["$L13",[["$","script","script-0",{"src":"/stellas-demo/_next/static/chunks/0ze9xb2t81h2h.js","async":true,"nonce":"$undefined"}],["$","script","script-1",{"src":"/stellas-demo/_next/static/chunks/0fw9jbqk9x4lr.js","async":true,"nonce":"$undefined"}],["$","script","script-2",{"src":"/stellas-demo/_next/static/chunks/2_-62zhylf8_r.js","async":true,"nonce":"$undefined"}]],["$","$L14",null,{"children":["$","$15",null,{"name":"Next.MetadataOutlet","children":"$@16"}]}]]}],"p":false,"v":null}}]]
+12:[["children",{"s":"__PAGE__","h":512,"d":{"r":["$","$1","c",{"children":["$L13",[["$","script","script-0",{"src":"/stellas-demo/_next/static/chunks/3le6brafj52v6.js","async":true,"nonce":"$undefined"}],["$","script","script-1",{"src":"/stellas-demo/_next/static/chunks/0fw9jbqk9x4lr.js","async":true,"nonce":"$undefined"}],["$","script","script-2",{"src":"/stellas-demo/_next/static/chunks/2_-62zhylf8_r.js","async":true,"nonce":"$undefined"}]],["$","$L14",null,{"children":["$","$15",null,{"name":"Next.MetadataOutlet","children":"$@16"}]}]]}],"p":false,"v":null}}]]
 11:[["children",{"s":{"n":"id","t":"d","k":"g-166","s":[]},"h":512,"d":{"r":["$","$1","c",{"children":[null,["$","$L8",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$Lb",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":"$f"},"c":"$Q12"}]]
 10:[["children",{"s":"view","h":512,"d":{"r":["$","$1","c",{"children":[null,["$","$L8",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$Lb",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":"$f"},"c":"$Q11"}]]
 e:[["children",{"s":"guide","h":512,"d":{"r":["$","$1","c",{"children":[null,["$","$L8",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$Lb",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":"$f"},"c":"$Q10"}]]
-0:{"P":null,"c":["","guide","view","g-166",""],"q":"","i":false,"t":{"t":{"s":"","h":528,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/stellas-demo/_next/static/chunks/1-g1bichyt2uf.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","link","1",{"rel":"stylesheet","href":"/stellas-demo/_next/static/chunks/07_lr4c19xzp3.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","script","script-0",{"src":"/stellas-demo/_next/static/chunks/441en-bm2hag7.js","async":true,"nonce":"$undefined"}],["$","script","script-1",{"src":"/stellas-demo/_next/static/chunks/34520dfxjv4lw.js","async":true,"nonce":"$undefined"}],["$","script","script-2",{"src":"/stellas-demo/_next/static/chunks/22p1wzo2m3gdt.js","async":true,"nonce":"$undefined"}],["$","script","script-3",{"src":"/stellas-demo/_next/static/chunks/235aosi65qgm7.js","async":true,"nonce":"$undefined"}]],["$","html",null,{"lang":"ru","data-brand":"stellas","children":["$","body",null,{"children":[["$","$L6",null,{}],["$","$L7",null,{"children":["$","$L8",null,{"parallelRouterKey":"children","error":"$a","errorStyles":[],"errorScripts":[["$","script","script-0",{"src":"/stellas-demo/_next/static/chunks/3zs1iga1tih_5.js","async":true,"nonce":"$undefined"}]],"template":["$","$Lb",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[["$","div",null,{"className":"relative flex min-h-dvh flex-col items-center justify-center gap-16 px-16 py-24","children":[["$","div",null,{"aria-hidden":true,"className":"fixed inset-0 -z-10 bg-(image:--gradient-app)"}],["$","main",null,{"className":"flex w-full max-w-(--grid-narrow) flex-col gap-16","children":[["$","div",null,{"className":"flex flex-wrap items-center justify-between gap-12","children":[["$","span",null,{"className":"flex items-center gap-12","children":[["$","span",null,{"aria-hidden":true,"className":"flex size-[30px] shrink-0 items-center justify-center rounded-sm bg-accent text-small-strong text-on-accent","children":"S"}],["$","span",null,{"className":"text-body-strong","children":"Stellas"}]]}],null]}],["$","section",null,{"className":"flex min-w-0 flex-col gap-12 rounded-lg p-20 md:p-24 bg-surface shadow-[inset_0_0_0_1px_var(--border-card)]","children":[["$","div",null,{"className":"flex flex-col gap-8","children":["$undefined",["$","h1",null,{"className":"text-h1","children":"Такой страницы нет"}],false,["$","p",null,{"className":"card-description text-body text-secondary","children":"Возможно, ссылка устарела."}]]}],["$","$Lc",null,{"href":"/plan","className":"inline-flex h-[46px] items-center justify-center gap-8 rounded-button text-center text-body-strong transition-[color,background-color,scale] active:scale-[0.97] btn-primary bg-accent px-20 text-on-accent hover:bg-accent-hover w-full","children":["$undefined","К плану"]}]]}]]}]]}],[]],"forbidden":"$undefined","unauthorized":"$undefined"}]}],["$","$Ld",null,{}]]}]}]]}],"p":false,"v":null},"c":"$Qe"},"h":{"r":["$","$1","h",{"children":[null,["$","$L18",null,{"children":"$L19"}],["$","$L1b",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$15",null,{"name":"Next.Metadata","children":"$L1c"}]}],null]}],null]}],"p":false,"v":null}},"m":"$undefined","G":["$1e",[["$","link","0",{"rel":"stylesheet","href":"/stellas-demo/_next/static/chunks/1-g1bichyt2uf.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","link","1",{"rel":"stylesheet","href":"/stellas-demo/_next/static/chunks/07_lr4c19xzp3.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]]],"S":true,"r":"$undefined","s":"$undefined","a":"$undefined","l":"$undefined","p":"$undefined","d":"$undefined","b":"pUqGkLYPXWW9O9GG2Qkfo"}
-1f:"/stellas-demo/_next/static/chunks/0ze9xb2t81h2h.js"
+0:{"P":null,"c":["","guide","view","g-166",""],"q":"","i":false,"t":{"t":{"s":"","h":528,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/stellas-demo/_next/static/chunks/1-g1bichyt2uf.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","link","1",{"rel":"stylesheet","href":"/stellas-demo/_next/static/chunks/1qijfe8r30mhs.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","script","script-0",{"src":"/stellas-demo/_next/static/chunks/009buemm985f7.js","async":true,"nonce":"$undefined"}],["$","script","script-1",{"src":"/stellas-demo/_next/static/chunks/1wogn5k0n_chw.js","async":true,"nonce":"$undefined"}],["$","script","script-2",{"src":"/stellas-demo/_next/static/chunks/3bho5og-je0rk.js","async":true,"nonce":"$undefined"}],["$","script","script-3",{"src":"/stellas-demo/_next/static/chunks/0kupinq3zyggs.js","async":true,"nonce":"$undefined"}]],["$","html",null,{"lang":"ru","data-brand":"stellas","children":["$","body",null,{"children":[["$","$L6",null,{}],["$","$L7",null,{"children":["$","$L8",null,{"parallelRouterKey":"children","error":"$a","errorStyles":[],"errorScripts":[["$","script","script-0",{"src":"/stellas-demo/_next/static/chunks/3zs1iga1tih_5.js","async":true,"nonce":"$undefined"}]],"template":["$","$Lb",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[["$","div",null,{"className":"relative flex min-h-dvh flex-col items-center justify-center gap-16 px-16 py-24","children":[["$","div",null,{"aria-hidden":true,"className":"fixed inset-0 -z-10 bg-(image:--gradient-app)"}],["$","main",null,{"className":"flex w-full max-w-(--grid-narrow) flex-col gap-16","children":[["$","div",null,{"className":"flex flex-wrap items-center justify-between gap-12","children":[["$","span",null,{"className":"flex items-center gap-12","children":[["$","span",null,{"aria-hidden":true,"className":"flex size-[30px] shrink-0 items-center justify-center rounded-sm bg-accent text-small-strong text-on-accent","children":"S"}],["$","span",null,{"className":"text-body-strong","children":"Stellas"}]]}],null]}],["$","section",null,{"className":"flex min-w-0 flex-col gap-12 rounded-lg p-20 md:p-24 bg-surface shadow-[inset_0_0_0_1px_var(--border-card)]","children":[["$","div",null,{"className":"flex flex-col gap-8","children":["$undefined",["$","h1",null,{"className":"text-h1","children":"Такой страницы нет"}],false,["$","p",null,{"className":"card-description text-body text-secondary","children":"Возможно, ссылка устарела."}]]}],["$","$Lc",null,{"href":"/plan","className":"inline-flex h-[46px] items-center justify-center gap-8 rounded-button text-center text-body-strong transition-[color,background-color,scale] active:scale-[0.97] btn-primary bg-accent px-20 text-on-accent hover:bg-accent-hover w-full","children":["$undefined","К плану"]}]]}]]}]]}],[]],"forbidden":"$undefined","unauthorized":"$undefined"}]}],["$","$Ld",null,{}]]}]}]]}],"p":false,"v":null},"c":"$Qe"},"h":{"r":["$","$1","h",{"children":[null,["$","$L18",null,{"children":"$L19"}],["$","$L1b",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$15",null,{"name":"Next.Metadata","children":"$L1c"}]}],null]}],null]}],"p":false,"v":null}},"m":"$undefined","G":["$1e",[["$","link","0",{"rel":"stylesheet","href":"/stellas-demo/_next/static/chunks/1-g1bichyt2uf.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","link","1",{"rel":"stylesheet","href":"/stellas-demo/_next/static/chunks/1qijfe8r30mhs.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]]],"S":true,"r":"$undefined","s":"$undefined","a":"$undefined","l":"$undefined","p":"$undefined","d":"$undefined","b":"Y1rfTOqDI5VDSEKsdzLRI"}
+1f:"/stellas-demo/_next/static/chunks/3le6brafj52v6.js"
 20:"/stellas-demo/_next/static/chunks/0fw9jbqk9x4lr.js"
 21:"/stellas-demo/_next/static/chunks/2_-62zhylf8_r.js"
 22:I[343,["$2","$3","$4","$5","$1f","$20","$21"],"GuideView"]
 f:C
-23:T1ba9,<div class="guide-media"><a href="https://gemini.google.com/share/9be139cab550" target="_blank" rel="noopener noreferrer">Разбор в чате Gemini</a></div>
+23:T1eae,<div class="guide-media"><a href="https://gemini.google.com/share/9be139cab550" target="_blank" rel="noopener noreferrer">Разбор в чате Gemini</a></div>
 
 <h2>Когда два “нет” это одно большое “да” (или нет?)</h2>
 <p><b>Doppelte Verneinung</b> в немецком</p>
 <hr>
 <p>В русском “никто ничего не видел”: звучит нормально.</p>
-<p>В немецком же двойное отрицание работает по другим правилам: иногда оно <b>усиливает отрицание</b>, а иногда <b>отменяет его</b>.</p>
+<p>В немецком же двойное отрицание работает по другим правилам: в литературном языке оно <b>отменяет отрицание</b>, а в диалектах и на эмоциях может <b>усилить его</b>.</p>
 <hr>
 <h3>1. Классическое отрицание в немецком</h3>
 <p>Обычно одно отрицательное слово достаточно:</p>
@@ -50,8 +50,8 @@ f:C
 </blockquote>
 
 <hr>
-<h3>2. Двойное отрицание = усиление отрицания</h3>
-<p>В отличие от английского, в немецком можно использовать два отрицания в одном предложении: смысл при этом <b>остаётся отрицательным</b>.</p>
+<h3>2. Двойное отрицание = усиление отрицания (только диалект и просторечие)</h3>
+<p>В диалектах и очень разговорной речи можно услышать два отрицания в одном предложении, и смысл <b>остаётся отрицательным</b>. Понимать это полезно, а писать так не стоит: в литературном немецком смысл станет обратным или фраза будет просто ошибкой.</p>
 <div class="guide-table" tabindex="0" role="region" aria-label="Таблица"><table>
 <thead>
 <tr>
@@ -69,13 +69,13 @@ f:C
 </tr>
 <tr>
 <td>Ohne <b>nicht</b> zu fragen, ging er weg.</td>
-<td>Он ушёл, не спросив.</td>
+<td>Он ушёл, не спросив. (По норме: ohne zu fragen)</td>
 </tr>
 </tbody></table></div>
 <p>Обычно встречается в разговорной речи или для эмоционального усиления: <i>Keiner hat mir gar nichts geholfen!</i> Вообще никто мне ничем не помог!</p>
 <hr>
 <h3>3. Двойное отрицание = логическое “да”</h3>
-<p>Если в одном предложении <b>одно отрицание</b> зависит от <b>другого</b>, они взаимно уничтожаются, и смысл становится <b>утвердительным</b>.</p>
+<p>Это и есть норма. Если в одном предложении <b>одно отрицание</b> зависит от <b>другого</b>, они взаимно уничтожаются, и смысл становится <b>утвердительным</b>.</p>
 <div class="guide-table" tabindex="0" role="region" aria-label="Таблица"><table>
 <thead>
 <tr>
@@ -100,7 +100,7 @@ f:C
 <hr>
 <h3>4. Опасные зоны для экзамена</h3>
 <ul>
-<li>В <b>формальной письменной речи</b> лучше избегать громоздких “никто ничего никогда не…”, если это не стилистический приём.</li>
+<li>В <b>формальной письменной речи</b> хватает одного отрицания. “Niemand hat nichts…” сочтут ошибкой или поймут как “да”.</li>
 <li>В <b>устной речи</b> немцы часто утрируют: <i>Ich habe gar nichts nie gemacht!</i> но это эмоционально, не академично.</li>
 </ul>
 <hr>
@@ -114,7 +114,7 @@ f:C
 </tr>
 </thead>
 <tbody><tr>
-<td>Усиление</td>
+<td>Усиление (диалект)</td>
 <td>Niemand hat nichts gesagt.</td>
 <td>Никто ничего не сказал.</td>
 </tr>
@@ -136,7 +136,7 @@ f:C
 <p>Ниже 6 предложений на немецком.</p>
 <p>Твоя задача:</p>
 <ol>
-<li>Определи, это <b>усиление отрицания</b> (✗), <b>отмена отрицания → положительное значение</b> (✓) или <b>эмоциональное усиление</b> (★).</li>
+<li>Определи, это <b>усиление отрицания, только диалект или просторечие</b> (✗), <b>отмена отрицания → положительное значение</b> (✓) или <b>эмоциональное усиление</b> (★).</li>
 <li>Переведи предложение на русский.</li>
 </ol>
 <hr>
@@ -156,7 +156,7 @@ f:C
 </p>
 
 <p>
-Используются сразу два отрицания + “gar” для эмоции.
+Используются сразу два отрицания + “gar” для эмоции. По норме: Niemand hat mir etwas gesagt.
 </p></li>
 <li><b>✓</b> - Отмена отрицания → положительное значение.<p>
 Перевод: <i>Для него довольно типично приходить поздно.</i>
@@ -165,12 +165,12 @@ f:C
 <p>
 “nicht untypisch” = “довольно типично”.
 </p></li>
-<li><b>✗</b> - Усиление отрицания.<p>
+<li><b>✗</b> - Усиление отрицания (диалект, просторечие).<p>
 Перевод: <i>Я никогда ничего не понимал.</i>
 </p>
 
 <p>
-Два отрицания “nie” и “nichts” усиливают друг друга.
+В просторечии “nie” и “nichts” усиливают друг друга. В литературном немецком фраза значит “я всегда что-то понимал”.
 </p></li>
 <li><b>✓</b> - Отмена отрицания → положительное (или предупреждающее) значение.<p>
 Перевод: <i>Это небезопасно.</i> / <i>Это опасно.</i>
@@ -179,23 +179,184 @@ f:C
 <p>
 “nicht ungefährlich” = “опасно”.
 </p></li>
-<li><b>✗</b> - Усиление отрицания.<p>
+<li><b>✗</b> - Усиление отрицания (диалект, просторечие).<p>
 Перевод: <i>Никто мне ничего не дал.</i>
 </p>
 
 <p>
-Стандартный вариант для усиленного отрицания.
+Тоже диалект. По норме: Keiner hat mir etwas gegeben.
 </p></li>
 <li><b>✗</b> - Усиление отрицания в конструкции с “ohne … zu”.<p>
 Перевод: <i>Он ушёл, не спросив.</i>
 </p>
 
 <p>
-Здесь “ohne nicht zu” подчёркивает, что вопроса не было вообще.
+“ohne nicht zu” должно подчеркнуть, что вопроса не было вообще, но по норме отрицание одно: Ohne zu fragen, ging er weg.
 </p></li>
 </ol>
-</details>13:["$","$L22",null,{"id":"g-166","guide":{"title":"Doppelte Verneinung: двойное отрицание","kind":"grammar","level":"C1","html":"$23","materials":[],"meta":"Недели 67–70"},"next":{"title":"Konjunktiv I","href":"/guide/view/g-167"}}]
+</details>24:T1619,<div class="guide-media"><a href="https://gemini.google.com/share/9be139cab550" target="_blank" rel="noopener noreferrer">Walkthrough in a Gemini chat (in Russian)</a></div>
+
+<h2>When two “no”s make one big “yes” (or do they?)</h2>
+<p><b>Doppelte Verneinung</b> in German</p>
+<hr>
+<p>“I didn't see nothing”: you know what it means, even if your English teacher just winced.</p>
+<p>German works much the same way. In dialect and emotional speech a double negative can <b>reinforce the negation</b>. In standard German it <b>cancels it</b>.</p>
+<hr>
+<h3>1. Classic negation in German</h3>
+<p>One negative word is enough:</p>
+<blockquote>
+
+<p>Ich habe nichts gesehen. I didn't see anything.</p>
+<p>Niemand kam. Nobody came.</p>
+</blockquote>
+
+<hr>
+<h3>2. Two negatives = a stronger “no” (dialect and slang only)</h3>
+<p>In dialects and very casual speech you may hear two negatives in one sentence, and the meaning <b>stays negative</b>. Learn to understand it, but don't write it: in standard German these sentences mean the opposite or are simply wrong.</p>
+<div class="guide-table" tabindex="0" role="region" aria-label="Table"><table>
+<thead>
+<tr>
+<th>Example</th>
+<th>Translation</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Niemand hat <b>nichts</b> gesagt.</td>
+<td>Nobody said nothing. (= Nobody said anything.)</td>
+</tr>
+<tr>
+<td>Er hat niemals <b>nichts</b> verstanden.</td>
+<td>He never understood nothing. (= He never understood anything.)</td>
+</tr>
+<tr>
+<td>Ohne <b>nicht</b> zu fragen, ging er weg.</td>
+<td>He left without asking. (Standard: ohne zu fragen)</td>
+</tr>
+</tbody></table></div>
+<p>You'll meet it in casual speech or as an emotional outburst: <i>Keiner hat mir gar nichts geholfen!</i> Nobody gave me no help at all!</p>
+<hr>
+<h3>3. Two negatives = a logical “yes”</h3>
+<p>This is the standard rule. If <b>one negative</b> applies to <b>another</b>, they cancel each other out and the meaning becomes <b>positive</b>.</p>
+<div class="guide-table" tabindex="0" role="region" aria-label="Table"><table>
+<thead>
+<tr>
+<th>Example</th>
+<th>Translation</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Es ist <b>nicht unmöglich</b>.</td>
+<td>It's possible.</td>
+</tr>
+<tr>
+<td>Das ist <b>nicht ohne</b>.</td>
+<td>That's no joke / that's quite something.</td>
+</tr>
+<tr>
+<td>Er ist <b>nicht unfreundlich</b>.</td>
+<td>He's quite friendly.</td>
+</tr>
+</tbody></table></div>
+<p>Here the double negative gives you a <b>softened positive</b>: a favorite in diplomatic statements.</p>
+<hr>
+<h3>4. Danger zones on the exam</h3>
+<ul>
+<li>In <b>formal writing</b>, one negative per statement is enough. “Niemand hat nichts…” will count as a mistake or be read as a “yes”.</li>
+<li>In <b>speech</b> Germans sometimes exaggerate: <i>Ich habe gar nichts nie gemacht!</i> But that's emotional, not academic.</li>
+</ul>
+<hr>
+<h3>Mini cheat sheet</h3>
+<div class="guide-table" tabindex="0" role="region" aria-label="Table"><table>
+<thead>
+<tr>
+<th>Type</th>
+<th>Example</th>
+<th>Meaning</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Reinforcement (dialect)</td>
+<td>Niemand hat nichts gesagt.</td>
+<td>Nobody said nothing. (= Nobody said anything.)</td>
+</tr>
+<tr>
+<td>Softening / positive</td>
+<td>Es ist nicht unmöglich.</td>
+<td>It's possible.</td>
+</tr>
+<tr>
+<td>Emotion (colloquial)</td>
+<td>Keiner hat mir gar nichts geholfen!</td>
+<td>Nobody gave me no help at all!</td>
+</tr>
+</tbody></table></div>
+<h3>Video</h3>
+<div class="guide-media"><a href="https://youtu.be/P0JPR-PXgUM?si=d8LanoDD9on_-jlS" target="_blank" rel="noopener noreferrer">Watch the video on YouTube</a></div>
+
+<h2>Exercise: Double negation, does it reinforce or cancel?</h2>
+<p>Here are 6 sentences in German.</p>
+<p>Your task:</p>
+<ol>
+<li>Decide whether it's <b>reinforced negation, dialect or slang only</b> (✗), <b>canceled negation → positive meaning</b> (✓) or <b>emotional emphasis</b> (★).</li>
+<li>Translate the sentence into English.</li>
+</ol>
+<hr>
+<ol>
+<li>Niemand hat mir gar nichts gesagt.</li>
+<li>Es ist nicht untypisch für ihn, spät zu kommen.</li>
+<li>Ich habe nie nichts verstanden.</li>
+<li>Das ist nicht ungefährlich.</li>
+<li>Keiner hat mir nichts gegeben.</li>
+<li>Ohne nicht zu fragen, ging er weg.</li>
+</ol>
+<hr>
+<h3>Answers and explanations</h3><details><summary>Show answers</summary>
+<ol>
+<li><b>★</b> Emotional emphasis.<p>
+Translation: <i>Nobody told me anything at all!</i>
+</p>
+
+<p>
+Two negatives at once plus “gar” for emotion. Standard: Niemand hat mir etwas gesagt.
+</p></li>
+<li><b>✓</b> Canceled negation → positive meaning.<p>
+Translation: <i>It's fairly typical of him to come late.</i>
+</p>
+
+<p>
+“nicht untypisch” = “fairly typical”.
+</p></li>
+<li><b>✗</b> Reinforced negation (dialect or slang).<p>
+Translation: <i>I never understood anything.</i>
+</p>
+
+<p>
+In slang “nie” and “nichts” reinforce each other. In standard German the sentence means “I always understood something”.
+</p></li>
+<li><b>✓</b> Canceled negation → positive (here: a warning) meaning.<p>
+Translation: <i>It's not without danger.</i> / <i>It's dangerous.</i>
+</p>
+
+<p>
+“nicht ungefährlich” = “fairly dangerous”.
+</p></li>
+<li><b>✗</b> Reinforced negation (dialect or slang).<p>
+Translation: <i>Nobody gave me anything.</i>
+</p>
+
+<p>
+Dialect again. Standard: Keiner hat mir etwas gegeben.
+</p></li>
+<li><b>✗</b> Reinforced negation in the construction with “ohne … zu”.<p>
+Translation: <i>He left without asking.</i>
+</p>
+
+<p>
+“ohne nicht zu” is meant to stress that he didn't ask at all, but standard German has only one negative here: Ohne zu fragen, ging er weg.
+</p></li>
+</ol>
+</details>13:["$","$L22",null,{"id":"g-166","guide":{"title":"Doppelte Verneinung: двойное отрицание","kind":"grammar","level":"C1","html":"$23","materials":[],"meta":"Недели 67–70","en":{"title":"Doppelte Verneinung: double negation","html":"$24"}},"next":{"title":"Konjunktiv I","href":"/guide/view/g-167"}}]
 19:[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1, viewport-fit=cover"}]]
-24:I[5634,["$2","$3","$4","$5"],"IconMark"]
+25:I[5634,["$2","$3","$4","$5"],"IconMark"]
 16:null
-1c:[["$","title","0",{"children":"Doppelte Verneinung: двойное отрицание, C1 · Stellas"}],["$","meta","1",{"name":"description","content":"Doppelte Verneinung: двойное отрицание: разбор темы уровня C1 с примерами и проверкой. Немецкий для русскоязычных."}],["$","meta","2",{"name":"robots","content":"noindex, nofollow"}],["$","link","3",{"rel":"canonical","href":"https://stellasdeutsch-dev.github.io/stellas-demo/guide/view/g-166/"}],["$","meta","4",{"property":"og:title","content":"Doppelte Verneinung: двойное отрицание, C1 · Stellas"}],["$","meta","5",{"property":"og:description","content":"Doppelte Verneinung: двойное отрицание: разбор темы уровня C1 с примерами и проверкой. Немецкий для русскоязычных."}],["$","meta","6",{"property":"og:url","content":"https://stellasdeutsch-dev.github.io/stellas-demo/guide/view/g-166/"}],["$","meta","7",{"property":"og:image","content":"https://stellasdeutsch-dev.github.io/stellas-demo/og.png"}],["$","meta","8",{"property":"og:image:width","content":"1200"}],["$","meta","9",{"property":"og:image:height","content":"630"}],["$","meta","10",{"property":"og:image:alt","content":"Stellas"}],["$","meta","11",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","12",{"name":"twitter:title","content":"Doppelte Verneinung: двойное отрицание, C1 · Stellas"}],["$","meta","13",{"name":"twitter:description","content":"Doppelte Verneinung: двойное отрицание: разбор темы уровня C1 с примерами и проверкой. Немецкий для русскоязычных."}],["$","meta","14",{"name":"twitter:image","content":"https://stellasdeutsch-dev.github.io/stellas-demo/og.png"}],["$","meta","15",{"name":"twitter:image:alt","content":"Stellas"}],["$","meta","16",{"name":"twitter:image:width","content":"1200"}],["$","meta","17",{"name":"twitter:image:height","content":"630"}],["$","link","18",{"rel":"icon","href":"/stellas-demo/icon.svg"}],["$","link","19",{"rel":"apple-touch-icon","href":"/stellas-demo/apple-touch-icon.png"}],["$","$L24","20",{}]]
+1c:[["$","title","0",{"children":"Doppelte Verneinung: двойное отрицание, C1 · Stellas"}],["$","meta","1",{"name":"description","content":"Doppelte Verneinung: двойное отрицание: разбор темы уровня C1 с примерами и проверкой. Немецкий для русскоязычных."}],["$","meta","2",{"name":"robots","content":"noindex, nofollow"}],["$","link","3",{"rel":"canonical","href":"https://stellasdeutsch-dev.github.io/stellas-demo/guide/view/g-166/"}],["$","meta","4",{"property":"og:title","content":"Doppelte Verneinung: двойное отрицание, C1 · Stellas"}],["$","meta","5",{"property":"og:description","content":"Doppelte Verneinung: двойное отрицание: разбор темы уровня C1 с примерами и проверкой. Немецкий для русскоязычных."}],["$","meta","6",{"property":"og:url","content":"https://stellasdeutsch-dev.github.io/stellas-demo/guide/view/g-166/"}],["$","meta","7",{"property":"og:image","content":"https://stellasdeutsch-dev.github.io/stellas-demo/og.png"}],["$","meta","8",{"property":"og:image:width","content":"1200"}],["$","meta","9",{"property":"og:image:height","content":"630"}],["$","meta","10",{"property":"og:image:alt","content":"Stellas"}],["$","meta","11",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","12",{"name":"twitter:title","content":"Doppelte Verneinung: двойное отрицание, C1 · Stellas"}],["$","meta","13",{"name":"twitter:description","content":"Doppelte Verneinung: двойное отрицание: разбор темы уровня C1 с примерами и проверкой. Немецкий для русскоязычных."}],["$","meta","14",{"name":"twitter:image","content":"https://stellasdeutsch-dev.github.io/stellas-demo/og.png"}],["$","meta","15",{"name":"twitter:image:alt","content":"Stellas"}],["$","meta","16",{"name":"twitter:image:width","content":"1200"}],["$","meta","17",{"name":"twitter:image:height","content":"630"}],["$","link","18",{"rel":"icon","href":"/stellas-demo/icon.svg"}],["$","link","19",{"rel":"apple-touch-icon","href":"/stellas-demo/apple-touch-icon.png"}],["$","$L25","20",{}]]

@@ -1,8 +1,8 @@
 1:"$Sreact.fragment"
-2:"/stellas-demo/_next/static/chunks/441en-bm2hag7.js"
-3:"/stellas-demo/_next/static/chunks/34520dfxjv4lw.js"
-4:"/stellas-demo/_next/static/chunks/22p1wzo2m3gdt.js"
-5:"/stellas-demo/_next/static/chunks/235aosi65qgm7.js"
+2:"/stellas-demo/_next/static/chunks/009buemm985f7.js"
+3:"/stellas-demo/_next/static/chunks/1wogn5k0n_chw.js"
+4:"/stellas-demo/_next/static/chunks/3bho5og-je0rk.js"
+5:"/stellas-demo/_next/static/chunks/0kupinq3zyggs.js"
 6:I[32818,["$2","$3","$4","$5"],"TimeTracker"]
 7:I[47168,["$2","$3","$4","$5"],"LiveProvider"]
 8:I[77511,["$2","$3","$4","$5"],"default"]
@@ -11,21 +11,21 @@ a:I[58298,["$2","$3","$4","$5","$9"],"default"]
 b:I[82787,["$2","$3","$4","$5"],"default"]
 c:I[64482,["$2","$3","$4","$5"],""]
 d:I[45844,["$2","$3","$4","$5"],"SiteSearch"]
-18:"/stellas-demo/_next/static/chunks/0ze9xb2t81h2h.js"
+18:"/stellas-demo/_next/static/chunks/3le6brafj52v6.js"
 19:"/stellas-demo/_next/static/chunks/0fw9jbqk9x4lr.js"
 1a:"/stellas-demo/_next/static/chunks/2_-62zhylf8_r.js"
 1b:I[343,["$2","$3","$4","$5","$18","$19","$1a"],"GuideView"]
-22:"ViewportBoundary"
-23:I[26441,["$2","$3","$4","$5"],"$22"]
-24:"MetadataBoundary"
-25:I[26441,["$2","$3","$4","$5"],"$24"]
-26:"$Sreact.suspense"
+23:"ViewportBoundary"
+24:I[26441,["$2","$3","$4","$5"],"$23"]
+25:"MetadataBoundary"
+26:I[26441,["$2","$3","$4","$5"],"$25"]
+27:"$Sreact.suspense"
 :HL["/stellas-demo/_next/static/chunks/1-g1bichyt2uf.css","style"]
-:HL["/stellas-demo/_next/static/chunks/07_lr4c19xzp3.css","style"]
+:HL["/stellas-demo/_next/static/chunks/1qijfe8r30mhs.css","style"]
 f:X
 12:X
 12:C
-1c:T1c67,<p>Немецкий язык требует чёткого порядка слов в предложении. Давай разбираться!</p>
+1c:T1c9a,<p>Немецкий язык требует чёткого порядка слов в предложении. Давай разбираться!</p>
 <hr>
 <h2><b>1. Базовое правило</b></h2>
 <p>В <b>простом повествовательном предложении</b> глагол всегда стоит на <b>втором месте</b>.</p>
@@ -41,11 +41,11 @@ f:X
 </ul>
 <hr>
 <h3><b>2. Составное сказуемое</b></h3>
-<p>Если в предложении <b>два глагола</b>, второй уходит в конец.</p>
+<p>Если в предложении <b>два глагола</b>, второй уходит в конец. Отделяемая приставка тоже.</p>
 <p>Примеры:</p>
 <ul>
 <li><b>Er ruft seine Schwester an.</b> Он звонит своей сестре.<ul>
-<li><b>rufen</b> - глагол с отделяемой приставкой (<b>an</b> уходит в конец).</li>
+<li><b>anrufen</b> - глагол с отделяемой приставкой (<b>an</b> уходит в конец).</li>
 </ul>
 </li>
 <li><b>Wir haben gestern Deutsch gelernt.</b> Мы вчера учили немецкий.<ul>
@@ -73,7 +73,7 @@ f:X
 <p>Примеры:</p>
 <ul>
 <li><b>Heute gehe ich ins Kino.</b> Сегодня я иду в кино.<ul>
-<li><b>Сегодня</b> стоит первым, поэтому <b>ich</b> уходит на третье место.</li>
+<li><b>Heute</b> стоит первым, поэтому <b>ich</b> уходит на третье место.</li>
 </ul>
 </li>
 <li><b>Zum Glück hat er das Problem gelöst.</b> К счастью, он решил проблему.</li>
@@ -95,7 +95,7 @@ f:X
 </ul>
 <hr>
 <h3><b>7. Итоги</b></h3>
-<p>В простом предложении <b>глагол на втором месте</b>.<br> Если есть два глагола, <b>второй в конец</b>.<br> После союзов ADUSO <b>порядок слов не меняется</b>.<br> <b>Инверсия</b>: если на первом месте обстоятельство, подлежащее уходит на третье место.<br> В сложных предложениях <b>глагол в конец</b>.</p>
+<p>В простом предложении <b>глагол на втором месте</b>.<br> Если есть два глагола, <b>второй в конец</b>.<br> После союзов ADUSO <b>порядок слов не меняется</b>.<br> <b>Инверсия</b>: если на первом месте обстоятельство, подлежащее уходит на третье место.<br> В придаточных предложениях <b>глагол в конец</b>.</p>
 <p>Теперь ты точно не запутаешься в порядке слов!</p>
 <h3>Видео</h3>
 <div class="guide-media"><a href="https://www.youtube.com/watch?v=H0HcisyQuOw" target="_blank" rel="noopener noreferrer">Смотреть видео на YouTube</a></div>
@@ -141,32 +141,148 @@ f:X
 </ul>
 </li>
 </ol>
-</details>17:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[["$","$L1b",null,{"id":"g-020","guide":{"title":"Прямой порядок слов","kind":"grammar","level":"A1","html":"$1c","materials":[],"meta":"Недели 5–6"},"next":{"title":"Обратный порядок слов","href":"/guide/view/g-021"}}],["$L1d","$L1e","$L1f"],"$L20"]}],"p":"$@21","v":null,"s":"$f"}}]]
+</details>1d:T15ee,<p>German wants a clear word order in the sentence. Let's sort it out!</p>
+<hr>
+<h2><b>1. The basic rule</b></h2>
+<p>In a <b>simple statement</b>, the verb always stands in <b>second place</b>.</p>
+<p>Example:</p>
+<ul>
+<li><b>Ich gehe in den Park.</b> I'm going to the park.</li>
+</ul>
+<p><b>Breakdown:</b></p>
+<ul>
+<li><b>Ich</b> (subject): place 1.</li>
+<li><b>gehe</b> (verb): place 2.</li>
+<li><b>in den Park</b> (the rest of the sentence): place 3 and beyond.</li>
+</ul>
+<hr>
+<h3><b>2. Two-part predicate</b></h3>
+<p>If the sentence has <b>two verbs</b>, the second one goes to the end. A separable prefix does the same.</p>
+<p>Examples:</p>
+<ul>
+<li><b>Er ruft seine Schwester an.</b> He's calling his sister.<ul>
+<li><b>anrufen</b>: a verb with a separable prefix (<b>an</b> goes to the end).</li>
+</ul>
+</li>
+<li><b>Wir haben gestern Deutsch gelernt.</b> We studied German yesterday.<ul>
+<li><b>haben</b>: auxiliary verb (place 2).</li>
+<li><b>gelernt</b> (Partizip II): at the end.</li>
+</ul>
+</li>
+<li><b>Ich gehe morgen tanzen.</b> I'm going dancing tomorrow.<ul>
+<li><b>gehen</b> (place 2).</li>
+<li><b>tanzen</b> (infinitive): at the end.</li>
+</ul>
+</li>
+</ul>
+<hr>
+<h3><b>3. ADUSO conjunctions and standard word order</b></h3>
+<p>After the conjunctions <b>aber, denn, und, sondern, oder</b>, the standard word order stays.</p>
+<p>Examples:</p>
+<ul>
+<li><b>Ich lerne Deutsch, und ich spreche mit Freunden.</b> I'm learning German, and I talk with friends.</li>
+<li><b>Er kommt nicht, denn er ist krank.</b> He's not coming because he's sick.</li>
+</ul>
+<hr>
+<h3><b>4. Inversion (reversed word order)</b></h3>
+<p>If the sentence starts with something other than the subject, <b>the subject moves to third place</b>.</p>
+<p>Examples:</p>
+<ul>
+<li><b>Heute gehe ich ins Kino.</b> I'm going to the movies today.<ul>
+<li><b>Heute</b> comes first, so <b>ich</b> moves to third place.</li>
+</ul>
+</li>
+<li><b>Zum Glück hat er das Problem gelöst.</b> Luckily, he solved the problem.</li>
+</ul>
+<hr>
+<h3><b>5. Word order mistakes</b></h3>
+<p>Let's fix some sentences:</p>
+<p>1. <b>Wir am Samstag treffen uns mit unseren Eltern.</b><br> <b>Wir treffen uns am Samstag mit unseren Eltern.</b></p>
+<p>2. <b>Sie spielt Klavier und ein Lied singt.</b><br> <b>Sie spielt Klavier und singt ein Lied.</b></p>
+<p>3. <b>Ich gehe einkaufen heute Abend.</b><br> <b>Ich gehe heute Abend einkaufen.</b></p>
+<p>4. <b>Er ankommt um 15 Uhr.</b><br> <b>Er kommt um 15 Uhr an.</b></p>
+<p>5. <b>Sie hat gelesen ein interessantes Buch.</b><br> <b>Sie hat ein interessantes Buch gelesen.</b></p>
+<hr>
+<h3><b>6. Word order in complex sentences</b></h3>
+<p>In a subordinate clause, <b>the verb goes to the end</b>:</p>
+<ul>
+<li><b>Ich weiß, dass er Deutsch lernt.</b> I know that he's learning German.</li>
+<li><b>Sie sagt, dass sie heute keine Zeit hat.</b> She says that she has no time today.</li>
+</ul>
+<hr>
+<h3><b>7. Summary</b></h3>
+<p>In a simple sentence, <b>the verb is in second place</b>.<br> If there are two verbs, <b>the second goes to the end</b>.<br> After ADUSO conjunctions, <b>the word order doesn't change</b>.<br> <b>Inversion</b>: if something else takes first place, the subject moves to third.<br> In subordinate clauses, <b>the verb goes to the end</b>.</p>
+<p>Now word order won't trip you up!</p>
+<h3>Video</h3>
+<div class="guide-media"><a href="https://www.youtube.com/watch?v=H0HcisyQuOw" target="_blank" rel="noopener noreferrer">Watch the video on YouTube (in Russian)</a></div>
+
+<h3>Exercises (infourok.ru is in Russian)</h3>
+<div class="guide-media"><a href="https://ifu-institut.at/en/online-lernen/grammatik/grammatikbungen-zu-dem-thema-1-a2" target="_blank" rel="noopener noreferrer">ifu-institut.at</a></div>
+
+<div class="guide-media"><a href="https://infourok.ru/pryamoy-i-obratniy-poryadok-slov-v-nemeckom-predlozhenii-voprositelnie-predlozheniya-uprazhneniya-dlya-samostoyatelnoy-raboti-1067640.html" target="_blank" rel="noopener noreferrer">infourok.ru</a></div>
+
+<h3>Exercise: fix the word order</h3>
+<p>Put the verbs in the right places, following <b>standard word order</b> and the ADUSO rules.</p>
+<ol>
+<li>(Ich / gestern / das Buch / gelesen / habe)</li>
+<li>(Wir / lernen / Deutsch / und / sprechen / mit Freunden)</li>
+<li>(Heute / ich / ins Kino / gehe)</li>
+<li>(Er / kommt / nicht / denn / er / krank / ist)</li>
+<li>(Sie / hat / ein interessantes Buch / gelesen)</li>
+</ol>
+<hr>
+<h3>
+Answers with explanations 
+</h3><details><summary>Show answers</summary>
+
+<ol>
+<li><b>Ich habe gestern das Buch gelesen.</b><ul>
+<li><i>Explanation:</i> Standard order: subject <b>Ich</b> → auxiliary verb <b>habe</b> (place 2) → the rest of the sentence → Partizip II <b>gelesen</b> at the end.</li>
+</ul>
+</li>
+<li><b>Wir lernen Deutsch und sprechen mit Freunden.</b><ul>
+<li><i>Explanation:</i> The conjunction <b>und</b> keeps the standard word order → each Hauptsatz has its verb in second place.</li>
+</ul>
+</li>
+<li><b>Heute gehe ich ins Kino.</b><ul>
+<li><i>Explanation:</i> Inversion: the time expression <b>Heute</b> comes first → the verb <b>gehe</b> second → the subject <b>ich</b> third.</li>
+</ul>
+</li>
+<li><b>Er kommt nicht, denn er ist krank.</b><ul>
+<li><i>Explanation:</i> The conjunction <b>denn</b> → standard word order in each Hauptsatz → the verbs <b>kommt</b> and <b>ist</b> in second place.</li>
+</ul>
+</li>
+<li><b>Sie hat ein interessantes Buch gelesen.</b><ul>
+<li><i>Explanation:</i> Two-part predicate: the subject <b>Sie</b> first → the auxiliary verb <b>hat</b> second → Partizip II <b>gelesen</b> at the end.</li>
+</ul>
+</li>
+</ol>
+</details>17:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[["$","$L1b",null,{"id":"g-020","guide":{"title":"Прямой порядок слов","kind":"grammar","level":"A1","html":"$1c","materials":[],"meta":"Недели 5–6","en":{"title":"Standard word order","html":"$1d"}},"next":{"title":"Обратный порядок слов","href":"/guide/view/g-021"}}],["$L1e","$L1f","$L20"],"$L21"]}],"p":"$@22","v":null,"s":"$f"}}]]
 15:[["children",{"s":{"n":"id","t":"d","k":"g-020","s":[]},"h":96,"d":{"r":["$","$1","c",{"children":[null,["$","$L8",null,{"parallelRouterKey":"children","template":["$","$Lb",null,{}]}]]}],"p":"$@16","v":"$12","s":"$f"},"c":"$Q17"}]]
 13:[["children",{"s":"view","h":96,"d":{"r":["$","$1","c",{"children":[null,["$","$L8",null,{"parallelRouterKey":"children","template":["$","$Lb",null,{}]}]]}],"p":"$@14","v":"$12","s":"$f"},"c":"$Q15"}]]
 10:[["children",{"s":"guide","h":96,"d":{"r":["$","$1","c",{"children":[null,["$","$L8",null,{"parallelRouterKey":"children","template":["$","$Lb",null,{}]}]]}],"p":"$@11","v":"$12","s":"$f"},"c":"$Q13"}]]
-0:{"t":{"t":{"s":"","h":80,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/stellas-demo/_next/static/chunks/1-g1bichyt2uf.css","precedence":"next"}],["$","link","1",{"rel":"stylesheet","href":"/stellas-demo/_next/static/chunks/07_lr4c19xzp3.css","precedence":"next"}],["$","script","script-0",{"src":"/stellas-demo/_next/static/chunks/441en-bm2hag7.js","async":true}],["$","script","script-1",{"src":"/stellas-demo/_next/static/chunks/34520dfxjv4lw.js","async":true}],["$","script","script-2",{"src":"/stellas-demo/_next/static/chunks/22p1wzo2m3gdt.js","async":true}],["$","script","script-3",{"src":"/stellas-demo/_next/static/chunks/235aosi65qgm7.js","async":true}]],["$","html",null,{"lang":"ru","data-brand":"stellas","children":["$","body",null,{"children":[["$","$L6",null,{}],["$","$L7",null,{"children":["$","$L8",null,{"parallelRouterKey":"children","error":"$a","errorStyles":[],"errorScripts":[["$","script","script-0",{"src":"/stellas-demo/_next/static/chunks/3zs1iga1tih_5.js","async":true}]],"template":["$","$Lb",null,{}],"notFound":[["$","div",null,{"className":"relative flex min-h-dvh flex-col items-center justify-center gap-16 px-16 py-24","children":[["$","div",null,{"aria-hidden":true,"className":"fixed inset-0 -z-10 bg-(image:--gradient-app)"}],["$","main",null,{"className":"flex w-full max-w-(--grid-narrow) flex-col gap-16","children":[["$","div",null,{"className":"flex flex-wrap items-center justify-between gap-12","children":[["$","span",null,{"className":"flex items-center gap-12","children":[["$","span",null,{"aria-hidden":true,"className":"flex size-[30px] shrink-0 items-center justify-center rounded-sm bg-accent text-small-strong text-on-accent","children":"S"}],["$","span",null,{"className":"text-body-strong","children":"Stellas"}]]}],null]}],["$","section",null,{"className":"flex min-w-0 flex-col gap-12 rounded-lg p-20 md:p-24 bg-surface shadow-[inset_0_0_0_1px_var(--border-card)]","children":[["$","div",null,{"className":"flex flex-col gap-8","children":["$undefined",["$","h1",null,{"className":"text-h1","children":"Такой страницы нет"}],false,["$","p",null,{"className":"card-description text-body text-secondary","children":"Возможно, ссылка устарела."}]]}],["$","$Lc",null,{"href":"/plan","className":"inline-flex h-[46px] items-center justify-center gap-8 rounded-button text-center text-body-strong transition-[color,background-color,scale] active:scale-[0.97] btn-primary bg-accent px-20 text-on-accent hover:bg-accent-hover w-full","children":["$undefined","К плану"]}]]}]]}]]}],[]]}]}],["$","$Ld",null,{}]]}]}]]}],"p":"$@e","v":null,"s":"$f"},"c":"$Q10"},"h":{"r":["$","$1","h",{"children":[null,["$","$L23",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1, viewport-fit=cover"}]]}],["$","$L25",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$26",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Прямой порядок слов, A1 · Stellas"}],["$","meta","1",{"name":"description","content":"Прямой порядок слов: разбор темы уровня A1 с примерами и проверкой. Немецкий для русскоязычных."}],["$","meta","2",{"name":"robots","content":"noindex, nofollow"}],["$","link","3",{"rel":"canonical","href":"https://stellasdeutsch-dev.github.io/stellas-demo/guide/view/g-020/"}],["$","meta","4",{"property":"og:title","content":"Прямой порядок слов, A1 · Stellas"}],["$","meta","5",{"property":"og:description","content":"Прямой порядок слов: разбор темы уровня A1 с примерами и проверкой. Немецкий для русскоязычных."}],["$","meta","6",{"property":"og:url","content":"https://stellasdeutsch-dev.github.io/stellas-demo/guide/view/g-020/"}],["$","meta","7",{"property":"og:image","content":"https://stellasdeutsch-dev.github.io/stellas-demo/og.png"}],["$","meta","8",{"property":"og:image:width","content":"1200"}],["$","meta","9",{"property":"og:image:height","content":"630"}],["$","meta","10",{"property":"og:image:alt","content":"Stellas"}],["$","meta","11",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","12",{"name":"twitter:title","content":"Прямой порядок слов, A1 · Stellas"}],["$","meta","13",{"name":"twitter:description","content":"Прямой порядок слов: разбор темы уровня A1 с примерами и проверкой. Немецкий для русскоязычных."}],"$L27","$L28","$L29","$L2a","$L2b","$L2c","$L2d"]}]}],null]}],null]}],"p":"$@2e","v":null,"s":"$f"}},"a":"$@2f","u":"$@30","b":"pUqGkLYPXWW9O9GG2Qkfo"}
-31:I[26441,["$2","$3","$4","$5"],"OutletBoundary"]
-33:I[5634,["$2","$3","$4","$5"],"IconMark"]
-1d:["$","script","script-0",{"src":"/stellas-demo/_next/static/chunks/0ze9xb2t81h2h.js","async":true}]
-1e:["$","script","script-1",{"src":"/stellas-demo/_next/static/chunks/0fw9jbqk9x4lr.js","async":true}]
-1f:["$","script","script-2",{"src":"/stellas-demo/_next/static/chunks/2_-62zhylf8_r.js","async":true}]
-20:["$","$L31",null,{"children":["$","$26",null,{"name":"Next.MetadataOutlet","children":"$@32"}]}]
-27:["$","meta","14",{"name":"twitter:image","content":"https://stellasdeutsch-dev.github.io/stellas-demo/og.png"}]
-28:["$","meta","15",{"name":"twitter:image:alt","content":"Stellas"}]
-29:["$","meta","16",{"name":"twitter:image:width","content":"1200"}]
-2a:["$","meta","17",{"name":"twitter:image:height","content":"630"}]
-2b:["$","link","18",{"rel":"icon","href":"/stellas-demo/icon.svg"}]
-2c:["$","link","19",{"rel":"apple-touch-icon","href":"/stellas-demo/apple-touch-icon.png"}]
-2d:["$","$L33","20",{}]
+0:{"t":{"t":{"s":"","h":80,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/stellas-demo/_next/static/chunks/1-g1bichyt2uf.css","precedence":"next"}],["$","link","1",{"rel":"stylesheet","href":"/stellas-demo/_next/static/chunks/1qijfe8r30mhs.css","precedence":"next"}],["$","script","script-0",{"src":"/stellas-demo/_next/static/chunks/009buemm985f7.js","async":true}],["$","script","script-1",{"src":"/stellas-demo/_next/static/chunks/1wogn5k0n_chw.js","async":true}],["$","script","script-2",{"src":"/stellas-demo/_next/static/chunks/3bho5og-je0rk.js","async":true}],["$","script","script-3",{"src":"/stellas-demo/_next/static/chunks/0kupinq3zyggs.js","async":true}]],["$","html",null,{"lang":"ru","data-brand":"stellas","children":["$","body",null,{"children":[["$","$L6",null,{}],["$","$L7",null,{"children":["$","$L8",null,{"parallelRouterKey":"children","error":"$a","errorStyles":[],"errorScripts":[["$","script","script-0",{"src":"/stellas-demo/_next/static/chunks/3zs1iga1tih_5.js","async":true}]],"template":["$","$Lb",null,{}],"notFound":[["$","div",null,{"className":"relative flex min-h-dvh flex-col items-center justify-center gap-16 px-16 py-24","children":[["$","div",null,{"aria-hidden":true,"className":"fixed inset-0 -z-10 bg-(image:--gradient-app)"}],["$","main",null,{"className":"flex w-full max-w-(--grid-narrow) flex-col gap-16","children":[["$","div",null,{"className":"flex flex-wrap items-center justify-between gap-12","children":[["$","span",null,{"className":"flex items-center gap-12","children":[["$","span",null,{"aria-hidden":true,"className":"flex size-[30px] shrink-0 items-center justify-center rounded-sm bg-accent text-small-strong text-on-accent","children":"S"}],["$","span",null,{"className":"text-body-strong","children":"Stellas"}]]}],null]}],["$","section",null,{"className":"flex min-w-0 flex-col gap-12 rounded-lg p-20 md:p-24 bg-surface shadow-[inset_0_0_0_1px_var(--border-card)]","children":[["$","div",null,{"className":"flex flex-col gap-8","children":["$undefined",["$","h1",null,{"className":"text-h1","children":"Такой страницы нет"}],false,["$","p",null,{"className":"card-description text-body text-secondary","children":"Возможно, ссылка устарела."}]]}],["$","$Lc",null,{"href":"/plan","className":"inline-flex h-[46px] items-center justify-center gap-8 rounded-button text-center text-body-strong transition-[color,background-color,scale] active:scale-[0.97] btn-primary bg-accent px-20 text-on-accent hover:bg-accent-hover w-full","children":["$undefined","К плану"]}]]}]]}]]}],[]]}]}],["$","$Ld",null,{}]]}]}]]}],"p":"$@e","v":null,"s":"$f"},"c":"$Q10"},"h":{"r":["$","$1","h",{"children":[null,["$","$L24",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1, viewport-fit=cover"}]]}],["$","$L26",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$27",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Прямой порядок слов, A1 · Stellas"}],["$","meta","1",{"name":"description","content":"Прямой порядок слов: разбор темы уровня A1 с примерами и проверкой. Немецкий для русскоязычных."}],["$","meta","2",{"name":"robots","content":"noindex, nofollow"}],["$","link","3",{"rel":"canonical","href":"https://stellasdeutsch-dev.github.io/stellas-demo/guide/view/g-020/"}],["$","meta","4",{"property":"og:title","content":"Прямой порядок слов, A1 · Stellas"}],["$","meta","5",{"property":"og:description","content":"Прямой порядок слов: разбор темы уровня A1 с примерами и проверкой. Немецкий для русскоязычных."}],["$","meta","6",{"property":"og:url","content":"https://stellasdeutsch-dev.github.io/stellas-demo/guide/view/g-020/"}],["$","meta","7",{"property":"og:image","content":"https://stellasdeutsch-dev.github.io/stellas-demo/og.png"}],["$","meta","8",{"property":"og:image:width","content":"1200"}],["$","meta","9",{"property":"og:image:height","content":"630"}],["$","meta","10",{"property":"og:image:alt","content":"Stellas"}],["$","meta","11",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","12",{"name":"twitter:title","content":"Прямой порядок слов, A1 · Stellas"}],["$","meta","13",{"name":"twitter:description","content":"Прямой порядок слов: разбор темы уровня A1 с примерами и проверкой. Немецкий для русскоязычных."}],"$L28","$L29","$L2a","$L2b","$L2c","$L2d","$L2e"]}]}],null]}],null]}],"p":"$@2f","v":null,"s":"$f"}},"a":"$@30","u":"$@31","b":"Y1rfTOqDI5VDSEKsdzLRI"}
+32:I[26441,["$2","$3","$4","$5"],"OutletBoundary"]
+34:I[5634,["$2","$3","$4","$5"],"IconMark"]
+1e:["$","script","script-0",{"src":"/stellas-demo/_next/static/chunks/3le6brafj52v6.js","async":true}]
+1f:["$","script","script-1",{"src":"/stellas-demo/_next/static/chunks/0fw9jbqk9x4lr.js","async":true}]
+20:["$","script","script-2",{"src":"/stellas-demo/_next/static/chunks/2_-62zhylf8_r.js","async":true}]
+21:["$","$L32",null,{"children":["$","$27",null,{"name":"Next.MetadataOutlet","children":"$@33"}]}]
+28:["$","meta","14",{"name":"twitter:image","content":"https://stellasdeutsch-dev.github.io/stellas-demo/og.png"}]
+29:["$","meta","15",{"name":"twitter:image:alt","content":"Stellas"}]
+2a:["$","meta","16",{"name":"twitter:image:width","content":"1200"}]
+2b:["$","meta","17",{"name":"twitter:image:height","content":"630"}]
+2c:["$","link","18",{"rel":"icon","href":"/stellas-demo/icon.svg"}]
+2d:["$","link","19",{"rel":"apple-touch-icon","href":"/stellas-demo/apple-touch-icon.png"}]
+2e:["$","$L34","20",{}]
 f:300
-32:null
-30:true
+33:null
+31:true
 f:C
-2f:0
+30:0
 16:"$undefined"
 14:"$undefined"
 11:"$undefined"
 e:"$undefined"
-2e:"$undefined"
-21:"$undefined"
+2f:"$undefined"
+22:"$undefined"

@@ -1,8 +1,8 @@
 1:"$Sreact.fragment"
-2:"/stellas-demo/_next/static/chunks/441en-bm2hag7.js"
-3:"/stellas-demo/_next/static/chunks/34520dfxjv4lw.js"
-4:"/stellas-demo/_next/static/chunks/22p1wzo2m3gdt.js"
-5:"/stellas-demo/_next/static/chunks/235aosi65qgm7.js"
+2:"/stellas-demo/_next/static/chunks/009buemm985f7.js"
+3:"/stellas-demo/_next/static/chunks/1wogn5k0n_chw.js"
+4:"/stellas-demo/_next/static/chunks/3bho5og-je0rk.js"
+5:"/stellas-demo/_next/static/chunks/0kupinq3zyggs.js"
 6:I[32818,["$2","$3","$4","$5"],"TimeTracker"]
 7:I[47168,["$2","$3","$4","$5"],"LiveProvider"]
 8:I[77511,["$2","$3","$4","$5"],"default"]
@@ -20,15 +20,15 @@ d:I[45844,["$2","$3","$4","$5"],"SiteSearch"]
 1d:"/stellas-demo/_next/static/chunks/2_k8b0b3vhuty.js"
 1e:I[63491,["$2","$3","$4","$5","$1d"],"default"]
 :HL["/stellas-demo/_next/static/chunks/1-g1bichyt2uf.css","style"]
-:HL["/stellas-demo/_next/static/chunks/07_lr4c19xzp3.css","style"]
+:HL["/stellas-demo/_next/static/chunks/1qijfe8r30mhs.css","style"]
 :HC["/",""]
 f:X
-12:[["children",{"s":"__PAGE__","h":512,"d":{"r":["$","$1","c",{"children":["$L13",[["$","script","script-0",{"src":"/stellas-demo/_next/static/chunks/0ze9xb2t81h2h.js","async":true,"nonce":"$undefined"}],["$","script","script-1",{"src":"/stellas-demo/_next/static/chunks/0fw9jbqk9x4lr.js","async":true,"nonce":"$undefined"}],["$","script","script-2",{"src":"/stellas-demo/_next/static/chunks/2_-62zhylf8_r.js","async":true,"nonce":"$undefined"}]],["$","$L14",null,{"children":["$","$15",null,{"name":"Next.MetadataOutlet","children":"$@16"}]}]]}],"p":false,"v":null}}]]
+12:[["children",{"s":"__PAGE__","h":512,"d":{"r":["$","$1","c",{"children":["$L13",[["$","script","script-0",{"src":"/stellas-demo/_next/static/chunks/3le6brafj52v6.js","async":true,"nonce":"$undefined"}],["$","script","script-1",{"src":"/stellas-demo/_next/static/chunks/0fw9jbqk9x4lr.js","async":true,"nonce":"$undefined"}],["$","script","script-2",{"src":"/stellas-demo/_next/static/chunks/2_-62zhylf8_r.js","async":true,"nonce":"$undefined"}]],["$","$L14",null,{"children":["$","$15",null,{"name":"Next.MetadataOutlet","children":"$@16"}]}]]}],"p":false,"v":null}}]]
 11:[["children",{"s":{"n":"id","t":"d","k":"g-141","s":[]},"h":512,"d":{"r":["$","$1","c",{"children":[null,["$","$L8",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$Lb",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":"$f"},"c":"$Q12"}]]
 10:[["children",{"s":"view","h":512,"d":{"r":["$","$1","c",{"children":[null,["$","$L8",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$Lb",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":"$f"},"c":"$Q11"}]]
 e:[["children",{"s":"guide","h":512,"d":{"r":["$","$1","c",{"children":[null,["$","$L8",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$Lb",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":"$f"},"c":"$Q10"}]]
-0:{"P":null,"c":["","guide","view","g-141",""],"q":"","i":false,"t":{"t":{"s":"","h":528,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/stellas-demo/_next/static/chunks/1-g1bichyt2uf.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","link","1",{"rel":"stylesheet","href":"/stellas-demo/_next/static/chunks/07_lr4c19xzp3.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","script","script-0",{"src":"/stellas-demo/_next/static/chunks/441en-bm2hag7.js","async":true,"nonce":"$undefined"}],["$","script","script-1",{"src":"/stellas-demo/_next/static/chunks/34520dfxjv4lw.js","async":true,"nonce":"$undefined"}],["$","script","script-2",{"src":"/stellas-demo/_next/static/chunks/22p1wzo2m3gdt.js","async":true,"nonce":"$undefined"}],["$","script","script-3",{"src":"/stellas-demo/_next/static/chunks/235aosi65qgm7.js","async":true,"nonce":"$undefined"}]],["$","html",null,{"lang":"ru","data-brand":"stellas","children":["$","body",null,{"children":[["$","$L6",null,{}],["$","$L7",null,{"children":["$","$L8",null,{"parallelRouterKey":"children","error":"$a","errorStyles":[],"errorScripts":[["$","script","script-0",{"src":"/stellas-demo/_next/static/chunks/3zs1iga1tih_5.js","async":true,"nonce":"$undefined"}]],"template":["$","$Lb",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[["$","div",null,{"className":"relative flex min-h-dvh flex-col items-center justify-center gap-16 px-16 py-24","children":[["$","div",null,{"aria-hidden":true,"className":"fixed inset-0 -z-10 bg-(image:--gradient-app)"}],["$","main",null,{"className":"flex w-full max-w-(--grid-narrow) flex-col gap-16","children":[["$","div",null,{"className":"flex flex-wrap items-center justify-between gap-12","children":[["$","span",null,{"className":"flex items-center gap-12","children":[["$","span",null,{"aria-hidden":true,"className":"flex size-[30px] shrink-0 items-center justify-center rounded-sm bg-accent text-small-strong text-on-accent","children":"S"}],["$","span",null,{"className":"text-body-strong","children":"Stellas"}]]}],null]}],["$","section",null,{"className":"flex min-w-0 flex-col gap-12 rounded-lg p-20 md:p-24 bg-surface shadow-[inset_0_0_0_1px_var(--border-card)]","children":[["$","div",null,{"className":"flex flex-col gap-8","children":["$undefined",["$","h1",null,{"className":"text-h1","children":"Такой страницы нет"}],false,["$","p",null,{"className":"card-description text-body text-secondary","children":"Возможно, ссылка устарела."}]]}],["$","$Lc",null,{"href":"/plan","className":"inline-flex h-[46px] items-center justify-center gap-8 rounded-button text-center text-body-strong transition-[color,background-color,scale] active:scale-[0.97] btn-primary bg-accent px-20 text-on-accent hover:bg-accent-hover w-full","children":["$undefined","К плану"]}]]}]]}]]}],[]],"forbidden":"$undefined","unauthorized":"$undefined"}]}],["$","$Ld",null,{}]]}]}]]}],"p":false,"v":null},"c":"$Qe"},"h":{"r":["$","$1","h",{"children":[null,["$","$L18",null,{"children":"$L19"}],["$","$L1b",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$15",null,{"name":"Next.Metadata","children":"$L1c"}]}],null]}],null]}],"p":false,"v":null}},"m":"$undefined","G":["$1e",[["$","link","0",{"rel":"stylesheet","href":"/stellas-demo/_next/static/chunks/1-g1bichyt2uf.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","link","1",{"rel":"stylesheet","href":"/stellas-demo/_next/static/chunks/07_lr4c19xzp3.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]]],"S":true,"r":"$undefined","s":"$undefined","a":"$undefined","l":"$undefined","p":"$undefined","d":"$undefined","b":"pUqGkLYPXWW9O9GG2Qkfo"}
-1f:"/stellas-demo/_next/static/chunks/0ze9xb2t81h2h.js"
+0:{"P":null,"c":["","guide","view","g-141",""],"q":"","i":false,"t":{"t":{"s":"","h":528,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/stellas-demo/_next/static/chunks/1-g1bichyt2uf.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","link","1",{"rel":"stylesheet","href":"/stellas-demo/_next/static/chunks/1qijfe8r30mhs.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","script","script-0",{"src":"/stellas-demo/_next/static/chunks/009buemm985f7.js","async":true,"nonce":"$undefined"}],["$","script","script-1",{"src":"/stellas-demo/_next/static/chunks/1wogn5k0n_chw.js","async":true,"nonce":"$undefined"}],["$","script","script-2",{"src":"/stellas-demo/_next/static/chunks/3bho5og-je0rk.js","async":true,"nonce":"$undefined"}],["$","script","script-3",{"src":"/stellas-demo/_next/static/chunks/0kupinq3zyggs.js","async":true,"nonce":"$undefined"}]],["$","html",null,{"lang":"ru","data-brand":"stellas","children":["$","body",null,{"children":[["$","$L6",null,{}],["$","$L7",null,{"children":["$","$L8",null,{"parallelRouterKey":"children","error":"$a","errorStyles":[],"errorScripts":[["$","script","script-0",{"src":"/stellas-demo/_next/static/chunks/3zs1iga1tih_5.js","async":true,"nonce":"$undefined"}]],"template":["$","$Lb",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[["$","div",null,{"className":"relative flex min-h-dvh flex-col items-center justify-center gap-16 px-16 py-24","children":[["$","div",null,{"aria-hidden":true,"className":"fixed inset-0 -z-10 bg-(image:--gradient-app)"}],["$","main",null,{"className":"flex w-full max-w-(--grid-narrow) flex-col gap-16","children":[["$","div",null,{"className":"flex flex-wrap items-center justify-between gap-12","children":[["$","span",null,{"className":"flex items-center gap-12","children":[["$","span",null,{"aria-hidden":true,"className":"flex size-[30px] shrink-0 items-center justify-center rounded-sm bg-accent text-small-strong text-on-accent","children":"S"}],["$","span",null,{"className":"text-body-strong","children":"Stellas"}]]}],null]}],["$","section",null,{"className":"flex min-w-0 flex-col gap-12 rounded-lg p-20 md:p-24 bg-surface shadow-[inset_0_0_0_1px_var(--border-card)]","children":[["$","div",null,{"className":"flex flex-col gap-8","children":["$undefined",["$","h1",null,{"className":"text-h1","children":"Такой страницы нет"}],false,["$","p",null,{"className":"card-description text-body text-secondary","children":"Возможно, ссылка устарела."}]]}],["$","$Lc",null,{"href":"/plan","className":"inline-flex h-[46px] items-center justify-center gap-8 rounded-button text-center text-body-strong transition-[color,background-color,scale] active:scale-[0.97] btn-primary bg-accent px-20 text-on-accent hover:bg-accent-hover w-full","children":["$undefined","К плану"]}]]}]]}]]}],[]],"forbidden":"$undefined","unauthorized":"$undefined"}]}],["$","$Ld",null,{}]]}]}]]}],"p":false,"v":null},"c":"$Qe"},"h":{"r":["$","$1","h",{"children":[null,["$","$L18",null,{"children":"$L19"}],["$","$L1b",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$15",null,{"name":"Next.Metadata","children":"$L1c"}]}],null]}],null]}],"p":false,"v":null}},"m":"$undefined","G":["$1e",[["$","link","0",{"rel":"stylesheet","href":"/stellas-demo/_next/static/chunks/1-g1bichyt2uf.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","link","1",{"rel":"stylesheet","href":"/stellas-demo/_next/static/chunks/1qijfe8r30mhs.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]]],"S":true,"r":"$undefined","s":"$undefined","a":"$undefined","l":"$undefined","p":"$undefined","d":"$undefined","b":"Y1rfTOqDI5VDSEKsdzLRI"}
+1f:"/stellas-demo/_next/static/chunks/3le6brafj52v6.js"
 20:"/stellas-demo/_next/static/chunks/0fw9jbqk9x4lr.js"
 21:"/stellas-demo/_next/static/chunks/2_-62zhylf8_r.js"
 22:I[343,["$2","$3","$4","$5","$1f","$20","$21"],"GuideView"]
@@ -159,8 +159,134 @@ f:C
 </ul>
 </li>
 </ol>
-</details>13:["$","$L22",null,{"id":"g-141","guide":{"title":"Расширенные причастия как определение","kind":"grammar","level":"C1","html":"$23","materials":[],"meta":"Недели 50–54"},"next":{"title":"Причастные обороты вместо придаточных","href":"/guide/view/g-142"}}]
+</details>24:T1618,<div class="guide-media"><a href="https://gemini.google.com/share/e006ee10b02e" target="_blank" rel="noopener noreferrer">Walkthrough in a Gemini chat (in Russian)</a></div>
+
+<hr>
+<h2><b>or how to pack a whole story into one adjective</b></h2>
+<p>German lets you squeeze an entire sentence right <b>in front of a noun</b>.</p>
+<p>Instead of a clunky “who…” or “which…” you get an elegant construction: the <b>Partizipialattribut</b>.</p>
+<p>This is where the magic happens: take <b>Partizip I</b> or <b>Partizip II</b>, season it with a few details (<i>erweitert</i>) if you like, and stick the whole thing in front of the noun.</p>
+<p>Suddenly your German sounds like a journalist's or a scholar's.</p>
+<hr>
+<h3><b>1) What is it, anyway?</b></h3>
+<ul>
+<li><b>Partizipialattribut</b> = participle (I or II) + the noun it describes.</li>
+<li><b>Erweitertes Partizipialattribut</b> = participle + extra details (time, place, circumstances).</li>
+</ul>
+<p><b>The longer, the more bookish</b>. In everyday speech people prefer a <b>Relativsatz</b> (“who…”, “which…”), but written German adores this trick.</p>
+<hr>
+<h3><b>2) Partizip I: action in progress</b></h3>
+<p>Formed from the infinitive + <b>-d</b>.</p>
+<p>Shows that the action is active and happening at the same time.</p>
+<p><b>Simple</b>:</p>
+<blockquote>
+
+<p>der lachende Mann: the laughing man</p>
+<p>die <b>singende</b> Frau: the singing woman</p>
+</blockquote>
+
+<p><b>Extended</b>:</p>
+<blockquote>
+
+<p>der laut lachende Mann: the loudly laughing man</p>
+<p>die <b>im Park singende</b> Frau: the woman singing in the park</p>
+</blockquote>
+
+<p>Add some decorations (<i>wie? wo? wann?</i>) → you get the extended version.</p>
+<hr>
+<h3><b>3) Partizip II: result or passive</b></h3>
+<p>Formed the same way as in the Perfekt:</p>
+<ul>
+<li>weak verbs: <b>ge-…-t</b> (<i>malen → gemalt</i>)</li>
+<li>strong verbs: <b>ge-…-en</b> (<i>sehen → gesehen</i>)</li>
+<li>exceptions: no <b>ge-</b> with be-, er-, ver-, ent-, emp-, -ieren.</li>
+</ul>
+<p><b>Simple</b>:</p>
+<blockquote>
+
+<p>das gekaufte Auto: the purchased car</p>
+<p>die <b>geschlossene</b> Tür: the closed door</p>
+</blockquote>
+
+<p><b>Extended</b>:</p>
+<blockquote>
+
+<p>das gestern gekaufte Auto: the car bought yesterday</p>
+<p>die <b>vor kurzem geschlossene</b> Tür: the recently closed door</p>
+</blockquote>
+
+<hr>
+<h3><b>4) The power of the extended version</b></h3>
+<p>An extended participle packs a whole clause into one compact phrase.</p>
+<p><b>Instead of</b>:</p>
+<blockquote>
+
+<p>Der Mitarbeiter, der von seinem Chef geschätzt wird, …</p>
+<p><b>You can say</b>:</p>
+<p>Der <b>von seinem Chef geschätzte</b> Mitarbeiter …</p>
+</blockquote>
+
+<p>More examples:</p>
+<ul>
+<li>die <b>im Wohnzimmer wartende</b> Katze: the cat waiting in the living room</li>
+<li>das <b>in Berlin gebaute</b> Museum: the museum built in Berlin</li>
+<li>die <b>unter schweren Bedingungen aufgewachsene</b> Autorin: the writer who grew up in difficult conditions</li>
+</ul>
+<hr>
+<h3><b>5) A shortcut to remember it</b></h3>
+<ol>
+<li><b>Decide on the type of action</b>: in progress (<i>Partizip I</i>) or result/passive (<i>Partizip II</i>).</li>
+<li><b>Add the details</b>: time, place, manner.</li>
+<li><b>Give it adjective endings</b>: gender, number and case have to match the noun.</li>
+<li>Too long and complicated? → In speech, just switch to a <b>Relativsatz</b>.</li>
+</ol>
+<h3>Video</h3>
+<div class="guide-media"><a href="https://youtu.be/DZP6fSRo2qU?si=myIzKcLcTTqszZJW" target="_blank" rel="noopener noreferrer">Watch the video on YouTube</a></div>
+
+<h3>Exercise: Replace the highlighted parts of the sentences with a Partizipialattribut (a participle in front of the noun) and give it the right ending.</h3>
+<ol>
+<li>Die Firma sucht einen Mitarbeiter, <b>der motiviert ist.</b></li>
+<li>Das war ein Text, <b>der in der Zeitung gedruckt wurde.</b></li>
+<li>Der Junge, <b>der in der Küche kocht,</b> ist mein Bruder.</li>
+<li>Die Aufgabe, <b>die wir am Montag besprechen,</b> ist sehr wichtig.</li>
+<li>Das Schloss, <b>das im 17. Jahrhundert gebaut wurde,</b> ist eine Touristenattraktion.</li>
+<li>Die Frau, <b>die den ganzen Tag arbeitet,</b> ist sehr müde.</li>
+<li>Die Tür, <b>die der Wind geöffnet hat,</b> ist kaputt.</li>
+</ol>
+<hr>
+<h3>Answers and explanations</h3><details><summary>Show answers</summary>
+<ol>
+<li><b>einen motivierten Mitarbeiter</b><ul>
+<li><b>Explanation:</b> The participle <b>motiviert</b> describes a state. It's a <b>Partizip II</b> and takes the adjective ending for the Akkusativ.</li>
+</ul>
+</li>
+<li><b>ein in der Zeitung gedruckter Text</b><ul>
+<li><b>Explanation:</b> The action is finished (<b>gedruckt wurde</b>), so you use <b>Partizip II</b>.</li>
+</ul>
+</li>
+<li><b>der in der Küche kochende Junge</b><ul>
+<li><b>Explanation:</b> The action is in progress (<b>kocht</b>), so you use <b>Partizip I</b>.</li>
+</ul>
+</li>
+<li><b>die am Montag zu besprechende Aufgabe</b><ul>
+<li><b>Explanation:</b> The Gerundiv (<b>zu besprechen</b>) fits here: it says the task still has to be discussed, and it keeps the phrase compact.</li>
+</ul>
+</li>
+<li><b>das im 17. Jahrhundert gebaute Schloss</b><ul>
+<li><b>Explanation:</b> The action is finished (<b>gebaut wurde</b>), so you use <b>Partizip II</b>.</li>
+</ul>
+</li>
+<li><b>die den ganzen Tag arbeitende Frau</b><ul>
+<li><b>Explanation:</b> The action is in progress (<b>arbeitet</b>), so you use <b>Partizip I</b>.</li>
+</ul>
+</li>
+<li><b>die vom Wind geöffnete Tür</b><ul>
+<li><b>Explanation:</b> The action is finished (<b>geöffnet hat</b>), so you use <b>Partizip II</b>.</li>
+</ul>
+</li>
+</ol>
+</details>13:["$","$L22",null,{"id":"g-141","guide":{"title":"Расширенные причастия как определение","kind":"grammar","level":"C1","html":"$23","materials":[],"meta":"Недели 50–54","en":{"title":"Extended participles before a noun","html":"$24"}},"next":{"title":"Причастные обороты вместо придаточных","href":"/guide/view/g-142"}}]
 19:[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1, viewport-fit=cover"}]]
-24:I[5634,["$2","$3","$4","$5"],"IconMark"]
+25:I[5634,["$2","$3","$4","$5"],"IconMark"]
 16:null
-1c:[["$","title","0",{"children":"Расширенные причастия как определение, C1 · Stellas"}],["$","meta","1",{"name":"description","content":"Расширенные причастия как определение: разбор темы уровня C1 с примерами и проверкой. Немецкий для русскоязычных."}],["$","meta","2",{"name":"robots","content":"noindex, nofollow"}],["$","link","3",{"rel":"canonical","href":"https://stellasdeutsch-dev.github.io/stellas-demo/guide/view/g-141/"}],["$","meta","4",{"property":"og:title","content":"Расширенные причастия как определение, C1 · Stellas"}],["$","meta","5",{"property":"og:description","content":"Расширенные причастия как определение: разбор темы уровня C1 с примерами и проверкой. Немецкий для русскоязычных."}],["$","meta","6",{"property":"og:url","content":"https://stellasdeutsch-dev.github.io/stellas-demo/guide/view/g-141/"}],["$","meta","7",{"property":"og:image","content":"https://stellasdeutsch-dev.github.io/stellas-demo/og.png"}],["$","meta","8",{"property":"og:image:width","content":"1200"}],["$","meta","9",{"property":"og:image:height","content":"630"}],["$","meta","10",{"property":"og:image:alt","content":"Stellas"}],["$","meta","11",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","12",{"name":"twitter:title","content":"Расширенные причастия как определение, C1 · Stellas"}],["$","meta","13",{"name":"twitter:description","content":"Расширенные причастия как определение: разбор темы уровня C1 с примерами и проверкой. Немецкий для русскоязычных."}],["$","meta","14",{"name":"twitter:image","content":"https://stellasdeutsch-dev.github.io/stellas-demo/og.png"}],["$","meta","15",{"name":"twitter:image:alt","content":"Stellas"}],["$","meta","16",{"name":"twitter:image:width","content":"1200"}],["$","meta","17",{"name":"twitter:image:height","content":"630"}],["$","link","18",{"rel":"icon","href":"/stellas-demo/icon.svg"}],["$","link","19",{"rel":"apple-touch-icon","href":"/stellas-demo/apple-touch-icon.png"}],["$","$L24","20",{}]]
+1c:[["$","title","0",{"children":"Расширенные причастия как определение, C1 · Stellas"}],["$","meta","1",{"name":"description","content":"Расширенные причастия как определение: разбор темы уровня C1 с примерами и проверкой. Немецкий для русскоязычных."}],["$","meta","2",{"name":"robots","content":"noindex, nofollow"}],["$","link","3",{"rel":"canonical","href":"https://stellasdeutsch-dev.github.io/stellas-demo/guide/view/g-141/"}],["$","meta","4",{"property":"og:title","content":"Расширенные причастия как определение, C1 · Stellas"}],["$","meta","5",{"property":"og:description","content":"Расширенные причастия как определение: разбор темы уровня C1 с примерами и проверкой. Немецкий для русскоязычных."}],["$","meta","6",{"property":"og:url","content":"https://stellasdeutsch-dev.github.io/stellas-demo/guide/view/g-141/"}],["$","meta","7",{"property":"og:image","content":"https://stellasdeutsch-dev.github.io/stellas-demo/og.png"}],["$","meta","8",{"property":"og:image:width","content":"1200"}],["$","meta","9",{"property":"og:image:height","content":"630"}],["$","meta","10",{"property":"og:image:alt","content":"Stellas"}],["$","meta","11",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","12",{"name":"twitter:title","content":"Расширенные причастия как определение, C1 · Stellas"}],["$","meta","13",{"name":"twitter:description","content":"Расширенные причастия как определение: разбор темы уровня C1 с примерами и проверкой. Немецкий для русскоязычных."}],["$","meta","14",{"name":"twitter:image","content":"https://stellasdeutsch-dev.github.io/stellas-demo/og.png"}],["$","meta","15",{"name":"twitter:image:alt","content":"Stellas"}],["$","meta","16",{"name":"twitter:image:width","content":"1200"}],["$","meta","17",{"name":"twitter:image:height","content":"630"}],["$","link","18",{"rel":"icon","href":"/stellas-demo/icon.svg"}],["$","link","19",{"rel":"apple-touch-icon","href":"/stellas-demo/apple-touch-icon.png"}],["$","$L25","20",{}]]

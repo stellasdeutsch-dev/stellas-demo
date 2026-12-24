@@ -1,8 +1,8 @@
 1:"$Sreact.fragment"
-2:"/stellas-demo/_next/static/chunks/441en-bm2hag7.js"
-3:"/stellas-demo/_next/static/chunks/34520dfxjv4lw.js"
-4:"/stellas-demo/_next/static/chunks/22p1wzo2m3gdt.js"
-5:"/stellas-demo/_next/static/chunks/235aosi65qgm7.js"
+2:"/stellas-demo/_next/static/chunks/009buemm985f7.js"
+3:"/stellas-demo/_next/static/chunks/1wogn5k0n_chw.js"
+4:"/stellas-demo/_next/static/chunks/3bho5og-je0rk.js"
+5:"/stellas-demo/_next/static/chunks/0kupinq3zyggs.js"
 6:I[32818,["$2","$3","$4","$5"],"TimeTracker"]
 7:I[47168,["$2","$3","$4","$5"],"LiveProvider"]
 8:I[77511,["$2","$3","$4","$5"],"default"]
@@ -11,21 +11,21 @@ a:I[58298,["$2","$3","$4","$5","$9"],"default"]
 b:I[82787,["$2","$3","$4","$5"],"default"]
 c:I[64482,["$2","$3","$4","$5"],""]
 d:I[45844,["$2","$3","$4","$5"],"SiteSearch"]
-18:"/stellas-demo/_next/static/chunks/0ze9xb2t81h2h.js"
+18:"/stellas-demo/_next/static/chunks/3le6brafj52v6.js"
 19:"/stellas-demo/_next/static/chunks/0fw9jbqk9x4lr.js"
 1a:"/stellas-demo/_next/static/chunks/2_-62zhylf8_r.js"
 1b:I[343,["$2","$3","$4","$5","$18","$19","$1a"],"GuideView"]
-22:"ViewportBoundary"
-23:I[26441,["$2","$3","$4","$5"],"$22"]
-24:"MetadataBoundary"
-25:I[26441,["$2","$3","$4","$5"],"$24"]
-26:"$Sreact.suspense"
+23:"ViewportBoundary"
+24:I[26441,["$2","$3","$4","$5"],"$23"]
+25:"MetadataBoundary"
+26:I[26441,["$2","$3","$4","$5"],"$25"]
+27:"$Sreact.suspense"
 :HL["/stellas-demo/_next/static/chunks/1-g1bichyt2uf.css","style"]
-:HL["/stellas-demo/_next/static/chunks/07_lr4c19xzp3.css","style"]
+:HL["/stellas-demo/_next/static/chunks/1qijfe8r30mhs.css","style"]
 f:X
 12:X
 12:C
-1c:T1f13,<div class="guide-media"><a href="https://gemini.google.com/share/8658393bac02" target="_blank" rel="noopener noreferrer">Разбор в чате Gemini</a></div>
+1c:T20d9,<div class="guide-media"><a href="https://gemini.google.com/share/8658393bac02" target="_blank" rel="noopener noreferrer">Разбор в чате Gemini</a></div>
 
 <hr>
 <h2>Zweiteilige restriktive Konnektoren: как вставить “но только если” по-немецки</h2>
@@ -55,7 +55,7 @@ f:X
 <h2>Основные союзы:</h2>
 <h3>es sei denn (dass) …</h3>
 <p>= если только не</p>
-<p>Используется в Hauptsatz, вводит исключение из правила. После него - Nebensatz.</p>
+<p>Вводит исключение из правила. После него - обычный Hauptsatz, глагол на втором месте. В конец глагол уходит только после es sei denn, dass.</p>
 <p><b>Пример:</b></p>
 <p>Wir gehen heute wandern, es sei denn, es regnet.</p>
 <p>→ Мы идём в поход, если только не будет дождя.</p>
@@ -64,7 +64,7 @@ f:X
 <hr>
 <h3>außer wenn …</h3>
 <p>= кроме когда / если не</p>
-<p>Условное исключение, тоже вводит Nebensatz.</p>
+<p>Условное исключение. Вводит Nebensatz, глагол уходит в конец.</p>
 <p><b>Пример:</b></p>
 <p>Ich gehe nicht ins Kino, außer wenn du mitkommst.</p>
 <p>→ Я не иду в кино, если только ты не пойдёшь со мной.</p>
@@ -116,7 +116,7 @@ f:X
 <hr>
 <h3>Формулы</h3>
 <ol>
-<li>Hauptsatz + <b>es sei denn</b> + Nebensatz</li>
+<li>Hauptsatz + <b>es sei denn</b> + Hauptsatz</li>
 <li>Hauptsatz + <b>außer wenn</b> + Nebensatz</li>
 <li>Hauptsatz + <b>außer dass</b> + Nebensatz</li>
 <li>Hauptsatz + <b>nur dass</b> + Nebensatz</li>
@@ -124,7 +124,7 @@ f:X
 <h3>Видео</h3>
 <div class="guide-media"><a href="https://youtu.be/QgUxHZ4kOG0?si=meRvmzC3of7qQz5U" target="_blank" rel="noopener noreferrer">Смотреть видео на YouTube</a></div>
 
-<h3><b>Упражнения: Двухчастные ограничительные союзы</b></h3>
+<h3><b>Упражнения: Двухчастные ограничительные союзы (после dass и wenn глагол в ответе уйдёт в конец)</b></h3>
 <p><b>Задание 1: Выберите правильный союз</b></p>
 <ol>
 <li>Ich kann dir helfen, ... ich muss morgen früh aufstehen.<ul>
@@ -163,7 +163,7 @@ f:X
 <p><b>Задание 1: Выберите правильный союз</b></p>
 <ol>
 <li><b>Правильный ответ: c) nur dass</b><ul>
-<li><b>Объяснение:</b> Союз <b>nur dass</b> используется для добавления единственного ограничения или уточнения. Здесь говорится, что человек может помочь, но есть одно &quot;но&quot;: ему нужно рано вставать. Это не исключение из правила, а скорее уточнение.</li>
+<li><b>Объяснение:</b> Союз <b>nur dass</b> используется для добавления единственного ограничения или уточнения. Здесь говорится, что человек может помочь, но есть одно &quot;но&quot;: ему нужно рано вставать. Это факт, а не условие, поэтому “es sei denn” (если только не) не подходит. Полностью: nur dass ich morgen früh aufstehen muss.</li>
 </ul>
 </li>
 <li><b>Правильный ответ: a) es sei denn</b><ul>
@@ -171,7 +171,7 @@ f:X
 </ul>
 </li>
 <li><b>Правильный ответ: b) nur dass</b><ul>
-<li><b>Объяснение:</b> Здесь, как и в первом примере, используется <b>nur dass</b>. Это уточнение к хорошему впечатлению от машины: единственное, что не нравится, это цвет.</li>
+<li><b>Объяснение:</b> Здесь, как и в первом примере, используется <b>nur dass</b>. Это уточнение к хорошему впечатлению от машины: единственное, что не нравится, это цвет. “Außer dass” тоже возможно, но для одного мелкого недостатка чаще берут nur dass.</li>
 </ul>
 </li>
 <li><b>Правильный ответ: b) außer wenn</b><ul>
@@ -183,32 +183,190 @@ f:X
 </ul>
 </li>
 </ol>
-</details>17:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[["$","$L1b",null,{"id":"g-155","guide":{"title":"Двухчастные ограничительные союзы","kind":"grammar","level":"C1","html":"$1c","materials":[],"meta":"Недели 60–66"},"next":{"title":"Нереальные следственные предложения","href":"/guide/view/g-156"}}],["$L1d","$L1e","$L1f"],"$L20"]}],"p":"$@21","v":null,"s":"$f"}}]]
+</details>1d:T17af,<div class="guide-media"><a href="https://gemini.google.com/share/8658393bac02" target="_blank" rel="noopener noreferrer">Walkthrough in a Gemini chat (in Russian)</a></div>
+
+<hr>
+<h2>Zweiteilige restriktive Konnektoren: how to slip in a “but only if” in German</h2>
+<blockquote>
+
+<p>You're building a sentence. It all seems logical.</p>
+<p>And then you need to add:</p>
+<p><b>“…unless”, “…except that”</b>,</p>
+<p>And that's when these step into the ring:</p>
+<p><b>es sei denn, außer wenn, außer dass, nur dass</b></p>
+</blockquote>
+
+<hr>
+<h2>What are they, anyway?</h2>
+<p><b>Zweiteilige restriktive Konnektoren</b> are connectors that:</p>
+<ul>
+<li>add an <b>exception</b> or a <b>restriction</b> to the main statement;</li>
+<li>work like a filter: <i>something happens, BUT only under a certain condition</i>;</li>
+<li>sit right where <b>logic meets C1 grammar</b>.</li>
+</ul>
+<hr>
+<h2>The main goal: to limit the statement</h2>
+<p>To say: “yes, but…”</p>
+<p>“all true, except...”</p>
+<p>“it'll happen, unless...”</p>
+<hr>
+<h2>The main connectors:</h2>
+<h3>es sei denn (dass) …</h3>
+<p>= unless</p>
+<p>Introduces an exception to what was just said. After it comes a normal main clause with the verb in second place. Only es sei denn, dass sends the verb to the end.</p>
+<p><b>Example:</b></p>
+<p>Wir gehen heute wandern, es sei denn, es regnet.</p>
+<p>→ We're going hiking today unless it rains.</p>
+<p>Alternative:</p>
+<p>Wir gehen heute wandern, <b>außer wenn</b> es regnet.</p>
+<hr>
+<h3>außer wenn …</h3>
+<p>= except when / unless</p>
+<p>A conditional exception. It introduces a Nebensatz, so the verb goes to the end.</p>
+<p><b>Example:</b></p>
+<p>Ich gehe nicht ins Kino, außer wenn du mitkommst.</p>
+<p>→ I'm not going to the movies unless you come along.</p>
+<hr>
+<h3>außer dass …</h3>
+<p>= except that</p>
+<p>Adds an exception to <b>the content</b>, not to the condition.</p>
+<p><b>Example:</b></p>
+<p>Die beiden Wohnungen sind gleich, außer dass die eine größer ist.</p>
+<p>→ The two apartments are the same, except that one is bigger.</p>
+<hr>
+<h3>nur dass …</h3>
+<p>= it's just that / only</p>
+<p>Use it to name <b>the one difference</b>. Often sounds like a gentle “but…”.</p>
+<p><b>Example:</b></p>
+<p>Der Plan ist gut, nur dass er viel Geld kostet.</p>
+<p>→ The plan is good, it's just that it costs a lot of money.</p>
+<hr>
+<h3>Comparing the constructions:</h3>
+<div class="guide-table" tabindex="0" role="region" aria-label="Table"><table>
+<thead>
+<tr>
+<th>Connector</th>
+<th>What it does</th>
+<th>Example</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>es sei denn</td>
+<td>exception by condition</td>
+<td>Ich fahre los, es sei denn, es schneit.</td>
+</tr>
+<tr>
+<td>außer wenn</td>
+<td>the same, but more conversational</td>
+<td>Ich fahre los, außer wenn es schneit.</td>
+</tr>
+<tr>
+<td>außer dass</td>
+<td>exception in content</td>
+<td>Alles ist perfekt, außer dass es laut ist.</td>
+</tr>
+<tr>
+<td>nur dass</td>
+<td>one difference</td>
+<td>Alles ist perfekt, nur dass es teuer ist.</td>
+</tr>
+</tbody></table></div>
+<hr>
+<h3>Formulas</h3>
+<ol>
+<li>Hauptsatz + <b>es sei denn</b> + Hauptsatz</li>
+<li>Hauptsatz + <b>außer wenn</b> + Nebensatz</li>
+<li>Hauptsatz + <b>außer dass</b> + Nebensatz</li>
+<li>Hauptsatz + <b>nur dass</b> + Nebensatz</li>
+</ol>
+<h3>Video</h3>
+<div class="guide-media"><a href="https://youtu.be/QgUxHZ4kOG0?si=meRvmzC3of7qQz5U" target="_blank" rel="noopener noreferrer">Watch the video on YouTube (in Russian)</a></div>
+
+<h3><b>Exercises: restrictive connectors</b></h3>
+<p><b>Task 1: Pick the right connector (after dass and wenn the verb would then move to the end)</b></p>
+<ol>
+<li>Ich kann dir helfen, ... ich muss morgen früh aufstehen.<ul>
+<li>a) es sei denn</li>
+<li>b) außer dass</li>
+<li>c) nur dass</li>
+</ul>
+</li>
+<li>Wir können heute Abend ausgehen, ... die Kinder haben Hausaufgaben.<ul>
+<li>a) es sei denn</li>
+<li>b) nur dass</li>
+<li>c) außer dass</li>
+</ul>
+</li>
+<li>Ich mag das Auto sehr, ... die Farbe gefällt mir nicht.<ul>
+<li>a) außer dass</li>
+<li>b) nur dass</li>
+<li>c) außer wenn</li>
+</ul>
+</li>
+<li>Wir fahren morgen ans Meer, ... das Wetter ist schlecht.<ul>
+<li>a) nur dass</li>
+<li>b) außer wenn</li>
+<li>c) außer dass</li>
+</ul>
+</li>
+<li>Die Party war super, ... das Essen war nicht so lecker.<ul>
+<li>a) es sei denn</li>
+<li>b) außer wenn</li>
+<li>c) nur dass</li>
+</ul>
+</li>
+</ol>
+<hr>
+<h3><b>Correct answers and explanations</b></h3><details><summary>Show answers</summary>
+<p><b>Task 1: Pick the right connector</b></p>
+<ol>
+<li><b>Correct answer: c) nur dass</b><ul>
+<li><b>Explanation:</b> <b>nur dass</b> adds one single restriction or detail. The person can help, but there's one “but”: getting up early tomorrow. That's a fact, not an “if”, so “es sei denn” (unless) doesn't fit. In full: nur dass ich morgen früh aufstehen muss.</li>
+</ul>
+</li>
+<li><b>Correct answer: a) es sei denn</b><ul>
+<li><b>Explanation:</b> <b>es sei denn</b> introduces an exception. We can go out tonight, but one thing would cancel it: the kids having homework. A classic “unless”.</li>
+</ul>
+</li>
+<li><b>Correct answer: b) nur dass</b><ul>
+<li><b>Explanation:</b> As in the first example, it's <b>nur dass</b>. It adds one detail to a good impression: the only thing wrong with the car is the color. “Außer dass” is possible too, but nur dass is the usual choice for one small drawback.</li>
+</ul>
+</li>
+<li><b>Correct answer: b) außer wenn</b><ul>
+<li><b>Explanation:</b> <b>außer wenn</b> introduces a conditional exception. It's very close to <b>es sei denn</b>, only more conversational. We're going to the ocean unless the weather is bad. Bad weather is the condition that would cancel the trip.</li>
+</ul>
+</li>
+<li><b>Correct answer: c) nur dass</b><ul>
+<li><b>Explanation:</b> <b>nur dass</b> again points to one single flaw. The party was great, with one small remark: the food wasn't that good. That doesn't cancel the “super”, it just adds a footnote.</li>
+</ul>
+</li>
+</ol>
+</details>17:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[["$","$L1b",null,{"id":"g-155","guide":{"title":"Двухчастные ограничительные союзы","kind":"grammar","level":"C1","html":"$1c","materials":[],"meta":"Недели 60–66","en":{"title":"Two-part restrictive conjunctions","html":"$1d"}},"next":{"title":"Нереальные следственные предложения","href":"/guide/view/g-156"}}],["$L1e","$L1f","$L20"],"$L21"]}],"p":"$@22","v":null,"s":"$f"}}]]
 15:[["children",{"s":{"n":"id","t":"d","k":"g-155","s":[]},"h":96,"d":{"r":["$","$1","c",{"children":[null,["$","$L8",null,{"parallelRouterKey":"children","template":["$","$Lb",null,{}]}]]}],"p":"$@16","v":"$12","s":"$f"},"c":"$Q17"}]]
 13:[["children",{"s":"view","h":96,"d":{"r":["$","$1","c",{"children":[null,["$","$L8",null,{"parallelRouterKey":"children","template":["$","$Lb",null,{}]}]]}],"p":"$@14","v":"$12","s":"$f"},"c":"$Q15"}]]
 10:[["children",{"s":"guide","h":96,"d":{"r":["$","$1","c",{"children":[null,["$","$L8",null,{"parallelRouterKey":"children","template":["$","$Lb",null,{}]}]]}],"p":"$@11","v":"$12","s":"$f"},"c":"$Q13"}]]
-0:{"t":{"t":{"s":"","h":80,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/stellas-demo/_next/static/chunks/1-g1bichyt2uf.css","precedence":"next"}],["$","link","1",{"rel":"stylesheet","href":"/stellas-demo/_next/static/chunks/07_lr4c19xzp3.css","precedence":"next"}],["$","script","script-0",{"src":"/stellas-demo/_next/static/chunks/441en-bm2hag7.js","async":true}],["$","script","script-1",{"src":"/stellas-demo/_next/static/chunks/34520dfxjv4lw.js","async":true}],["$","script","script-2",{"src":"/stellas-demo/_next/static/chunks/22p1wzo2m3gdt.js","async":true}],["$","script","script-3",{"src":"/stellas-demo/_next/static/chunks/235aosi65qgm7.js","async":true}]],["$","html",null,{"lang":"ru","data-brand":"stellas","children":["$","body",null,{"children":[["$","$L6",null,{}],["$","$L7",null,{"children":["$","$L8",null,{"parallelRouterKey":"children","error":"$a","errorStyles":[],"errorScripts":[["$","script","script-0",{"src":"/stellas-demo/_next/static/chunks/3zs1iga1tih_5.js","async":true}]],"template":["$","$Lb",null,{}],"notFound":[["$","div",null,{"className":"relative flex min-h-dvh flex-col items-center justify-center gap-16 px-16 py-24","children":[["$","div",null,{"aria-hidden":true,"className":"fixed inset-0 -z-10 bg-(image:--gradient-app)"}],["$","main",null,{"className":"flex w-full max-w-(--grid-narrow) flex-col gap-16","children":[["$","div",null,{"className":"flex flex-wrap items-center justify-between gap-12","children":[["$","span",null,{"className":"flex items-center gap-12","children":[["$","span",null,{"aria-hidden":true,"className":"flex size-[30px] shrink-0 items-center justify-center rounded-sm bg-accent text-small-strong text-on-accent","children":"S"}],["$","span",null,{"className":"text-body-strong","children":"Stellas"}]]}],null]}],["$","section",null,{"className":"flex min-w-0 flex-col gap-12 rounded-lg p-20 md:p-24 bg-surface shadow-[inset_0_0_0_1px_var(--border-card)]","children":[["$","div",null,{"className":"flex flex-col gap-8","children":["$undefined",["$","h1",null,{"className":"text-h1","children":"Такой страницы нет"}],false,["$","p",null,{"className":"card-description text-body text-secondary","children":"Возможно, ссылка устарела."}]]}],["$","$Lc",null,{"href":"/plan","className":"inline-flex h-[46px] items-center justify-center gap-8 rounded-button text-center text-body-strong transition-[color,background-color,scale] active:scale-[0.97] btn-primary bg-accent px-20 text-on-accent hover:bg-accent-hover w-full","children":["$undefined","К плану"]}]]}]]}]]}],[]]}]}],["$","$Ld",null,{}]]}]}]]}],"p":"$@e","v":null,"s":"$f"},"c":"$Q10"},"h":{"r":["$","$1","h",{"children":[null,["$","$L23",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1, viewport-fit=cover"}]]}],["$","$L25",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$26",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Двухчастные ограничительные союзы, C1 · Stellas"}],["$","meta","1",{"name":"description","content":"Двухчастные ограничительные союзы: разбор темы уровня C1 с примерами и проверкой. Немецкий для русскоязычных."}],["$","meta","2",{"name":"robots","content":"noindex, nofollow"}],["$","link","3",{"rel":"canonical","href":"https://stellasdeutsch-dev.github.io/stellas-demo/guide/view/g-155/"}],["$","meta","4",{"property":"og:title","content":"Двухчастные ограничительные союзы, C1 · Stellas"}],["$","meta","5",{"property":"og:description","content":"Двухчастные ограничительные союзы: разбор темы уровня C1 с примерами и проверкой. Немецкий для русскоязычных."}],["$","meta","6",{"property":"og:url","content":"https://stellasdeutsch-dev.github.io/stellas-demo/guide/view/g-155/"}],["$","meta","7",{"property":"og:image","content":"https://stellasdeutsch-dev.github.io/stellas-demo/og.png"}],["$","meta","8",{"property":"og:image:width","content":"1200"}],["$","meta","9",{"property":"og:image:height","content":"630"}],["$","meta","10",{"property":"og:image:alt","content":"Stellas"}],["$","meta","11",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","12",{"name":"twitter:title","content":"Двухчастные ограничительные союзы, C1 · Stellas"}],["$","meta","13",{"name":"twitter:description","content":"Двухчастные ограничительные союзы: разбор темы уровня C1 с примерами и проверкой. Немецкий для русскоязычных."}],"$L27","$L28","$L29","$L2a","$L2b","$L2c","$L2d"]}]}],null]}],null]}],"p":"$@2e","v":null,"s":"$f"}},"a":"$@2f","u":"$@30","b":"pUqGkLYPXWW9O9GG2Qkfo"}
-31:I[26441,["$2","$3","$4","$5"],"OutletBoundary"]
-33:I[5634,["$2","$3","$4","$5"],"IconMark"]
-1d:["$","script","script-0",{"src":"/stellas-demo/_next/static/chunks/0ze9xb2t81h2h.js","async":true}]
-1e:["$","script","script-1",{"src":"/stellas-demo/_next/static/chunks/0fw9jbqk9x4lr.js","async":true}]
-1f:["$","script","script-2",{"src":"/stellas-demo/_next/static/chunks/2_-62zhylf8_r.js","async":true}]
-20:["$","$L31",null,{"children":["$","$26",null,{"name":"Next.MetadataOutlet","children":"$@32"}]}]
-27:["$","meta","14",{"name":"twitter:image","content":"https://stellasdeutsch-dev.github.io/stellas-demo/og.png"}]
-28:["$","meta","15",{"name":"twitter:image:alt","content":"Stellas"}]
-29:["$","meta","16",{"name":"twitter:image:width","content":"1200"}]
-2a:["$","meta","17",{"name":"twitter:image:height","content":"630"}]
-2b:["$","link","18",{"rel":"icon","href":"/stellas-demo/icon.svg"}]
-2c:["$","link","19",{"rel":"apple-touch-icon","href":"/stellas-demo/apple-touch-icon.png"}]
-2d:["$","$L33","20",{}]
+0:{"t":{"t":{"s":"","h":80,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/stellas-demo/_next/static/chunks/1-g1bichyt2uf.css","precedence":"next"}],["$","link","1",{"rel":"stylesheet","href":"/stellas-demo/_next/static/chunks/1qijfe8r30mhs.css","precedence":"next"}],["$","script","script-0",{"src":"/stellas-demo/_next/static/chunks/009buemm985f7.js","async":true}],["$","script","script-1",{"src":"/stellas-demo/_next/static/chunks/1wogn5k0n_chw.js","async":true}],["$","script","script-2",{"src":"/stellas-demo/_next/static/chunks/3bho5og-je0rk.js","async":true}],["$","script","script-3",{"src":"/stellas-demo/_next/static/chunks/0kupinq3zyggs.js","async":true}]],["$","html",null,{"lang":"ru","data-brand":"stellas","children":["$","body",null,{"children":[["$","$L6",null,{}],["$","$L7",null,{"children":["$","$L8",null,{"parallelRouterKey":"children","error":"$a","errorStyles":[],"errorScripts":[["$","script","script-0",{"src":"/stellas-demo/_next/static/chunks/3zs1iga1tih_5.js","async":true}]],"template":["$","$Lb",null,{}],"notFound":[["$","div",null,{"className":"relative flex min-h-dvh flex-col items-center justify-center gap-16 px-16 py-24","children":[["$","div",null,{"aria-hidden":true,"className":"fixed inset-0 -z-10 bg-(image:--gradient-app)"}],["$","main",null,{"className":"flex w-full max-w-(--grid-narrow) flex-col gap-16","children":[["$","div",null,{"className":"flex flex-wrap items-center justify-between gap-12","children":[["$","span",null,{"className":"flex items-center gap-12","children":[["$","span",null,{"aria-hidden":true,"className":"flex size-[30px] shrink-0 items-center justify-center rounded-sm bg-accent text-small-strong text-on-accent","children":"S"}],["$","span",null,{"className":"text-body-strong","children":"Stellas"}]]}],null]}],["$","section",null,{"className":"flex min-w-0 flex-col gap-12 rounded-lg p-20 md:p-24 bg-surface shadow-[inset_0_0_0_1px_var(--border-card)]","children":[["$","div",null,{"className":"flex flex-col gap-8","children":["$undefined",["$","h1",null,{"className":"text-h1","children":"Такой страницы нет"}],false,["$","p",null,{"className":"card-description text-body text-secondary","children":"Возможно, ссылка устарела."}]]}],["$","$Lc",null,{"href":"/plan","className":"inline-flex h-[46px] items-center justify-center gap-8 rounded-button text-center text-body-strong transition-[color,background-color,scale] active:scale-[0.97] btn-primary bg-accent px-20 text-on-accent hover:bg-accent-hover w-full","children":["$undefined","К плану"]}]]}]]}]]}],[]]}]}],["$","$Ld",null,{}]]}]}]]}],"p":"$@e","v":null,"s":"$f"},"c":"$Q10"},"h":{"r":["$","$1","h",{"children":[null,["$","$L24",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1, viewport-fit=cover"}]]}],["$","$L26",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$27",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Двухчастные ограничительные союзы, C1 · Stellas"}],["$","meta","1",{"name":"description","content":"Двухчастные ограничительные союзы: разбор темы уровня C1 с примерами и проверкой. Немецкий для русскоязычных."}],["$","meta","2",{"name":"robots","content":"noindex, nofollow"}],["$","link","3",{"rel":"canonical","href":"https://stellasdeutsch-dev.github.io/stellas-demo/guide/view/g-155/"}],["$","meta","4",{"property":"og:title","content":"Двухчастные ограничительные союзы, C1 · Stellas"}],["$","meta","5",{"property":"og:description","content":"Двухчастные ограничительные союзы: разбор темы уровня C1 с примерами и проверкой. Немецкий для русскоязычных."}],["$","meta","6",{"property":"og:url","content":"https://stellasdeutsch-dev.github.io/stellas-demo/guide/view/g-155/"}],["$","meta","7",{"property":"og:image","content":"https://stellasdeutsch-dev.github.io/stellas-demo/og.png"}],["$","meta","8",{"property":"og:image:width","content":"1200"}],["$","meta","9",{"property":"og:image:height","content":"630"}],["$","meta","10",{"property":"og:image:alt","content":"Stellas"}],["$","meta","11",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","12",{"name":"twitter:title","content":"Двухчастные ограничительные союзы, C1 · Stellas"}],["$","meta","13",{"name":"twitter:description","content":"Двухчастные ограничительные союзы: разбор темы уровня C1 с примерами и проверкой. Немецкий для русскоязычных."}],"$L28","$L29","$L2a","$L2b","$L2c","$L2d","$L2e"]}]}],null]}],null]}],"p":"$@2f","v":null,"s":"$f"}},"a":"$@30","u":"$@31","b":"Y1rfTOqDI5VDSEKsdzLRI"}
+32:I[26441,["$2","$3","$4","$5"],"OutletBoundary"]
+34:I[5634,["$2","$3","$4","$5"],"IconMark"]
+1e:["$","script","script-0",{"src":"/stellas-demo/_next/static/chunks/3le6brafj52v6.js","async":true}]
+1f:["$","script","script-1",{"src":"/stellas-demo/_next/static/chunks/0fw9jbqk9x4lr.js","async":true}]
+20:["$","script","script-2",{"src":"/stellas-demo/_next/static/chunks/2_-62zhylf8_r.js","async":true}]
+21:["$","$L32",null,{"children":["$","$27",null,{"name":"Next.MetadataOutlet","children":"$@33"}]}]
+28:["$","meta","14",{"name":"twitter:image","content":"https://stellasdeutsch-dev.github.io/stellas-demo/og.png"}]
+29:["$","meta","15",{"name":"twitter:image:alt","content":"Stellas"}]
+2a:["$","meta","16",{"name":"twitter:image:width","content":"1200"}]
+2b:["$","meta","17",{"name":"twitter:image:height","content":"630"}]
+2c:["$","link","18",{"rel":"icon","href":"/stellas-demo/icon.svg"}]
+2d:["$","link","19",{"rel":"apple-touch-icon","href":"/stellas-demo/apple-touch-icon.png"}]
+2e:["$","$L34","20",{}]
 f:300
-32:null
-30:true
+33:null
+31:true
 f:C
-2f:0
+30:0
 16:"$undefined"
 14:"$undefined"
 11:"$undefined"
 e:"$undefined"
-2e:"$undefined"
-21:"$undefined"
+2f:"$undefined"
+22:"$undefined"

@@ -1,8 +1,8 @@
 1:"$Sreact.fragment"
-2:"/stellas-demo/_next/static/chunks/441en-bm2hag7.js"
-3:"/stellas-demo/_next/static/chunks/34520dfxjv4lw.js"
-4:"/stellas-demo/_next/static/chunks/22p1wzo2m3gdt.js"
-5:"/stellas-demo/_next/static/chunks/235aosi65qgm7.js"
+2:"/stellas-demo/_next/static/chunks/009buemm985f7.js"
+3:"/stellas-demo/_next/static/chunks/1wogn5k0n_chw.js"
+4:"/stellas-demo/_next/static/chunks/3bho5og-je0rk.js"
+5:"/stellas-demo/_next/static/chunks/0kupinq3zyggs.js"
 6:I[32818,["$2","$3","$4","$5"],"TimeTracker"]
 7:I[47168,["$2","$3","$4","$5"],"LiveProvider"]
 8:I[77511,["$2","$3","$4","$5"],"default"]
@@ -20,20 +20,20 @@ d:I[45844,["$2","$3","$4","$5"],"SiteSearch"]
 1d:"/stellas-demo/_next/static/chunks/2_k8b0b3vhuty.js"
 1e:I[63491,["$2","$3","$4","$5","$1d"],"default"]
 :HL["/stellas-demo/_next/static/chunks/1-g1bichyt2uf.css","style"]
-:HL["/stellas-demo/_next/static/chunks/07_lr4c19xzp3.css","style"]
+:HL["/stellas-demo/_next/static/chunks/1qijfe8r30mhs.css","style"]
 :HC["/",""]
 f:X
-12:[["children",{"s":"__PAGE__","h":512,"d":{"r":["$","$1","c",{"children":["$L13",[["$","script","script-0",{"src":"/stellas-demo/_next/static/chunks/0ze9xb2t81h2h.js","async":true,"nonce":"$undefined"}],["$","script","script-1",{"src":"/stellas-demo/_next/static/chunks/0fw9jbqk9x4lr.js","async":true,"nonce":"$undefined"}],["$","script","script-2",{"src":"/stellas-demo/_next/static/chunks/2_-62zhylf8_r.js","async":true,"nonce":"$undefined"}]],["$","$L14",null,{"children":["$","$15",null,{"name":"Next.MetadataOutlet","children":"$@16"}]}]]}],"p":false,"v":null}}]]
+12:[["children",{"s":"__PAGE__","h":512,"d":{"r":["$","$1","c",{"children":["$L13",[["$","script","script-0",{"src":"/stellas-demo/_next/static/chunks/3le6brafj52v6.js","async":true,"nonce":"$undefined"}],["$","script","script-1",{"src":"/stellas-demo/_next/static/chunks/0fw9jbqk9x4lr.js","async":true,"nonce":"$undefined"}],["$","script","script-2",{"src":"/stellas-demo/_next/static/chunks/2_-62zhylf8_r.js","async":true,"nonce":"$undefined"}]],["$","$L14",null,{"children":["$","$15",null,{"name":"Next.MetadataOutlet","children":"$@16"}]}]]}],"p":false,"v":null}}]]
 11:[["children",{"s":{"n":"id","t":"d","k":"g-156","s":[]},"h":512,"d":{"r":["$","$1","c",{"children":[null,["$","$L8",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$Lb",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":"$f"},"c":"$Q12"}]]
 10:[["children",{"s":"view","h":512,"d":{"r":["$","$1","c",{"children":[null,["$","$L8",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$Lb",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":"$f"},"c":"$Q11"}]]
 e:[["children",{"s":"guide","h":512,"d":{"r":["$","$1","c",{"children":[null,["$","$L8",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$Lb",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":"$f"},"c":"$Q10"}]]
-0:{"P":null,"c":["","guide","view","g-156",""],"q":"","i":false,"t":{"t":{"s":"","h":528,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/stellas-demo/_next/static/chunks/1-g1bichyt2uf.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","link","1",{"rel":"stylesheet","href":"/stellas-demo/_next/static/chunks/07_lr4c19xzp3.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","script","script-0",{"src":"/stellas-demo/_next/static/chunks/441en-bm2hag7.js","async":true,"nonce":"$undefined"}],["$","script","script-1",{"src":"/stellas-demo/_next/static/chunks/34520dfxjv4lw.js","async":true,"nonce":"$undefined"}],["$","script","script-2",{"src":"/stellas-demo/_next/static/chunks/22p1wzo2m3gdt.js","async":true,"nonce":"$undefined"}],["$","script","script-3",{"src":"/stellas-demo/_next/static/chunks/235aosi65qgm7.js","async":true,"nonce":"$undefined"}]],["$","html",null,{"lang":"ru","data-brand":"stellas","children":["$","body",null,{"children":[["$","$L6",null,{}],["$","$L7",null,{"children":["$","$L8",null,{"parallelRouterKey":"children","error":"$a","errorStyles":[],"errorScripts":[["$","script","script-0",{"src":"/stellas-demo/_next/static/chunks/3zs1iga1tih_5.js","async":true,"nonce":"$undefined"}]],"template":["$","$Lb",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[["$","div",null,{"className":"relative flex min-h-dvh flex-col items-center justify-center gap-16 px-16 py-24","children":[["$","div",null,{"aria-hidden":true,"className":"fixed inset-0 -z-10 bg-(image:--gradient-app)"}],["$","main",null,{"className":"flex w-full max-w-(--grid-narrow) flex-col gap-16","children":[["$","div",null,{"className":"flex flex-wrap items-center justify-between gap-12","children":[["$","span",null,{"className":"flex items-center gap-12","children":[["$","span",null,{"aria-hidden":true,"className":"flex size-[30px] shrink-0 items-center justify-center rounded-sm bg-accent text-small-strong text-on-accent","children":"S"}],["$","span",null,{"className":"text-body-strong","children":"Stellas"}]]}],null]}],["$","section",null,{"className":"flex min-w-0 flex-col gap-12 rounded-lg p-20 md:p-24 bg-surface shadow-[inset_0_0_0_1px_var(--border-card)]","children":[["$","div",null,{"className":"flex flex-col gap-8","children":["$undefined",["$","h1",null,{"className":"text-h1","children":"Такой страницы нет"}],false,["$","p",null,{"className":"card-description text-body text-secondary","children":"Возможно, ссылка устарела."}]]}],["$","$Lc",null,{"href":"/plan","className":"inline-flex h-[46px] items-center justify-center gap-8 rounded-button text-center text-body-strong transition-[color,background-color,scale] active:scale-[0.97] btn-primary bg-accent px-20 text-on-accent hover:bg-accent-hover w-full","children":["$undefined","К плану"]}]]}]]}]]}],[]],"forbidden":"$undefined","unauthorized":"$undefined"}]}],["$","$Ld",null,{}]]}]}]]}],"p":false,"v":null},"c":"$Qe"},"h":{"r":["$","$1","h",{"children":[null,["$","$L18",null,{"children":"$L19"}],["$","$L1b",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$15",null,{"name":"Next.Metadata","children":"$L1c"}]}],null]}],null]}],"p":false,"v":null}},"m":"$undefined","G":["$1e",[["$","link","0",{"rel":"stylesheet","href":"/stellas-demo/_next/static/chunks/1-g1bichyt2uf.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","link","1",{"rel":"stylesheet","href":"/stellas-demo/_next/static/chunks/07_lr4c19xzp3.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]]],"S":true,"r":"$undefined","s":"$undefined","a":"$undefined","l":"$undefined","p":"$undefined","d":"$undefined","b":"pUqGkLYPXWW9O9GG2Qkfo"}
-1f:"/stellas-demo/_next/static/chunks/0ze9xb2t81h2h.js"
+0:{"P":null,"c":["","guide","view","g-156",""],"q":"","i":false,"t":{"t":{"s":"","h":528,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/stellas-demo/_next/static/chunks/1-g1bichyt2uf.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","link","1",{"rel":"stylesheet","href":"/stellas-demo/_next/static/chunks/1qijfe8r30mhs.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","script","script-0",{"src":"/stellas-demo/_next/static/chunks/009buemm985f7.js","async":true,"nonce":"$undefined"}],["$","script","script-1",{"src":"/stellas-demo/_next/static/chunks/1wogn5k0n_chw.js","async":true,"nonce":"$undefined"}],["$","script","script-2",{"src":"/stellas-demo/_next/static/chunks/3bho5og-je0rk.js","async":true,"nonce":"$undefined"}],["$","script","script-3",{"src":"/stellas-demo/_next/static/chunks/0kupinq3zyggs.js","async":true,"nonce":"$undefined"}]],["$","html",null,{"lang":"ru","data-brand":"stellas","children":["$","body",null,{"children":[["$","$L6",null,{}],["$","$L7",null,{"children":["$","$L8",null,{"parallelRouterKey":"children","error":"$a","errorStyles":[],"errorScripts":[["$","script","script-0",{"src":"/stellas-demo/_next/static/chunks/3zs1iga1tih_5.js","async":true,"nonce":"$undefined"}]],"template":["$","$Lb",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[["$","div",null,{"className":"relative flex min-h-dvh flex-col items-center justify-center gap-16 px-16 py-24","children":[["$","div",null,{"aria-hidden":true,"className":"fixed inset-0 -z-10 bg-(image:--gradient-app)"}],["$","main",null,{"className":"flex w-full max-w-(--grid-narrow) flex-col gap-16","children":[["$","div",null,{"className":"flex flex-wrap items-center justify-between gap-12","children":[["$","span",null,{"className":"flex items-center gap-12","children":[["$","span",null,{"aria-hidden":true,"className":"flex size-[30px] shrink-0 items-center justify-center rounded-sm bg-accent text-small-strong text-on-accent","children":"S"}],["$","span",null,{"className":"text-body-strong","children":"Stellas"}]]}],null]}],["$","section",null,{"className":"flex min-w-0 flex-col gap-12 rounded-lg p-20 md:p-24 bg-surface shadow-[inset_0_0_0_1px_var(--border-card)]","children":[["$","div",null,{"className":"flex flex-col gap-8","children":["$undefined",["$","h1",null,{"className":"text-h1","children":"Такой страницы нет"}],false,["$","p",null,{"className":"card-description text-body text-secondary","children":"Возможно, ссылка устарела."}]]}],["$","$Lc",null,{"href":"/plan","className":"inline-flex h-[46px] items-center justify-center gap-8 rounded-button text-center text-body-strong transition-[color,background-color,scale] active:scale-[0.97] btn-primary bg-accent px-20 text-on-accent hover:bg-accent-hover w-full","children":["$undefined","К плану"]}]]}]]}]]}],[]],"forbidden":"$undefined","unauthorized":"$undefined"}]}],["$","$Ld",null,{}]]}]}]]}],"p":false,"v":null},"c":"$Qe"},"h":{"r":["$","$1","h",{"children":[null,["$","$L18",null,{"children":"$L19"}],["$","$L1b",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$15",null,{"name":"Next.Metadata","children":"$L1c"}]}],null]}],null]}],"p":false,"v":null}},"m":"$undefined","G":["$1e",[["$","link","0",{"rel":"stylesheet","href":"/stellas-demo/_next/static/chunks/1-g1bichyt2uf.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","link","1",{"rel":"stylesheet","href":"/stellas-demo/_next/static/chunks/1qijfe8r30mhs.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]]],"S":true,"r":"$undefined","s":"$undefined","a":"$undefined","l":"$undefined","p":"$undefined","d":"$undefined","b":"Y1rfTOqDI5VDSEKsdzLRI"}
+1f:"/stellas-demo/_next/static/chunks/3le6brafj52v6.js"
 20:"/stellas-demo/_next/static/chunks/0fw9jbqk9x4lr.js"
 21:"/stellas-demo/_next/static/chunks/2_-62zhylf8_r.js"
 22:I[343,["$2","$3","$4","$5","$1f","$20","$21"],"GuideView"]
 f:C
-23:T2272,<div class="guide-media"><a href="https://gemini.google.com/share/08180e9d8da1" target="_blank" rel="noopener noreferrer">Разбор в чате Gemini</a></div>
+23:T232f,<div class="guide-media"><a href="https://gemini.google.com/share/08180e9d8da1" target="_blank" rel="noopener noreferrer">Разбор в чате Gemini</a></div>
 
 <h2>Irreale Folgesätze - “слишком… чтобы…” по-немецки</h2>
 <blockquote>
@@ -72,7 +72,7 @@ f:C
 <p>→ Текст слишком сложный, чтобы его понять.</p>
 <p><b>Когда использовать:</b></p>
 <ul>
-<li>Когда в Hauptsatz и Nebensatz <b>одинаковое подлежащее</b></li>
+<li>Когда во второй части <b>не нужно называть отдельное подлежащее</b>: это люди вообще или ясно из контекста</li>
 <li>Более разговорная и компактная альтернатива <i>als dass</i></li>
 </ul>
 <hr>
@@ -87,12 +87,12 @@ f:C
 </thead>
 <tbody><tr>
 <td>zu + Adj, als dass + Konj. II</td>
-<td>формально, разное подлежащее</td>
+<td>формально, во второй части своё подлежащее</td>
 <td>Die Aufgabe ist zu schwer, als dass Schüler sie lösen könnten.</td>
 </tr>
 <tr>
 <td>zu + Adj, um … zu</td>
-<td>нейтрально, одно подлежащее</td>
+<td>нейтрально, во второй части нет подлежащего</td>
 <td>Die Aufgabe ist zu schwer, um sie zu lösen.</td>
 </tr>
 </tbody></table></div>
@@ -110,10 +110,10 @@ f:C
 <hr>
 <h3>Лайфхаки</h3>
 <ul>
-<li>В <b>als dass</b>конструкции почти всегда стоит <b>Konjunktiv II</b> (<i>könnte, wäre, hätte</i>), потому что речь идёт о <b>нереальном</b> действии.</li>
-<li>В <b>um … zu</b>варианте Konjunktiv не нужен, так как мы просто даём цель/невозможность.</li>
-<li>Если подлежащее в обеих частях совпадает → лучше <b>um … zu</b>.</li>
-<li>Если разное → <b>als dass</b>.</li>
+<li>В <b>als dass</b>-конструкции почти всегда стоит <b>Konjunktiv II</b> (<i>könnte, wäre, hätte</i>), потому что речь идёт о <b>нереальном</b> действии.</li>
+<li>В <b>um … zu</b>-варианте Konjunktiv не нужен: всё делает инфинитив.</li>
+<li>Если и так ясно, кто выполняет действие → лучше <b>um … zu</b>.</li>
+<li>Если его нужно назвать → <b>als dass</b>.</li>
 </ul>
 <h3>Видео</h3>
 <div class="guide-media"><a href="https://youtu.be/ugXBomm10GI?si=Q6NjJHIMovNcIdW_" target="_blank" rel="noopener noreferrer">Смотреть видео на YouTube</a></div>
@@ -140,19 +140,19 @@ f:C
 </details><h3><b>Задание 1: Составьте предложения, используя правильную конструкцию</b></h3>
 <ol>
 <li><b>Das Auto ist zu teuer, um es zu kaufen.</b><ul>
-<li><b>Объяснение:</b> Подлежащее одно и то же - &quot;wir&quot; в данном случае подразумевается как &quot;мы&quot; (покупатели). Поскольку подлежащее в обеих частях предложения одно и то же, используется более простая конструкция <b>um … zu</b>.</li>
+<li><b>Объяснение:</b> И так ясно, кто покупает машину: “wir” (мы). Называть нас ещё раз не нужно, поэтому хватает более простой конструкции <b>um … zu</b>. Если хотите сохранить “wir”, верно и так: Das Auto ist zu teuer, als dass wir es kaufen könnten.</li>
 </ul>
 </li>
 <li><b>Die Musik ist zu laut, als dass man sich unterhalten könnte.</b><ul>
-<li><b>Объяснение:</b> Подлежащие разные: &quot;die Musik&quot; в главной части и &quot;man&quot; (безличное местоимение) в придаточной. В этом случае необходима конструкция <b>als dass</b> с <b>Konjunktiv II</b> (&quot;könnte&quot;).</li>
+<li><b>Объяснение:</b> Подлежащие разные: &quot;die Musik&quot; в главной части и &quot;man&quot; (безличное местоимение) в придаточной. Чтобы сохранить “man”, нужна конструкция <b>als dass</b> с <b>Konjunktiv II</b> (&quot;könnte&quot;).</li>
 </ul>
 </li>
 <li><b>Die Prüfung war zu schwer, um sie zu bestehen.</b><ul>
-<li><b>Объяснение:</b> Подлежащее одно - &quot;ich&quot; (я). Поэтому используется <b>um … zu</b>.</li>
+<li><b>Объяснение:</b> Ясно, кто сдавал экзамен: “ich” (я). Поэтому хватает <b>um … zu</b>.</li>
 </ul>
 </li>
 <li><b>Der Kaffee ist zu heiß, als dass man ihn sofort trinken könnte.</b><ul>
-<li><b>Объяснение:</b> Подлежащие разные: &quot;der Kaffee&quot; и &quot;man&quot;. Необходимо использовать <b>als dass</b> с <b>Konjunktiv II</b>.</li>
+<li><b>Объяснение:</b> Подлежащие разные: &quot;der Kaffee&quot; и &quot;man&quot;. Чтобы сохранить “man”, используйте <b>als dass</b> с <b>Konjunktiv II</b>.</li>
 </ul>
 </li>
 <li><b>Das Problem ist zu komplex, als dass die Regierung es in kurzer Zeit lösen könnte.</b><ul>
@@ -162,24 +162,169 @@ f:C
 </ol>
 <h3><b>Задание 2: Преобразуйте предложения</b></h3>
 <ol>
-<li><b>Преобразование невозможно.</b><ul>
-<li><b>Объяснение:</b> В предложении уже используется <b>um … zu</b>. Подлежащее одно и то же (мы), поэтому менять конструкцию не нужно.</li>
+<li><b>Лучше оставить как есть.</b><ul>
+<li><b>Объяснение:</b> В предложении с <b>um … zu</b> деятель не назван. Для als dass пришлось бы добавить подлежащее: Die Wohnung ist zu klein, als dass man dort mit drei Personen wohnen könnte. Это верно, но длиннее.</li>
 </ul>
 </li>
 <li><b>Das Buch ist zu langweilig, um es zu Ende zu lesen.</b><ul>
-<li><b>Объяснение:</b> В исходном предложении подлежащее &quot;ich&quot; подразумевается в обеих частях. Следовательно, можно использовать более простую конструкцию <b>um … zu</b>.</li>
+<li><b>Объяснение:</b> И так ясно, что читает “ich”. Следовательно, можно использовать более простую конструкцию <b>um … zu</b>.</li>
 </ul>
 </li>
-<li><b>Преобразование невозможно.</b><ul>
-<li><b>Объяснение:</b> Подлежащее &quot;wir&quot; подразумевается в обеих частях. Исходное предложение уже составлено верно с <b>um … zu</b>.</li>
+<li><b>Лучше оставить как есть.</b><ul>
+<li><b>Объяснение:</b> Исходное предложение с <b>um … zu</b> верно и проще. Вариант с als dass тоже возможен, но ему нужно подлежащее: Der Berg war zu steil, als dass man ihn hätte besteigen können.</li>
 </ul>
 </li>
-<li><b>Преобразование невозможно.</b><ul>
-<li><b>Объяснение:</b> Подлежащие разные: &quot;Der Film&quot; и &quot;Kinder&quot;. Поэтому использование конструкции <b>als dass</b> является обязательным, и преобразование в <b>um … zu</b> невозможно.</li>
+<li><b>Лучше оставить как есть.</b><ul>
+<li><b>Объяснение:</b> Во второй части своё подлежащее, “Kinder”, и оно важно: взрослые могли фильм и понять. Назвать его можно только с <b>als dass</b>, в <b>um … zu</b> для подлежащего нет места.</li>
 </ul>
 </li>
-</ol>13:["$","$L22",null,{"id":"g-156","guide":{"title":"Нереальные следственные предложения","kind":"grammar","level":"C1","html":"$23","materials":[],"meta":"Недели 60–66"},"next":{"title":"Косвенная речь: вопросы и повелительное наклонение","href":"/guide/view/g-157"}}]
+</ol>24:T1a7a,<div class="guide-media"><a href="https://gemini.google.com/share/08180e9d8da1" target="_blank" rel="noopener noreferrer">Walkthrough in a Gemini chat (in Russian)</a></div>
+
+<h2>Irreale Folgesätze: “too… to…” in German</h2>
+<blockquote>
+
+<p>Sometimes you need to say:</p>
+<p>“This is too complicated to explain in 5 minutes”.</p>
+<p>German has special constructions for this, and they give you away as a C1 speaker right away.</p>
+</blockquote>
+
+<hr>
+<h2>What are they, anyway?</h2>
+<p><b>Irreale Folgesätze</b> are sentences in which <b>the cause makes the result impossible</b>.</p>
+<p>In other words, the result <b>doesn't happen</b> or <b>can't happen</b>.</p>
+<hr>
+<h2>The two main constructions</h2>
+<h3>1. <b>zu + Adjektiv, als dass + Konjunktiv II</b></h3>
+<p>Formula:</p>
+<p><b>Hauptsatz</b>: Subjekt + Verb + <b>zu + Adjektiv</b></p>
+<p><b>Nebensatz</b>: als dass + Subjekt + Konjunktiv II</p>
+<p><b>Example:</b></p>
+<p>Der Text ist <b>zu kompliziert</b>, <b>als dass</b> Anfänger ihn <b>verstehen könnten</b>.</p>
+<p>→ The text is too complicated for beginners to understand. (And they won't!)</p>
+<p><b>When to use it:</b></p>
+<ul>
+<li>In formal writing</li>
+<li>To stress that the result is impossible</li>
+<li>In academic and exam texts</li>
+</ul>
+<hr>
+<h3>2. <b>zu + Adjektiv, um … zu</b></h3>
+<p>Formula:</p>
+<p><b>Hauptsatz</b>: Subjekt + Verb + <b>zu + Adjektiv</b></p>
+<p><b>Infinitivsatz</b>: um + Akkusativobjekt + zu + Infinitiv</p>
+<p><b>Example:</b></p>
+<p>Der Text ist <b>zu kompliziert</b>, <b>um</b> ihn <b>zu verstehen</b>.</p>
+<p>→ The text is too complicated to understand.</p>
+<p><b>When to use it:</b></p>
+<ul>
+<li>When you <b>don't need to name a separate subject</b> in the second part: it's people in general or clear from the context</li>
+<li>As a more conversational, more compact alternative to <i>als dass</i></li>
+</ul>
+<hr>
+<h3>Comparing the constructions</h3>
+<div class="guide-table" tabindex="0" role="region" aria-label="Table"><table>
+<thead>
+<tr>
+<th>Construction</th>
+<th>Context</th>
+<th>Example</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>zu + Adj, als dass + Konj. II</td>
+<td>formal, the second part names its own subject</td>
+<td>Die Aufgabe ist zu schwer, als dass Schüler sie lösen könnten.</td>
+</tr>
+<tr>
+<td>zu + Adj, um … zu</td>
+<td>neutral, no subject in the second part</td>
+<td>Die Aufgabe ist zu schwer, um sie zu lösen.</td>
+</tr>
+</tbody></table></div>
+<hr>
+<h3>Common adjectives with “zu”:</h3>
+<ul>
+<li>zu schwierig</li>
+<li>zu kompliziert</li>
+<li>zu teuer</li>
+<li>zu gefährlich</li>
+<li>zu laut</li>
+<li>zu klein</li>
+<li>zu groß</li>
+</ul>
+<hr>
+<h3>Hacks</h3>
+<ul>
+<li>The <b>als dass</b> construction almost always has <b>Konjunktiv II</b> (<i>könnte, wäre, hätte</i>), because the action is <b>unreal</b>.</li>
+<li>The <b>um … zu</b> version needs no Konjunktiv: the infinitive does all the work.</li>
+<li>If it's clear who would do the action → go for <b>um … zu</b>.</li>
+<li>If you need to name who → <b>als dass</b>.</li>
+</ul>
+<h3>Video</h3>
+<div class="guide-media"><a href="https://youtu.be/ugXBomm10GI?si=Q6NjJHIMovNcIdW_" target="_blank" rel="noopener noreferrer">Watch the video on YouTube</a></div>
+
+<h3><b>Exercises: unreal result clauses</b></h3>
+<h3><b>Task 1: Build sentences with the right construction</b></h3>
+<ol>
+<li>Das Auto ist (zu teuer), (dass wir es kaufen).</li>
+<li>Die Musik ist (zu laut), (dass man sich unterhalten kann).</li>
+<li>Die Prüfung war (zu schwer), (ich bestand sie nicht).</li>
+<li>Der Kaffee ist (zu heiß), (man trinkt ihn nicht sofort).</li>
+<li>Das Problem ist (zu komplex), (dass die Regierung es in kurzer Zeit löst).</li>
+</ol>
+<h3><b>Task 2: Rewrite the sentences</b></h3>
+<p>Rewrite the sentences, switching from <b>als dass</b> to <b>um … zu</b> or the other way around where possible. If it isn't possible, explain why.</p>
+<ol>
+<li>Die Wohnung ist zu klein, um dort mit drei Personen zu wohnen.</li>
+<li>Das Buch ist zu langweilig, als dass ich es zu Ende lesen würde.</li>
+<li>Der Berg war zu steil, um ihn zu besteigen.</li>
+<li>Der Film war zu kompliziert, als dass Kinder ihn verstehen könnten.</li>
+</ol>
+<hr>
+<h3><b>Correct answers and explanations</b></h3><details><summary>Show answers</summary>
+</details><h3><b>Task 1: Build sentences with the right construction</b></h3>
+<ol>
+<li><b>Das Auto ist zu teuer, um es zu kaufen.</b><ul>
+<li><b>Explanation:</b> It's clear who would be buying the car: “wir”. There's no need to name us again, so the simpler <b>um … zu</b> is enough. If you want to keep “wir”, this is right too: Das Auto ist zu teuer, als dass wir es kaufen könnten.</li>
+</ul>
+</li>
+<li><b>Die Musik ist zu laut, als dass man sich unterhalten könnte.</b><ul>
+<li><b>Explanation:</b> The second part has its own subject: “die Musik” in the main clause, “man” (people in general) in the subordinate clause. To keep it, you need <b>als dass</b> with <b>Konjunktiv II</b> (“könnte”).</li>
+</ul>
+</li>
+<li><b>Die Prüfung war zu schwer, um sie zu bestehen.</b><ul>
+<li><b>Explanation:</b> It's clear who took the exam: “ich”. So <b>um … zu</b> is enough.</li>
+</ul>
+</li>
+<li><b>Der Kaffee ist zu heiß, als dass man ihn sofort trinken könnte.</b><ul>
+<li><b>Explanation:</b> Two different subjects: “der Kaffee” and “man”. To keep “man”, use <b>als dass</b> with <b>Konjunktiv II</b>.</li>
+</ul>
+</li>
+<li><b>Das Problem ist zu komplex, als dass die Regierung es in kurzer Zeit lösen könnte.</b><ul>
+<li><b>Explanation:</b> Two different subjects: “das Problem” and “die Regierung”. Use <b>als dass</b> with <b>Konjunktiv II</b>.</li>
+</ul>
+</li>
+</ol>
+<h3><b>Task 2: Rewrite the sentences</b></h3>
+<ol>
+<li><b>Possible: Die Wohnung ist zu klein, als dass man dort mit drei Personen wohnen könnte.</b><ul>
+<li><b>Explanation:</b> The original uses <b>um … zu</b> and names no one. For als dass you have to add a subject, for example “man”. The original is shorter and more natural.</li>
+</ul>
+</li>
+<li><b>Das Buch ist zu langweilig, um es zu Ende zu lesen.</b><ul>
+<li><b>Explanation:</b> It's clear that the reader is “ich”, so you can use the simpler <b>um … zu</b>.</li>
+</ul>
+</li>
+<li><b>Possible: Der Berg war zu steil, als dass man ihn hätte besteigen können.</b><ul>
+<li><b>Explanation:</b> Here too you have to add a subject, for example “man”. The original with <b>um … zu</b> is correct and simpler.</li>
+</ul>
+</li>
+<li><b>Not possible without losing “Kinder”.</b><ul>
+<li><b>Explanation:</b> The second part has its own subject, “Kinder”, and it matters: adults may well have understood the movie. <b>um … zu</b> has no room for a subject, so <b>als dass</b> stays.</li>
+</ul>
+</li>
+</ol>13:["$","$L22",null,{"id":"g-156","guide":{"title":"Нереальные следственные предложения","kind":"grammar","level":"C1","html":"$23","materials":[],"meta":"Недели 60–66","en":{"title":"Unreal consequence clauses","html":"$24"}},"next":{"title":"Косвенная речь: вопросы и повелительное наклонение","href":"/guide/view/g-157"}}]
 19:[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1, viewport-fit=cover"}]]
-24:I[5634,["$2","$3","$4","$5"],"IconMark"]
+25:I[5634,["$2","$3","$4","$5"],"IconMark"]
 16:null
-1c:[["$","title","0",{"children":"Нереальные следственные предложения, C1 · Stellas"}],["$","meta","1",{"name":"description","content":"Нереальные следственные предложения: разбор темы уровня C1 с примерами и проверкой. Немецкий для русскоязычных."}],["$","meta","2",{"name":"robots","content":"noindex, nofollow"}],["$","link","3",{"rel":"canonical","href":"https://stellasdeutsch-dev.github.io/stellas-demo/guide/view/g-156/"}],["$","meta","4",{"property":"og:title","content":"Нереальные следственные предложения, C1 · Stellas"}],["$","meta","5",{"property":"og:description","content":"Нереальные следственные предложения: разбор темы уровня C1 с примерами и проверкой. Немецкий для русскоязычных."}],["$","meta","6",{"property":"og:url","content":"https://stellasdeutsch-dev.github.io/stellas-demo/guide/view/g-156/"}],["$","meta","7",{"property":"og:image","content":"https://stellasdeutsch-dev.github.io/stellas-demo/og.png"}],["$","meta","8",{"property":"og:image:width","content":"1200"}],["$","meta","9",{"property":"og:image:height","content":"630"}],["$","meta","10",{"property":"og:image:alt","content":"Stellas"}],["$","meta","11",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","12",{"name":"twitter:title","content":"Нереальные следственные предложения, C1 · Stellas"}],["$","meta","13",{"name":"twitter:description","content":"Нереальные следственные предложения: разбор темы уровня C1 с примерами и проверкой. Немецкий для русскоязычных."}],["$","meta","14",{"name":"twitter:image","content":"https://stellasdeutsch-dev.github.io/stellas-demo/og.png"}],["$","meta","15",{"name":"twitter:image:alt","content":"Stellas"}],["$","meta","16",{"name":"twitter:image:width","content":"1200"}],["$","meta","17",{"name":"twitter:image:height","content":"630"}],["$","link","18",{"rel":"icon","href":"/stellas-demo/icon.svg"}],["$","link","19",{"rel":"apple-touch-icon","href":"/stellas-demo/apple-touch-icon.png"}],["$","$L24","20",{}]]
+1c:[["$","title","0",{"children":"Нереальные следственные предложения, C1 · Stellas"}],["$","meta","1",{"name":"description","content":"Нереальные следственные предложения: разбор темы уровня C1 с примерами и проверкой. Немецкий для русскоязычных."}],["$","meta","2",{"name":"robots","content":"noindex, nofollow"}],["$","link","3",{"rel":"canonical","href":"https://stellasdeutsch-dev.github.io/stellas-demo/guide/view/g-156/"}],["$","meta","4",{"property":"og:title","content":"Нереальные следственные предложения, C1 · Stellas"}],["$","meta","5",{"property":"og:description","content":"Нереальные следственные предложения: разбор темы уровня C1 с примерами и проверкой. Немецкий для русскоязычных."}],["$","meta","6",{"property":"og:url","content":"https://stellasdeutsch-dev.github.io/stellas-demo/guide/view/g-156/"}],["$","meta","7",{"property":"og:image","content":"https://stellasdeutsch-dev.github.io/stellas-demo/og.png"}],["$","meta","8",{"property":"og:image:width","content":"1200"}],["$","meta","9",{"property":"og:image:height","content":"630"}],["$","meta","10",{"property":"og:image:alt","content":"Stellas"}],["$","meta","11",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","12",{"name":"twitter:title","content":"Нереальные следственные предложения, C1 · Stellas"}],["$","meta","13",{"name":"twitter:description","content":"Нереальные следственные предложения: разбор темы уровня C1 с примерами и проверкой. Немецкий для русскоязычных."}],["$","meta","14",{"name":"twitter:image","content":"https://stellasdeutsch-dev.github.io/stellas-demo/og.png"}],["$","meta","15",{"name":"twitter:image:alt","content":"Stellas"}],["$","meta","16",{"name":"twitter:image:width","content":"1200"}],["$","meta","17",{"name":"twitter:image:height","content":"630"}],["$","link","18",{"rel":"icon","href":"/stellas-demo/icon.svg"}],["$","link","19",{"rel":"apple-touch-icon","href":"/stellas-demo/apple-touch-icon.png"}],["$","$L25","20",{}]]

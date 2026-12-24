@@ -1,8 +1,8 @@
 1:"$Sreact.fragment"
-2:"/stellas-demo/_next/static/chunks/441en-bm2hag7.js"
-3:"/stellas-demo/_next/static/chunks/34520dfxjv4lw.js"
-4:"/stellas-demo/_next/static/chunks/22p1wzo2m3gdt.js"
-5:"/stellas-demo/_next/static/chunks/235aosi65qgm7.js"
+2:"/stellas-demo/_next/static/chunks/009buemm985f7.js"
+3:"/stellas-demo/_next/static/chunks/1wogn5k0n_chw.js"
+4:"/stellas-demo/_next/static/chunks/3bho5og-je0rk.js"
+5:"/stellas-demo/_next/static/chunks/0kupinq3zyggs.js"
 6:I[32818,["$2","$3","$4","$5"],"TimeTracker"]
 7:I[47168,["$2","$3","$4","$5"],"LiveProvider"]
 8:I[77511,["$2","$3","$4","$5"],"default"]
@@ -20,20 +20,20 @@ d:I[45844,["$2","$3","$4","$5"],"SiteSearch"]
 1d:"/stellas-demo/_next/static/chunks/2_k8b0b3vhuty.js"
 1e:I[63491,["$2","$3","$4","$5","$1d"],"default"]
 :HL["/stellas-demo/_next/static/chunks/1-g1bichyt2uf.css","style"]
-:HL["/stellas-demo/_next/static/chunks/07_lr4c19xzp3.css","style"]
+:HL["/stellas-demo/_next/static/chunks/1qijfe8r30mhs.css","style"]
 :HC["/",""]
 f:X
-12:[["children",{"s":"__PAGE__","h":512,"d":{"r":["$","$1","c",{"children":["$L13",[["$","script","script-0",{"src":"/stellas-demo/_next/static/chunks/0ze9xb2t81h2h.js","async":true,"nonce":"$undefined"}],["$","script","script-1",{"src":"/stellas-demo/_next/static/chunks/0fw9jbqk9x4lr.js","async":true,"nonce":"$undefined"}],["$","script","script-2",{"src":"/stellas-demo/_next/static/chunks/2_-62zhylf8_r.js","async":true,"nonce":"$undefined"}]],["$","$L14",null,{"children":["$","$15",null,{"name":"Next.MetadataOutlet","children":"$@16"}]}]]}],"p":false,"v":null}}]]
+12:[["children",{"s":"__PAGE__","h":512,"d":{"r":["$","$1","c",{"children":["$L13",[["$","script","script-0",{"src":"/stellas-demo/_next/static/chunks/3le6brafj52v6.js","async":true,"nonce":"$undefined"}],["$","script","script-1",{"src":"/stellas-demo/_next/static/chunks/0fw9jbqk9x4lr.js","async":true,"nonce":"$undefined"}],["$","script","script-2",{"src":"/stellas-demo/_next/static/chunks/2_-62zhylf8_r.js","async":true,"nonce":"$undefined"}]],["$","$L14",null,{"children":["$","$15",null,{"name":"Next.MetadataOutlet","children":"$@16"}]}]]}],"p":false,"v":null}}]]
 11:[["children",{"s":{"n":"id","t":"d","k":"g-154","s":[]},"h":512,"d":{"r":["$","$1","c",{"children":[null,["$","$L8",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$Lb",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":"$f"},"c":"$Q12"}]]
 10:[["children",{"s":"view","h":512,"d":{"r":["$","$1","c",{"children":[null,["$","$L8",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$Lb",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":"$f"},"c":"$Q11"}]]
 e:[["children",{"s":"guide","h":512,"d":{"r":["$","$1","c",{"children":[null,["$","$L8",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$Lb",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":"$f"},"c":"$Q10"}]]
-0:{"P":null,"c":["","guide","view","g-154",""],"q":"","i":false,"t":{"t":{"s":"","h":528,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/stellas-demo/_next/static/chunks/1-g1bichyt2uf.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","link","1",{"rel":"stylesheet","href":"/stellas-demo/_next/static/chunks/07_lr4c19xzp3.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","script","script-0",{"src":"/stellas-demo/_next/static/chunks/441en-bm2hag7.js","async":true,"nonce":"$undefined"}],["$","script","script-1",{"src":"/stellas-demo/_next/static/chunks/34520dfxjv4lw.js","async":true,"nonce":"$undefined"}],["$","script","script-2",{"src":"/stellas-demo/_next/static/chunks/22p1wzo2m3gdt.js","async":true,"nonce":"$undefined"}],["$","script","script-3",{"src":"/stellas-demo/_next/static/chunks/235aosi65qgm7.js","async":true,"nonce":"$undefined"}]],["$","html",null,{"lang":"ru","data-brand":"stellas","children":["$","body",null,{"children":[["$","$L6",null,{}],["$","$L7",null,{"children":["$","$L8",null,{"parallelRouterKey":"children","error":"$a","errorStyles":[],"errorScripts":[["$","script","script-0",{"src":"/stellas-demo/_next/static/chunks/3zs1iga1tih_5.js","async":true,"nonce":"$undefined"}]],"template":["$","$Lb",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[["$","div",null,{"className":"relative flex min-h-dvh flex-col items-center justify-center gap-16 px-16 py-24","children":[["$","div",null,{"aria-hidden":true,"className":"fixed inset-0 -z-10 bg-(image:--gradient-app)"}],["$","main",null,{"className":"flex w-full max-w-(--grid-narrow) flex-col gap-16","children":[["$","div",null,{"className":"flex flex-wrap items-center justify-between gap-12","children":[["$","span",null,{"className":"flex items-center gap-12","children":[["$","span",null,{"aria-hidden":true,"className":"flex size-[30px] shrink-0 items-center justify-center rounded-sm bg-accent text-small-strong text-on-accent","children":"S"}],["$","span",null,{"className":"text-body-strong","children":"Stellas"}]]}],null]}],["$","section",null,{"className":"flex min-w-0 flex-col gap-12 rounded-lg p-20 md:p-24 bg-surface shadow-[inset_0_0_0_1px_var(--border-card)]","children":[["$","div",null,{"className":"flex flex-col gap-8","children":["$undefined",["$","h1",null,{"className":"text-h1","children":"Такой страницы нет"}],false,["$","p",null,{"className":"card-description text-body text-secondary","children":"Возможно, ссылка устарела."}]]}],["$","$Lc",null,{"href":"/plan","className":"inline-flex h-[46px] items-center justify-center gap-8 rounded-button text-center text-body-strong transition-[color,background-color,scale] active:scale-[0.97] btn-primary bg-accent px-20 text-on-accent hover:bg-accent-hover w-full","children":["$undefined","К плану"]}]]}]]}]]}],[]],"forbidden":"$undefined","unauthorized":"$undefined"}]}],["$","$Ld",null,{}]]}]}]]}],"p":false,"v":null},"c":"$Qe"},"h":{"r":["$","$1","h",{"children":[null,["$","$L18",null,{"children":"$L19"}],["$","$L1b",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$15",null,{"name":"Next.Metadata","children":"$L1c"}]}],null]}],null]}],"p":false,"v":null}},"m":"$undefined","G":["$1e",[["$","link","0",{"rel":"stylesheet","href":"/stellas-demo/_next/static/chunks/1-g1bichyt2uf.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","link","1",{"rel":"stylesheet","href":"/stellas-demo/_next/static/chunks/07_lr4c19xzp3.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]]],"S":true,"r":"$undefined","s":"$undefined","a":"$undefined","l":"$undefined","p":"$undefined","d":"$undefined","b":"pUqGkLYPXWW9O9GG2Qkfo"}
-1f:"/stellas-demo/_next/static/chunks/0ze9xb2t81h2h.js"
+0:{"P":null,"c":["","guide","view","g-154",""],"q":"","i":false,"t":{"t":{"s":"","h":528,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/stellas-demo/_next/static/chunks/1-g1bichyt2uf.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","link","1",{"rel":"stylesheet","href":"/stellas-demo/_next/static/chunks/1qijfe8r30mhs.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","script","script-0",{"src":"/stellas-demo/_next/static/chunks/009buemm985f7.js","async":true,"nonce":"$undefined"}],["$","script","script-1",{"src":"/stellas-demo/_next/static/chunks/1wogn5k0n_chw.js","async":true,"nonce":"$undefined"}],["$","script","script-2",{"src":"/stellas-demo/_next/static/chunks/3bho5og-je0rk.js","async":true,"nonce":"$undefined"}],["$","script","script-3",{"src":"/stellas-demo/_next/static/chunks/0kupinq3zyggs.js","async":true,"nonce":"$undefined"}]],["$","html",null,{"lang":"ru","data-brand":"stellas","children":["$","body",null,{"children":[["$","$L6",null,{}],["$","$L7",null,{"children":["$","$L8",null,{"parallelRouterKey":"children","error":"$a","errorStyles":[],"errorScripts":[["$","script","script-0",{"src":"/stellas-demo/_next/static/chunks/3zs1iga1tih_5.js","async":true,"nonce":"$undefined"}]],"template":["$","$Lb",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[["$","div",null,{"className":"relative flex min-h-dvh flex-col items-center justify-center gap-16 px-16 py-24","children":[["$","div",null,{"aria-hidden":true,"className":"fixed inset-0 -z-10 bg-(image:--gradient-app)"}],["$","main",null,{"className":"flex w-full max-w-(--grid-narrow) flex-col gap-16","children":[["$","div",null,{"className":"flex flex-wrap items-center justify-between gap-12","children":[["$","span",null,{"className":"flex items-center gap-12","children":[["$","span",null,{"aria-hidden":true,"className":"flex size-[30px] shrink-0 items-center justify-center rounded-sm bg-accent text-small-strong text-on-accent","children":"S"}],["$","span",null,{"className":"text-body-strong","children":"Stellas"}]]}],null]}],["$","section",null,{"className":"flex min-w-0 flex-col gap-12 rounded-lg p-20 md:p-24 bg-surface shadow-[inset_0_0_0_1px_var(--border-card)]","children":[["$","div",null,{"className":"flex flex-col gap-8","children":["$undefined",["$","h1",null,{"className":"text-h1","children":"Такой страницы нет"}],false,["$","p",null,{"className":"card-description text-body text-secondary","children":"Возможно, ссылка устарела."}]]}],["$","$Lc",null,{"href":"/plan","className":"inline-flex h-[46px] items-center justify-center gap-8 rounded-button text-center text-body-strong transition-[color,background-color,scale] active:scale-[0.97] btn-primary bg-accent px-20 text-on-accent hover:bg-accent-hover w-full","children":["$undefined","К плану"]}]]}]]}]]}],[]],"forbidden":"$undefined","unauthorized":"$undefined"}]}],["$","$Ld",null,{}]]}]}]]}],"p":false,"v":null},"c":"$Qe"},"h":{"r":["$","$1","h",{"children":[null,["$","$L18",null,{"children":"$L19"}],["$","$L1b",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$15",null,{"name":"Next.Metadata","children":"$L1c"}]}],null]}],null]}],"p":false,"v":null}},"m":"$undefined","G":["$1e",[["$","link","0",{"rel":"stylesheet","href":"/stellas-demo/_next/static/chunks/1-g1bichyt2uf.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","link","1",{"rel":"stylesheet","href":"/stellas-demo/_next/static/chunks/1qijfe8r30mhs.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]]],"S":true,"r":"$undefined","s":"$undefined","a":"$undefined","l":"$undefined","p":"$undefined","d":"$undefined","b":"Y1rfTOqDI5VDSEKsdzLRI"}
+1f:"/stellas-demo/_next/static/chunks/3le6brafj52v6.js"
 20:"/stellas-demo/_next/static/chunks/0fw9jbqk9x4lr.js"
 21:"/stellas-demo/_next/static/chunks/2_-62zhylf8_r.js"
 22:I[343,["$2","$3","$4","$5","$1f","$20","$21"],"GuideView"]
 f:C
-23:T1657,<div class="guide-media"><a href="https://gemini.google.com/share/9eab617db3c0" target="_blank" rel="noopener noreferrer">Разбор в чате Gemini</a></div>
+23:T170e,<div class="guide-media"><a href="https://gemini.google.com/share/9eab617db3c0" target="_blank" rel="noopener noreferrer">Разбор в чате Gemini</a></div>
 
 <hr>
 <h2>Zweiteilige konzessive Konnektoren - уступка по-немецки на 100%</h2>
@@ -61,7 +61,7 @@ f:C
 <p>= хоть..., всё же...</p>
 <p><b>Структура:</b></p>
 <blockquote>
-<p>Wenn + Subjekt + auch + остальное, so + Verb + Subjekt + ...</p>
+<p>Wenn + Subjekt + auch + остальное + Verb, so + Verb + Subjekt + ...</p>
 </blockquote>
 <p><b>Пример:</b></p>
 <p>Wenn er auch müde ist, so macht er doch weiter.</p>
@@ -98,14 +98,14 @@ f:C
 <h2>Где ставится глагол?</h2>
 <ul>
 <li>В первой части: обычный порядок подчинённого предложения (глагол в конце)</li>
-<li>Во второй - прямой порядок Hauptsatz</li>
+<li>Во второй - глагол сразу после so, за ним подлежащее</li>
 </ul>
 <hr>
 <h3>Лайфхаки для запоминания</h3>
 <ul>
 <li><b>wenn … auch, so</b> = уступка на факте (<i>хоть так, но всё равно</i>)</li>
-<li><b>wie … auch</b> = уступка на степени (<i>как бы ни...</i>)</li>
-<li>Во второй части почти всегда есть <b>doch, dennoch, trotzdem</b> для усиления</li>
+<li><b>wie … auch</b> = уступка на степени (<i>как бы ни...</i>). Слово so здесь книжное, чаще говорят просто: …, er schafft es nicht</li>
+<li>Во второй части часто есть <b>doch, dennoch, trotzdem</b> для усиления</li>
 </ul>
 <h3>Видео</h3>
 <div class="guide-media"><a href="https://youtu.be/wv_xX_RV19I?si=dc05pjxuZ47f9n3o" target="_blank" rel="noopener noreferrer">Смотреть видео на YouTube</a></div>
@@ -118,7 +118,7 @@ f:C
 <details><summary><b>Ответ</b>: </summary>
 
 <p>   <i>Wenn es auch regnet, so gehen wir spazieren.</i></p>
-<p>   <b>Объяснение</b>: Заменяем <i>obwohl</i> на <i>wenn … auch, so</i>. Глагол <i>regnet</i> остаётся на втором месте в первой части, а во второй части: прямой порядок (<i>gehen wir</i>).</p>
+<p>   <b>Объяснение</b>: Заменяем <i>obwohl</i> на <i>wenn … auch, so</i>. Глагол <i>regnet</i> стоит в конце первой части, а во второй глагол идёт сразу после so (<i>gehen wir</i>).</p>
 </details>
 
 <ol>
@@ -126,7 +126,7 @@ f:C
 </ol>
 <details><summary><b>Ответ</b>:</summary>
 
-<p>   <i>Wenn sie auch keine Zeit hat, so hilft sie mir.</i><b><br>Объяснение</b>: Аналогично. Обрати внимание, что <i>so</i> можно заменить на <i>doch</i> (<i>… so hilft sie mir doch</i>).</p>
+<p>   <i>Wenn sie auch keine Zeit hat, so hilft sie mir.</i><b><br>Объяснение</b>: Аналогично. Обрати внимание, что <i>so</i> можно усилить словом <i>doch</i> (<i>… so hilft sie mir doch</i>).</p>
 </details>
 
 <hr>
@@ -134,21 +134,135 @@ f:C
 <ol>
 <li>(schnell / er / laufen) – Er kommt zu spät.</li>
 </ol>
-<details><summary>О<b>твет</b>: </summary>
+<details><summary><b>Ответ:</b> </summary>
 
-<p><i>Wie schnell er auch läuft, so kommt er zu spät.</i><b>Объяснение</b>: <i>Wie</i> + наречие (<i>schnell</i>) + подлежащее + <i>auch</i> + глагол. Во второй части - <i>so</i> или <i>trotzdem</i>.</p>
+<p><i>Wie schnell er auch läuft, so kommt er zu spät.</i><b>Объяснение</b>: <i>Wie</i> + наречие (<i>schnell</i>) + подлежащее + <i>auch</i> + глагол. Вторая часть начинается с <i>so</i>, для усиления можно добавить <i>trotzdem</i>.</p>
 </details>
 
 <hr>
 <p><b>Задание 3</b>: Выбери правильный вариант:</p>
 <ol>
-<li>______ er sich ______ anstreengt, ______ schafft er die Prüfung nicht.<br>a) Obwohl / – / –<br>b) Wie / auch / so</li>
+<li>______ er sich ______ anstrengt, ______ schafft er die Prüfung nicht.<br>a) Obwohl / – / –<br>b) Wie / auch / so</li>
 </ol>
 <details><summary><b>Ответ</b>: </summary>
 
 <p>b) <i>Wie er sich auch anstrengt, so schafft er die Prüfung nicht.</i><b>Объяснение</b>: Здесь нужна уступка с усилением (<i>как бы ни старался</i>), поэтому <i>wie … auch</i>.</p>
-</details>13:["$","$L22",null,{"id":"g-154","guide":{"title":"Двухчастные уступительные союзы","kind":"grammar","level":"C1","html":"$23","materials":[],"meta":"Недели 60–66"},"next":{"title":"Двухчастные ограничительные союзы","href":"/guide/view/g-155"}}]
+</details>24:T1213,<div class="guide-media"><a href="https://gemini.google.com/share/9eab617db3c0" target="_blank" rel="noopener noreferrer">Walkthrough in a Gemini chat (in Russian)</a></div>
+
+<hr>
+<h2>Zweiteilige konzessive Konnektoren: 100% German concession</h2>
+<blockquote>
+
+<p>You want to stress that there's a condition or an obstacle,</p>
+<p>but it <b>doesn't stop</b> the main action.</p>
+<p>Like saying: “He may be tired, but he came”.</p>
+<p>German has more for this than just <i>obwohl</i> and <i>trotzdem</i>:</p>
+<p>there are special C1 constructions too, <b>wenn … auch / so</b> and <b>wie … auch</b>.</p>
+</blockquote>
+
+<hr>
+<h2>What are they?</h2>
+<p><b>Two-part concessive connectors</b> are constructions that:</p>
+<ul>
+<li>have <b>two parts</b></li>
+<li>stress the concession in the first part (<i>even though..., even if...</i>)</li>
+<li>show in the second part that the result happened anyway</li>
+<li>are more common in written and formal German</li>
+</ul>
+<hr>
+<h2>The main patterns</h2>
+<h3>1. wenn … auch, so</h3>
+<p>= even though..., still...</p>
+<p><b>Structure:</b></p>
+<blockquote>
+<p>Wenn + Subjekt + auch + the rest + Verb, so + Verb + Subjekt + ...</p>
+</blockquote>
+<p><b>Example:</b></p>
+<p>Wenn er auch müde ist, so macht er doch weiter.</p>
+<p>→ Even though he's tired, he still keeps going.</p>
+<hr>
+<h3>2. wie … auch</h3>
+<p>= no matter how..., still...</p>
+<p><b>Structure:</b></p>
+<blockquote>
+<p>Wie + adjective/adverb + Subjekt + auch + Verb, so + ...</p>
+</blockquote>
+<p><b>Example:</b></p>
+<p>Wie sehr er sich auch bemüht, so schafft er es nicht.</p>
+<p>→ No matter how hard he tries, he still can't do it.</p>
+<hr>
+<h2>Compared with the usual conjunctions</h2>
+<div class="guide-table" tabindex="0" role="region" aria-label="Table"><table>
+<thead>
+<tr>
+<th>Simple version</th>
+<th>Two-part version</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Obwohl er müde ist, arbeitet er.</td>
+<td>Wenn er auch müde ist, so arbeitet er.</td>
+</tr>
+<tr>
+<td>Egal wie sehr er sich bemüht, er schafft es nicht.</td>
+<td>Wie sehr er sich auch bemüht, so schafft er es nicht.</td>
+</tr>
+</tbody></table></div>
+<hr>
+<h2>Where does the verb go?</h2>
+<ul>
+<li>In the first part: subordinate clause word order (the verb at the end)</li>
+<li>In the second: the verb comes right after so, and the subject follows it</li>
+</ul>
+<hr>
+<h3>Hacks to remember it</h3>
+<ul>
+<li><b>wenn … auch, so</b> = concession about a fact (<i>it's true, but still</i>)</li>
+<li><b>wie … auch</b> = concession about a degree (<i>no matter how...</i>). The so is bookish here, people usually just say: …, er schafft es nicht</li>
+<li>The second part often has <b>doch, dennoch, trotzdem</b> for emphasis</li>
+</ul>
+<h3>Video</h3>
+<div class="guide-media"><a href="https://youtu.be/wv_xX_RV19I?si=dc05pjxuZ47f9n3o" target="_blank" rel="noopener noreferrer">Watch the video on YouTube (in Russian)</a></div>
+
+<h3>Exercises</h3>
+<p><b>Task 1</b>: Turn the sentences with <i>obwohl</i> into constructions with <i>wenn … auch, so</i>.</p>
+<ol>
+<li>Obwohl es regnet, gehen wir spazieren.</li>
+</ol>
+<details><summary><b>Answer</b>: </summary>
+
+<p>   <i>Wenn es auch regnet, so gehen wir spazieren.</i></p>
+<p>   <b>Explanation</b>: Replace <i>obwohl</i> with <i>wenn … auch, so</i>. The verb <i>regnet</i> stays at the end of the first part, and in the second part the verb comes right after so (<i>gehen wir</i>).</p>
+</details>
+
+<ol>
+<li>Obwohl sie keine Zeit hat, hilft sie mir.</li>
+</ol>
+<details><summary><b>Answer</b>:</summary>
+
+<p>   <i>Wenn sie auch keine Zeit hat, so hilft sie mir.</i><b><br>Explanation</b>: Same idea. Note that you can strengthen <i>so</i> by adding <i>doch</i> (<i>… so hilft sie mir doch</i>).</p>
+</details>
+
+<hr>
+<p><b>Task 2</b>: Use <i>wie … auch</i> to express a concession.</p>
+<ol>
+<li>(schnell / er / laufen) – Er kommt zu spät.</li>
+</ol>
+<details><summary><b>Answer</b>: </summary>
+
+<p><i>Wie schnell er auch läuft, so kommt er zu spät.</i><b>Explanation</b>: <i>Wie</i> + adverb (<i>schnell</i>) + subject + <i>auch</i> + verb. The second part starts with <i>so</i>, and you can add <i>trotzdem</i> for emphasis.</p>
+</details>
+
+<hr>
+<p><b>Task 3</b>: Pick the right option:</p>
+<ol>
+<li>______ er sich ______ anstrengt, ______ schafft er die Prüfung nicht.<br>a) Obwohl / – / –<br>b) Wie / auch / so</li>
+</ol>
+<details><summary><b>Answer</b>: </summary>
+
+<p>b) <i>Wie er sich auch anstrengt, so schafft er die Prüfung nicht.</i><b>Explanation</b>: You need a stronger concession here (<i>no matter how hard he tries</i>), so it's <i>wie … auch</i>.</p>
+</details>13:["$","$L22",null,{"id":"g-154","guide":{"title":"Двухчастные уступительные союзы","kind":"grammar","level":"C1","html":"$23","materials":[],"meta":"Недели 60–66","en":{"title":"Two-part concessive conjunctions","html":"$24"}},"next":{"title":"Двухчастные ограничительные союзы","href":"/guide/view/g-155"}}]
 19:[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1, viewport-fit=cover"}]]
-24:I[5634,["$2","$3","$4","$5"],"IconMark"]
+25:I[5634,["$2","$3","$4","$5"],"IconMark"]
 16:null
-1c:[["$","title","0",{"children":"Двухчастные уступительные союзы, C1 · Stellas"}],["$","meta","1",{"name":"description","content":"Двухчастные уступительные союзы: разбор темы уровня C1 с примерами и проверкой. Немецкий для русскоязычных."}],["$","meta","2",{"name":"robots","content":"noindex, nofollow"}],["$","link","3",{"rel":"canonical","href":"https://stellasdeutsch-dev.github.io/stellas-demo/guide/view/g-154/"}],["$","meta","4",{"property":"og:title","content":"Двухчастные уступительные союзы, C1 · Stellas"}],["$","meta","5",{"property":"og:description","content":"Двухчастные уступительные союзы: разбор темы уровня C1 с примерами и проверкой. Немецкий для русскоязычных."}],["$","meta","6",{"property":"og:url","content":"https://stellasdeutsch-dev.github.io/stellas-demo/guide/view/g-154/"}],["$","meta","7",{"property":"og:image","content":"https://stellasdeutsch-dev.github.io/stellas-demo/og.png"}],["$","meta","8",{"property":"og:image:width","content":"1200"}],["$","meta","9",{"property":"og:image:height","content":"630"}],["$","meta","10",{"property":"og:image:alt","content":"Stellas"}],["$","meta","11",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","12",{"name":"twitter:title","content":"Двухчастные уступительные союзы, C1 · Stellas"}],["$","meta","13",{"name":"twitter:description","content":"Двухчастные уступительные союзы: разбор темы уровня C1 с примерами и проверкой. Немецкий для русскоязычных."}],["$","meta","14",{"name":"twitter:image","content":"https://stellasdeutsch-dev.github.io/stellas-demo/og.png"}],["$","meta","15",{"name":"twitter:image:alt","content":"Stellas"}],["$","meta","16",{"name":"twitter:image:width","content":"1200"}],["$","meta","17",{"name":"twitter:image:height","content":"630"}],["$","link","18",{"rel":"icon","href":"/stellas-demo/icon.svg"}],["$","link","19",{"rel":"apple-touch-icon","href":"/stellas-demo/apple-touch-icon.png"}],["$","$L24","20",{}]]
+1c:[["$","title","0",{"children":"Двухчастные уступительные союзы, C1 · Stellas"}],["$","meta","1",{"name":"description","content":"Двухчастные уступительные союзы: разбор темы уровня C1 с примерами и проверкой. Немецкий для русскоязычных."}],["$","meta","2",{"name":"robots","content":"noindex, nofollow"}],["$","link","3",{"rel":"canonical","href":"https://stellasdeutsch-dev.github.io/stellas-demo/guide/view/g-154/"}],["$","meta","4",{"property":"og:title","content":"Двухчастные уступительные союзы, C1 · Stellas"}],["$","meta","5",{"property":"og:description","content":"Двухчастные уступительные союзы: разбор темы уровня C1 с примерами и проверкой. Немецкий для русскоязычных."}],["$","meta","6",{"property":"og:url","content":"https://stellasdeutsch-dev.github.io/stellas-demo/guide/view/g-154/"}],["$","meta","7",{"property":"og:image","content":"https://stellasdeutsch-dev.github.io/stellas-demo/og.png"}],["$","meta","8",{"property":"og:image:width","content":"1200"}],["$","meta","9",{"property":"og:image:height","content":"630"}],["$","meta","10",{"property":"og:image:alt","content":"Stellas"}],["$","meta","11",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","12",{"name":"twitter:title","content":"Двухчастные уступительные союзы, C1 · Stellas"}],["$","meta","13",{"name":"twitter:description","content":"Двухчастные уступительные союзы: разбор темы уровня C1 с примерами и проверкой. Немецкий для русскоязычных."}],["$","meta","14",{"name":"twitter:image","content":"https://stellasdeutsch-dev.github.io/stellas-demo/og.png"}],["$","meta","15",{"name":"twitter:image:alt","content":"Stellas"}],["$","meta","16",{"name":"twitter:image:width","content":"1200"}],["$","meta","17",{"name":"twitter:image:height","content":"630"}],["$","link","18",{"rel":"icon","href":"/stellas-demo/icon.svg"}],["$","link","19",{"rel":"apple-touch-icon","href":"/stellas-demo/apple-touch-icon.png"}],["$","$L25","20",{}]]

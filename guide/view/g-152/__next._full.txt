@@ -1,8 +1,8 @@
 1:"$Sreact.fragment"
-2:"/stellas-demo/_next/static/chunks/441en-bm2hag7.js"
-3:"/stellas-demo/_next/static/chunks/34520dfxjv4lw.js"
-4:"/stellas-demo/_next/static/chunks/22p1wzo2m3gdt.js"
-5:"/stellas-demo/_next/static/chunks/235aosi65qgm7.js"
+2:"/stellas-demo/_next/static/chunks/009buemm985f7.js"
+3:"/stellas-demo/_next/static/chunks/1wogn5k0n_chw.js"
+4:"/stellas-demo/_next/static/chunks/3bho5og-je0rk.js"
+5:"/stellas-demo/_next/static/chunks/0kupinq3zyggs.js"
 6:I[32818,["$2","$3","$4","$5"],"TimeTracker"]
 7:I[47168,["$2","$3","$4","$5"],"LiveProvider"]
 8:I[77511,["$2","$3","$4","$5"],"default"]
@@ -20,20 +20,20 @@ d:I[45844,["$2","$3","$4","$5"],"SiteSearch"]
 1d:"/stellas-demo/_next/static/chunks/2_k8b0b3vhuty.js"
 1e:I[63491,["$2","$3","$4","$5","$1d"],"default"]
 :HL["/stellas-demo/_next/static/chunks/1-g1bichyt2uf.css","style"]
-:HL["/stellas-demo/_next/static/chunks/07_lr4c19xzp3.css","style"]
+:HL["/stellas-demo/_next/static/chunks/1qijfe8r30mhs.css","style"]
 :HC["/",""]
 f:X
-12:[["children",{"s":"__PAGE__","h":512,"d":{"r":["$","$1","c",{"children":["$L13",[["$","script","script-0",{"src":"/stellas-demo/_next/static/chunks/0ze9xb2t81h2h.js","async":true,"nonce":"$undefined"}],["$","script","script-1",{"src":"/stellas-demo/_next/static/chunks/0fw9jbqk9x4lr.js","async":true,"nonce":"$undefined"}],["$","script","script-2",{"src":"/stellas-demo/_next/static/chunks/2_-62zhylf8_r.js","async":true,"nonce":"$undefined"}]],["$","$L14",null,{"children":["$","$15",null,{"name":"Next.MetadataOutlet","children":"$@16"}]}]]}],"p":false,"v":null}}]]
+12:[["children",{"s":"__PAGE__","h":512,"d":{"r":["$","$1","c",{"children":["$L13",[["$","script","script-0",{"src":"/stellas-demo/_next/static/chunks/3le6brafj52v6.js","async":true,"nonce":"$undefined"}],["$","script","script-1",{"src":"/stellas-demo/_next/static/chunks/0fw9jbqk9x4lr.js","async":true,"nonce":"$undefined"}],["$","script","script-2",{"src":"/stellas-demo/_next/static/chunks/2_-62zhylf8_r.js","async":true,"nonce":"$undefined"}]],["$","$L14",null,{"children":["$","$15",null,{"name":"Next.MetadataOutlet","children":"$@16"}]}]]}],"p":false,"v":null}}]]
 11:[["children",{"s":{"n":"id","t":"d","k":"g-152","s":[]},"h":512,"d":{"r":["$","$1","c",{"children":[null,["$","$L8",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$Lb",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":"$f"},"c":"$Q12"}]]
 10:[["children",{"s":"view","h":512,"d":{"r":["$","$1","c",{"children":[null,["$","$L8",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$Lb",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":"$f"},"c":"$Q11"}]]
 e:[["children",{"s":"guide","h":512,"d":{"r":["$","$1","c",{"children":[null,["$","$L8",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$Lb",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":"$f"},"c":"$Q10"}]]
-0:{"P":null,"c":["","guide","view","g-152",""],"q":"","i":false,"t":{"t":{"s":"","h":528,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/stellas-demo/_next/static/chunks/1-g1bichyt2uf.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","link","1",{"rel":"stylesheet","href":"/stellas-demo/_next/static/chunks/07_lr4c19xzp3.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","script","script-0",{"src":"/stellas-demo/_next/static/chunks/441en-bm2hag7.js","async":true,"nonce":"$undefined"}],["$","script","script-1",{"src":"/stellas-demo/_next/static/chunks/34520dfxjv4lw.js","async":true,"nonce":"$undefined"}],["$","script","script-2",{"src":"/stellas-demo/_next/static/chunks/22p1wzo2m3gdt.js","async":true,"nonce":"$undefined"}],["$","script","script-3",{"src":"/stellas-demo/_next/static/chunks/235aosi65qgm7.js","async":true,"nonce":"$undefined"}]],["$","html",null,{"lang":"ru","data-brand":"stellas","children":["$","body",null,{"children":[["$","$L6",null,{}],["$","$L7",null,{"children":["$","$L8",null,{"parallelRouterKey":"children","error":"$a","errorStyles":[],"errorScripts":[["$","script","script-0",{"src":"/stellas-demo/_next/static/chunks/3zs1iga1tih_5.js","async":true,"nonce":"$undefined"}]],"template":["$","$Lb",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[["$","div",null,{"className":"relative flex min-h-dvh flex-col items-center justify-center gap-16 px-16 py-24","children":[["$","div",null,{"aria-hidden":true,"className":"fixed inset-0 -z-10 bg-(image:--gradient-app)"}],["$","main",null,{"className":"flex w-full max-w-(--grid-narrow) flex-col gap-16","children":[["$","div",null,{"className":"flex flex-wrap items-center justify-between gap-12","children":[["$","span",null,{"className":"flex items-center gap-12","children":[["$","span",null,{"aria-hidden":true,"className":"flex size-[30px] shrink-0 items-center justify-center rounded-sm bg-accent text-small-strong text-on-accent","children":"S"}],["$","span",null,{"className":"text-body-strong","children":"Stellas"}]]}],null]}],["$","section",null,{"className":"flex min-w-0 flex-col gap-12 rounded-lg p-20 md:p-24 bg-surface shadow-[inset_0_0_0_1px_var(--border-card)]","children":[["$","div",null,{"className":"flex flex-col gap-8","children":["$undefined",["$","h1",null,{"className":"text-h1","children":"Такой страницы нет"}],false,["$","p",null,{"className":"card-description text-body text-secondary","children":"Возможно, ссылка устарела."}]]}],["$","$Lc",null,{"href":"/plan","className":"inline-flex h-[46px] items-center justify-center gap-8 rounded-button text-center text-body-strong transition-[color,background-color,scale] active:scale-[0.97] btn-primary bg-accent px-20 text-on-accent hover:bg-accent-hover w-full","children":["$undefined","К плану"]}]]}]]}]]}],[]],"forbidden":"$undefined","unauthorized":"$undefined"}]}],["$","$Ld",null,{}]]}]}]]}],"p":false,"v":null},"c":"$Qe"},"h":{"r":["$","$1","h",{"children":[null,["$","$L18",null,{"children":"$L19"}],["$","$L1b",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$15",null,{"name":"Next.Metadata","children":"$L1c"}]}],null]}],null]}],"p":false,"v":null}},"m":"$undefined","G":["$1e",[["$","link","0",{"rel":"stylesheet","href":"/stellas-demo/_next/static/chunks/1-g1bichyt2uf.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","link","1",{"rel":"stylesheet","href":"/stellas-demo/_next/static/chunks/07_lr4c19xzp3.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]]],"S":true,"r":"$undefined","s":"$undefined","a":"$undefined","l":"$undefined","p":"$undefined","d":"$undefined","b":"pUqGkLYPXWW9O9GG2Qkfo"}
-1f:"/stellas-demo/_next/static/chunks/0ze9xb2t81h2h.js"
+0:{"P":null,"c":["","guide","view","g-152",""],"q":"","i":false,"t":{"t":{"s":"","h":528,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/stellas-demo/_next/static/chunks/1-g1bichyt2uf.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","link","1",{"rel":"stylesheet","href":"/stellas-demo/_next/static/chunks/1qijfe8r30mhs.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","script","script-0",{"src":"/stellas-demo/_next/static/chunks/009buemm985f7.js","async":true,"nonce":"$undefined"}],["$","script","script-1",{"src":"/stellas-demo/_next/static/chunks/1wogn5k0n_chw.js","async":true,"nonce":"$undefined"}],["$","script","script-2",{"src":"/stellas-demo/_next/static/chunks/3bho5og-je0rk.js","async":true,"nonce":"$undefined"}],["$","script","script-3",{"src":"/stellas-demo/_next/static/chunks/0kupinq3zyggs.js","async":true,"nonce":"$undefined"}]],["$","html",null,{"lang":"ru","data-brand":"stellas","children":["$","body",null,{"children":[["$","$L6",null,{}],["$","$L7",null,{"children":["$","$L8",null,{"parallelRouterKey":"children","error":"$a","errorStyles":[],"errorScripts":[["$","script","script-0",{"src":"/stellas-demo/_next/static/chunks/3zs1iga1tih_5.js","async":true,"nonce":"$undefined"}]],"template":["$","$Lb",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[["$","div",null,{"className":"relative flex min-h-dvh flex-col items-center justify-center gap-16 px-16 py-24","children":[["$","div",null,{"aria-hidden":true,"className":"fixed inset-0 -z-10 bg-(image:--gradient-app)"}],["$","main",null,{"className":"flex w-full max-w-(--grid-narrow) flex-col gap-16","children":[["$","div",null,{"className":"flex flex-wrap items-center justify-between gap-12","children":[["$","span",null,{"className":"flex items-center gap-12","children":[["$","span",null,{"aria-hidden":true,"className":"flex size-[30px] shrink-0 items-center justify-center rounded-sm bg-accent text-small-strong text-on-accent","children":"S"}],["$","span",null,{"className":"text-body-strong","children":"Stellas"}]]}],null]}],["$","section",null,{"className":"flex min-w-0 flex-col gap-12 rounded-lg p-20 md:p-24 bg-surface shadow-[inset_0_0_0_1px_var(--border-card)]","children":[["$","div",null,{"className":"flex flex-col gap-8","children":["$undefined",["$","h1",null,{"className":"text-h1","children":"Такой страницы нет"}],false,["$","p",null,{"className":"card-description text-body text-secondary","children":"Возможно, ссылка устарела."}]]}],["$","$Lc",null,{"href":"/plan","className":"inline-flex h-[46px] items-center justify-center gap-8 rounded-button text-center text-body-strong transition-[color,background-color,scale] active:scale-[0.97] btn-primary bg-accent px-20 text-on-accent hover:bg-accent-hover w-full","children":["$undefined","К плану"]}]]}]]}]]}],[]],"forbidden":"$undefined","unauthorized":"$undefined"}]}],["$","$Ld",null,{}]]}]}]]}],"p":false,"v":null},"c":"$Qe"},"h":{"r":["$","$1","h",{"children":[null,["$","$L18",null,{"children":"$L19"}],["$","$L1b",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$15",null,{"name":"Next.Metadata","children":"$L1c"}]}],null]}],null]}],"p":false,"v":null}},"m":"$undefined","G":["$1e",[["$","link","0",{"rel":"stylesheet","href":"/stellas-demo/_next/static/chunks/1-g1bichyt2uf.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","link","1",{"rel":"stylesheet","href":"/stellas-demo/_next/static/chunks/1qijfe8r30mhs.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]]],"S":true,"r":"$undefined","s":"$undefined","a":"$undefined","l":"$undefined","p":"$undefined","d":"$undefined","b":"Y1rfTOqDI5VDSEKsdzLRI"}
+1f:"/stellas-demo/_next/static/chunks/3le6brafj52v6.js"
 20:"/stellas-demo/_next/static/chunks/0fw9jbqk9x4lr.js"
 21:"/stellas-demo/_next/static/chunks/2_-62zhylf8_r.js"
 22:I[343,["$2","$3","$4","$5","$1f","$20","$21"],"GuideView"]
 f:C
-23:T1fd8,<div class="guide-media"><a href="https://gemini.google.com/share/4c7411900a75" target="_blank" rel="noopener noreferrer">Разбор в чате Gemini</a></div>
+23:T2030,<div class="guide-media"><a href="https://gemini.google.com/share/4c7411900a75" target="_blank" rel="noopener noreferrer">Разбор в чате Gemini</a></div>
 
 <hr>
 <h2>Как из глагола или прилагательного слепить “серьёзное” существительное</h2>
@@ -73,11 +73,11 @@ f:C
 <td>produzieren</td>
 </tr>
 </tbody></table></div>
-<p>Лайфхак: если глагол на <b>-ieren</b>, почти всегда можно сделать существительное на <b>-tion</b>.</p>
+<p>Лайфхак: если глагол на <b>-ieren</b>, часто есть и существительное на <b>-tion</b> (или -sion).</p>
 <hr>
 <h3>2. <b>ie</b></h3>
 <p><b>Значение:</b> абстрактное понятие, наука, область знаний</p>
-<p>Французские и латинские корни.</p>
+<p>Греческие и латинские корни, часто через французский.</p>
 <div class="guide-table" tabindex="0" role="region" aria-label="Таблица"><table>
 <thead>
 <tr>
@@ -107,7 +107,7 @@ f:C
 <td>-</td>
 </tr>
 </tbody></table></div>
-<p>На письме часто ударение на последнем слоге, в речи: может меняться.</p>
+<p>Во всех этих словах ударение падает на конечное -ie, оно звучит как долгое “и”.</p>
 <hr>
 <h3>3. <b>ität</b></h3>
 <p><b>Значение:</b> свойство, качество</p>
@@ -175,11 +175,11 @@ f:C
 <td>zensieren</td>
 </tr>
 </tbody></table></div>
-<p>В официальных текстах звучит солидно, в разговоре: редко.</p>
+<p>Одни слова вполне бытовые (Natur, Kultur), другие звучат официально (Zensur).</p>
 <hr>
 <h3>5. <b>tum</b></h3>
 <p><b>Значение:</b> состояние, сфера, область, власть</p>
-<p>Чисто немецкий корень, реже: заимствования.</p>
+<p>Чисто немецкий суффикс.</p>
 <div class="guide-table" tabindex="0" role="region" aria-label="Таблица"><table>
 <thead>
 <tr>
@@ -276,7 +276,7 @@ f:C
 <h3>Ответы + объяснения</h3><details><summary>Показать ответы</summary>
 <ol>
 <li><b>die Organisation</b><p>
-Глагол на <b>-ieren</b> почти всегда даёт существительное на <b>-tion</b>.
+Глагол на <b>-ieren</b> часто даёт существительное на <b>-tion</b>.
 </p></li>
 <li><b>die Stabilität</b><p>
 Прилагательное + <b>-ität</b> = качество/свойство.
@@ -288,11 +288,269 @@ f:C
 Глагол <b>studieren</b> → <b>Studium</b>, обозначает процесс/область учёбы.
 </p></li>
 <li><b>die Biologie</b><p>
-Прилагательное/корень <b>biologisch</b> → область науки, суффикс <b>-ie</b>.
+У прилагательного <b>biologisch</b> тот же корень, что и у названия науки, а сама наука получает суффикс <b>-ie</b>.
 </p></li>
 </ol>
-</details>13:["$","$L22",null,{"id":"g-152","guide":{"title":"Суффиксы существительных -tion, -ie, -ität, -ur, -tum, -ium","kind":"grammar","level":"C1","html":"$23","materials":[],"meta":"Недели 55–59"},"next":{"title":"Степени сравнения в рекламе и разговорной речи","href":"/guide/view/g-153"}}]
+</details>24:T1928,<div class="guide-media"><a href="https://gemini.google.com/share/4c7411900a75" target="_blank" rel="noopener noreferrer">Walkthrough in a Gemini chat (in Russian)</a></div>
+
+<hr>
+<h2>How to build a “serious” noun out of a verb or an adjective</h2>
+<p><b>The suffixes -(a)tion, -ie, -ität, -ur, -tum, -ium</b> in German</p>
+<hr>
+<p>German, like English, has a bit of magic: take a word, add a suffix, and you get a noun that sounds as if you'd just walked out of a session of parliament.</p>
+<hr>
+<h3>1. <b>(a)tion</b></h3>
+<p><b>Meaning:</b> process, action, result</p>
+<p>It came from Latin by way of French. Often made from verbs in -ieren.</p>
+<div class="guide-table" tabindex="0" role="region" aria-label="Table"><table>
+<thead>
+<tr>
+<th>Nomen</th>
+<th>Translation</th>
+<th>Formed from</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Organisation</td>
+<td>organization</td>
+<td>organisieren</td>
+</tr>
+<tr>
+<td>Diskussion</td>
+<td>discussion</td>
+<td>diskutieren</td>
+</tr>
+<tr>
+<td>Dekoration</td>
+<td>decoration</td>
+<td>dekorieren</td>
+</tr>
+<tr>
+<td>Produktion</td>
+<td>production</td>
+<td>produzieren</td>
+</tr>
+</tbody></table></div>
+<p>Hack: if a verb ends in <b>-ieren</b>, there's very often a noun in <b>-tion</b> (or -sion).</p>
+<hr>
+<h3>2. <b>ie</b></h3>
+<p><b>Meaning:</b> an abstract concept, a science, a field of knowledge</p>
+<p>Greek and Latin roots, often by way of French.</p>
+<div class="guide-table" tabindex="0" role="region" aria-label="Table"><table>
+<thead>
+<tr>
+<th>Nomen</th>
+<th>Translation</th>
+<th>Formed from</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Energie</td>
+<td>energy</td>
+<td>-</td>
+</tr>
+<tr>
+<td>Demokratie</td>
+<td>democracy</td>
+<td>-</td>
+</tr>
+<tr>
+<td>Biologie</td>
+<td>biology</td>
+<td>-</td>
+</tr>
+<tr>
+<td>Strategie</td>
+<td>strategy</td>
+<td>-</td>
+</tr>
+</tbody></table></div>
+<p>In all these words the stress falls on the final -ie, pronounced as a long “ee”.</p>
+<hr>
+<h3>3. <b>ität</b></h3>
+<p><b>Meaning:</b> a property, a quality</p>
+<p>Works like the English “-ity”.</p>
+<div class="guide-table" tabindex="0" role="region" aria-label="Table"><table>
+<thead>
+<tr>
+<th>Nomen</th>
+<th>Translation</th>
+<th>Formed from</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Aktivität</td>
+<td>activity</td>
+<td>aktiv</td>
+</tr>
+<tr>
+<td>Priorität</td>
+<td>priority</td>
+<td>prioritär</td>
+</tr>
+<tr>
+<td>Stabilität</td>
+<td>stability</td>
+<td>stabil</td>
+</tr>
+<tr>
+<td>Kreativität</td>
+<td>creativity</td>
+<td>kreativ</td>
+</tr>
+</tbody></table></div>
+<p>A teacher's favorite word: <i>Ihre Aktivität im Unterricht ist sehr wichtig!</i></p>
+<hr>
+<h3>4. <b>ur</b></h3>
+<p><b>Meaning:</b> the result of an action, an abstraction or a phenomenon</p>
+<p>Of Latin origin, often related to a verb.</p>
+<div class="guide-table" tabindex="0" role="region" aria-label="Table"><table>
+<thead>
+<tr>
+<th>Nomen</th>
+<th>Translation</th>
+<th>Formed from</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Kultur</td>
+<td>culture</td>
+<td>-</td>
+</tr>
+<tr>
+<td>Struktur</td>
+<td>structure</td>
+<td>strukturieren</td>
+</tr>
+<tr>
+<td>Natur</td>
+<td>nature</td>
+<td>-</td>
+</tr>
+<tr>
+<td>Zensur</td>
+<td>censorship</td>
+<td>zensieren</td>
+</tr>
+</tbody></table></div>
+<p>Some are everyday words (Natur, Kultur), others sound official (Zensur).</p>
+<hr>
+<h3>5. <b>tum</b></h3>
+<p><b>Meaning:</b> a state, a sphere, a domain, power</p>
+<p>A purely Germanic suffix, like the English “-dom” (kingdom).</p>
+<div class="guide-table" tabindex="0" role="region" aria-label="Table"><table>
+<thead>
+<tr>
+<th>Nomen</th>
+<th>Translation</th>
+<th>Example in context</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Eigentum</td>
+<td>property</td>
+<td>Eigentum erwerben</td>
+</tr>
+<tr>
+<td>Reichtum</td>
+<td>wealth</td>
+<td>großen Reichtum haben</td>
+</tr>
+<tr>
+<td>Christentum</td>
+<td>Christianity</td>
+<td>-</td>
+</tr>
+<tr>
+<td>Altertum</td>
+<td>antiquity</td>
+<td>-</td>
+</tr>
+</tbody></table></div>
+<p>Common in historical and legal texts.</p>
+<hr>
+<h3>6. <b>ium</b></h3>
+<p><b>Meaning:</b> a place, an institution, a chemical element, an abstract concept</p>
+<p>Of Latin origin.</p>
+<div class="guide-table" tabindex="0" role="region" aria-label="Table"><table>
+<thead>
+<tr>
+<th>Nomen</th>
+<th>Translation</th>
+<th>Example in context</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Studium</td>
+<td>college studies</td>
+<td>Studium abschließen</td>
+</tr>
+<tr>
+<td>Gymnasium</td>
+<td>college-prep high school</td>
+<td>-</td>
+</tr>
+<tr>
+<td>Ministerium</td>
+<td>ministry</td>
+<td>-</td>
+</tr>
+<tr>
+<td>Aluminium</td>
+<td>aluminum</td>
+<td>-</td>
+</tr>
+</tbody></table></div>
+<p>You'll see it all the time in science and official names.</p>
+<hr>
+<h3>How to remember them</h3>
+<ul>
+<li><b>(a)tion</b> → process (<i>Organisation, Produktion</i>)</li>
+<li><b>ie</b> → science / abstraction (<i>Biologie, Strategie</i>)</li>
+<li><b>ität</b> → quality (<i>Aktivität, Kreativität</i>)</li>
+<li><b>ur</b> → result / structure (<i>Kultur, Natur</i>)</li>
+<li><b>tum</b> → state / sphere (<i>Reichtum, Eigentum</i>)</li>
+<li><b>ium</b> → place / element (<i>Studium, Ministerium</i>)</li>
+</ul>
+<hr>
+<h3>The formula:</h3>
+<p><b>Word stem (Verb / Adjektiv / Nomen) + suffix = a “serious” noun</b></p>
+<p><i>organisieren + tion = Organisation</i></p>
+<p><i>kreativ + ität = Kreativität</i></p>
+<p><i>strukturieren + ur = Struktur</i></p>
+<h3>Video</h3>
+<div class="guide-media"><a href="https://youtu.be/k-9IIDon0pY?si=KJOf1bxq8k7mBu1c" target="_blank" rel="noopener noreferrer">Watch the video on YouTube</a></div>
+
+<h3>Exercise</h3>
+<p>Form nouns with the right suffix.</p>
+<ol>
+<li>organisieren → die …</li>
+<li>stabil → die …</li>
+<li>reich → der …</li>
+<li>studieren → das …</li>
+<li>biologisch → die …</li>
+</ol>
+<hr>
+<h3>Answers + explanations</h3><details><summary>Show answers</summary>
+<ol>
+<li><b>die Organisation</b><p>
+A verb in <b>-ieren</b> very often gives you a noun in <b>-tion</b>.
+</p></li>
+<li><b>die Stabilität</b><p>
+Adjective + <b>-ität</b> = a quality or property.
+</p></li>
+<li><b>der Reichtum</b><p>
+The adjective <b>reich</b> + <b>-tum</b> = a state, “wealth”. Most -tum nouns are das, but this one is der.
+</p></li>
+<li><b>das Studium</b><p>
+The verb <b>studieren</b> → <b>Studium</b>, the process or field of study.
+</p></li>
+<li><b>die Biologie</b><p>
+The adjective <b>biologisch</b> has the same root as the name of the science, which takes the suffix <b>-ie</b>.
+</p></li>
+</ol>
+</details>13:["$","$L22",null,{"id":"g-152","guide":{"title":"Суффиксы существительных -tion, -ie, -ität, -ur, -tum, -ium","kind":"grammar","level":"C1","html":"$23","materials":[],"meta":"Недели 55–59","en":{"title":"Noun suffixes -tion, -ie, -ität, -ur, -tum, -ium","html":"$24"}},"next":{"title":"Степени сравнения в рекламе и разговорной речи","href":"/guide/view/g-153"}}]
 19:[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1, viewport-fit=cover"}]]
-24:I[5634,["$2","$3","$4","$5"],"IconMark"]
+25:I[5634,["$2","$3","$4","$5"],"IconMark"]
 16:null
-1c:[["$","title","0",{"children":"Суффиксы существительных -tion, -ie, -ität, -ur, -tum, -ium, C1 · Stellas"}],["$","meta","1",{"name":"description","content":"Суффиксы существительных -tion, -ie, -ität, -ur, -tum, -ium: разбор темы уровня C1 с примерами и проверкой. Немецкий для русскоязычных."}],["$","meta","2",{"name":"robots","content":"noindex, nofollow"}],["$","link","3",{"rel":"canonical","href":"https://stellasdeutsch-dev.github.io/stellas-demo/guide/view/g-152/"}],["$","meta","4",{"property":"og:title","content":"Суффиксы существительных -tion, -ie, -ität, -ur, -tum, -ium, C1 · Stellas"}],["$","meta","5",{"property":"og:description","content":"Суффиксы существительных -tion, -ie, -ität, -ur, -tum, -ium: разбор темы уровня C1 с примерами и проверкой. Немецкий для русскоязычных."}],["$","meta","6",{"property":"og:url","content":"https://stellasdeutsch-dev.github.io/stellas-demo/guide/view/g-152/"}],["$","meta","7",{"property":"og:image","content":"https://stellasdeutsch-dev.github.io/stellas-demo/og.png"}],["$","meta","8",{"property":"og:image:width","content":"1200"}],["$","meta","9",{"property":"og:image:height","content":"630"}],["$","meta","10",{"property":"og:image:alt","content":"Stellas"}],["$","meta","11",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","12",{"name":"twitter:title","content":"Суффиксы существительных -tion, -ie, -ität, -ur, -tum, -ium, C1 · Stellas"}],["$","meta","13",{"name":"twitter:description","content":"Суффиксы существительных -tion, -ie, -ität, -ur, -tum, -ium: разбор темы уровня C1 с примерами и проверкой. Немецкий для русскоязычных."}],["$","meta","14",{"name":"twitter:image","content":"https://stellasdeutsch-dev.github.io/stellas-demo/og.png"}],["$","meta","15",{"name":"twitter:image:alt","content":"Stellas"}],["$","meta","16",{"name":"twitter:image:width","content":"1200"}],["$","meta","17",{"name":"twitter:image:height","content":"630"}],["$","link","18",{"rel":"icon","href":"/stellas-demo/icon.svg"}],["$","link","19",{"rel":"apple-touch-icon","href":"/stellas-demo/apple-touch-icon.png"}],["$","$L24","20",{}]]
+1c:[["$","title","0",{"children":"Суффиксы существительных -tion, -ie, -ität, -ur, -tum, -ium, C1 · Stellas"}],["$","meta","1",{"name":"description","content":"Суффиксы существительных -tion, -ie, -ität, -ur, -tum, -ium: разбор темы уровня C1 с примерами и проверкой. Немецкий для русскоязычных."}],["$","meta","2",{"name":"robots","content":"noindex, nofollow"}],["$","link","3",{"rel":"canonical","href":"https://stellasdeutsch-dev.github.io/stellas-demo/guide/view/g-152/"}],["$","meta","4",{"property":"og:title","content":"Суффиксы существительных -tion, -ie, -ität, -ur, -tum, -ium, C1 · Stellas"}],["$","meta","5",{"property":"og:description","content":"Суффиксы существительных -tion, -ie, -ität, -ur, -tum, -ium: разбор темы уровня C1 с примерами и проверкой. Немецкий для русскоязычных."}],["$","meta","6",{"property":"og:url","content":"https://stellasdeutsch-dev.github.io/stellas-demo/guide/view/g-152/"}],["$","meta","7",{"property":"og:image","content":"https://stellasdeutsch-dev.github.io/stellas-demo/og.png"}],["$","meta","8",{"property":"og:image:width","content":"1200"}],["$","meta","9",{"property":"og:image:height","content":"630"}],["$","meta","10",{"property":"og:image:alt","content":"Stellas"}],["$","meta","11",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","12",{"name":"twitter:title","content":"Суффиксы существительных -tion, -ie, -ität, -ur, -tum, -ium, C1 · Stellas"}],["$","meta","13",{"name":"twitter:description","content":"Суффиксы существительных -tion, -ie, -ität, -ur, -tum, -ium: разбор темы уровня C1 с примерами и проверкой. Немецкий для русскоязычных."}],["$","meta","14",{"name":"twitter:image","content":"https://stellasdeutsch-dev.github.io/stellas-demo/og.png"}],["$","meta","15",{"name":"twitter:image:alt","content":"Stellas"}],["$","meta","16",{"name":"twitter:image:width","content":"1200"}],["$","meta","17",{"name":"twitter:image:height","content":"630"}],["$","link","18",{"rel":"icon","href":"/stellas-demo/icon.svg"}],["$","link","19",{"rel":"apple-touch-icon","href":"/stellas-demo/apple-touch-icon.png"}],["$","$L25","20",{}]]
