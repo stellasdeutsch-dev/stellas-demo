@@ -1,8 +1,8 @@
 1:"$Sreact.fragment"
 2:"/stellas-demo/en/_next/static/chunks/092e1s40qh5wb.js"
-3:"/stellas-demo/en/_next/static/chunks/2yde96ua88x1g.js"
-4:"/stellas-demo/en/_next/static/chunks/0nt-bliao0qqa.js"
-5:"/stellas-demo/en/_next/static/chunks/42z1qy6sgwff-.js"
+3:"/stellas-demo/en/_next/static/chunks/0a5j132hnxftz.js"
+4:"/stellas-demo/en/_next/static/chunks/3h_e6s3_hsl6s.js"
+5:"/stellas-demo/en/_next/static/chunks/0nt-bliao0qqa.js"
 6:I[32818,["$2","$3","$4","$5"],"TimeTracker"]
 7:I[47168,["$2","$3","$4","$5"],"LiveProvider"]
 8:I[77511,["$2","$3","$4","$5"],"default"]
@@ -12,318 +12,46 @@ b:I[82787,["$2","$3","$4","$5"],"default"]
 c:I[68546,["$2","$3","$4","$5"],"LanguageSwitch"]
 d:I[64482,["$2","$3","$4","$5"],""]
 e:I[45844,["$2","$3","$4","$5"],"SiteSearch"]
-19:"/stellas-demo/en/_next/static/chunks/0ze9xb2t81h2h.js"
+19:"/stellas-demo/en/_next/static/chunks/1yw892uy757xi.js"
 1a:"/stellas-demo/en/_next/static/chunks/3umu__pzp3e0y.js"
 1b:"/stellas-demo/en/_next/static/chunks/2zx9it8hm3949.js"
 1c:I[343,["$2","$3","$4","$5","$19","$1a","$1b"],"GuideView"]
-23:"ViewportBoundary"
+1d:I[26441,["$2","$3","$4","$5"],"OutletBoundary"]
+1e:"$Sreact.suspense"
+21:"ViewportBoundary"
+22:I[26441,["$2","$3","$4","$5"],"$21"]
+23:"MetadataBoundary"
 24:I[26441,["$2","$3","$4","$5"],"$23"]
-25:"MetadataBoundary"
-26:I[26441,["$2","$3","$4","$5"],"$25"]
-27:"$Sreact.suspense"
 :HL["/stellas-demo/en/_next/static/chunks/1-g1bichyt2uf.css","style"]
-:HL["/stellas-demo/en/_next/static/chunks/1tr4hlksj7aod.css","style"]
+:HL["/stellas-demo/en/_next/static/chunks/1j37cin-qjvdc.css","style"]
 10:X
 13:X
 13:C
-1d:T21e8,<p>A topic about talking, which you have to talk about, in a language you are still learning. At B1 you can already do it: explain how you learn, describe a misunderstanding and say what annoys you about voice messages. These words carry you through the oral exam and through dinner.</p>
-<h2>Core words</h2>
-<h3>Language</h3>
-<div class="guide-table" tabindex="0" role="region" aria-label="Table"><table>
-<thead>
-<tr>
-<th>German</th>
-<th>English</th>
-</tr>
-</thead>
-<tbody><tr>
-<td lang="de">die Muttersprache, -n</td>
-<td>native language</td>
-</tr>
-<tr>
-<td lang="de">die Fremdsprache, -n</td>
-<td>foreign language</td>
-</tr>
-<tr>
-<td lang="de">der Wortschatz (sg.)</td>
-<td>vocabulary</td>
-</tr>
-<tr>
-<td lang="de">die Aussprache (sg.)</td>
-<td>pronunciation</td>
-</tr>
-<tr>
-<td lang="de">der Akzent, -e</td>
-<td>accent</td>
-</tr>
-<tr>
-<td lang="de">der Dialekt, -e</td>
-<td>dialect</td>
-</tr>
-<tr>
-<td lang="de">die Redewendung, -en</td>
-<td>idiom</td>
-</tr>
-<tr>
-<td lang="de">der Fehler, -</td>
-<td>mistake</td>
-</tr>
-<tr>
-<td lang="de">fließend</td>
-<td>fluent</td>
-</tr>
-<tr>
-<td lang="de">zweisprachig</td>
-<td>bilingual</td>
-</tr>
-</tbody></table></div>
-<h3>Conversation</h3>
-<div class="guide-table" tabindex="0" role="region" aria-label="Table"><table>
-<thead>
-<tr>
-<th>German</th>
-<th>English</th>
-</tr>
-</thead>
-<tbody><tr>
-<td lang="de">das Gespräch, -e</td>
-<td>conversation</td>
-</tr>
-<tr>
-<td lang="de">die Meinung, -en</td>
-<td>opinion</td>
-</tr>
-<tr>
-<td lang="de">das Missverständnis, -se</td>
-<td>misunderstanding</td>
-</tr>
-<tr>
-<td lang="de">der Streit (sg.)</td>
-<td>argument, quarrel</td>
-</tr>
-<tr>
-<td lang="de">das Schweigen (sg.)</td>
-<td>silence</td>
-</tr>
-<tr>
-<td lang="de">die Körpersprache (sg.)</td>
-<td>body language</td>
-</tr>
-<tr>
-<td lang="de">zuhören</td>
-<td>to listen</td>
-</tr>
-<tr>
-<td lang="de">unterbrechen (hat unterbrochen)</td>
-<td>to interrupt</td>
-</tr>
-<tr>
-<td lang="de">vorschlagen (hat vorgeschlagen)</td>
-<td>to suggest</td>
-</tr>
-<tr>
-<td lang="de">widersprechen (hat widersprochen)</td>
-<td>to contradict</td>
-</tr>
-</tbody></table></div>
-<h3>Messages and media</h3>
-<div class="guide-table" tabindex="0" role="region" aria-label="Table"><table>
-<thead>
-<tr>
-<th>German</th>
-<th>English</th>
-</tr>
-</thead>
-<tbody><tr>
-<td lang="de">die Nachricht, -en</td>
-<td>message, piece of news</td>
-</tr>
-<tr>
-<td lang="de">die Sprachnachricht, -en</td>
-<td>voice message</td>
-</tr>
-<tr>
-<td lang="de">der Anruf, -e</td>
-<td>phone call</td>
-</tr>
-<tr>
-<td lang="de">die Verbindung, -en</td>
-<td>connection</td>
-</tr>
-<tr>
-<td lang="de">der Empfänger, -</td>
-<td>recipient</td>
-</tr>
-<tr>
-<td lang="de">das soziale Netzwerk, die sozialen Netzwerke</td>
-<td>social network</td>
-</tr>
-<tr>
-<td lang="de">erreichbar</td>
-<td>reachable</td>
-</tr>
-<tr>
-<td lang="de">persönlich</td>
-<td>in person, personal</td>
-</tr>
-<tr>
-<td lang="de">schriftlich</td>
-<td>in writing</td>
-</tr>
-<tr>
-<td lang="de">antworten</td>
-<td>to answer</td>
-</tr>
-</tbody></table></div>
-<h2>Set phrases</h2>
-<div class="guide-table" tabindex="0" role="region" aria-label="Table"><table>
-<thead>
-<tr>
-<th>German</th>
-<th>English</th>
-</tr>
-</thead>
-<tbody><tr>
-<td lang="de">ein Gespräch führen: Wir haben ein langes Gespräch geführt.</td>
-<td>to have a conversation: We had a long conversation.</td>
-</tr>
-<tr>
-<td lang="de">eine Frage stellen: Darf ich Ihnen eine Frage stellen?</td>
-<td>to ask a question: May I ask you a question?</td>
-</tr>
-<tr>
-<td lang="de">Bescheid sagen: Sag mir bitte Bescheid, wenn du später kommst.</td>
-<td>to let someone know: Please let me know if you&#39;re coming later.</td>
-</tr>
-<tr>
-<td lang="de">in Kontakt bleiben: Wir sind nach der Schule in Kontakt geblieben.</td>
-<td>to stay in touch: We stayed in touch after school.</td>
-</tr>
-<tr>
-<td lang="de">eine Sprache beherrschen: Sie beherrscht drei Sprachen.</td>
-<td>to have command of a language: She has command of three languages.</td>
-</tr>
-<tr>
-<td lang="de">zu Wort kommen: Bei Onkel Rolf kommt niemand zu Wort.</td>
-<td>to get a word in: With Uncle Rolf, nobody gets a word in.</td>
-</tr>
-<tr>
-<td lang="de">sich verständlich machen: Am Anfang habe ich mich mit den Händen verständlich gemacht.</td>
-<td>to make oneself understood: At first I made myself understood with my hands.</td>
-</tr>
-</tbody></table></div>
-<h2>Text</h2>
-<p>Als ich nach Leipzig gezogen bin, konnte ich ziemlich gut Deutsch, aber nur schriftlich. Am ersten Arbeitstag hat mich eine Kollegin gefragt: “Na, alles klar?” Ich habe lange überlegt und ihr dann genau erklärt, wie es mir geht und warum meine Wohnung noch keine Küche hat. Sie hat freundlich gelächelt und ist langsam zur Tür gegangen. Erst später habe ich verstanden, dass “Ja, und bei dir?” gereicht hätte.</p>
-<p>Heute höre ich im Alltag viel genauer zu. Ich achte auf kurze Antworten, auf den Ton und auf die Körpersprache. Wenn ich etwas nicht verstehe, frage ich sofort nach, obwohl mir das früher peinlich war. Fehler mache ich immer noch, doch die meisten Leute stört das nicht. Sie freuen sich, dass ich mit ihnen rede.</p>
-<p><strong>Translation:</strong> When I moved to Leipzig, my German was pretty good, but only in writing. On my first day at work a colleague asked me: “Na, alles klar?” I thought for a long time and then explained to her exactly how I was and why my apartment still had no kitchen. She smiled kindly and walked slowly to the door. Only later did I understand that “Yes, and you?” would have been enough.</p>
-<p>Today I listen much more closely in everyday life. I pay attention to short answers, to the tone and to body language. If I don&#39;t understand something, I ask right away, although that used to embarrass me. I still make mistakes, but most people don&#39;t mind. They are glad that I talk to them.</p>
-<h2>Watch out: sagen, sprechen, reden, erzählen</h2>
-<p>English also has say, speak, talk and tell, but the borders run elsewhere.</p>
-<div class="guide-table" tabindex="0" role="region" aria-label="Table"><table>
-<thead>
-<tr>
-<th>Verb</th>
-<th>Use</th>
-<th>Example</th>
-</tr>
-</thead>
-<tbody><tr>
-<td>sagen</td>
-<td>words or a fact</td>
-<td>Sie hat gesagt, dass sie müde ist.</td>
-</tr>
-<tr>
-<td>sprechen</td>
-<td>languages, serious talks</td>
-<td>Ich spreche mit dem Chef über den Vertrag.</td>
-</tr>
-<tr>
-<td>reden</td>
-<td>everyday talk</td>
-<td>Wir haben die ganze Nacht geredet.</td>
-</tr>
-<tr>
-<td>erzählen</td>
-<td>a story, news</td>
-<td>Erzähl mir von deinem Urlaub!</td>
-</tr>
-</tbody></table></div>
-<ul>
-<li>You <strong>speak to</strong> a person with <strong>mit</strong>, and <strong>about</strong> a thing with <strong>über</strong> + Akkusativ.</li>
-<li><strong>Fragen</strong> takes the Akkusativ, <strong>antworten</strong> takes the Dativ: Ich frage <strong>ihn</strong>. Er antwortet <strong>mir</strong>.</li>
-</ul>
-<h2>Talk about it</h2>
-<ol>
-<li>Welche Sprachen sprechen Sie, und wie haben Sie sie gelernt?</li>
-<li>Telefonieren Sie gern, oder schreiben Sie lieber Nachrichten?</li>
-<li>Hatten Sie schon einmal ein lustiges Missverständnis?</li>
-<li>Was hilft Ihnen, wenn Sie ein Wort nicht kennen?</li>
-<li>Sollten Kinder schon früh eine Fremdsprache lernen?</li>
-</ol>
-<p><strong>A model answer to question 2:</strong> Ich schreibe lieber Nachrichten, weil ich dann in Ruhe überlegen kann. Beim Telefonieren sehe ich die Körpersprache nicht, und das macht es auf Deutsch schwieriger. Wenn etwas wichtig ist, rufe ich trotzdem an. So gibt es weniger Missverständnisse. Lange Sprachnachrichten mag ich gar nicht.</p>
-<h2>Practice</h2>
-<p><strong>Fill in sagen, sprechen or erzählen in the right form:</strong></p>
-<ol>
-<li>Meine Oma ___ uns oft Geschichten aus ihrer Kindheit.</li>
-<li>___ du Spanisch?</li>
-<li>Er hat nur kurz Hallo ___ und ist dann gegangen.</li>
-</ol>
-<p><strong>Fill in the missing verb:</strong> stellen, führen, bleiben, unterbrechen</p>
-<ol start="4">
-<li>Lass mich ausreden! Du sollst mich nicht ständig ___.</li>
-<li>Wir möchten auch nach dem Kurs in Kontakt ___.</li>
-<li>Darf ich eine Frage ___?</li>
-<li>Der Chef möchte mit mir ein Gespräch ___.</li>
-</ol>
-<p><strong>Find the mistake and write the correct sentence:</strong></p>
-<ol start="8">
-<li>Ich habe ihm gefragt.</li>
-<li>Wir haben über dem Film gesprochen.</li>
-<li>Er antwortet mich nicht.</li>
-</ol>
-<h2>Answers</h2><details><summary>Show answers</summary>
-<ol>
-<li>erzählt</li>
-<li>Sprichst</li>
-<li>gesagt</li>
-<li>unterbrechen</li>
-<li>bleiben</li>
-<li>stellen</li>
-<li>führen</li>
-<li>Ich habe ihn gefragt.</li>
-<li>Wir haben über den Film gesprochen.</li>
-<li>Er antwortet mir nicht.</li>
-</ol>
-</details>18:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[["$","$L1c",null,{"id":"l-192","guide":{"title":"Sprache und Kommunikation","kind":"lexicon","level":"B1","meta":"Lesson","html":"$1d","materials":[{"label":"Video: Sprache und Kommunikation 1","url":"https://youtu.be/VBW-8Zm5hAs?si=v4MfqCViFii0JzHh"},{"label":"Video: Sprache und Kommunikation 2","url":"https://youtu.be/hd-rUbWeVgE?si=gDG_MvN9hukUQwVy"},{"label":"Video: Sprache und Kommunikation 3","url":"https://youtu.be/n3zXbfiVZ7o?si=yUhlMGxBoEXKc0Im"}]},"next":{"title":"Beziehungen & Familie","href":"/guide/view/l-193"}}],["$L1e","$L1f","$L20"],"$L21"]}],"p":"$@22","v":null,"s":"$10"}}]]
+18:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[["$","$L1c",null,{"id":"l-192","guide":{"title":"Sprache und Kommunikation","kind":"lexicon","level":"B1","meta":"Interactive lesson","url":"https://stellasdeutsch-dev.github.io/stellas-guides/en/language-and-communication/","materials":[{"label":"Study notes with exercises and answers","url":"https://stellasdeutsch-dev.github.io/stellas-guides/en/notes/l-192/"},{"label":"Video: Sprache und Kommunikation 1","url":"https://youtu.be/VBW-8Zm5hAs?si=v4MfqCViFii0JzHh"},{"label":"Video: Sprache und Kommunikation 2","url":"https://youtu.be/hd-rUbWeVgE?si=gDG_MvN9hukUQwVy"},{"label":"Video: Sprache und Kommunikation 3","url":"https://youtu.be/n3zXbfiVZ7o?si=yUhlMGxBoEXKc0Im"}]},"next":{"title":"Beziehungen & Familie","href":"/guide/view/l-193"}}],[["$","script","script-0",{"src":"/stellas-demo/en/_next/static/chunks/1yw892uy757xi.js","async":true}],["$","script","script-1",{"src":"/stellas-demo/en/_next/static/chunks/3umu__pzp3e0y.js","async":true}],["$","script","script-2",{"src":"/stellas-demo/en/_next/static/chunks/2zx9it8hm3949.js","async":true}]],["$","$L1d",null,{"children":["$","$1e",null,{"name":"Next.MetadataOutlet","children":"$@1f"}]}]]}],"p":"$@20","v":null,"s":"$10"}}]]
 16:[["children",{"s":{"n":"id","t":"d","k":"l-192","s":[]},"h":96,"d":{"r":["$","$1","c",{"children":[null,["$","$L8",null,{"parallelRouterKey":"children","template":["$","$Lb",null,{}]}]]}],"p":"$@17","v":"$13","s":"$10"},"c":"$Q18"}]]
 14:[["children",{"s":"view","h":96,"d":{"r":["$","$1","c",{"children":[null,["$","$L8",null,{"parallelRouterKey":"children","template":["$","$Lb",null,{}]}]]}],"p":"$@15","v":"$13","s":"$10"},"c":"$Q16"}]]
 11:[["children",{"s":"guide","h":96,"d":{"r":["$","$1","c",{"children":[null,["$","$L8",null,{"parallelRouterKey":"children","template":["$","$Lb",null,{}]}]]}],"p":"$@12","v":"$13","s":"$10"},"c":"$Q14"}]]
-0:{"t":{"t":{"s":"","h":80,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/stellas-demo/en/_next/static/chunks/1-g1bichyt2uf.css","precedence":"next"}],["$","link","1",{"rel":"stylesheet","href":"/stellas-demo/en/_next/static/chunks/1tr4hlksj7aod.css","precedence":"next"}],["$","script","script-0",{"src":"/stellas-demo/en/_next/static/chunks/092e1s40qh5wb.js","async":true}],["$","script","script-1",{"src":"/stellas-demo/en/_next/static/chunks/2yde96ua88x1g.js","async":true}],["$","script","script-2",{"src":"/stellas-demo/en/_next/static/chunks/0nt-bliao0qqa.js","async":true}],["$","script","script-3",{"src":"/stellas-demo/en/_next/static/chunks/42z1qy6sgwff-.js","async":true}]],["$","html",null,{"lang":"en","data-brand":"stellas","children":["$","body",null,{"children":[["$","$L6",null,{}],["$","$L7",null,{"children":["$","$L8",null,{"parallelRouterKey":"children","error":"$a","errorStyles":[],"errorScripts":[["$","script","script-0",{"src":"/stellas-demo/en/_next/static/chunks/3zs1iga1tih_5.js","async":true}]],"template":["$","$Lb",null,{}],"notFound":[["$","div",null,{"className":"relative flex min-h-dvh flex-col items-center justify-center gap-16 px-16 py-24","children":[["$","div",null,{"aria-hidden":true,"className":"fixed inset-0 -z-10 bg-(image:--gradient-app)"}],["$","main",null,{"className":"flex w-full max-w-(--grid-narrow) flex-col gap-16","children":[["$","div",null,{"className":"flex flex-wrap items-center justify-between gap-12","children":[["$","span",null,{"className":"flex items-center gap-12","children":[["$","span",null,{"aria-hidden":true,"className":"flex size-[30px] shrink-0 items-center justify-center rounded-sm bg-accent text-small-strong text-on-accent","children":"S"}],["$","span",null,{"className":"text-body-strong","children":"Stellas"}]]}],null,["$","$Lc",null,{}]]}],["$","section",null,{"className":"flex min-w-0 flex-col gap-12 rounded-lg p-20 md:p-24 bg-surface shadow-[inset_0_0_0_1px_var(--border-card)]","children":[["$","div",null,{"className":"flex flex-col gap-8","children":["$undefined",["$","h1",null,{"className":"text-h1","children":"This page doesn't exist"}],false,["$","p",null,{"className":"card-description text-body text-secondary","children":"The link may be out of date."}]]}],["$","$Ld",null,{"href":"/plan","className":"inline-flex h-[46px] items-center justify-center gap-8 rounded-button text-center text-body-strong transition-[color,background-color,scale] active:scale-[0.97] btn-primary bg-accent px-20 text-on-accent hover:bg-accent-hover w-full","children":["$undefined","Go to plan"]}]]}]]}]]}],[]]}]}],["$","$Le",null,{}]]}]}]]}],"p":"$@f","v":null,"s":"$10"},"c":"$Q11"},"h":{"r":["$","$1","h",{"children":[null,["$","$L24",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1, viewport-fit=cover"}]]}],["$","$L26",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$27",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Sprache und Kommunikation, B1 · Stellas"}],["$","meta","1",{"name":"description","content":"Sprache und Kommunikation: a level B1 topic explained with examples and a quiz. German for English speakers."}],["$","meta","2",{"name":"robots","content":"noindex, nofollow"}],["$","link","3",{"rel":"canonical","href":"https://stellasdeutsch-dev.github.io/stellas-demo/en/guide/view/l-192/"}],["$","link","4",{"rel":"alternate","hrefLang":"ru","href":"https://stellasdeutsch-dev.github.io/stellas-demo/guide/view/l-192/"}],["$","link","5",{"rel":"alternate","hrefLang":"en","href":"https://stellasdeutsch-dev.github.io/stellas-demo/en/guide/view/l-192/"}],["$","meta","6",{"property":"og:title","content":"Sprache und Kommunikation, B1 · Stellas"}],["$","meta","7",{"property":"og:description","content":"Sprache und Kommunikation: a level B1 topic explained with examples and a quiz. German for English speakers."}],["$","meta","8",{"property":"og:url","content":"https://stellasdeutsch-dev.github.io/stellas-demo/en/guide/view/l-192/"}],["$","meta","9",{"property":"og:image","content":"https://stellasdeutsch-dev.github.io/stellas-demo/en/og.png"}],["$","meta","10",{"property":"og:image:width","content":"1200"}],["$","meta","11",{"property":"og:image:height","content":"630"}],"$L28","$L29","$L2a","$L2b","$L2c","$L2d","$L2e","$L2f","$L30","$L31","$L32"]}]}],null]}],null]}],"p":"$@33","v":null,"s":"$10"}},"a":"$@34","u":"$@35","b":"cL4Fgd9qwJaHwD63WqEA8"}
-36:I[26441,["$2","$3","$4","$5"],"OutletBoundary"]
-38:I[5634,["$2","$3","$4","$5"],"IconMark"]
-1e:["$","script","script-0",{"src":"/stellas-demo/en/_next/static/chunks/0ze9xb2t81h2h.js","async":true}]
-1f:["$","script","script-1",{"src":"/stellas-demo/en/_next/static/chunks/3umu__pzp3e0y.js","async":true}]
-20:["$","script","script-2",{"src":"/stellas-demo/en/_next/static/chunks/2zx9it8hm3949.js","async":true}]
-21:["$","$L36",null,{"children":["$","$27",null,{"name":"Next.MetadataOutlet","children":"$@37"}]}]
-28:["$","meta","12",{"property":"og:image:alt","content":"Stellas"}]
-29:["$","meta","13",{"name":"twitter:card","content":"summary_large_image"}]
-2a:["$","meta","14",{"name":"twitter:title","content":"Sprache und Kommunikation, B1 · Stellas"}]
-2b:["$","meta","15",{"name":"twitter:description","content":"Sprache und Kommunikation: a level B1 topic explained with examples and a quiz. German for English speakers."}]
-2c:["$","meta","16",{"name":"twitter:image","content":"https://stellasdeutsch-dev.github.io/stellas-demo/en/og.png"}]
-2d:["$","meta","17",{"name":"twitter:image:alt","content":"Stellas"}]
-2e:["$","meta","18",{"name":"twitter:image:width","content":"1200"}]
-2f:["$","meta","19",{"name":"twitter:image:height","content":"630"}]
-30:["$","link","20",{"rel":"icon","href":"/stellas-demo/en/icon.svg"}]
-31:["$","link","21",{"rel":"apple-touch-icon","href":"/stellas-demo/en/apple-touch-icon.png"}]
-32:["$","$L38","22",{}]
+0:{"t":{"t":{"s":"","h":80,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/stellas-demo/en/_next/static/chunks/1-g1bichyt2uf.css","precedence":"next"}],["$","link","1",{"rel":"stylesheet","href":"/stellas-demo/en/_next/static/chunks/1j37cin-qjvdc.css","precedence":"next"}],["$","script","script-0",{"src":"/stellas-demo/en/_next/static/chunks/092e1s40qh5wb.js","async":true}],["$","script","script-1",{"src":"/stellas-demo/en/_next/static/chunks/0a5j132hnxftz.js","async":true}],["$","script","script-2",{"src":"/stellas-demo/en/_next/static/chunks/3h_e6s3_hsl6s.js","async":true}],["$","script","script-3",{"src":"/stellas-demo/en/_next/static/chunks/0nt-bliao0qqa.js","async":true}]],["$","html",null,{"lang":"en","data-brand":"stellas","children":["$","body",null,{"children":[["$","$L6",null,{}],["$","$L7",null,{"children":["$","$L8",null,{"parallelRouterKey":"children","error":"$a","errorStyles":[],"errorScripts":[["$","script","script-0",{"src":"/stellas-demo/en/_next/static/chunks/3zs1iga1tih_5.js","async":true}]],"template":["$","$Lb",null,{}],"notFound":[["$","div",null,{"className":"relative flex min-h-dvh flex-col items-center justify-center gap-16 px-16 py-24","children":[["$","div",null,{"aria-hidden":true,"className":"fixed inset-0 -z-10 bg-(image:--gradient-app)"}],["$","main",null,{"className":"flex w-full max-w-(--grid-narrow) flex-col gap-16","children":[["$","div",null,{"className":"flex flex-wrap items-center justify-between gap-12","children":[["$","span",null,{"className":"flex items-center gap-12","children":[["$","span",null,{"aria-hidden":true,"className":"flex size-[30px] shrink-0 items-center justify-center rounded-sm bg-accent text-small-strong text-on-accent","children":"S"}],["$","span",null,{"className":"text-body-strong","children":"Stellas"}]]}],null,["$","$Lc",null,{}]]}],["$","section",null,{"className":"flex min-w-0 flex-col gap-12 rounded-lg p-20 md:p-24 bg-surface shadow-[inset_0_0_0_1px_var(--border-card)]","children":[["$","div",null,{"className":"flex flex-col gap-8","children":["$undefined",["$","h1",null,{"className":"text-h1","children":"This page doesn't exist"}],false,["$","p",null,{"className":"card-description text-body text-secondary","children":"The link may be out of date."}]]}],["$","$Ld",null,{"href":"/plan","className":"inline-flex h-[46px] items-center justify-center gap-8 rounded-button text-center text-body-strong transition-[color,background-color,scale] active:scale-[0.97] btn-primary bg-accent px-20 text-on-accent hover:bg-accent-hover w-full","children":["$undefined","Go to plan"]}]]}]]}]]}],[]]}]}],["$","$Le",null,{}]]}]}]]}],"p":"$@f","v":null,"s":"$10"},"c":"$Q11"},"h":{"r":["$","$1","h",{"children":[null,["$","$L22",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1, viewport-fit=cover"}]]}],["$","$L24",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$1e",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Sprache und Kommunikation, B1 · Stellas"}],["$","meta","1",{"name":"description","content":"Sprache und Kommunikation: a level B1 topic explained with examples and a quiz. German for English speakers."}],["$","meta","2",{"name":"robots","content":"noindex, nofollow"}],["$","link","3",{"rel":"canonical","href":"https://stellasdeutsch-dev.github.io/stellas-demo/en/guide/view/l-192/"}],["$","link","4",{"rel":"alternate","hrefLang":"ru","href":"https://stellasdeutsch-dev.github.io/stellas-demo/guide/view/l-192/"}],["$","link","5",{"rel":"alternate","hrefLang":"en","href":"https://stellasdeutsch-dev.github.io/stellas-demo/en/guide/view/l-192/"}],["$","meta","6",{"property":"og:title","content":"Sprache und Kommunikation, B1 · Stellas"}],["$","meta","7",{"property":"og:description","content":"Sprache und Kommunikation: a level B1 topic explained with examples and a quiz. German for English speakers."}],["$","meta","8",{"property":"og:url","content":"https://stellasdeutsch-dev.github.io/stellas-demo/en/guide/view/l-192/"}],["$","meta","9",{"property":"og:image","content":"https://stellasdeutsch-dev.github.io/stellas-demo/en/og.png"}],["$","meta","10",{"property":"og:image:width","content":"1200"}],["$","meta","11",{"property":"og:image:height","content":"630"}],"$L25","$L26","$L27","$L28","$L29","$L2a","$L2b","$L2c","$L2d","$L2e","$L2f"]}]}],null]}],null]}],"p":"$@30","v":null,"s":"$10"}},"a":"$@31","u":"$@32","b":"0y-j3W1v5hYotFlhjOUVq"}
+33:I[5634,["$2","$3","$4","$5"],"IconMark"]
+1f:null
+25:["$","meta","12",{"property":"og:image:alt","content":"Stellas"}]
+26:["$","meta","13",{"name":"twitter:card","content":"summary_large_image"}]
+27:["$","meta","14",{"name":"twitter:title","content":"Sprache und Kommunikation, B1 · Stellas"}]
+28:["$","meta","15",{"name":"twitter:description","content":"Sprache und Kommunikation: a level B1 topic explained with examples and a quiz. German for English speakers."}]
+29:["$","meta","16",{"name":"twitter:image","content":"https://stellasdeutsch-dev.github.io/stellas-demo/en/og.png"}]
+2a:["$","meta","17",{"name":"twitter:image:alt","content":"Stellas"}]
+2b:["$","meta","18",{"name":"twitter:image:width","content":"1200"}]
+2c:["$","meta","19",{"name":"twitter:image:height","content":"630"}]
+2d:["$","link","20",{"rel":"icon","href":"/stellas-demo/en/icon.svg"}]
+2e:["$","link","21",{"rel":"apple-touch-icon","href":"/stellas-demo/en/apple-touch-icon.png"}]
+2f:["$","$L33","22",{}]
 10:300
-37:null
-35:true
+32:true
 10:C
-34:0
+31:0
 17:"$undefined"
 15:"$undefined"
 12:"$undefined"
 f:"$undefined"
-33:"$undefined"
-22:"$undefined"
+30:"$undefined"
+20:"$undefined"

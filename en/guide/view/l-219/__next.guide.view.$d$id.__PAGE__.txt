@@ -1,8 +1,8 @@
 1:"$Sreact.fragment"
 2:"/stellas-demo/en/_next/static/chunks/092e1s40qh5wb.js"
-3:"/stellas-demo/en/_next/static/chunks/2yde96ua88x1g.js"
-4:"/stellas-demo/en/_next/static/chunks/0nt-bliao0qqa.js"
-5:"/stellas-demo/en/_next/static/chunks/42z1qy6sgwff-.js"
+3:"/stellas-demo/en/_next/static/chunks/0a5j132hnxftz.js"
+4:"/stellas-demo/en/_next/static/chunks/3h_e6s3_hsl6s.js"
+5:"/stellas-demo/en/_next/static/chunks/0nt-bliao0qqa.js"
 6:I[32818,["$2","$3","$4","$5"],"TimeTracker"]
 7:I[47168,["$2","$3","$4","$5"],"LiveProvider"]
 8:I[77511,["$2","$3","$4","$5"],"default"]
@@ -12,302 +12,45 @@ b:I[82787,["$2","$3","$4","$5"],"default"]
 c:I[68546,["$2","$3","$4","$5"],"LanguageSwitch"]
 d:I[64482,["$2","$3","$4","$5"],""]
 e:I[45844,["$2","$3","$4","$5"],"SiteSearch"]
-19:"/stellas-demo/en/_next/static/chunks/0ze9xb2t81h2h.js"
+19:"/stellas-demo/en/_next/static/chunks/1yw892uy757xi.js"
 1a:"/stellas-demo/en/_next/static/chunks/3umu__pzp3e0y.js"
 1b:"/stellas-demo/en/_next/static/chunks/2zx9it8hm3949.js"
 1c:I[343,["$2","$3","$4","$5","$19","$1a","$1b"],"GuideView"]
-23:"ViewportBoundary"
+1d:I[26441,["$2","$3","$4","$5"],"OutletBoundary"]
+1e:"$Sreact.suspense"
+21:"ViewportBoundary"
+22:I[26441,["$2","$3","$4","$5"],"$21"]
+23:"MetadataBoundary"
 24:I[26441,["$2","$3","$4","$5"],"$23"]
-25:"MetadataBoundary"
-26:I[26441,["$2","$3","$4","$5"],"$25"]
-27:"$Sreact.suspense"
 :HL["/stellas-demo/en/_next/static/chunks/1-g1bichyt2uf.css","style"]
-:HL["/stellas-demo/en/_next/static/chunks/1tr4hlksj7aod.css","style"]
+:HL["/stellas-demo/en/_next/static/chunks/1j37cin-qjvdc.css","style"]
 10:X
 13:X
 13:C
-1d:T2354,<p>Standing in front of a painting and saying <strong>schön</strong> is allowed. At C1, somebody will then ask why. This lesson is for the minutes after that question: how to describe a work, how to interpret it, and how to disagree about public money for a pile of felt.</p>
-<h2>Core words</h2>
-<h3>Works and makers</h3>
-<div class="guide-table" tabindex="0" role="region" aria-label="Table"><table>
-<thead>
-<tr>
-<th>German</th>
-<th>English</th>
-</tr>
-</thead>
-<tbody><tr>
-<td lang="de">das Gemälde, -</td>
-<td>painting</td>
-</tr>
-<tr>
-<td lang="de">die Bildhauerei (sg.)</td>
-<td>sculpture (the art)</td>
-</tr>
-<tr>
-<td lang="de">die Skulptur, -en</td>
-<td>sculpture (the object)</td>
-</tr>
-<tr>
-<td lang="de">der Entwurf, Entwürfe</td>
-<td>draft, design</td>
-</tr>
-<tr>
-<td lang="de">die Leinwand, -wände</td>
-<td>canvas, screen</td>
-</tr>
-<tr>
-<td lang="de">der Pinselstrich, -e</td>
-<td>brushstroke</td>
-</tr>
-<tr>
-<td lang="de">das Stillleben, -</td>
-<td>still life</td>
-</tr>
-<tr>
-<td lang="de">der Nachlass, -lässe</td>
-<td>estate, works left behind</td>
-</tr>
-<tr>
-<td lang="de">die Fälschung, -en</td>
-<td>forgery</td>
-</tr>
-<tr>
-<td lang="de">schaffen (hat geschaffen)</td>
-<td>to create</td>
-</tr>
-</tbody></table></div>
-<h3>Exhibiting</h3>
-<div class="guide-table" tabindex="0" role="region" aria-label="Table"><table>
-<thead>
-<tr>
-<th>German</th>
-<th>English</th>
-</tr>
-</thead>
-<tbody><tr>
-<td lang="de">die Ausstellung, -en</td>
-<td>exhibition</td>
-</tr>
-<tr>
-<td lang="de">die Vernissage, -n</td>
-<td>exhibition opening</td>
-</tr>
-<tr>
-<td lang="de">die Sammlung, -en</td>
-<td>collection</td>
-</tr>
-<tr>
-<td lang="de">das Exponat, -e</td>
-<td>exhibit</td>
-</tr>
-<tr>
-<td lang="de">die Leihgabe, -n</td>
-<td>loan (of a work)</td>
-</tr>
-<tr>
-<td lang="de">das Denkmal, -mäler</td>
-<td>monument</td>
-</tr>
-<tr>
-<td lang="de">das Kulturerbe (sg.)</td>
-<td>cultural heritage</td>
-</tr>
-<tr>
-<td lang="de">die Raubkunst (sg.)</td>
-<td>looted art</td>
-</tr>
-<tr>
-<td lang="de">die Rückgabe, -n</td>
-<td>return, restitution</td>
-</tr>
-<tr>
-<td lang="de">der Mäzen, -e</td>
-<td>patron of the arts</td>
-</tr>
-</tbody></table></div>
-<h3>Seeing and judging</h3>
-<div class="guide-table" tabindex="0" role="region" aria-label="Table"><table>
-<thead>
-<tr>
-<th>German</th>
-<th>English</th>
-</tr>
-</thead>
-<tbody><tr>
-<td lang="de">der Betrachter, -</td>
-<td>viewer</td>
-</tr>
-<tr>
-<td lang="de">die Wirkung, -en</td>
-<td>effect</td>
-</tr>
-<tr>
-<td lang="de">die Deutung, -en</td>
-<td>interpretation</td>
-</tr>
-<tr>
-<td lang="de">die Aussage, -n</td>
-<td>message, statement</td>
-</tr>
-<tr>
-<td lang="de">der Vordergrund, -gründe</td>
-<td>foreground</td>
-</tr>
-<tr>
-<td lang="de">eindringlich</td>
-<td>haunting, forceful</td>
-</tr>
-<tr>
-<td lang="de">gegenständlich</td>
-<td>figurative</td>
-</tr>
-<tr>
-<td lang="de">vielschichtig</td>
-<td>many-layered</td>
-</tr>
-<tr>
-<td lang="de">umstritten</td>
-<td>controversial</td>
-</tr>
-<tr>
-<td lang="de">belanglos</td>
-<td>trivial</td>
-</tr>
-</tbody></table></div>
-<h2>Set phrases</h2>
-<div class="guide-table" tabindex="0" role="region" aria-label="Table"><table>
-<thead>
-<tr>
-<th>German</th>
-<th>English</th>
-</tr>
-</thead>
-<tbody><tr>
-<td lang="de"><strong>zum Ausdruck bringen:</strong> Die Künstlerin bringt ihre Trauer zum Ausdruck.</td>
-<td>The artist expresses her grief.</td>
-</tr>
-<tr>
-<td lang="de"><strong>einen Eindruck hinterlassen:</strong> Das Bild hinterlässt einen bleibenden Eindruck.</td>
-<td>The picture leaves a lasting impression.</td>
-</tr>
-<tr>
-<td lang="de"><strong>etwas zur Schau stellen:</strong> Früher stellte man so seinen Reichtum zur Schau.</td>
-<td>People used to put their wealth on display this way.</td>
-</tr>
-<tr>
-<td lang="de"><strong>in den Hintergrund treten:</strong> Die Farbe tritt hier in den Hintergrund.</td>
-<td>Color takes a back seat here.</td>
-</tr>
-<tr>
-<td lang="de"><strong>über Geschmack lässt sich streiten:</strong> Über Geschmack lässt sich bekanntlich streiten.</td>
-<td>There is no accounting for taste, as we know.</td>
-</tr>
-<tr>
-<td lang="de"><strong>Anklang finden:</strong> Die Ausstellung fand beim Publikum großen Anklang.</td>
-<td>The exhibition was very well received by the public.</td>
-</tr>
-</tbody></table></div>
-<h2>Text</h2>
-<p>Auf den ersten Blick wirkt das Gemälde nahezu belanglos: eine Küche, ein Tisch, ein zur Hälfte geschälter Apfel. Erst bei längerer Betrachtung stellt sich ein leises Unbehagen ein. Die Schatten fallen in zwei Richtungen zugleich, obwohl es nur ein einziges Fenster gibt, und der Stuhl am rechten Bildrand steht so, als sei jemand soeben überstürzt aufgestanden. Der Katalog deutet die Szene als Sinnbild der Vergänglichkeit. Diese Lesart liegt nahe, zumal Stillleben traditionell an die Endlichkeit des Lebens erinnern. Ebenso gut ließe sich das Bild jedoch als Erzählung eines Streits verstehen, den der Betrachter um wenige Sekunden verpasst hat. Die Malerin selbst hat sich dazu nie geäußert. Auf die Frage, was der Apfel bedeute, soll sie einmal erwidert haben, sie habe schlicht Hunger gehabt.</p>
-<p><strong>In English:</strong> At first glance the painting seems almost trivial: a kitchen, a table, a half-peeled apple. Only on longer viewing does a quiet unease set in. The shadows fall in two directions at once, although there is only a single window, and the chair at the right edge of the picture stands as if someone had just gotten up in a hurry. The catalog interprets the scene as a symbol of transience. This reading suggests itself, especially as still lifes traditionally recall the finite nature of life. But the picture could equally be understood as the story of an argument that the viewer has missed by a few seconds. The painter herself never commented. Asked what the apple meant, she is said to have replied that she had simply been hungry.</p>
-<h2>Watch out: schaffen, Kunst and its relatives</h2>
-<div class="guide-table" tabindex="0" role="region" aria-label="Table"><table>
-<thead>
-<tr>
-<th>German</th>
-<th>English</th>
-</tr>
-</thead>
-<tbody><tr>
-<td lang="de">schaffen (<strong>schuf</strong>, hat <strong>geschaffen</strong>)</td>
-<td>to create</td>
-</tr>
-<tr>
-<td lang="de">schaffen (<strong>schaffte</strong>, hat <strong>geschafft</strong>)</td>
-<td>to manage, to make it</td>
-</tr>
-</tbody></table></div>
-<p>She created a masterpiece: Sie hat ein Meisterwerk <strong>geschaffen</strong>. She managed the deadline: Sie hat die Frist <strong>geschafft</strong>. Mix them up and the deadline becomes a work of art.</p>
-<ul>
-<li><strong>künstlerisch</strong> is artistic, <strong>künstlich</strong> is artificial. <strong>Künstliche Blumen</strong> are plastic; <strong>künstlerische Freiheit</strong> is a principle.</li>
-<li><strong>Kunststoff</strong> is plastic too, and has no place in a compliment. Unless the sculpture is made of it.</li>
-<li><strong>zumal</strong> means especially since. It sends the verb to the end and makes any argument sound considered.</li>
-<li><strong>Das Bild</strong> is any picture. <strong>Das Gemälde</strong> is painted.</li>
-</ul>
-<h2>Talk about it</h2>
-<ol>
-<li>Beschreiben Sie ein Kunstwerk, das Sie nachhaltig beeindruckt hat.</li>
-<li>Sollte Kunst mit öffentlichen Geldern gefördert werden?</li>
-<li>Kann man das Werk vom Leben des Künstlers trennen?</li>
-<li>Wie sollten Museen mit Objekten umgehen, die unrechtmäßig erworben wurden?</li>
-</ol>
-<p><strong>Model answer to question 3:</strong> Diese Frage lässt sich kaum pauschal beantworten. Ein Werk kann ästhetisch überzeugen, auch wenn sein Urheber moralisch fragwürdig gehandelt hat. Es wäre jedoch bequem, sein Leben gänzlich auszublenden, zumal es das Werk mitunter erst verständlich macht. Mir scheint es sinnvoll, beides offen zu benennen und das Urteil dem Publikum zu überlassen.</p>
-<h2>Practice</h2>
-<p><strong>geschaffen or geschafft?</strong></p>
-<ol>
-<li>Der Bildhauer hat drei Figuren für den Park ___.</li>
-<li>Endlich! Ich habe die Prüfung ___.</li>
-<li>Die Stadt hat neue Räume für junge Künstler ___.</li>
-</ol>
-<p><strong>künstlich or künstlerisch? Add the ending:</strong></p>
-<ol start="4">
-<li>Der Saal hat keine Fenster, es gibt nur ___ Licht.</li>
-<li>Er besitzt großes ___ Talent.</li>
-</ol>
-<p><strong>Complete the phrase:</strong> Anklang, Ausdruck, Schau, Eindruck</p>
-<ol start="6">
-<li>In dem Bild kommt Einsamkeit zum ___.</li>
-<li>Die Aufführung fand wenig ___ und wurde bald abgesetzt.</li>
-<li>Die Skulptur hinterlässt einen starken ___.</li>
-<li>Er stellt sein Wissen gern zur ___.</li>
-</ol>
-<p><strong>Join the sentences with</strong> zumal:</p>
-<ol start="10">
-<li>Die Deutung überzeugt. Sie stützt sich auf Briefe des Malers.</li>
-</ol>
-<h2>Answers</h2><details><summary>Show answers</summary>
-<ol>
-<li>geschaffen</li>
-<li>geschafft</li>
-<li>geschaffen</li>
-<li>künstliches</li>
-<li>künstlerisches</li>
-<li>Ausdruck</li>
-<li>Anklang</li>
-<li>Eindruck</li>
-<li>Schau</li>
-<li>Die Deutung überzeugt, zumal sie sich auf Briefe des Malers stützt.</li>
-</ol>
-</details>18:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[["$","$L1c",null,{"id":"l-219","guide":{"title":"Kunst und Kultur","kind":"lexicon","level":"C1","meta":"Lesson","html":"$1d","materials":[{"label":"Video 1: Kunst und Kultur","url":"https://youtu.be/sGm1R7ZifEM?si=c7_sa49tDl3dbBvU"},{"label":"Video 2: Kunst und Kultur","url":"https://youtu.be/Yh-Ep-i6D0w?si=wc7aiywXOuYVsJ1g"},{"label":"Video 3: Kunst und Kultur","url":"https://youtu.be/Fi-91cSE6gw?si=-7VAf3_18_zFxNDt"}]},"next":{"title":"Musik und Literatur","href":"/guide/view/l-220"}}],["$L1e","$L1f","$L20"],"$L21"]}],"p":"$@22","v":null,"s":"$10"}}]]
+18:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[["$","$L1c",null,{"id":"l-219","guide":{"title":"Kunst und Kultur","kind":"lexicon","level":"C1","meta":"Interactive lesson","url":"https://stellasdeutsch-dev.github.io/stellas-guides/en/art-and-culture/","materials":[{"label":"Study notes with exercises and answers","url":"https://stellasdeutsch-dev.github.io/stellas-guides/en/notes/l-219/"},{"label":"Video 1: Kunst und Kultur","url":"https://youtu.be/sGm1R7ZifEM?si=c7_sa49tDl3dbBvU"},{"label":"Video 2: Kunst und Kultur","url":"https://youtu.be/Yh-Ep-i6D0w?si=wc7aiywXOuYVsJ1g"},{"label":"Video 3: Kunst und Kultur","url":"https://youtu.be/Fi-91cSE6gw?si=-7VAf3_18_zFxNDt"}]},"next":{"title":"Musik und Literatur","href":"/guide/view/l-220"}}],[["$","script","script-0",{"src":"/stellas-demo/en/_next/static/chunks/1yw892uy757xi.js","async":true}],["$","script","script-1",{"src":"/stellas-demo/en/_next/static/chunks/3umu__pzp3e0y.js","async":true}],["$","script","script-2",{"src":"/stellas-demo/en/_next/static/chunks/2zx9it8hm3949.js","async":true}]],["$","$L1d",null,{"children":["$","$1e",null,{"name":"Next.MetadataOutlet","children":"$@1f"}]}]]}],"p":"$@20","v":null,"s":"$10"}}]]
 16:[["children",{"s":{"n":"id","t":"d","k":"l-219","s":[]},"h":96,"d":{"r":["$","$1","c",{"children":[null,["$","$L8",null,{"parallelRouterKey":"children","template":["$","$Lb",null,{}]}]]}],"p":"$@17","v":"$13","s":"$10"},"c":"$Q18"}]]
 14:[["children",{"s":"view","h":96,"d":{"r":["$","$1","c",{"children":[null,["$","$L8",null,{"parallelRouterKey":"children","template":["$","$Lb",null,{}]}]]}],"p":"$@15","v":"$13","s":"$10"},"c":"$Q16"}]]
 11:[["children",{"s":"guide","h":96,"d":{"r":["$","$1","c",{"children":[null,["$","$L8",null,{"parallelRouterKey":"children","template":["$","$Lb",null,{}]}]]}],"p":"$@12","v":"$13","s":"$10"},"c":"$Q14"}]]
-0:{"t":{"t":{"s":"","h":80,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/stellas-demo/en/_next/static/chunks/1-g1bichyt2uf.css","precedence":"next"}],["$","link","1",{"rel":"stylesheet","href":"/stellas-demo/en/_next/static/chunks/1tr4hlksj7aod.css","precedence":"next"}],["$","script","script-0",{"src":"/stellas-demo/en/_next/static/chunks/092e1s40qh5wb.js","async":true}],["$","script","script-1",{"src":"/stellas-demo/en/_next/static/chunks/2yde96ua88x1g.js","async":true}],["$","script","script-2",{"src":"/stellas-demo/en/_next/static/chunks/0nt-bliao0qqa.js","async":true}],["$","script","script-3",{"src":"/stellas-demo/en/_next/static/chunks/42z1qy6sgwff-.js","async":true}]],["$","html",null,{"lang":"en","data-brand":"stellas","children":["$","body",null,{"children":[["$","$L6",null,{}],["$","$L7",null,{"children":["$","$L8",null,{"parallelRouterKey":"children","error":"$a","errorStyles":[],"errorScripts":[["$","script","script-0",{"src":"/stellas-demo/en/_next/static/chunks/3zs1iga1tih_5.js","async":true}]],"template":["$","$Lb",null,{}],"notFound":[["$","div",null,{"className":"relative flex min-h-dvh flex-col items-center justify-center gap-16 px-16 py-24","children":[["$","div",null,{"aria-hidden":true,"className":"fixed inset-0 -z-10 bg-(image:--gradient-app)"}],["$","main",null,{"className":"flex w-full max-w-(--grid-narrow) flex-col gap-16","children":[["$","div",null,{"className":"flex flex-wrap items-center justify-between gap-12","children":[["$","span",null,{"className":"flex items-center gap-12","children":[["$","span",null,{"aria-hidden":true,"className":"flex size-[30px] shrink-0 items-center justify-center rounded-sm bg-accent text-small-strong text-on-accent","children":"S"}],["$","span",null,{"className":"text-body-strong","children":"Stellas"}]]}],null,["$","$Lc",null,{}]]}],["$","section",null,{"className":"flex min-w-0 flex-col gap-12 rounded-lg p-20 md:p-24 bg-surface shadow-[inset_0_0_0_1px_var(--border-card)]","children":[["$","div",null,{"className":"flex flex-col gap-8","children":["$undefined",["$","h1",null,{"className":"text-h1","children":"This page doesn't exist"}],false,["$","p",null,{"className":"card-description text-body text-secondary","children":"The link may be out of date."}]]}],["$","$Ld",null,{"href":"/plan","className":"inline-flex h-[46px] items-center justify-center gap-8 rounded-button text-center text-body-strong transition-[color,background-color,scale] active:scale-[0.97] btn-primary bg-accent px-20 text-on-accent hover:bg-accent-hover w-full","children":["$undefined","Go to plan"]}]]}]]}]]}],[]]}]}],["$","$Le",null,{}]]}]}]]}],"p":"$@f","v":null,"s":"$10"},"c":"$Q11"},"h":{"r":["$","$1","h",{"children":[null,["$","$L24",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1, viewport-fit=cover"}]]}],["$","$L26",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$27",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Kunst und Kultur, C1 · Stellas"}],["$","meta","1",{"name":"description","content":"Kunst und Kultur: a level C1 topic explained with examples and a quiz. German for English speakers."}],["$","meta","2",{"name":"robots","content":"noindex, nofollow"}],["$","link","3",{"rel":"canonical","href":"https://stellasdeutsch-dev.github.io/stellas-demo/en/guide/view/l-219/"}],["$","link","4",{"rel":"alternate","hrefLang":"ru","href":"https://stellasdeutsch-dev.github.io/stellas-demo/guide/view/l-219/"}],["$","link","5",{"rel":"alternate","hrefLang":"en","href":"https://stellasdeutsch-dev.github.io/stellas-demo/en/guide/view/l-219/"}],["$","meta","6",{"property":"og:title","content":"Kunst und Kultur, C1 · Stellas"}],["$","meta","7",{"property":"og:description","content":"Kunst und Kultur: a level C1 topic explained with examples and a quiz. German for English speakers."}],["$","meta","8",{"property":"og:url","content":"https://stellasdeutsch-dev.github.io/stellas-demo/en/guide/view/l-219/"}],["$","meta","9",{"property":"og:image","content":"https://stellasdeutsch-dev.github.io/stellas-demo/en/og.png"}],["$","meta","10",{"property":"og:image:width","content":"1200"}],["$","meta","11",{"property":"og:image:height","content":"630"}],["$","meta","12",{"property":"og:image:alt","content":"Stellas"}],"$L28","$L29","$L2a","$L2b","$L2c","$L2d","$L2e","$L2f","$L30","$L31"]}]}],null]}],null]}],"p":"$@32","v":null,"s":"$10"}},"a":"$@33","u":"$@34","b":"cL4Fgd9qwJaHwD63WqEA8"}
-35:I[26441,["$2","$3","$4","$5"],"OutletBoundary"]
-37:I[5634,["$2","$3","$4","$5"],"IconMark"]
-1e:["$","script","script-0",{"src":"/stellas-demo/en/_next/static/chunks/0ze9xb2t81h2h.js","async":true}]
-1f:["$","script","script-1",{"src":"/stellas-demo/en/_next/static/chunks/3umu__pzp3e0y.js","async":true}]
-20:["$","script","script-2",{"src":"/stellas-demo/en/_next/static/chunks/2zx9it8hm3949.js","async":true}]
-21:["$","$L35",null,{"children":["$","$27",null,{"name":"Next.MetadataOutlet","children":"$@36"}]}]
-28:["$","meta","13",{"name":"twitter:card","content":"summary_large_image"}]
-29:["$","meta","14",{"name":"twitter:title","content":"Kunst und Kultur, C1 · Stellas"}]
-2a:["$","meta","15",{"name":"twitter:description","content":"Kunst und Kultur: a level C1 topic explained with examples and a quiz. German for English speakers."}]
-2b:["$","meta","16",{"name":"twitter:image","content":"https://stellasdeutsch-dev.github.io/stellas-demo/en/og.png"}]
-2c:["$","meta","17",{"name":"twitter:image:alt","content":"Stellas"}]
-2d:["$","meta","18",{"name":"twitter:image:width","content":"1200"}]
-2e:["$","meta","19",{"name":"twitter:image:height","content":"630"}]
-2f:["$","link","20",{"rel":"icon","href":"/stellas-demo/en/icon.svg"}]
-30:["$","link","21",{"rel":"apple-touch-icon","href":"/stellas-demo/en/apple-touch-icon.png"}]
-31:["$","$L37","22",{}]
+0:{"t":{"t":{"s":"","h":80,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/stellas-demo/en/_next/static/chunks/1-g1bichyt2uf.css","precedence":"next"}],["$","link","1",{"rel":"stylesheet","href":"/stellas-demo/en/_next/static/chunks/1j37cin-qjvdc.css","precedence":"next"}],["$","script","script-0",{"src":"/stellas-demo/en/_next/static/chunks/092e1s40qh5wb.js","async":true}],["$","script","script-1",{"src":"/stellas-demo/en/_next/static/chunks/0a5j132hnxftz.js","async":true}],["$","script","script-2",{"src":"/stellas-demo/en/_next/static/chunks/3h_e6s3_hsl6s.js","async":true}],["$","script","script-3",{"src":"/stellas-demo/en/_next/static/chunks/0nt-bliao0qqa.js","async":true}]],["$","html",null,{"lang":"en","data-brand":"stellas","children":["$","body",null,{"children":[["$","$L6",null,{}],["$","$L7",null,{"children":["$","$L8",null,{"parallelRouterKey":"children","error":"$a","errorStyles":[],"errorScripts":[["$","script","script-0",{"src":"/stellas-demo/en/_next/static/chunks/3zs1iga1tih_5.js","async":true}]],"template":["$","$Lb",null,{}],"notFound":[["$","div",null,{"className":"relative flex min-h-dvh flex-col items-center justify-center gap-16 px-16 py-24","children":[["$","div",null,{"aria-hidden":true,"className":"fixed inset-0 -z-10 bg-(image:--gradient-app)"}],["$","main",null,{"className":"flex w-full max-w-(--grid-narrow) flex-col gap-16","children":[["$","div",null,{"className":"flex flex-wrap items-center justify-between gap-12","children":[["$","span",null,{"className":"flex items-center gap-12","children":[["$","span",null,{"aria-hidden":true,"className":"flex size-[30px] shrink-0 items-center justify-center rounded-sm bg-accent text-small-strong text-on-accent","children":"S"}],["$","span",null,{"className":"text-body-strong","children":"Stellas"}]]}],null,["$","$Lc",null,{}]]}],["$","section",null,{"className":"flex min-w-0 flex-col gap-12 rounded-lg p-20 md:p-24 bg-surface shadow-[inset_0_0_0_1px_var(--border-card)]","children":[["$","div",null,{"className":"flex flex-col gap-8","children":["$undefined",["$","h1",null,{"className":"text-h1","children":"This page doesn't exist"}],false,["$","p",null,{"className":"card-description text-body text-secondary","children":"The link may be out of date."}]]}],["$","$Ld",null,{"href":"/plan","className":"inline-flex h-[46px] items-center justify-center gap-8 rounded-button text-center text-body-strong transition-[color,background-color,scale] active:scale-[0.97] btn-primary bg-accent px-20 text-on-accent hover:bg-accent-hover w-full","children":["$undefined","Go to plan"]}]]}]]}]]}],[]]}]}],["$","$Le",null,{}]]}]}]]}],"p":"$@f","v":null,"s":"$10"},"c":"$Q11"},"h":{"r":["$","$1","h",{"children":[null,["$","$L22",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1, viewport-fit=cover"}]]}],["$","$L24",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$1e",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Kunst und Kultur, C1 · Stellas"}],["$","meta","1",{"name":"description","content":"Kunst und Kultur: a level C1 topic explained with examples and a quiz. German for English speakers."}],["$","meta","2",{"name":"robots","content":"noindex, nofollow"}],["$","link","3",{"rel":"canonical","href":"https://stellasdeutsch-dev.github.io/stellas-demo/en/guide/view/l-219/"}],["$","link","4",{"rel":"alternate","hrefLang":"ru","href":"https://stellasdeutsch-dev.github.io/stellas-demo/guide/view/l-219/"}],["$","link","5",{"rel":"alternate","hrefLang":"en","href":"https://stellasdeutsch-dev.github.io/stellas-demo/en/guide/view/l-219/"}],["$","meta","6",{"property":"og:title","content":"Kunst und Kultur, C1 · Stellas"}],["$","meta","7",{"property":"og:description","content":"Kunst und Kultur: a level C1 topic explained with examples and a quiz. German for English speakers."}],["$","meta","8",{"property":"og:url","content":"https://stellasdeutsch-dev.github.io/stellas-demo/en/guide/view/l-219/"}],["$","meta","9",{"property":"og:image","content":"https://stellasdeutsch-dev.github.io/stellas-demo/en/og.png"}],["$","meta","10",{"property":"og:image:width","content":"1200"}],["$","meta","11",{"property":"og:image:height","content":"630"}],["$","meta","12",{"property":"og:image:alt","content":"Stellas"}],"$L25","$L26","$L27","$L28","$L29","$L2a","$L2b","$L2c","$L2d","$L2e"]}]}],null]}],null]}],"p":"$@2f","v":null,"s":"$10"}},"a":"$@30","u":"$@31","b":"0y-j3W1v5hYotFlhjOUVq"}
+32:I[5634,["$2","$3","$4","$5"],"IconMark"]
+1f:null
+25:["$","meta","13",{"name":"twitter:card","content":"summary_large_image"}]
+26:["$","meta","14",{"name":"twitter:title","content":"Kunst und Kultur, C1 · Stellas"}]
+27:["$","meta","15",{"name":"twitter:description","content":"Kunst und Kultur: a level C1 topic explained with examples and a quiz. German for English speakers."}]
+28:["$","meta","16",{"name":"twitter:image","content":"https://stellasdeutsch-dev.github.io/stellas-demo/en/og.png"}]
+29:["$","meta","17",{"name":"twitter:image:alt","content":"Stellas"}]
+2a:["$","meta","18",{"name":"twitter:image:width","content":"1200"}]
+2b:["$","meta","19",{"name":"twitter:image:height","content":"630"}]
+2c:["$","link","20",{"rel":"icon","href":"/stellas-demo/en/icon.svg"}]
+2d:["$","link","21",{"rel":"apple-touch-icon","href":"/stellas-demo/en/apple-touch-icon.png"}]
+2e:["$","$L32","22",{}]
 10:300
-36:null
-34:true
+31:true
 10:C
-33:0
+30:0
 17:"$undefined"
 15:"$undefined"
 12:"$undefined"
 f:"$undefined"
-32:"$undefined"
-22:"$undefined"
+2f:"$undefined"
+20:"$undefined"

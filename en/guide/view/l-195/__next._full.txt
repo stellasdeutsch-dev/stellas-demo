@@ -1,8 +1,8 @@
 1:"$Sreact.fragment"
 2:"/stellas-demo/en/_next/static/chunks/092e1s40qh5wb.js"
-3:"/stellas-demo/en/_next/static/chunks/2yde96ua88x1g.js"
-4:"/stellas-demo/en/_next/static/chunks/0nt-bliao0qqa.js"
-5:"/stellas-demo/en/_next/static/chunks/42z1qy6sgwff-.js"
+3:"/stellas-demo/en/_next/static/chunks/0a5j132hnxftz.js"
+4:"/stellas-demo/en/_next/static/chunks/3h_e6s3_hsl6s.js"
+5:"/stellas-demo/en/_next/static/chunks/0nt-bliao0qqa.js"
 6:I[32818,["$2","$3","$4","$5"],"TimeTracker"]
 7:I[47168,["$2","$3","$4","$5"],"LiveProvider"]
 8:I[77511,["$2","$3","$4","$5"],"default"]
@@ -21,282 +21,21 @@ e:I[45844,["$2","$3","$4","$5"],"SiteSearch"]
 1e:"/stellas-demo/en/_next/static/chunks/2jng3-8iq9ftp.js"
 1f:I[63491,["$2","$3","$4","$5","$1e"],"default"]
 :HL["/stellas-demo/en/_next/static/chunks/1-g1bichyt2uf.css","style"]
-:HL["/stellas-demo/en/_next/static/chunks/1tr4hlksj7aod.css","style"]
+:HL["/stellas-demo/en/_next/static/chunks/1j37cin-qjvdc.css","style"]
 :HC["/",""]
 10:X
-13:[["children",{"s":"__PAGE__","h":512,"d":{"r":["$","$1","c",{"children":["$L14",[["$","script","script-0",{"src":"/stellas-demo/en/_next/static/chunks/0ze9xb2t81h2h.js","async":true,"nonce":"$undefined"}],["$","script","script-1",{"src":"/stellas-demo/en/_next/static/chunks/3umu__pzp3e0y.js","async":true,"nonce":"$undefined"}],["$","script","script-2",{"src":"/stellas-demo/en/_next/static/chunks/2zx9it8hm3949.js","async":true,"nonce":"$undefined"}]],["$","$L15",null,{"children":["$","$16",null,{"name":"Next.MetadataOutlet","children":"$@17"}]}]]}],"p":false,"v":null}}]]
+13:[["children",{"s":"__PAGE__","h":512,"d":{"r":["$","$1","c",{"children":["$L14",[["$","script","script-0",{"src":"/stellas-demo/en/_next/static/chunks/1yw892uy757xi.js","async":true,"nonce":"$undefined"}],["$","script","script-1",{"src":"/stellas-demo/en/_next/static/chunks/3umu__pzp3e0y.js","async":true,"nonce":"$undefined"}],["$","script","script-2",{"src":"/stellas-demo/en/_next/static/chunks/2zx9it8hm3949.js","async":true,"nonce":"$undefined"}]],["$","$L15",null,{"children":["$","$16",null,{"name":"Next.MetadataOutlet","children":"$@17"}]}]]}],"p":false,"v":null}}]]
 12:[["children",{"s":{"n":"id","t":"d","k":"l-195","s":[]},"h":512,"d":{"r":["$","$1","c",{"children":[null,["$","$L8",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$Lb",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":"$10"},"c":"$Q13"}]]
 11:[["children",{"s":"view","h":512,"d":{"r":["$","$1","c",{"children":[null,["$","$L8",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$Lb",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":"$10"},"c":"$Q12"}]]
 f:[["children",{"s":"guide","h":512,"d":{"r":["$","$1","c",{"children":[null,["$","$L8",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$Lb",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":"$10"},"c":"$Q11"}]]
-0:{"P":null,"c":["","guide","view","l-195",""],"q":"","i":false,"t":{"t":{"s":"","h":528,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/stellas-demo/en/_next/static/chunks/1-g1bichyt2uf.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","link","1",{"rel":"stylesheet","href":"/stellas-demo/en/_next/static/chunks/1tr4hlksj7aod.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","script","script-0",{"src":"/stellas-demo/en/_next/static/chunks/092e1s40qh5wb.js","async":true,"nonce":"$undefined"}],["$","script","script-1",{"src":"/stellas-demo/en/_next/static/chunks/2yde96ua88x1g.js","async":true,"nonce":"$undefined"}],["$","script","script-2",{"src":"/stellas-demo/en/_next/static/chunks/0nt-bliao0qqa.js","async":true,"nonce":"$undefined"}],["$","script","script-3",{"src":"/stellas-demo/en/_next/static/chunks/42z1qy6sgwff-.js","async":true,"nonce":"$undefined"}]],["$","html",null,{"lang":"en","data-brand":"stellas","children":["$","body",null,{"children":[["$","$L6",null,{}],["$","$L7",null,{"children":["$","$L8",null,{"parallelRouterKey":"children","error":"$a","errorStyles":[],"errorScripts":[["$","script","script-0",{"src":"/stellas-demo/en/_next/static/chunks/3zs1iga1tih_5.js","async":true,"nonce":"$undefined"}]],"template":["$","$Lb",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[["$","div",null,{"className":"relative flex min-h-dvh flex-col items-center justify-center gap-16 px-16 py-24","children":[["$","div",null,{"aria-hidden":true,"className":"fixed inset-0 -z-10 bg-(image:--gradient-app)"}],["$","main",null,{"className":"flex w-full max-w-(--grid-narrow) flex-col gap-16","children":[["$","div",null,{"className":"flex flex-wrap items-center justify-between gap-12","children":[["$","span",null,{"className":"flex items-center gap-12","children":[["$","span",null,{"aria-hidden":true,"className":"flex size-[30px] shrink-0 items-center justify-center rounded-sm bg-accent text-small-strong text-on-accent","children":"S"}],["$","span",null,{"className":"text-body-strong","children":"Stellas"}]]}],null,["$","$Lc",null,{}]]}],["$","section",null,{"className":"flex min-w-0 flex-col gap-12 rounded-lg p-20 md:p-24 bg-surface shadow-[inset_0_0_0_1px_var(--border-card)]","children":[["$","div",null,{"className":"flex flex-col gap-8","children":["$undefined",["$","h1",null,{"className":"text-h1","children":"This page doesn't exist"}],false,["$","p",null,{"className":"card-description text-body text-secondary","children":"The link may be out of date."}]]}],["$","$Ld",null,{"href":"/plan","className":"inline-flex h-[46px] items-center justify-center gap-8 rounded-button text-center text-body-strong transition-[color,background-color,scale] active:scale-[0.97] btn-primary bg-accent px-20 text-on-accent hover:bg-accent-hover w-full","children":["$undefined","Go to plan"]}]]}]]}]]}],[]],"forbidden":"$undefined","unauthorized":"$undefined"}]}],["$","$Le",null,{}]]}]}]]}],"p":false,"v":null},"c":"$Qf"},"h":{"r":["$","$1","h",{"children":[null,["$","$L19",null,{"children":"$L1a"}],["$","$L1c",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$16",null,{"name":"Next.Metadata","children":"$L1d"}]}],null]}],null]}],"p":false,"v":null}},"m":"$undefined","G":["$1f",[["$","link","0",{"rel":"stylesheet","href":"/stellas-demo/en/_next/static/chunks/1-g1bichyt2uf.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","link","1",{"rel":"stylesheet","href":"/stellas-demo/en/_next/static/chunks/1tr4hlksj7aod.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]]],"S":true,"r":"$undefined","s":"$undefined","a":"$undefined","l":"$undefined","p":"$undefined","d":"$undefined","b":"cL4Fgd9qwJaHwD63WqEA8"}
-20:"/stellas-demo/en/_next/static/chunks/0ze9xb2t81h2h.js"
+0:{"P":null,"c":["","guide","view","l-195",""],"q":"","i":false,"t":{"t":{"s":"","h":528,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/stellas-demo/en/_next/static/chunks/1-g1bichyt2uf.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","link","1",{"rel":"stylesheet","href":"/stellas-demo/en/_next/static/chunks/1j37cin-qjvdc.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","script","script-0",{"src":"/stellas-demo/en/_next/static/chunks/092e1s40qh5wb.js","async":true,"nonce":"$undefined"}],["$","script","script-1",{"src":"/stellas-demo/en/_next/static/chunks/0a5j132hnxftz.js","async":true,"nonce":"$undefined"}],["$","script","script-2",{"src":"/stellas-demo/en/_next/static/chunks/3h_e6s3_hsl6s.js","async":true,"nonce":"$undefined"}],["$","script","script-3",{"src":"/stellas-demo/en/_next/static/chunks/0nt-bliao0qqa.js","async":true,"nonce":"$undefined"}]],["$","html",null,{"lang":"en","data-brand":"stellas","children":["$","body",null,{"children":[["$","$L6",null,{}],["$","$L7",null,{"children":["$","$L8",null,{"parallelRouterKey":"children","error":"$a","errorStyles":[],"errorScripts":[["$","script","script-0",{"src":"/stellas-demo/en/_next/static/chunks/3zs1iga1tih_5.js","async":true,"nonce":"$undefined"}]],"template":["$","$Lb",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[["$","div",null,{"className":"relative flex min-h-dvh flex-col items-center justify-center gap-16 px-16 py-24","children":[["$","div",null,{"aria-hidden":true,"className":"fixed inset-0 -z-10 bg-(image:--gradient-app)"}],["$","main",null,{"className":"flex w-full max-w-(--grid-narrow) flex-col gap-16","children":[["$","div",null,{"className":"flex flex-wrap items-center justify-between gap-12","children":[["$","span",null,{"className":"flex items-center gap-12","children":[["$","span",null,{"aria-hidden":true,"className":"flex size-[30px] shrink-0 items-center justify-center rounded-sm bg-accent text-small-strong text-on-accent","children":"S"}],["$","span",null,{"className":"text-body-strong","children":"Stellas"}]]}],null,["$","$Lc",null,{}]]}],["$","section",null,{"className":"flex min-w-0 flex-col gap-12 rounded-lg p-20 md:p-24 bg-surface shadow-[inset_0_0_0_1px_var(--border-card)]","children":[["$","div",null,{"className":"flex flex-col gap-8","children":["$undefined",["$","h1",null,{"className":"text-h1","children":"This page doesn't exist"}],false,["$","p",null,{"className":"card-description text-body text-secondary","children":"The link may be out of date."}]]}],["$","$Ld",null,{"href":"/plan","className":"inline-flex h-[46px] items-center justify-center gap-8 rounded-button text-center text-body-strong transition-[color,background-color,scale] active:scale-[0.97] btn-primary bg-accent px-20 text-on-accent hover:bg-accent-hover w-full","children":["$undefined","Go to plan"]}]]}]]}]]}],[]],"forbidden":"$undefined","unauthorized":"$undefined"}]}],["$","$Le",null,{}]]}]}]]}],"p":false,"v":null},"c":"$Qf"},"h":{"r":["$","$1","h",{"children":[null,["$","$L19",null,{"children":"$L1a"}],["$","$L1c",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$16",null,{"name":"Next.Metadata","children":"$L1d"}]}],null]}],null]}],"p":false,"v":null}},"m":"$undefined","G":["$1f",[["$","link","0",{"rel":"stylesheet","href":"/stellas-demo/en/_next/static/chunks/1-g1bichyt2uf.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","link","1",{"rel":"stylesheet","href":"/stellas-demo/en/_next/static/chunks/1j37cin-qjvdc.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]]],"S":true,"r":"$undefined","s":"$undefined","a":"$undefined","l":"$undefined","p":"$undefined","d":"$undefined","b":"0y-j3W1v5hYotFlhjOUVq"}
+20:"/stellas-demo/en/_next/static/chunks/1yw892uy757xi.js"
 21:"/stellas-demo/en/_next/static/chunks/3umu__pzp3e0y.js"
 22:"/stellas-demo/en/_next/static/chunks/2zx9it8hm3949.js"
 23:I[343,["$2","$3","$4","$5","$20","$21","$22"],"GuideView"]
 10:C
-24:T220a,<p>In Germany an apartment can come without a kitchen, a roommate can come with a cleaning schedule, and the trash comes in several colors. Living somewhere is a topic with opinions. Here are the words for apartments, furniture, chores and the people who never do them.</p>
-<h2>Core words</h2>
-<h3>Home and location</h3>
-<div class="guide-table" tabindex="0" role="region" aria-label="Table"><table>
-<thead>
-<tr>
-<th>German</th>
-<th>English</th>
-</tr>
-</thead>
-<tbody><tr>
-<td lang="de">die Wohngemeinschaft, -en (WG)</td>
-<td>shared apartment</td>
-</tr>
-<tr>
-<td lang="de">der Mitbewohner, -</td>
-<td>roommate</td>
-</tr>
-<tr>
-<td lang="de">das Hochhaus, -häuser</td>
-<td>high-rise</td>
-</tr>
-<tr>
-<td lang="de">der Altbau, -bauten</td>
-<td>old building</td>
-</tr>
-<tr>
-<td lang="de">der Stadtrand, -ränder</td>
-<td>outskirts</td>
-</tr>
-<tr>
-<td lang="de">die Umgebung, -en</td>
-<td>surroundings</td>
-</tr>
-<tr>
-<td lang="de">die Lage, -n</td>
-<td>location</td>
-</tr>
-<tr>
-<td lang="de">der Quadratmeter, -</td>
-<td>square meter</td>
-</tr>
-<tr>
-<td lang="de">der Umzug, Umzüge</td>
-<td>move</td>
-</tr>
-<tr>
-<td lang="de">die Besichtigung, -en</td>
-<td>viewing</td>
-</tr>
-</tbody></table></div>
-<h3>Inside</h3>
-<div class="guide-table" tabindex="0" role="region" aria-label="Table"><table>
-<thead>
-<tr>
-<th>German</th>
-<th>English</th>
-</tr>
-</thead>
-<tbody><tr>
-<td lang="de">die Einrichtung, -en</td>
-<td>furnishings</td>
-</tr>
-<tr>
-<td lang="de">die Einbauküche, -n</td>
-<td>fitted kitchen</td>
-</tr>
-<tr>
-<td lang="de">der Kühlschrank, -schränke</td>
-<td>fridge</td>
-</tr>
-<tr>
-<td lang="de">die Spülmaschine, -n</td>
-<td>dishwasher</td>
-</tr>
-<tr>
-<td lang="de">der Teppich, -e</td>
-<td>rug, carpet</td>
-</tr>
-<tr>
-<td lang="de">das Regal, -e</td>
-<td>shelf</td>
-</tr>
-<tr>
-<td lang="de">die Schublade, -n</td>
-<td>drawer</td>
-</tr>
-<tr>
-<td lang="de">gemütlich</td>
-<td>cozy</td>
-</tr>
-<tr>
-<td lang="de">geräumig</td>
-<td>spacious</td>
-</tr>
-<tr>
-<td lang="de">möbliert</td>
-<td>furnished</td>
-</tr>
-</tbody></table></div>
-<h3>Chores</h3>
-<div class="guide-table" tabindex="0" role="region" aria-label="Table"><table>
-<thead>
-<tr>
-<th>German</th>
-<th>English</th>
-</tr>
-</thead>
-<tbody><tr>
-<td lang="de">der Haushalt, -e</td>
-<td>household</td>
-</tr>
-<tr>
-<td lang="de">der Putzplan, -pläne</td>
-<td>cleaning schedule</td>
-</tr>
-<tr>
-<td lang="de">der Staubsauger, -</td>
-<td>vacuum cleaner</td>
-</tr>
-<tr>
-<td lang="de">die Wäsche (sg.)</td>
-<td>laundry</td>
-</tr>
-<tr>
-<td lang="de">der Abfall, Abfälle</td>
-<td>waste</td>
-</tr>
-<tr>
-<td lang="de">aufräumen</td>
-<td>to tidy up</td>
-</tr>
-<tr>
-<td lang="de">abwaschen (hat abgewaschen)</td>
-<td>to do the dishes</td>
-</tr>
-<tr>
-<td lang="de">bügeln</td>
-<td>to iron</td>
-</tr>
-<tr>
-<td lang="de">wischen</td>
-<td>to mop, to wipe</td>
-</tr>
-<tr>
-<td lang="de">ordentlich</td>
-<td>tidy</td>
-</tr>
-</tbody></table></div>
-<h2>Set phrases</h2>
-<div class="guide-table" tabindex="0" role="region" aria-label="Table"><table>
-<thead>
-<tr>
-<th>German</th>
-<th>English</th>
-</tr>
-</thead>
-<tbody><tr>
-<td lang="de">den Müll trennen: In unserem Haus trennen alle den Müll.</td>
-<td>to sort the trash: Everyone in our building sorts the trash.</td>
-</tr>
-<tr>
-<td lang="de">Wäsche waschen: Ich wasche immer samstags Wäsche.</td>
-<td>to do laundry: I always do laundry on Saturdays.</td>
-</tr>
-<tr>
-<td lang="de">den Tisch decken: Kannst du bitte schon den Tisch decken?</td>
-<td>to set the table: Can you set the table already, please?</td>
-</tr>
-<tr>
-<td lang="de">sich um den Haushalt kümmern: Bei uns kümmern sich beide um den Haushalt.</td>
-<td>to take care of the household: At our place both of us take care of the household.</td>
-</tr>
-<tr>
-<td lang="de">in eine Wohnung einziehen: Im Mai ziehen wir in die neue Wohnung ein.</td>
-<td>to move into an apartment: In May we&#39;re moving into the new apartment.</td>
-</tr>
-<tr>
-<td lang="de">sich wie zu Hause fühlen: Ich fühle mich hier schon wie zu Hause.</td>
-<td>to feel at home: I already feel at home here.</td>
-</tr>
-<tr>
-<td lang="de">an der Reihe sein: Heute bist du mit dem Bad an der Reihe.</td>
-<td>to be one&#39;s turn: Today it&#39;s your turn to do the bathroom.</td>
-</tr>
-</tbody></table></div>
-<h2>Text</h2>
-<p>Seit September wohne ich mit zwei anderen Leuten in einer WG am Stadtrand. Die Wohnung ist hell und geräumig, und die Miete ist günstiger als im Zentrum. Dafür brauche ich fast eine Stunde zur Arbeit.</p>
-<p>Meine Mitbewohner sind sehr verschieden. Lukas bügelt sogar seine T-Shirts, während Nina ihre Tassen überall stehen lässt. Deshalb hängt am Kühlschrank ein Putzplan. Jede Woche ist einer für die Küche, einer für das Bad und einer für den Müll verantwortlich. Meistens funktioniert das gut. Wenn jemand seine Aufgabe vergisst, muss er am Sonntag für alle kochen.</p>
-<p>Natürlich hätte ich manchmal gern mehr Ruhe. Trotzdem möchte ich im Moment nicht allein leben, denn abends sitzt immer jemand in der Küche, mit dem man reden kann.</p>
-<p><strong>Translation:</strong> Since September I&#39;ve been living with two other people in a shared apartment on the outskirts. The apartment is bright and spacious, and the rent is lower than downtown. In return I need almost an hour to get to work.</p>
-<p>My roommates are very different. Lukas even irons his T-shirts, while Nina leaves her mugs standing everywhere. That&#39;s why there&#39;s a cleaning schedule on the fridge. Every week one person is responsible for the kitchen, one for the bathroom and one for the trash. Mostly it works well. If someone forgets their task, they have to cook for everyone on Sunday.</p>
-<p>Of course I&#39;d sometimes like more quiet. Still, I don&#39;t want to live alone at the moment, because in the evening there&#39;s always someone in the kitchen to talk to.</p>
-<h2>Watch out: stellen or stehen?</h2>
-<p>German has pairs of verbs for putting a thing somewhere and for the thing being there. Action asks <strong>wohin?</strong> and takes the Akkusativ. Position asks <strong>wo?</strong> and takes the Dativ.</p>
-<div class="guide-table" tabindex="0" role="region" aria-label="Table"><table>
-<thead>
-<tr>
-<th>Action, wohin?</th>
-<th>Position, wo?</th>
-</tr>
-</thead>
-<tbody><tr>
-<td>Ich <strong>stelle</strong> die Lampe auf <strong>den</strong> Tisch.</td>
-<td>Die Lampe <strong>steht</strong> auf <strong>dem</strong> Tisch.</td>
-</tr>
-<tr>
-<td>Ich <strong>lege</strong> das Buch auf <strong>das</strong> Sofa.</td>
-<td>Das Buch <strong>liegt</strong> auf <strong>dem</strong> Sofa.</td>
-</tr>
-<tr>
-<td>Ich <strong>hänge</strong> das Bild an <strong>die</strong> Wand.</td>
-<td>Das Bild <strong>hängt</strong> an <strong>der</strong> Wand.</td>
-</tr>
-</tbody></table></div>
-<ul>
-<li>The action verbs are regular: stellte, legte. The position verbs are strong: stand, lag, hing.</li>
-<li><strong>Umziehen</strong> has two meanings: Ich <strong>bin</strong> umgezogen (I moved). Ich <strong>habe mich</strong> umgezogen (I changed clothes).</li>
-</ul>
-<h2>Talk about it</h2>
-<ol>
-<li>Wie wohnen Sie zurzeit, und was gefällt Ihnen daran?</li>
-<li>Welche Hausarbeit machen Sie gar nicht gern?</li>
-<li>Lieber eine kleine Wohnung im Zentrum oder ein Haus auf dem Land?</li>
-<li>Welche Vorteile und Nachteile hat eine WG?</li>
-<li>Wie sollten Familien die Hausarbeit verteilen?</li>
-</ol>
-<p><strong>A model answer to question 3:</strong> Ich würde lieber im Zentrum wohnen, obwohl die Wohnungen dort kleiner und teurer sind. Ich kann zu Fuß zur Arbeit gehen und brauche kein Auto. Auf dem Land ist es natürlich ruhiger, und man hat vielleicht einen Garten. Wenn ich einmal Kinder habe, denke ich noch einmal darüber nach.</p>
-<h2>Practice</h2>
-<p><strong>Fill in stellen, stehen, legen or liegen in the Präsens:</strong></p>
-<ol>
-<li>Der Teppich ___ im Wohnzimmer.</li>
-<li>Ich ___ das Glas auf den Tisch.</li>
-<li>Das Regal ___ neben der Tür.</li>
-<li>Sie ___ die Zeitung auf den Tisch und geht. (one person)</li>
-</ol>
-<p><strong>Choose the right article:</strong></p>
-<ol start="5">
-<li>Häng die Jacke bitte in (den / dem) Schrank!</li>
-<li>Die Teller sind in (die / der) Spülmaschine.</li>
-<li>Das Bild hängt über (das / dem) Sofa.</li>
-</ol>
-<p><strong>Fill in the missing verb:</strong> trennen, decken, einziehen</p>
-<ol start="8">
-<li>Das Essen ist fertig. Wer kann den Tisch ___?</li>
-<li>Wann können wir in die Wohnung ___?</li>
-<li>Altpapier, Glas, Bio: Hier muss man den Müll ___.</li>
-</ol>
-<h2>Answers</h2><details><summary>Show answers</summary>
-<ol>
-<li>liegt</li>
-<li>stelle</li>
-<li>steht</li>
-<li>legt</li>
-<li>den</li>
-<li>der</li>
-<li>dem</li>
-<li>decken</li>
-<li>einziehen</li>
-<li>trennen</li>
-</ol>
-</details>14:["$","$L23",null,{"id":"l-195","guide":{"title":"Wohnen & Haushalt","kind":"lexicon","level":"B1","meta":"Lesson","html":"$24","materials":[{"label":"Video 2: Wohnen & Haushalt","url":"https://youtu.be/EwAZ-yPciUA?si=zWoEUpaUWQKYunSs"},{"label":"Video 3: Wohnen & Haushalt","url":"https://youtu.be/49Fre6AgMPI?si=Qikt7R1ViR8mjt3f"}]},"next":{"title":"Freizeit & Hobbys","href":"/guide/view/l-196"}}]
+14:["$","$L23",null,{"id":"l-195","guide":{"title":"Wohnen & Haushalt","kind":"lexicon","level":"B1","meta":"Interactive lesson","url":"https://stellasdeutsch-dev.github.io/stellas-guides/en/housing-and-household/","materials":[{"label":"Study notes with exercises and answers","url":"https://stellasdeutsch-dev.github.io/stellas-guides/en/notes/l-195/"},{"label":"Video 2: Wohnen & Haushalt","url":"https://youtu.be/EwAZ-yPciUA?si=zWoEUpaUWQKYunSs"},{"label":"Video 3: Wohnen & Haushalt","url":"https://youtu.be/49Fre6AgMPI?si=Qikt7R1ViR8mjt3f"}]},"next":{"title":"Freizeit & Hobbys","href":"/guide/view/l-196"}}]
 1a:[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1, viewport-fit=cover"}]]
-25:I[5634,["$2","$3","$4","$5"],"IconMark"]
+24:I[5634,["$2","$3","$4","$5"],"IconMark"]
 17:null
-1d:[["$","title","0",{"children":"Wohnen & Haushalt, B1 · Stellas"}],["$","meta","1",{"name":"description","content":"Wohnen & Haushalt: a level B1 topic explained with examples and a quiz. German for English speakers."}],["$","meta","2",{"name":"robots","content":"noindex, nofollow"}],["$","link","3",{"rel":"canonical","href":"https://stellasdeutsch-dev.github.io/stellas-demo/en/guide/view/l-195/"}],["$","link","4",{"rel":"alternate","hrefLang":"ru","href":"https://stellasdeutsch-dev.github.io/stellas-demo/guide/view/l-195/"}],["$","link","5",{"rel":"alternate","hrefLang":"en","href":"https://stellasdeutsch-dev.github.io/stellas-demo/en/guide/view/l-195/"}],["$","meta","6",{"property":"og:title","content":"Wohnen & Haushalt, B1 · Stellas"}],["$","meta","7",{"property":"og:description","content":"Wohnen & Haushalt: a level B1 topic explained with examples and a quiz. German for English speakers."}],["$","meta","8",{"property":"og:url","content":"https://stellasdeutsch-dev.github.io/stellas-demo/en/guide/view/l-195/"}],["$","meta","9",{"property":"og:image","content":"https://stellasdeutsch-dev.github.io/stellas-demo/en/og.png"}],["$","meta","10",{"property":"og:image:width","content":"1200"}],["$","meta","11",{"property":"og:image:height","content":"630"}],["$","meta","12",{"property":"og:image:alt","content":"Stellas"}],["$","meta","13",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","14",{"name":"twitter:title","content":"Wohnen & Haushalt, B1 · Stellas"}],["$","meta","15",{"name":"twitter:description","content":"Wohnen & Haushalt: a level B1 topic explained with examples and a quiz. German for English speakers."}],["$","meta","16",{"name":"twitter:image","content":"https://stellasdeutsch-dev.github.io/stellas-demo/en/og.png"}],["$","meta","17",{"name":"twitter:image:alt","content":"Stellas"}],["$","meta","18",{"name":"twitter:image:width","content":"1200"}],["$","meta","19",{"name":"twitter:image:height","content":"630"}],["$","link","20",{"rel":"icon","href":"/stellas-demo/en/icon.svg"}],["$","link","21",{"rel":"apple-touch-icon","href":"/stellas-demo/en/apple-touch-icon.png"}],["$","$L25","22",{}]]
+1d:[["$","title","0",{"children":"Wohnen & Haushalt, B1 · Stellas"}],["$","meta","1",{"name":"description","content":"Wohnen & Haushalt: a level B1 topic explained with examples and a quiz. German for English speakers."}],["$","meta","2",{"name":"robots","content":"noindex, nofollow"}],["$","link","3",{"rel":"canonical","href":"https://stellasdeutsch-dev.github.io/stellas-demo/en/guide/view/l-195/"}],["$","link","4",{"rel":"alternate","hrefLang":"ru","href":"https://stellasdeutsch-dev.github.io/stellas-demo/guide/view/l-195/"}],["$","link","5",{"rel":"alternate","hrefLang":"en","href":"https://stellasdeutsch-dev.github.io/stellas-demo/en/guide/view/l-195/"}],["$","meta","6",{"property":"og:title","content":"Wohnen & Haushalt, B1 · Stellas"}],["$","meta","7",{"property":"og:description","content":"Wohnen & Haushalt: a level B1 topic explained with examples and a quiz. German for English speakers."}],["$","meta","8",{"property":"og:url","content":"https://stellasdeutsch-dev.github.io/stellas-demo/en/guide/view/l-195/"}],["$","meta","9",{"property":"og:image","content":"https://stellasdeutsch-dev.github.io/stellas-demo/en/og.png"}],["$","meta","10",{"property":"og:image:width","content":"1200"}],["$","meta","11",{"property":"og:image:height","content":"630"}],["$","meta","12",{"property":"og:image:alt","content":"Stellas"}],["$","meta","13",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","14",{"name":"twitter:title","content":"Wohnen & Haushalt, B1 · Stellas"}],["$","meta","15",{"name":"twitter:description","content":"Wohnen & Haushalt: a level B1 topic explained with examples and a quiz. German for English speakers."}],["$","meta","16",{"name":"twitter:image","content":"https://stellasdeutsch-dev.github.io/stellas-demo/en/og.png"}],["$","meta","17",{"name":"twitter:image:alt","content":"Stellas"}],["$","meta","18",{"name":"twitter:image:width","content":"1200"}],["$","meta","19",{"name":"twitter:image:height","content":"630"}],["$","link","20",{"rel":"icon","href":"/stellas-demo/en/icon.svg"}],["$","link","21",{"rel":"apple-touch-icon","href":"/stellas-demo/en/apple-touch-icon.png"}],["$","$L24","22",{}]]

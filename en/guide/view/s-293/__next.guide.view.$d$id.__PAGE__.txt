@@ -1,8 +1,8 @@
 1:"$Sreact.fragment"
 2:"/stellas-demo/en/_next/static/chunks/092e1s40qh5wb.js"
-3:"/stellas-demo/en/_next/static/chunks/2yde96ua88x1g.js"
-4:"/stellas-demo/en/_next/static/chunks/0nt-bliao0qqa.js"
-5:"/stellas-demo/en/_next/static/chunks/42z1qy6sgwff-.js"
+3:"/stellas-demo/en/_next/static/chunks/0a5j132hnxftz.js"
+4:"/stellas-demo/en/_next/static/chunks/3h_e6s3_hsl6s.js"
+5:"/stellas-demo/en/_next/static/chunks/0nt-bliao0qqa.js"
 6:I[32818,["$2","$3","$4","$5"],"TimeTracker"]
 7:I[47168,["$2","$3","$4","$5"],"LiveProvider"]
 8:I[77511,["$2","$3","$4","$5"],"default"]
@@ -12,294 +12,46 @@ b:I[82787,["$2","$3","$4","$5"],"default"]
 c:I[68546,["$2","$3","$4","$5"],"LanguageSwitch"]
 d:I[64482,["$2","$3","$4","$5"],""]
 e:I[45844,["$2","$3","$4","$5"],"SiteSearch"]
-19:"/stellas-demo/en/_next/static/chunks/0ze9xb2t81h2h.js"
+19:"/stellas-demo/en/_next/static/chunks/1yw892uy757xi.js"
 1a:"/stellas-demo/en/_next/static/chunks/3umu__pzp3e0y.js"
 1b:"/stellas-demo/en/_next/static/chunks/2zx9it8hm3949.js"
 1c:I[343,["$2","$3","$4","$5","$19","$1a","$1b"],"GuideView"]
-23:"ViewportBoundary"
+1d:I[26441,["$2","$3","$4","$5"],"OutletBoundary"]
+1e:"$Sreact.suspense"
+21:"ViewportBoundary"
+22:I[26441,["$2","$3","$4","$5"],"$21"]
+23:"MetadataBoundary"
 24:I[26441,["$2","$3","$4","$5"],"$23"]
-25:"MetadataBoundary"
-26:I[26441,["$2","$3","$4","$5"],"$25"]
-27:"$Sreact.suspense"
 :HL["/stellas-demo/en/_next/static/chunks/1-g1bichyt2uf.css","style"]
-:HL["/stellas-demo/en/_next/static/chunks/1tr4hlksj7aod.css","style"]
+:HL["/stellas-demo/en/_next/static/chunks/1j37cin-qjvdc.css","style"]
 10:X
 13:X
 13:C
-1d:T2307,<p>A T-shirt that costs less than a sandwich raises a question that the label won&#39;t answer. Somebody grew the cotton, somebody sewed the seams, and somebody shipped it halfway around the world. <strong>Wer trägt die Verantwortung für faire Kleidung: die Kunden, die Unternehmen oder die Politik?</strong> Let&#39;s get you dressed for the argument.</p>
-<h2>Core words</h2>
-<h3>From field to closet</h3>
-<div class="guide-table" tabindex="0" role="region" aria-label="Table"><table>
-<thead>
-<tr>
-<th>German</th>
-<th>English</th>
-</tr>
-</thead>
-<tbody><tr>
-<td lang="de">die Baumwolle (sg.)</td>
-<td>cotton</td>
-</tr>
-<tr>
-<td lang="de">die Näherin, -nen</td>
-<td>seamstress</td>
-</tr>
-<tr>
-<td lang="de">die Lieferkette, -n</td>
-<td>supply chain</td>
-</tr>
-<tr>
-<td lang="de">die Arbeitsbedingungen (pl.)</td>
-<td>working conditions</td>
-</tr>
-<tr>
-<td lang="de">der Mindestlohn, -löhne</td>
-<td>minimum wage</td>
-</tr>
-<tr>
-<td lang="de">die Ausbeutung (sg.)</td>
-<td>exploitation</td>
-</tr>
-<tr>
-<td lang="de">die Kollektion, -en</td>
-<td>collection</td>
-</tr>
-</tbody></table></div>
-<h3>Buying differently</h3>
-<div class="guide-table" tabindex="0" role="region" aria-label="Table"><table>
-<thead>
-<tr>
-<th>German</th>
-<th>English</th>
-</tr>
-</thead>
-<tbody><tr>
-<td lang="de">der faire Handel (sg.)</td>
-<td>fair trade</td>
-</tr>
-<tr>
-<td lang="de">das Siegel, -</td>
-<td>seal, certification label</td>
-</tr>
-<tr>
-<td lang="de">die Herkunft (sg.)</td>
-<td>origin</td>
-</tr>
-<tr>
-<td lang="de">die Kleidung aus zweiter Hand (sg.)</td>
-<td>second-hand clothing</td>
-</tr>
-<tr>
-<td lang="de">das Schnäppchen, -</td>
-<td>bargain</td>
-</tr>
-<tr>
-<td lang="de">die Wegwerfmentalität (sg.)</td>
-<td>throwaway mentality</td>
-</tr>
-<tr>
-<td lang="de">langlebig</td>
-<td>durable</td>
-</tr>
-<tr>
-<td lang="de">umweltschädlich</td>
-<td>harmful to the environment</td>
-</tr>
-</tbody></table></div>
-<h3>Verbs</h3>
-<div class="guide-table" tabindex="0" role="region" aria-label="Table"><table>
-<thead>
-<tr>
-<th>German</th>
-<th>English</th>
-</tr>
-</thead>
-<tbody><tr>
-<td lang="de">herstellen</td>
-<td>to produce</td>
-</tr>
-<tr>
-<td lang="de">nähen</td>
-<td>to sew</td>
-</tr>
-<tr>
-<td lang="de">ausbeuten</td>
-<td>to exploit</td>
-</tr>
-<tr>
-<td lang="de">achten auf + Akk.</td>
-<td>to pay attention to</td>
-</tr>
-<tr>
-<td lang="de">sich etwas leisten können</td>
-<td>to be able to afford something</td>
-</tr>
-<tr>
-<td lang="de">wegwerfen (hat weggeworfen)</td>
-<td>to throw away</td>
-</tr>
-</tbody></table></div>
-<p><strong>Spelling with a purpose:</strong> <em>Fairtrade</em> in one word is the name of a certification label. The general idea is <em>der faire Handel</em>. The adjective behaves like any German adjective: <em>faire Löhne, ein fairer Preis, unter fairen Bedingungen</em>.</p>
-<h2>Arguments for</h2>
-<p>For paying more and buying less.</p>
-<div class="guide-table" tabindex="0" role="region" aria-label="Table"><table>
-<thead>
-<tr>
-<th>German</th>
-<th>English</th>
-</tr>
-</thead>
-<tbody><tr>
-<td lang="de">Faire Löhne ermöglichen den Näherinnen ein würdiges Leben.</td>
-<td>Fair wages allow seamstresses to live in dignity.</td>
-</tr>
-<tr>
-<td lang="de">Hochwertige Kleidung hält länger und muss seltener ersetzt werden.</td>
-<td>High-quality clothing lasts longer and has to be replaced less often.</td>
-</tr>
-<tr>
-<td lang="de">Mit jedem Einkauf senden Kunden ein Signal an die Hersteller.</td>
-<td>With every purchase, customers send a signal to the manufacturers.</td>
-</tr>
-<tr>
-<td lang="de">Weniger Produktion bedeutet einen geringeren Verbrauch von Wasser und Energie.</td>
-<td>Less production means lower consumption of water and energy.</td>
-</tr>
-</tbody></table></div>
-<h2>Arguments against</h2>
-<div class="guide-table" tabindex="0" role="region" aria-label="Table"><table>
-<thead>
-<tr>
-<th>German</th>
-<th>English</th>
-</tr>
-</thead>
-<tbody><tr>
-<td lang="de">Nicht jede Familie kann sich teure Kleidung leisten.</td>
-<td>Not every family can afford expensive clothes.</td>
-</tr>
-<tr>
-<td lang="de">Ohne die Textilfabriken würden viele Menschen ihre Arbeit verlieren.</td>
-<td>Without the textile factories, many people would lose their jobs.</td>
-</tr>
-<tr>
-<td lang="de">Die Vielzahl der Siegel verwirrt die Verbraucher.</td>
-<td>The large number of labels confuses consumers.</td>
-</tr>
-<tr>
-<td lang="de">Auch ein hoher Preis garantiert keine fairen Bedingungen.</td>
-<td>Even a high price is no guarantee of fair conditions.</td>
-</tr>
-</tbody></table></div>
-<h2>Phrases for a discussion</h2>
-<div class="guide-table" tabindex="0" role="region" aria-label="Table"><table>
-<thead>
-<tr>
-<th>German</th>
-<th>English</th>
-</tr>
-</thead>
-<tbody><tr>
-<td lang="de">Hand aufs Herz: Wie oft ...?</td>
-<td>Hand on heart: how often ...?</td>
-</tr>
-<tr>
-<td lang="de">Es ist leicht gesagt, dass ...</td>
-<td>It&#39;s easy to say that ...</td>
-</tr>
-<tr>
-<td lang="de">Man kann die Verantwortung nicht allein auf ... abschieben.</td>
-<td>You can&#39;t shift the responsibility onto ... alone.</td>
-</tr>
-<tr>
-<td lang="de">Ein erster Schritt wäre, ... zu ...</td>
-<td>A first step would be to ...</td>
-</tr>
-<tr>
-<td lang="de">Solange ..., wird sich nichts ändern.</td>
-<td>As long as ..., nothing will change.</td>
-</tr>
-<tr>
-<td lang="de">In diesem Punkt gebe ich Ihnen recht.</td>
-<td>I agree with you on this point.</td>
-</tr>
-</tbody></table></div>
-<h2>Model answer</h2>
-<p>“Zehn Euro für eine Jeans, ein echtes Schnäppchen!” Wer so denkt, sieht nur das Preisschild und nicht, was dahintersteckt.</p>
-<p>Tatsächlich wird billige Mode häufig unter schlechten Bedingungen hergestellt. Lange Arbeitstage und niedrige Löhne gehören für viele Näherinnen zum Alltag. Dazu kommen die Folgen für die Umwelt, zumal zahlreiche Kleidungsstücke nach kurzer Zeit im Müll landen.</p>
-<p>Es wäre jedoch ungerecht, allein den Kunden die Schuld zu geben. Wer wenig verdient, kann sich ein fair produziertes Hemd oft nicht leisten. Zudem ist beim Einkauf kaum zu erkennen, woher die Ware wirklich stammt.</p>
-<p>Deshalb sehe ich in erster Linie die Unternehmen in der Pflicht. Sie kennen ihre Lieferketten und können sie kontrollieren. Die Politik wiederum sollte klare Regeln schaffen, die für alle gelten. Trotzdem können auch wir etwas tun: weniger kaufen, Kleidung reparieren oder tauschen und öfter in Secondhandläden stöbern. Das nachhaltigste Kleidungsstück ist nämlich meistens das, das schon im Schrank hängt.</p>
-<p><strong>In English</strong></p>
-<p>“Ten euros for a pair of jeans, a real bargain!” Anyone who thinks like that sees only the price tag and not what lies behind it.</p>
-<p>In fact, cheap fashion is often produced under bad conditions. Long working days and low wages are part of everyday life for many seamstresses. Then there are the consequences for the environment, especially as many garments end up in the trash after a short time.</p>
-<p>However, it would be unfair to blame only the customers. People who earn little often can&#39;t afford a fairly produced shirt. Besides, it is hardly possible to tell when shopping where the goods really come from.</p>
-<p>That is why I see the companies as having the primary duty. They know their supply chains and can monitor them. Politicians, in turn, should create clear rules that apply to everyone. Still, we can do something too: buy less, repair or swap clothes and browse in second-hand stores more often. After all, the most sustainable garment is usually the one already hanging in the closet.</p>
-<h2>Practice</h2>
-<p><strong>Add the ending of the adjective:</strong></p>
-<ol>
-<li>Die Näherinnen fordern fair___ Löhne.</li>
-<li>Das Hemd wurde unter schlecht___ Bedingungen genäht.</li>
-<li>Ich suche eine langlebig___ Jacke.</li>
-<li>Das ist ein fair___ Preis.</li>
-</ol>
-<p><strong>Two sentences are one word short.</strong> Add the missing word in the right place.</p>
-<ol start="5">
-<li>Man sollte die Herkunft der Kleidung achten.</li>
-<li>Ich kann keinen teuren Mantel leisten.</li>
-</ol>
-<p><strong>Finish the sentence in German.</strong> Any sensible ending counts.</p>
-<ol start="7">
-<li>Solange die Kunden nur auf den Preis schauen, ...</li>
-<li>Ein erster Schritt wäre, weniger Kleidung ...</li>
-</ol>
-<p><strong>Say it in German:</strong></p>
-<ol start="9">
-<li>You can&#39;t shift the responsibility onto the customers alone.</li>
-<li>Hand on heart: how often do you throw clothes away? (du)</li>
-</ol>
-<h2>Answers</h2><details><summary>Show answers</summary>
-<ol>
-<li>faire</li>
-<li>schlechten</li>
-<li>langlebige</li>
-<li>fairer</li>
-<li>Man sollte <strong>auf</strong> die Herkunft der Kleidung achten.</li>
-<li>Ich kann <strong>mir</strong> keinen teuren Mantel leisten.</li>
-<li>For example: ..., wird sich nichts ändern.</li>
-<li>For example: ... zu kaufen.</li>
-<li>Man kann die Verantwortung nicht allein auf die Kunden abschieben.</li>
-<li>Hand aufs Herz: Wie oft wirfst du Kleidung weg?</li>
-</ol>
-</details>18:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[["$","$L1c",null,{"id":"s-293","guide":{"title":"Fast Fashion vs. Fairtrade","kind":"lexicon","level":"B2","meta":"Lesson","html":"$1d","materials":[]},"next":{"title":"Urbanisierung & Landflucht","href":"/guide/view/s-294"}}],["$L1e","$L1f","$L20"],"$L21"]}],"p":"$@22","v":null,"s":"$10"}}]]
+18:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[["$","$L1c",null,{"id":"s-293","guide":{"title":"Fast Fashion vs. Fairtrade","kind":"lexicon","level":"B2","meta":"Interactive lesson","url":"https://stellasdeutsch-dev.github.io/stellas-guides/en/fast-fashion-vs-fairtrade/","materials":[{"label":"Study notes with exercises and answers","url":"https://stellasdeutsch-dev.github.io/stellas-guides/en/notes/s-293/"}]},"next":{"title":"Urbanisierung & Landflucht","href":"/guide/view/s-294"}}],[["$","script","script-0",{"src":"/stellas-demo/en/_next/static/chunks/1yw892uy757xi.js","async":true}],["$","script","script-1",{"src":"/stellas-demo/en/_next/static/chunks/3umu__pzp3e0y.js","async":true}],["$","script","script-2",{"src":"/stellas-demo/en/_next/static/chunks/2zx9it8hm3949.js","async":true}]],["$","$L1d",null,{"children":["$","$1e",null,{"name":"Next.MetadataOutlet","children":"$@1f"}]}]]}],"p":"$@20","v":null,"s":"$10"}}]]
 16:[["children",{"s":{"n":"id","t":"d","k":"s-293","s":[]},"h":96,"d":{"r":["$","$1","c",{"children":[null,["$","$L8",null,{"parallelRouterKey":"children","template":["$","$Lb",null,{}]}]]}],"p":"$@17","v":"$13","s":"$10"},"c":"$Q18"}]]
 14:[["children",{"s":"view","h":96,"d":{"r":["$","$1","c",{"children":[null,["$","$L8",null,{"parallelRouterKey":"children","template":["$","$Lb",null,{}]}]]}],"p":"$@15","v":"$13","s":"$10"},"c":"$Q16"}]]
 11:[["children",{"s":"guide","h":96,"d":{"r":["$","$1","c",{"children":[null,["$","$L8",null,{"parallelRouterKey":"children","template":["$","$Lb",null,{}]}]]}],"p":"$@12","v":"$13","s":"$10"},"c":"$Q14"}]]
-0:{"t":{"t":{"s":"","h":80,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/stellas-demo/en/_next/static/chunks/1-g1bichyt2uf.css","precedence":"next"}],["$","link","1",{"rel":"stylesheet","href":"/stellas-demo/en/_next/static/chunks/1tr4hlksj7aod.css","precedence":"next"}],["$","script","script-0",{"src":"/stellas-demo/en/_next/static/chunks/092e1s40qh5wb.js","async":true}],["$","script","script-1",{"src":"/stellas-demo/en/_next/static/chunks/2yde96ua88x1g.js","async":true}],["$","script","script-2",{"src":"/stellas-demo/en/_next/static/chunks/0nt-bliao0qqa.js","async":true}],["$","script","script-3",{"src":"/stellas-demo/en/_next/static/chunks/42z1qy6sgwff-.js","async":true}]],["$","html",null,{"lang":"en","data-brand":"stellas","children":["$","body",null,{"children":[["$","$L6",null,{}],["$","$L7",null,{"children":["$","$L8",null,{"parallelRouterKey":"children","error":"$a","errorStyles":[],"errorScripts":[["$","script","script-0",{"src":"/stellas-demo/en/_next/static/chunks/3zs1iga1tih_5.js","async":true}]],"template":["$","$Lb",null,{}],"notFound":[["$","div",null,{"className":"relative flex min-h-dvh flex-col items-center justify-center gap-16 px-16 py-24","children":[["$","div",null,{"aria-hidden":true,"className":"fixed inset-0 -z-10 bg-(image:--gradient-app)"}],["$","main",null,{"className":"flex w-full max-w-(--grid-narrow) flex-col gap-16","children":[["$","div",null,{"className":"flex flex-wrap items-center justify-between gap-12","children":[["$","span",null,{"className":"flex items-center gap-12","children":[["$","span",null,{"aria-hidden":true,"className":"flex size-[30px] shrink-0 items-center justify-center rounded-sm bg-accent text-small-strong text-on-accent","children":"S"}],["$","span",null,{"className":"text-body-strong","children":"Stellas"}]]}],null,["$","$Lc",null,{}]]}],["$","section",null,{"className":"flex min-w-0 flex-col gap-12 rounded-lg p-20 md:p-24 bg-surface shadow-[inset_0_0_0_1px_var(--border-card)]","children":[["$","div",null,{"className":"flex flex-col gap-8","children":["$undefined",["$","h1",null,{"className":"text-h1","children":"This page doesn't exist"}],false,["$","p",null,{"className":"card-description text-body text-secondary","children":"The link may be out of date."}]]}],["$","$Ld",null,{"href":"/plan","className":"inline-flex h-[46px] items-center justify-center gap-8 rounded-button text-center text-body-strong transition-[color,background-color,scale] active:scale-[0.97] btn-primary bg-accent px-20 text-on-accent hover:bg-accent-hover w-full","children":["$undefined","Go to plan"]}]]}]]}]]}],[]]}]}],["$","$Le",null,{}]]}]}]]}],"p":"$@f","v":null,"s":"$10"},"c":"$Q11"},"h":{"r":["$","$1","h",{"children":[null,["$","$L24",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1, viewport-fit=cover"}]]}],["$","$L26",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$27",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Fast Fashion vs. Fairtrade, B2 · Stellas"}],["$","meta","1",{"name":"description","content":"Fast Fashion vs. Fairtrade: a level B2 topic explained with examples and a quiz. German for English speakers."}],["$","meta","2",{"name":"robots","content":"noindex, nofollow"}],["$","link","3",{"rel":"canonical","href":"https://stellasdeutsch-dev.github.io/stellas-demo/en/guide/view/s-293/"}],["$","link","4",{"rel":"alternate","hrefLang":"ru","href":"https://stellasdeutsch-dev.github.io/stellas-demo/guide/view/s-293/"}],["$","link","5",{"rel":"alternate","hrefLang":"en","href":"https://stellasdeutsch-dev.github.io/stellas-demo/en/guide/view/s-293/"}],["$","meta","6",{"property":"og:title","content":"Fast Fashion vs. Fairtrade, B2 · Stellas"}],["$","meta","7",{"property":"og:description","content":"Fast Fashion vs. Fairtrade: a level B2 topic explained with examples and a quiz. German for English speakers."}],["$","meta","8",{"property":"og:url","content":"https://stellasdeutsch-dev.github.io/stellas-demo/en/guide/view/s-293/"}],["$","meta","9",{"property":"og:image","content":"https://stellasdeutsch-dev.github.io/stellas-demo/en/og.png"}],["$","meta","10",{"property":"og:image:width","content":"1200"}],["$","meta","11",{"property":"og:image:height","content":"630"}],"$L28","$L29","$L2a","$L2b","$L2c","$L2d","$L2e","$L2f","$L30","$L31","$L32"]}]}],null]}],null]}],"p":"$@33","v":null,"s":"$10"}},"a":"$@34","u":"$@35","b":"cL4Fgd9qwJaHwD63WqEA8"}
-36:I[26441,["$2","$3","$4","$5"],"OutletBoundary"]
-38:I[5634,["$2","$3","$4","$5"],"IconMark"]
-1e:["$","script","script-0",{"src":"/stellas-demo/en/_next/static/chunks/0ze9xb2t81h2h.js","async":true}]
-1f:["$","script","script-1",{"src":"/stellas-demo/en/_next/static/chunks/3umu__pzp3e0y.js","async":true}]
-20:["$","script","script-2",{"src":"/stellas-demo/en/_next/static/chunks/2zx9it8hm3949.js","async":true}]
-21:["$","$L36",null,{"children":["$","$27",null,{"name":"Next.MetadataOutlet","children":"$@37"}]}]
-28:["$","meta","12",{"property":"og:image:alt","content":"Stellas"}]
-29:["$","meta","13",{"name":"twitter:card","content":"summary_large_image"}]
-2a:["$","meta","14",{"name":"twitter:title","content":"Fast Fashion vs. Fairtrade, B2 · Stellas"}]
-2b:["$","meta","15",{"name":"twitter:description","content":"Fast Fashion vs. Fairtrade: a level B2 topic explained with examples and a quiz. German for English speakers."}]
-2c:["$","meta","16",{"name":"twitter:image","content":"https://stellasdeutsch-dev.github.io/stellas-demo/en/og.png"}]
-2d:["$","meta","17",{"name":"twitter:image:alt","content":"Stellas"}]
-2e:["$","meta","18",{"name":"twitter:image:width","content":"1200"}]
-2f:["$","meta","19",{"name":"twitter:image:height","content":"630"}]
-30:["$","link","20",{"rel":"icon","href":"/stellas-demo/en/icon.svg"}]
-31:["$","link","21",{"rel":"apple-touch-icon","href":"/stellas-demo/en/apple-touch-icon.png"}]
-32:["$","$L38","22",{}]
+0:{"t":{"t":{"s":"","h":80,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/stellas-demo/en/_next/static/chunks/1-g1bichyt2uf.css","precedence":"next"}],["$","link","1",{"rel":"stylesheet","href":"/stellas-demo/en/_next/static/chunks/1j37cin-qjvdc.css","precedence":"next"}],["$","script","script-0",{"src":"/stellas-demo/en/_next/static/chunks/092e1s40qh5wb.js","async":true}],["$","script","script-1",{"src":"/stellas-demo/en/_next/static/chunks/0a5j132hnxftz.js","async":true}],["$","script","script-2",{"src":"/stellas-demo/en/_next/static/chunks/3h_e6s3_hsl6s.js","async":true}],["$","script","script-3",{"src":"/stellas-demo/en/_next/static/chunks/0nt-bliao0qqa.js","async":true}]],["$","html",null,{"lang":"en","data-brand":"stellas","children":["$","body",null,{"children":[["$","$L6",null,{}],["$","$L7",null,{"children":["$","$L8",null,{"parallelRouterKey":"children","error":"$a","errorStyles":[],"errorScripts":[["$","script","script-0",{"src":"/stellas-demo/en/_next/static/chunks/3zs1iga1tih_5.js","async":true}]],"template":["$","$Lb",null,{}],"notFound":[["$","div",null,{"className":"relative flex min-h-dvh flex-col items-center justify-center gap-16 px-16 py-24","children":[["$","div",null,{"aria-hidden":true,"className":"fixed inset-0 -z-10 bg-(image:--gradient-app)"}],["$","main",null,{"className":"flex w-full max-w-(--grid-narrow) flex-col gap-16","children":[["$","div",null,{"className":"flex flex-wrap items-center justify-between gap-12","children":[["$","span",null,{"className":"flex items-center gap-12","children":[["$","span",null,{"aria-hidden":true,"className":"flex size-[30px] shrink-0 items-center justify-center rounded-sm bg-accent text-small-strong text-on-accent","children":"S"}],["$","span",null,{"className":"text-body-strong","children":"Stellas"}]]}],null,["$","$Lc",null,{}]]}],["$","section",null,{"className":"flex min-w-0 flex-col gap-12 rounded-lg p-20 md:p-24 bg-surface shadow-[inset_0_0_0_1px_var(--border-card)]","children":[["$","div",null,{"className":"flex flex-col gap-8","children":["$undefined",["$","h1",null,{"className":"text-h1","children":"This page doesn't exist"}],false,["$","p",null,{"className":"card-description text-body text-secondary","children":"The link may be out of date."}]]}],["$","$Ld",null,{"href":"/plan","className":"inline-flex h-[46px] items-center justify-center gap-8 rounded-button text-center text-body-strong transition-[color,background-color,scale] active:scale-[0.97] btn-primary bg-accent px-20 text-on-accent hover:bg-accent-hover w-full","children":["$undefined","Go to plan"]}]]}]]}]]}],[]]}]}],["$","$Le",null,{}]]}]}]]}],"p":"$@f","v":null,"s":"$10"},"c":"$Q11"},"h":{"r":["$","$1","h",{"children":[null,["$","$L22",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1, viewport-fit=cover"}]]}],["$","$L24",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$1e",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Fast Fashion vs. Fairtrade, B2 · Stellas"}],["$","meta","1",{"name":"description","content":"Fast Fashion vs. Fairtrade: a level B2 topic explained with examples and a quiz. German for English speakers."}],["$","meta","2",{"name":"robots","content":"noindex, nofollow"}],["$","link","3",{"rel":"canonical","href":"https://stellasdeutsch-dev.github.io/stellas-demo/en/guide/view/s-293/"}],["$","link","4",{"rel":"alternate","hrefLang":"ru","href":"https://stellasdeutsch-dev.github.io/stellas-demo/guide/view/s-293/"}],["$","link","5",{"rel":"alternate","hrefLang":"en","href":"https://stellasdeutsch-dev.github.io/stellas-demo/en/guide/view/s-293/"}],["$","meta","6",{"property":"og:title","content":"Fast Fashion vs. Fairtrade, B2 · Stellas"}],["$","meta","7",{"property":"og:description","content":"Fast Fashion vs. Fairtrade: a level B2 topic explained with examples and a quiz. German for English speakers."}],["$","meta","8",{"property":"og:url","content":"https://stellasdeutsch-dev.github.io/stellas-demo/en/guide/view/s-293/"}],["$","meta","9",{"property":"og:image","content":"https://stellasdeutsch-dev.github.io/stellas-demo/en/og.png"}],["$","meta","10",{"property":"og:image:width","content":"1200"}],["$","meta","11",{"property":"og:image:height","content":"630"}],"$L25","$L26","$L27","$L28","$L29","$L2a","$L2b","$L2c","$L2d","$L2e","$L2f"]}]}],null]}],null]}],"p":"$@30","v":null,"s":"$10"}},"a":"$@31","u":"$@32","b":"0y-j3W1v5hYotFlhjOUVq"}
+33:I[5634,["$2","$3","$4","$5"],"IconMark"]
+1f:null
+25:["$","meta","12",{"property":"og:image:alt","content":"Stellas"}]
+26:["$","meta","13",{"name":"twitter:card","content":"summary_large_image"}]
+27:["$","meta","14",{"name":"twitter:title","content":"Fast Fashion vs. Fairtrade, B2 · Stellas"}]
+28:["$","meta","15",{"name":"twitter:description","content":"Fast Fashion vs. Fairtrade: a level B2 topic explained with examples and a quiz. German for English speakers."}]
+29:["$","meta","16",{"name":"twitter:image","content":"https://stellasdeutsch-dev.github.io/stellas-demo/en/og.png"}]
+2a:["$","meta","17",{"name":"twitter:image:alt","content":"Stellas"}]
+2b:["$","meta","18",{"name":"twitter:image:width","content":"1200"}]
+2c:["$","meta","19",{"name":"twitter:image:height","content":"630"}]
+2d:["$","link","20",{"rel":"icon","href":"/stellas-demo/en/icon.svg"}]
+2e:["$","link","21",{"rel":"apple-touch-icon","href":"/stellas-demo/en/apple-touch-icon.png"}]
+2f:["$","$L33","22",{}]
 10:300
-37:null
-35:true
+32:true
 10:C
-34:0
+31:0
 17:"$undefined"
 15:"$undefined"
 12:"$undefined"
 f:"$undefined"
-33:"$undefined"
-22:"$undefined"
+30:"$undefined"
+20:"$undefined"

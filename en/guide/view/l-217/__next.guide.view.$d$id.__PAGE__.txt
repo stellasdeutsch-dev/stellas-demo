@@ -1,8 +1,8 @@
 1:"$Sreact.fragment"
 2:"/stellas-demo/en/_next/static/chunks/092e1s40qh5wb.js"
-3:"/stellas-demo/en/_next/static/chunks/2yde96ua88x1g.js"
-4:"/stellas-demo/en/_next/static/chunks/0nt-bliao0qqa.js"
-5:"/stellas-demo/en/_next/static/chunks/42z1qy6sgwff-.js"
+3:"/stellas-demo/en/_next/static/chunks/0a5j132hnxftz.js"
+4:"/stellas-demo/en/_next/static/chunks/3h_e6s3_hsl6s.js"
+5:"/stellas-demo/en/_next/static/chunks/0nt-bliao0qqa.js"
 6:I[32818,["$2","$3","$4","$5"],"TimeTracker"]
 7:I[47168,["$2","$3","$4","$5"],"LiveProvider"]
 8:I[77511,["$2","$3","$4","$5"],"default"]
@@ -12,317 +12,46 @@ b:I[82787,["$2","$3","$4","$5"],"default"]
 c:I[68546,["$2","$3","$4","$5"],"LanguageSwitch"]
 d:I[64482,["$2","$3","$4","$5"],""]
 e:I[45844,["$2","$3","$4","$5"],"SiteSearch"]
-19:"/stellas-demo/en/_next/static/chunks/0ze9xb2t81h2h.js"
+19:"/stellas-demo/en/_next/static/chunks/1yw892uy757xi.js"
 1a:"/stellas-demo/en/_next/static/chunks/3umu__pzp3e0y.js"
 1b:"/stellas-demo/en/_next/static/chunks/2zx9it8hm3949.js"
 1c:I[343,["$2","$3","$4","$5","$19","$1a","$1b"],"GuideView"]
-23:"ViewportBoundary"
+1d:I[26441,["$2","$3","$4","$5"],"OutletBoundary"]
+1e:"$Sreact.suspense"
+21:"ViewportBoundary"
+22:I[26441,["$2","$3","$4","$5"],"$21"]
+23:"MetadataBoundary"
 24:I[26441,["$2","$3","$4","$5"],"$23"]
-25:"MetadataBoundary"
-26:I[26441,["$2","$3","$4","$5"],"$25"]
-27:"$Sreact.suspense"
 :HL["/stellas-demo/en/_next/static/chunks/1-g1bichyt2uf.css","style"]
-:HL["/stellas-demo/en/_next/static/chunks/1tr4hlksj7aod.css","style"]
+:HL["/stellas-demo/en/_next/static/chunks/1j37cin-qjvdc.css","style"]
 10:X
 13:X
 13:C
-1d:T25a1,<p>German academic prose has a reputation: long sentences, heavy nouns, and a verb that arrives when you have stopped waiting. Once you can see how it is built, it becomes readable, and with some practice even writable.</p>
-<h2>Core words</h2>
-<h3>Method</h3>
-<div class="guide-table" tabindex="0" role="region" aria-label="Table"><table>
-<thead>
-<tr>
-<th>German</th>
-<th>English</th>
-</tr>
-</thead>
-<tbody><tr>
-<td lang="de">die Fragestellung, -en</td>
-<td>research question</td>
-</tr>
-<tr>
-<td lang="de">die Hypothese, -n</td>
-<td>hypothesis</td>
-</tr>
-<tr>
-<td lang="de">der Versuch, -e</td>
-<td>experiment, attempt</td>
-</tr>
-<tr>
-<td lang="de">die Erhebung, -en</td>
-<td>survey, data collection</td>
-</tr>
-<tr>
-<td lang="de">die Stichprobe, -n</td>
-<td>sample</td>
-</tr>
-<tr>
-<td lang="de">die Auswertung, -en</td>
-<td>analysis, evaluation</td>
-</tr>
-<tr>
-<td lang="de">der Zusammenhang, -hänge</td>
-<td>connection, correlation</td>
-</tr>
-<tr>
-<td lang="de">die Kontrollgruppe, -n</td>
-<td>control group</td>
-</tr>
-<tr>
-<td lang="de">die Messung, -en</td>
-<td>measurement</td>
-</tr>
-<tr>
-<td lang="de">überprüfen (hat überprüft)</td>
-<td>to verify</td>
-</tr>
-</tbody></table></div>
-<h3>Results</h3>
-<div class="guide-table" tabindex="0" role="region" aria-label="Table"><table>
-<thead>
-<tr>
-<th>German</th>
-<th>English</th>
-</tr>
-</thead>
-<tbody><tr>
-<td lang="de">die Erkenntnis, -se</td>
-<td>finding, insight</td>
-</tr>
-<tr>
-<td lang="de">der Beleg, -e</td>
-<td>evidence, reference</td>
-</tr>
-<tr>
-<td lang="de">der Beweis, -e</td>
-<td>proof</td>
-</tr>
-<tr>
-<td lang="de">die Aussagekraft (sg.)</td>
-<td>informative value</td>
-</tr>
-<tr>
-<td lang="de">der Widerspruch, -sprüche</td>
-<td>contradiction</td>
-</tr>
-<tr>
-<td lang="de">der Durchbruch, -brüche</td>
-<td>breakthrough</td>
-</tr>
-<tr>
-<td lang="de">belegen (hat belegt)</td>
-<td>to substantiate</td>
-</tr>
-<tr>
-<td lang="de">widerlegen (hat widerlegt)</td>
-<td>to refute</td>
-</tr>
-<tr>
-<td lang="de">nachweisen (hat nachgewiesen)</td>
-<td>to prove, to detect</td>
-</tr>
-<tr>
-<td lang="de">fragwürdig</td>
-<td>questionable</td>
-</tr>
-<tr>
-<td lang="de">nachvollziehbar</td>
-<td>comprehensible, traceable</td>
-</tr>
-</tbody></table></div>
-<h3>The business of science</h3>
-<div class="guide-table" tabindex="0" role="region" aria-label="Table"><table>
-<thead>
-<tr>
-<th>German</th>
-<th>English</th>
-</tr>
-</thead>
-<tbody><tr>
-<td lang="de">die Grundlagenforschung (sg.)</td>
-<td>basic research</td>
-</tr>
-<tr>
-<td lang="de">die Förderung, -en</td>
-<td>funding, support</td>
-</tr>
-<tr>
-<td lang="de">das Gutachten, -</td>
-<td>expert report, review</td>
-</tr>
-<tr>
-<td lang="de">die Fachzeitschrift, -en</td>
-<td>academic journal</td>
-</tr>
-<tr>
-<td lang="de">der Forschungsstand (sg.)</td>
-<td>state of research</td>
-</tr>
-<tr>
-<td lang="de">die Veröffentlichung, -en</td>
-<td>publication</td>
-</tr>
-<tr>
-<td lang="de">der Nachwuchs (sg.)</td>
-<td>next generation, junior researchers</td>
-</tr>
-<tr>
-<td lang="de">die Redlichkeit (sg.)</td>
-<td>integrity</td>
-</tr>
-<tr>
-<td lang="de">ergebnisoffen</td>
-<td>open as to the outcome</td>
-</tr>
-</tbody></table></div>
-<h2>Set phrases</h2>
-<div class="guide-table" tabindex="0" role="region" aria-label="Table"><table>
-<thead>
-<tr>
-<th>German</th>
-<th>English</th>
-</tr>
-</thead>
-<tbody><tr>
-<td lang="de"><strong>eine Hypothese aufstellen:</strong> Zunächst wurde eine Hypothese aufgestellt.</td>
-<td>First a hypothesis was put forward.</td>
-</tr>
-<tr>
-<td lang="de"><strong>einen Versuch durchführen:</strong> Der Versuch wurde unter gleichen Bedingungen erneut durchgeführt.</td>
-<td>The experiment was carried out again under the same conditions.</td>
-</tr>
-<tr>
-<td lang="de"><strong>zu einem Ergebnis gelangen:</strong> Beide Gruppen gelangten zum selben Ergebnis.</td>
-<td>Both groups arrived at the same result.</td>
-</tr>
-<tr>
-<td lang="de"><strong>einen Schluss ziehen:</strong> Daraus darf man keine voreiligen Schlüsse ziehen.</td>
-<td>One must not draw hasty conclusions from this.</td>
-</tr>
-<tr>
-<td lang="de"><strong>etwas in Zweifel ziehen:</strong> Kritiker ziehen die Methode in Zweifel.</td>
-<td>Critics call the method into question.</td>
-</tr>
-<tr>
-<td lang="de"><strong>in Betracht ziehen:</strong> Auch andere Ursachen sind in Betracht zu ziehen.</td>
-<td>Other causes must be considered as well.</td>
-</tr>
-</tbody></table></div>
-<h2>Text</h2>
-<p>Dass wissenschaftliche Aussagen revidiert werden, gilt in der Öffentlichkeit mitunter als Zeichen von Schwäche. Tatsächlich verhält es sich umgekehrt. Eine Behauptung, die sich grundsätzlich nicht widerlegen lässt, ist für die Forschung wertlos, da sie sich jeder Überprüfung entzieht. Fortschritt entsteht folglich nicht trotz, sondern dank der Bereitschaft, sich zu irren. Problematisch wird es dort, wo äußere Anreize diese Haltung untergraben. Wer befristet beschäftigt ist und an der Zahl seiner Veröffentlichungen gemessen wird, dürfte wenig Interesse daran haben, monatelang fremde Versuche zu wiederholen oder ein negatives Ergebnis einzureichen. Dabei wäre gerade dies von erheblichem Nutzen. In mehreren Disziplinen ist man deshalb dazu übergegangen, Studien vorab zu registrieren und Rohdaten offenzulegen. Ob sich dadurch die Qualität dauerhaft verbessert, bleibt abzuwarten. Es handelt sich, wenn man so will, selbst um ein Experiment.</p>
-<p><strong>In English:</strong> The fact that scientific statements are revised is sometimes seen by the public as a sign of weakness. In fact, the reverse is true. A claim that in principle cannot be refuted is worthless to research, since it escapes any verification. Progress therefore arises thanks to the willingness to be wrong, and not in spite of it. Things become problematic where external incentives undermine this attitude. Anyone who has a fixed-term contract and is measured by the number of their publications is unlikely to have much interest in spending months repeating other people&#39;s experiments or submitting a negative result. Yet precisely that would be of considerable benefit. In several disciplines people have therefore started registering studies in advance and disclosing raw data. Whether this will improve quality in the long run remains to be seen. It is, if you like, an experiment in itself.</p>
-<h2>Watch out: how sure are you?</h2>
-<p>Academic German grades its certainty with modal verbs. The scale is worth learning by heart.</p>
-<div class="guide-table" tabindex="0" role="region" aria-label="Table"><table>
-<thead>
-<tr>
-<th>Form</th>
-<th>Degree</th>
-<th>Example</th>
-</tr>
-</thead>
-<tbody><tr>
-<td>muss</td>
-<td>almost certain</td>
-<td>Der Wert <strong>muss</strong> falsch sein.</td>
-</tr>
-<tr>
-<td>dürfte</td>
-<td>probable</td>
-<td>Das <strong>dürfte</strong> am Material liegen.</td>
-</tr>
-<tr>
-<td>könnte</td>
-<td>possible</td>
-<td>Es <strong>könnte</strong> andere Ursachen geben.</td>
-</tr>
-<tr>
-<td>soll</td>
-<td>reported, unverified</td>
-<td>Das Mittel <strong>soll</strong> wirken.</td>
-</tr>
-<tr>
-<td>will</td>
-<td>claimed by the person</td>
-<td>Er <strong>will</strong> es zuerst entdeckt haben.</td>
-</tr>
-</tbody></table></div>
-<ul>
-<li><strong>Beleg</strong> supports, <strong>Beweis</strong> settles. Outside mathematics, careful authors stay with <strong>Beleg</strong>.</li>
-<li><strong>scheinbar</strong> means it only looks that way, <strong>anscheinend</strong> means it seems to be so. Everyday speech mixes them; a thesis should not.</li>
-<li><strong>die Wissenschaft</strong> includes the humanities. English <em>science</em> is mostly <strong>die Naturwissenschaft</strong>.</li>
-</ul>
-<h2>Talk about it</h2>
-<ol>
-<li>Warum genießen manche wissenschaftlichen Erkenntnisse mehr Vertrauen als andere?</li>
-<li>Sollte sich Forschung am unmittelbaren Nutzen orientieren?</li>
-<li>Welche ethischen Grenzen sollten der Forschung gesetzt werden?</li>
-<li>Wie lässt sich Komplexes verständlich vermitteln, ohne es zu verfälschen?</li>
-</ol>
-<p><strong>Model answer to question 2:</strong> Eine solche Ausrichtung hielte ich für kurzsichtig. Viele Anwendungen beruhen auf Arbeiten, deren Nutzen anfangs niemand absehen konnte. Zugleich ist der Wunsch nachvollziehbar, dass öffentlich finanzierte Projekte der Gesellschaft zugutekommen. Sinnvoll erscheint mir daher eine Mischung aus freier Grundlagenforschung und gezielter Förderung.</p>
-<h2>Practice</h2>
-<p><strong>Complete with</strong> muss, dürfte, soll <strong>or</strong> will:</p>
-<ol>
-<li>Er ___ den Fehler selbst gefunden haben, sagt er jedenfalls. Ich glaube ihm nicht.</li>
-<li>Das Thermometer zeigt im Eisfach 60 Grad. Es ___ kaputt sein, eine andere Erklärung gibt es nicht.</li>
-<li>Laut einem Zeitungsbericht ___ das Institut geschlossen werden.</li>
-<li>Wahrscheinlich dauert die Auswertung lange. Sie ___ mehrere Wochen in Anspruch nehmen.</li>
-</ol>
-<p><strong>Fill in the right verb form:</strong> aufgestellt, gezogen, durchgeführt, gelangt</p>
-<ol start="5">
-<li>Die Forscher haben eine neue Hypothese ___.</li>
-<li>Aus den Daten wurden falsche Schlüsse ___.</li>
-<li>Die Versuche wurden im Labor ___.</li>
-<li>Wir sind zu einem anderen Ergebnis ___.</li>
-</ol>
-<p><strong>Choose:</strong></p>
-<ol start="9">
-<li>Die Erde ist nur ___ flach. (scheinbar / anscheinend)</li>
-<li>Neue Messungen haben die Theorie ___. Sie gilt nun als falsch. (belegt / widerlegt)</li>
-</ol>
-<h2>Answers</h2><details><summary>Show answers</summary>
-<ol>
-<li>will</li>
-<li>muss</li>
-<li>soll</li>
-<li>dürfte</li>
-<li>aufgestellt</li>
-<li>gezogen</li>
-<li>durchgeführt</li>
-<li>gelangt</li>
-<li>scheinbar</li>
-<li>widerlegt</li>
-</ol>
-</details>18:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[["$","$L1c",null,{"id":"l-217","guide":{"title":"Wissenschaft und Forschung","kind":"lexicon","level":"C1","meta":"Lesson","html":"$1d","materials":[]},"next":{"title":"Nachrichten und Presse","href":"/guide/view/l-218"}}],["$L1e","$L1f","$L20"],"$L21"]}],"p":"$@22","v":null,"s":"$10"}}]]
+18:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[["$","$L1c",null,{"id":"l-217","guide":{"title":"Wissenschaft und Forschung","kind":"lexicon","level":"C1","meta":"Interactive lesson","url":"https://stellasdeutsch-dev.github.io/stellas-guides/en/science-and-research/","materials":[{"label":"Study notes with exercises and answers","url":"https://stellasdeutsch-dev.github.io/stellas-guides/en/notes/l-217/"}]},"next":{"title":"Nachrichten und Presse","href":"/guide/view/l-218"}}],[["$","script","script-0",{"src":"/stellas-demo/en/_next/static/chunks/1yw892uy757xi.js","async":true}],["$","script","script-1",{"src":"/stellas-demo/en/_next/static/chunks/3umu__pzp3e0y.js","async":true}],["$","script","script-2",{"src":"/stellas-demo/en/_next/static/chunks/2zx9it8hm3949.js","async":true}]],["$","$L1d",null,{"children":["$","$1e",null,{"name":"Next.MetadataOutlet","children":"$@1f"}]}]]}],"p":"$@20","v":null,"s":"$10"}}]]
 16:[["children",{"s":{"n":"id","t":"d","k":"l-217","s":[]},"h":96,"d":{"r":["$","$1","c",{"children":[null,["$","$L8",null,{"parallelRouterKey":"children","template":["$","$Lb",null,{}]}]]}],"p":"$@17","v":"$13","s":"$10"},"c":"$Q18"}]]
 14:[["children",{"s":"view","h":96,"d":{"r":["$","$1","c",{"children":[null,["$","$L8",null,{"parallelRouterKey":"children","template":["$","$Lb",null,{}]}]]}],"p":"$@15","v":"$13","s":"$10"},"c":"$Q16"}]]
 11:[["children",{"s":"guide","h":96,"d":{"r":["$","$1","c",{"children":[null,["$","$L8",null,{"parallelRouterKey":"children","template":["$","$Lb",null,{}]}]]}],"p":"$@12","v":"$13","s":"$10"},"c":"$Q14"}]]
-0:{"t":{"t":{"s":"","h":80,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/stellas-demo/en/_next/static/chunks/1-g1bichyt2uf.css","precedence":"next"}],["$","link","1",{"rel":"stylesheet","href":"/stellas-demo/en/_next/static/chunks/1tr4hlksj7aod.css","precedence":"next"}],["$","script","script-0",{"src":"/stellas-demo/en/_next/static/chunks/092e1s40qh5wb.js","async":true}],["$","script","script-1",{"src":"/stellas-demo/en/_next/static/chunks/2yde96ua88x1g.js","async":true}],["$","script","script-2",{"src":"/stellas-demo/en/_next/static/chunks/0nt-bliao0qqa.js","async":true}],["$","script","script-3",{"src":"/stellas-demo/en/_next/static/chunks/42z1qy6sgwff-.js","async":true}]],["$","html",null,{"lang":"en","data-brand":"stellas","children":["$","body",null,{"children":[["$","$L6",null,{}],["$","$L7",null,{"children":["$","$L8",null,{"parallelRouterKey":"children","error":"$a","errorStyles":[],"errorScripts":[["$","script","script-0",{"src":"/stellas-demo/en/_next/static/chunks/3zs1iga1tih_5.js","async":true}]],"template":["$","$Lb",null,{}],"notFound":[["$","div",null,{"className":"relative flex min-h-dvh flex-col items-center justify-center gap-16 px-16 py-24","children":[["$","div",null,{"aria-hidden":true,"className":"fixed inset-0 -z-10 bg-(image:--gradient-app)"}],["$","main",null,{"className":"flex w-full max-w-(--grid-narrow) flex-col gap-16","children":[["$","div",null,{"className":"flex flex-wrap items-center justify-between gap-12","children":[["$","span",null,{"className":"flex items-center gap-12","children":[["$","span",null,{"aria-hidden":true,"className":"flex size-[30px] shrink-0 items-center justify-center rounded-sm bg-accent text-small-strong text-on-accent","children":"S"}],["$","span",null,{"className":"text-body-strong","children":"Stellas"}]]}],null,["$","$Lc",null,{}]]}],["$","section",null,{"className":"flex min-w-0 flex-col gap-12 rounded-lg p-20 md:p-24 bg-surface shadow-[inset_0_0_0_1px_var(--border-card)]","children":[["$","div",null,{"className":"flex flex-col gap-8","children":["$undefined",["$","h1",null,{"className":"text-h1","children":"This page doesn't exist"}],false,["$","p",null,{"className":"card-description text-body text-secondary","children":"The link may be out of date."}]]}],["$","$Ld",null,{"href":"/plan","className":"inline-flex h-[46px] items-center justify-center gap-8 rounded-button text-center text-body-strong transition-[color,background-color,scale] active:scale-[0.97] btn-primary bg-accent px-20 text-on-accent hover:bg-accent-hover w-full","children":["$undefined","Go to plan"]}]]}]]}]]}],[]]}]}],["$","$Le",null,{}]]}]}]]}],"p":"$@f","v":null,"s":"$10"},"c":"$Q11"},"h":{"r":["$","$1","h",{"children":[null,["$","$L24",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1, viewport-fit=cover"}]]}],["$","$L26",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$27",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Wissenschaft und Forschung, C1 · Stellas"}],["$","meta","1",{"name":"description","content":"Wissenschaft und Forschung: a level C1 topic explained with examples and a quiz. German for English speakers."}],["$","meta","2",{"name":"robots","content":"noindex, nofollow"}],["$","link","3",{"rel":"canonical","href":"https://stellasdeutsch-dev.github.io/stellas-demo/en/guide/view/l-217/"}],["$","link","4",{"rel":"alternate","hrefLang":"ru","href":"https://stellasdeutsch-dev.github.io/stellas-demo/guide/view/l-217/"}],["$","link","5",{"rel":"alternate","hrefLang":"en","href":"https://stellasdeutsch-dev.github.io/stellas-demo/en/guide/view/l-217/"}],["$","meta","6",{"property":"og:title","content":"Wissenschaft und Forschung, C1 · Stellas"}],["$","meta","7",{"property":"og:description","content":"Wissenschaft und Forschung: a level C1 topic explained with examples and a quiz. German for English speakers."}],["$","meta","8",{"property":"og:url","content":"https://stellasdeutsch-dev.github.io/stellas-demo/en/guide/view/l-217/"}],["$","meta","9",{"property":"og:image","content":"https://stellasdeutsch-dev.github.io/stellas-demo/en/og.png"}],["$","meta","10",{"property":"og:image:width","content":"1200"}],["$","meta","11",{"property":"og:image:height","content":"630"}],"$L28","$L29","$L2a","$L2b","$L2c","$L2d","$L2e","$L2f","$L30","$L31","$L32"]}]}],null]}],null]}],"p":"$@33","v":null,"s":"$10"}},"a":"$@34","u":"$@35","b":"cL4Fgd9qwJaHwD63WqEA8"}
-36:I[26441,["$2","$3","$4","$5"],"OutletBoundary"]
-38:I[5634,["$2","$3","$4","$5"],"IconMark"]
-1e:["$","script","script-0",{"src":"/stellas-demo/en/_next/static/chunks/0ze9xb2t81h2h.js","async":true}]
-1f:["$","script","script-1",{"src":"/stellas-demo/en/_next/static/chunks/3umu__pzp3e0y.js","async":true}]
-20:["$","script","script-2",{"src":"/stellas-demo/en/_next/static/chunks/2zx9it8hm3949.js","async":true}]
-21:["$","$L36",null,{"children":["$","$27",null,{"name":"Next.MetadataOutlet","children":"$@37"}]}]
-28:["$","meta","12",{"property":"og:image:alt","content":"Stellas"}]
-29:["$","meta","13",{"name":"twitter:card","content":"summary_large_image"}]
-2a:["$","meta","14",{"name":"twitter:title","content":"Wissenschaft und Forschung, C1 · Stellas"}]
-2b:["$","meta","15",{"name":"twitter:description","content":"Wissenschaft und Forschung: a level C1 topic explained with examples and a quiz. German for English speakers."}]
-2c:["$","meta","16",{"name":"twitter:image","content":"https://stellasdeutsch-dev.github.io/stellas-demo/en/og.png"}]
-2d:["$","meta","17",{"name":"twitter:image:alt","content":"Stellas"}]
-2e:["$","meta","18",{"name":"twitter:image:width","content":"1200"}]
-2f:["$","meta","19",{"name":"twitter:image:height","content":"630"}]
-30:["$","link","20",{"rel":"icon","href":"/stellas-demo/en/icon.svg"}]
-31:["$","link","21",{"rel":"apple-touch-icon","href":"/stellas-demo/en/apple-touch-icon.png"}]
-32:["$","$L38","22",{}]
+0:{"t":{"t":{"s":"","h":80,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/stellas-demo/en/_next/static/chunks/1-g1bichyt2uf.css","precedence":"next"}],["$","link","1",{"rel":"stylesheet","href":"/stellas-demo/en/_next/static/chunks/1j37cin-qjvdc.css","precedence":"next"}],["$","script","script-0",{"src":"/stellas-demo/en/_next/static/chunks/092e1s40qh5wb.js","async":true}],["$","script","script-1",{"src":"/stellas-demo/en/_next/static/chunks/0a5j132hnxftz.js","async":true}],["$","script","script-2",{"src":"/stellas-demo/en/_next/static/chunks/3h_e6s3_hsl6s.js","async":true}],["$","script","script-3",{"src":"/stellas-demo/en/_next/static/chunks/0nt-bliao0qqa.js","async":true}]],["$","html",null,{"lang":"en","data-brand":"stellas","children":["$","body",null,{"children":[["$","$L6",null,{}],["$","$L7",null,{"children":["$","$L8",null,{"parallelRouterKey":"children","error":"$a","errorStyles":[],"errorScripts":[["$","script","script-0",{"src":"/stellas-demo/en/_next/static/chunks/3zs1iga1tih_5.js","async":true}]],"template":["$","$Lb",null,{}],"notFound":[["$","div",null,{"className":"relative flex min-h-dvh flex-col items-center justify-center gap-16 px-16 py-24","children":[["$","div",null,{"aria-hidden":true,"className":"fixed inset-0 -z-10 bg-(image:--gradient-app)"}],["$","main",null,{"className":"flex w-full max-w-(--grid-narrow) flex-col gap-16","children":[["$","div",null,{"className":"flex flex-wrap items-center justify-between gap-12","children":[["$","span",null,{"className":"flex items-center gap-12","children":[["$","span",null,{"aria-hidden":true,"className":"flex size-[30px] shrink-0 items-center justify-center rounded-sm bg-accent text-small-strong text-on-accent","children":"S"}],["$","span",null,{"className":"text-body-strong","children":"Stellas"}]]}],null,["$","$Lc",null,{}]]}],["$","section",null,{"className":"flex min-w-0 flex-col gap-12 rounded-lg p-20 md:p-24 bg-surface shadow-[inset_0_0_0_1px_var(--border-card)]","children":[["$","div",null,{"className":"flex flex-col gap-8","children":["$undefined",["$","h1",null,{"className":"text-h1","children":"This page doesn't exist"}],false,["$","p",null,{"className":"card-description text-body text-secondary","children":"The link may be out of date."}]]}],["$","$Ld",null,{"href":"/plan","className":"inline-flex h-[46px] items-center justify-center gap-8 rounded-button text-center text-body-strong transition-[color,background-color,scale] active:scale-[0.97] btn-primary bg-accent px-20 text-on-accent hover:bg-accent-hover w-full","children":["$undefined","Go to plan"]}]]}]]}]]}],[]]}]}],["$","$Le",null,{}]]}]}]]}],"p":"$@f","v":null,"s":"$10"},"c":"$Q11"},"h":{"r":["$","$1","h",{"children":[null,["$","$L22",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1, viewport-fit=cover"}]]}],["$","$L24",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$1e",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Wissenschaft und Forschung, C1 · Stellas"}],["$","meta","1",{"name":"description","content":"Wissenschaft und Forschung: a level C1 topic explained with examples and a quiz. German for English speakers."}],["$","meta","2",{"name":"robots","content":"noindex, nofollow"}],["$","link","3",{"rel":"canonical","href":"https://stellasdeutsch-dev.github.io/stellas-demo/en/guide/view/l-217/"}],["$","link","4",{"rel":"alternate","hrefLang":"ru","href":"https://stellasdeutsch-dev.github.io/stellas-demo/guide/view/l-217/"}],["$","link","5",{"rel":"alternate","hrefLang":"en","href":"https://stellasdeutsch-dev.github.io/stellas-demo/en/guide/view/l-217/"}],["$","meta","6",{"property":"og:title","content":"Wissenschaft und Forschung, C1 · Stellas"}],["$","meta","7",{"property":"og:description","content":"Wissenschaft und Forschung: a level C1 topic explained with examples and a quiz. German for English speakers."}],["$","meta","8",{"property":"og:url","content":"https://stellasdeutsch-dev.github.io/stellas-demo/en/guide/view/l-217/"}],["$","meta","9",{"property":"og:image","content":"https://stellasdeutsch-dev.github.io/stellas-demo/en/og.png"}],["$","meta","10",{"property":"og:image:width","content":"1200"}],["$","meta","11",{"property":"og:image:height","content":"630"}],"$L25","$L26","$L27","$L28","$L29","$L2a","$L2b","$L2c","$L2d","$L2e","$L2f"]}]}],null]}],null]}],"p":"$@30","v":null,"s":"$10"}},"a":"$@31","u":"$@32","b":"0y-j3W1v5hYotFlhjOUVq"}
+33:I[5634,["$2","$3","$4","$5"],"IconMark"]
+1f:null
+25:["$","meta","12",{"property":"og:image:alt","content":"Stellas"}]
+26:["$","meta","13",{"name":"twitter:card","content":"summary_large_image"}]
+27:["$","meta","14",{"name":"twitter:title","content":"Wissenschaft und Forschung, C1 · Stellas"}]
+28:["$","meta","15",{"name":"twitter:description","content":"Wissenschaft und Forschung: a level C1 topic explained with examples and a quiz. German for English speakers."}]
+29:["$","meta","16",{"name":"twitter:image","content":"https://stellasdeutsch-dev.github.io/stellas-demo/en/og.png"}]
+2a:["$","meta","17",{"name":"twitter:image:alt","content":"Stellas"}]
+2b:["$","meta","18",{"name":"twitter:image:width","content":"1200"}]
+2c:["$","meta","19",{"name":"twitter:image:height","content":"630"}]
+2d:["$","link","20",{"rel":"icon","href":"/stellas-demo/en/icon.svg"}]
+2e:["$","link","21",{"rel":"apple-touch-icon","href":"/stellas-demo/en/apple-touch-icon.png"}]
+2f:["$","$L33","22",{}]
 10:300
-37:null
-35:true
+32:true
 10:C
-34:0
+31:0
 17:"$undefined"
 15:"$undefined"
 12:"$undefined"
 f:"$undefined"
-33:"$undefined"
-22:"$undefined"
+30:"$undefined"
+20:"$undefined"

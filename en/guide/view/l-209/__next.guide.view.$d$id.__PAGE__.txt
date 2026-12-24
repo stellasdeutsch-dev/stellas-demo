@@ -1,8 +1,8 @@
 1:"$Sreact.fragment"
 2:"/stellas-demo/en/_next/static/chunks/092e1s40qh5wb.js"
-3:"/stellas-demo/en/_next/static/chunks/2yde96ua88x1g.js"
-4:"/stellas-demo/en/_next/static/chunks/0nt-bliao0qqa.js"
-5:"/stellas-demo/en/_next/static/chunks/42z1qy6sgwff-.js"
+3:"/stellas-demo/en/_next/static/chunks/0a5j132hnxftz.js"
+4:"/stellas-demo/en/_next/static/chunks/3h_e6s3_hsl6s.js"
+5:"/stellas-demo/en/_next/static/chunks/0nt-bliao0qqa.js"
 6:I[32818,["$2","$3","$4","$5"],"TimeTracker"]
 7:I[47168,["$2","$3","$4","$5"],"LiveProvider"]
 8:I[77511,["$2","$3","$4","$5"],"default"]
@@ -12,303 +12,45 @@ b:I[82787,["$2","$3","$4","$5"],"default"]
 c:I[68546,["$2","$3","$4","$5"],"LanguageSwitch"]
 d:I[64482,["$2","$3","$4","$5"],""]
 e:I[45844,["$2","$3","$4","$5"],"SiteSearch"]
-19:"/stellas-demo/en/_next/static/chunks/0ze9xb2t81h2h.js"
+19:"/stellas-demo/en/_next/static/chunks/1yw892uy757xi.js"
 1a:"/stellas-demo/en/_next/static/chunks/3umu__pzp3e0y.js"
 1b:"/stellas-demo/en/_next/static/chunks/2zx9it8hm3949.js"
 1c:I[343,["$2","$3","$4","$5","$19","$1a","$1b"],"GuideView"]
-23:"ViewportBoundary"
+1d:I[26441,["$2","$3","$4","$5"],"OutletBoundary"]
+1e:"$Sreact.suspense"
+21:"ViewportBoundary"
+22:I[26441,["$2","$3","$4","$5"],"$21"]
+23:"MetadataBoundary"
 24:I[26441,["$2","$3","$4","$5"],"$23"]
-25:"MetadataBoundary"
-26:I[26441,["$2","$3","$4","$5"],"$25"]
-27:"$Sreact.suspense"
 :HL["/stellas-demo/en/_next/static/chunks/1-g1bichyt2uf.css","style"]
-:HL["/stellas-demo/en/_next/static/chunks/1tr4hlksj7aod.css","style"]
+:HL["/stellas-demo/en/_next/static/chunks/1j37cin-qjvdc.css","style"]
 10:X
 13:X
 13:C
-1d:T20f0,<p>Half the vocabulary of the internet is English with a German article glued on. The other half is where people slip. This lesson covers both, plus the old media that your German neighbors still pay attention to at eight in the evening.</p>
-<h2>Core words</h2>
-<h3>Media</h3>
-<div class="guide-table" tabindex="0" role="region" aria-label="Table"><table>
-<thead>
-<tr>
-<th>German</th>
-<th>English</th>
-</tr>
-</thead>
-<tbody><tr>
-<td lang="de">die Medien (pl.)</td>
-<td>media</td>
-</tr>
-<tr>
-<td lang="de">die Zeitung, -en</td>
-<td>newspaper</td>
-</tr>
-<tr>
-<td lang="de">die Zeitschrift, -en</td>
-<td>magazine</td>
-</tr>
-<tr>
-<td lang="de">der Fernseher, -</td>
-<td>TV set</td>
-</tr>
-<tr>
-<td lang="de">das Fernsehen (sg.)</td>
-<td>television</td>
-</tr>
-<tr>
-<td lang="de">der Sender, -</td>
-<td>channel, station</td>
-</tr>
-<tr>
-<td lang="de">die Sendung, -en</td>
-<td>show, broadcast</td>
-</tr>
-<tr>
-<td lang="de">die Folge, -n</td>
-<td>episode</td>
-</tr>
-<tr>
-<td lang="de">die Werbung (sg.)</td>
-<td>advertising</td>
-</tr>
-<tr>
-<td lang="de">der Zuschauer, -</td>
-<td>viewer</td>
-</tr>
-</tbody></table></div>
-<h3>Online</h3>
-<div class="guide-table" tabindex="0" role="region" aria-label="Table"><table>
-<thead>
-<tr>
-<th>German</th>
-<th>English</th>
-</tr>
-</thead>
-<tbody><tr>
-<td lang="de">das Netz, -e</td>
-<td>net, network</td>
-</tr>
-<tr>
-<td lang="de">die sozialen Medien (pl.)</td>
-<td>social media</td>
-</tr>
-<tr>
-<td lang="de">der Beitrag, Beiträge</td>
-<td>post, contribution</td>
-</tr>
-<tr>
-<td lang="de">der Nutzer, -</td>
-<td>user</td>
-</tr>
-<tr>
-<td lang="de">das Passwort, -wörter</td>
-<td>password</td>
-</tr>
-<tr>
-<td lang="de">der Bildschirm, -e</td>
-<td>screen</td>
-</tr>
-<tr>
-<td lang="de">die Datei, -en</td>
-<td>file</td>
-</tr>
-<tr>
-<td lang="de">der Datenschutz (sg.)</td>
-<td>data protection, privacy</td>
-</tr>
-<tr>
-<td lang="de">die Verbindung, -en</td>
-<td>connection</td>
-</tr>
-<tr>
-<td lang="de">die Suchmaschine, -n</td>
-<td>search engine</td>
-</tr>
-</tbody></table></div>
-<h3>Verbs</h3>
-<div class="guide-table" tabindex="0" role="region" aria-label="Table"><table>
-<thead>
-<tr>
-<th>German</th>
-<th>English</th>
-</tr>
-</thead>
-<tbody><tr>
-<td lang="de">herunterladen (hat heruntergeladen)</td>
-<td>to download</td>
-</tr>
-<tr>
-<td lang="de">hochladen (hat hochgeladen)</td>
-<td>to upload</td>
-</tr>
-<tr>
-<td lang="de">löschen (hat gelöscht)</td>
-<td>to delete</td>
-</tr>
-<tr>
-<td lang="de">speichern (hat gespeichert)</td>
-<td>to save</td>
-</tr>
-<tr>
-<td lang="de">teilen (hat geteilt)</td>
-<td>to share</td>
-</tr>
-<tr>
-<td lang="de">sich anmelden (hat sich angemeldet)</td>
-<td>to log in, to register</td>
-</tr>
-<tr>
-<td lang="de">veröffentlichen (hat veröffentlicht)</td>
-<td>to publish</td>
-</tr>
-<tr>
-<td lang="de">zuverlässig</td>
-<td>reliable</td>
-</tr>
-</tbody></table></div>
-<h2>Set phrases</h2>
-<div class="guide-table" tabindex="0" role="region" aria-label="Table"><table>
-<thead>
-<tr>
-<th>German</th>
-<th>English</th>
-</tr>
-</thead>
-<tbody><tr>
-<td lang="de"><strong>im Internet surfen:</strong> Abends surft er stundenlang im Internet.</td>
-<td>In the evening he spends hours surfing the internet.</td>
-</tr>
-<tr>
-<td lang="de"><strong>online sein:</strong> Meine Tante ist den ganzen Tag online.</td>
-<td>My aunt is online all day.</td>
-</tr>
-<tr>
-<td lang="de"><strong>sich über etwas informieren:</strong> Wo informierst du dich über Politik?</td>
-<td>Where do you get your information about politics?</td>
-</tr>
-<tr>
-<td lang="de"><strong>auf dem Laufenden bleiben:</strong> Ich höre Radio, um auf dem Laufenden zu bleiben.</td>
-<td>I listen to the radio to stay up to date.</td>
-</tr>
-<tr>
-<td lang="de"><strong>im Fernsehen laufen:</strong> Heute läuft ein alter Krimi im Fernsehen.</td>
-<td>There&#39;s an old crime movie on TV today.</td>
-</tr>
-<tr>
-<td lang="de"><strong>eine Nachricht schicken:</strong> Schick mir einfach eine Nachricht.</td>
-<td>Just send me a message.</td>
-</tr>
-</tbody></table></div>
-<h2>Text</h2>
-<p>In unserer Familie benutzt jeder andere Medien. Mein Großvater liest jeden Morgen die Zeitung, und zwar auf Papier, weil er am Bildschirm nur Fotos anschaut. Meine Eltern sehen um acht Uhr die Nachrichten im Fernsehen. Meine jüngere Schwester hat gar keinen Fernseher mehr. Sie hört Podcasts, während sie kocht, und schaut Serien auf dem Laptop. Ich selbst informiere mich vor allem im Internet. Früher habe ich fast alles sofort geteilt, was mir gefallen hat. Dann habe ich einmal ein Foto verschickt, das gar nicht echt war, und mein Großvater hat es gemerkt. Seitdem überprüfe ich zuerst, woher eine Nachricht kommt. Am Sonntag gibt es bei uns eine Regel: Während des Essens bleiben alle Handys im Flur. Mein Großvater darf seine Zeitung aber behalten. Er sagt, sie klingelt nicht.</p>
-<p><strong>In English:</strong> In our family everyone uses different media. My grandfather reads the newspaper every morning, on paper, because he only looks at photos on a screen. My parents watch the news on TV at eight. My younger sister doesn&#39;t have a TV at all anymore. She listens to podcasts while she cooks and watches series on her laptop. I myself get my information mostly from the internet. I used to share almost everything I liked right away. Then I once sent around a photo that wasn&#39;t real at all, and my grandfather noticed. Since then I check first where a piece of news comes from. On Sundays we have a rule: during the meal all cell phones stay in the hallway. My grandfather may keep his newspaper, though. He says it doesn&#39;t ring.</p>
-<h2>Watch out: borrowed words with a German life</h2>
-<div class="guide-table" tabindex="0" role="region" aria-label="Table"><table>
-<thead>
-<tr>
-<th>German</th>
-<th>Meaning</th>
-<th>Note</th>
-</tr>
-</thead>
-<tbody><tr>
-<td lang="de">das Handy, -s</td>
-<td>cell phone</td>
-<td>sounds English, isn&#39;t</td>
-</tr>
-<tr>
-<td lang="de">die E-Mail, -s</td>
-<td>email</td>
-<td>also das in Austria and Switzerland</td>
-</tr>
-<tr>
-<td lang="de">der Laptop, -s</td>
-<td>laptop</td>
-<td>das is possible too</td>
-</tr>
-<tr>
-<td lang="de">die App, -s</td>
-<td>app</td>
-<td>das is possible too</td>
-</tr>
-</tbody></table></div>
-<p>English verbs get regular German forms: Ich habe das Foto <strong>gepostet</strong>. Sie hat mir <strong>gemailt</strong>. Wir haben <strong>gechattet</strong>.</p>
-<ul>
-<li><strong>sehen, schauen, gucken:</strong> fernsehen is one verb. Ich <strong>sehe</strong> gern <strong>fern</strong>. You can also say Ich <strong>schaue</strong> eine Serie. In the north people <strong>gucken</strong>.</li>
-<li><strong>im</strong> Fernsehen, <strong>im</strong> Radio, <strong>im</strong> Internet, but <strong>auf</strong> einer Webseite and <strong>in</strong> der Zeitung.</li>
-<li><strong>Die Nachricht</strong> is one message or one news item. <strong>Die Nachrichten</strong> are the news on TV.</li>
-</ul>
-<h2>Talk about it</h2>
-<ol>
-<li>Welche Medien benutzt du jeden Tag?</li>
-<li>Wie lange bist du täglich am Handy?</li>
-<li>Ab welchem Alter sollten Kinder ein eigenes Handy haben?</li>
-<li>Könntest du eine Woche ohne Internet leben?</li>
-</ol>
-<p><strong>Model answer to question 4:</strong> Eine Woche im Urlaub wäre kein Problem, vielleicht sogar schön. Im Alltag wäre es schwierig, denn ich brauche das Internet für die Arbeit und für Fahrpläne. Am meisten würden mir die Nachrichten von meinen Freunden fehlen.</p>
-<h2>Practice</h2>
-<p><strong>Fill in the word:</strong> Sendung, Passwort, Datei, Werbung, Folge</p>
-<ol>
-<li>Ich kann mich nicht anmelden, ich habe mein ___ vergessen.</li>
-<li>Mitten im Film kommt immer ___.</li>
-<li>Die Serie ist spannend. Gestern habe ich die dritte ___ gesehen.</li>
-<li>Speichere die ___ bitte auf dem Computer.</li>
-<li>Im Radio läuft jeden Samstag eine ___ über Bücher.</li>
-</ol>
-<p><strong>im, in der or auf?</strong></p>
-<ol start="6">
-<li>Das habe ich ___ Zeitung gelesen.</li>
-<li>Was kommt heute ___ Fernsehen?</li>
-<li>Die Öffnungszeiten stehen ___ der Webseite.</li>
-</ol>
-<p><strong>Put it in the Perfekt:</strong></p>
-<ol start="9">
-<li>Ich lade die App herunter.</li>
-<li>Sie löscht das Foto.</li>
-</ol>
-<h2>Answers</h2><details><summary>Show answers</summary>
-<ol>
-<li>Passwort</li>
-<li>Werbung</li>
-<li>Folge</li>
-<li>Datei</li>
-<li>Sendung</li>
-<li>in der</li>
-<li>im</li>
-<li>auf</li>
-<li>Ich habe die App heruntergeladen.</li>
-<li>Sie hat das Foto gelöscht.</li>
-</ol>
-</details>18:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[["$","$L1c",null,{"id":"l-209","guide":{"title":"Medien und Internet","kind":"lexicon","level":"B1","meta":"Lesson","html":"$1d","materials":[{"label":"Video 1: Medien und Internet","url":"https://youtu.be/dv_5tHdZcF8?si=xZ4SYmF3E8NFo_Cd"},{"label":"Video 2: Medien und Internet","url":"https://youtu.be/FNCTSuCqQYs?si=PCTuwUg7o6gBUiCP"},{"label":"Video 3: Medien und Internet","url":"https://youtu.be/jX87HNlNO3A?si=dDZPWdhU8FRxEekm"}]},"next":{"title":"Bewerbung und Karriere","href":"/guide/view/l-210"}}],["$L1e","$L1f","$L20"],"$L21"]}],"p":"$@22","v":null,"s":"$10"}}]]
+18:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[["$","$L1c",null,{"id":"l-209","guide":{"title":"Medien und Internet","kind":"lexicon","level":"B1","meta":"Interactive lesson","url":"https://stellasdeutsch-dev.github.io/stellas-guides/en/media-and-internet/","materials":[{"label":"Study notes with exercises and answers","url":"https://stellasdeutsch-dev.github.io/stellas-guides/en/notes/l-209/"},{"label":"Video 1: Medien und Internet","url":"https://youtu.be/dv_5tHdZcF8?si=xZ4SYmF3E8NFo_Cd"},{"label":"Video 2: Medien und Internet","url":"https://youtu.be/FNCTSuCqQYs?si=PCTuwUg7o6gBUiCP"},{"label":"Video 3: Medien und Internet","url":"https://youtu.be/jX87HNlNO3A?si=dDZPWdhU8FRxEekm"}]},"next":{"title":"Bewerbung und Karriere","href":"/guide/view/l-210"}}],[["$","script","script-0",{"src":"/stellas-demo/en/_next/static/chunks/1yw892uy757xi.js","async":true}],["$","script","script-1",{"src":"/stellas-demo/en/_next/static/chunks/3umu__pzp3e0y.js","async":true}],["$","script","script-2",{"src":"/stellas-demo/en/_next/static/chunks/2zx9it8hm3949.js","async":true}]],["$","$L1d",null,{"children":["$","$1e",null,{"name":"Next.MetadataOutlet","children":"$@1f"}]}]]}],"p":"$@20","v":null,"s":"$10"}}]]
 16:[["children",{"s":{"n":"id","t":"d","k":"l-209","s":[]},"h":96,"d":{"r":["$","$1","c",{"children":[null,["$","$L8",null,{"parallelRouterKey":"children","template":["$","$Lb",null,{}]}]]}],"p":"$@17","v":"$13","s":"$10"},"c":"$Q18"}]]
 14:[["children",{"s":"view","h":96,"d":{"r":["$","$1","c",{"children":[null,["$","$L8",null,{"parallelRouterKey":"children","template":["$","$Lb",null,{}]}]]}],"p":"$@15","v":"$13","s":"$10"},"c":"$Q16"}]]
 11:[["children",{"s":"guide","h":96,"d":{"r":["$","$1","c",{"children":[null,["$","$L8",null,{"parallelRouterKey":"children","template":["$","$Lb",null,{}]}]]}],"p":"$@12","v":"$13","s":"$10"},"c":"$Q14"}]]
-0:{"t":{"t":{"s":"","h":80,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/stellas-demo/en/_next/static/chunks/1-g1bichyt2uf.css","precedence":"next"}],["$","link","1",{"rel":"stylesheet","href":"/stellas-demo/en/_next/static/chunks/1tr4hlksj7aod.css","precedence":"next"}],["$","script","script-0",{"src":"/stellas-demo/en/_next/static/chunks/092e1s40qh5wb.js","async":true}],["$","script","script-1",{"src":"/stellas-demo/en/_next/static/chunks/2yde96ua88x1g.js","async":true}],["$","script","script-2",{"src":"/stellas-demo/en/_next/static/chunks/0nt-bliao0qqa.js","async":true}],["$","script","script-3",{"src":"/stellas-demo/en/_next/static/chunks/42z1qy6sgwff-.js","async":true}]],["$","html",null,{"lang":"en","data-brand":"stellas","children":["$","body",null,{"children":[["$","$L6",null,{}],["$","$L7",null,{"children":["$","$L8",null,{"parallelRouterKey":"children","error":"$a","errorStyles":[],"errorScripts":[["$","script","script-0",{"src":"/stellas-demo/en/_next/static/chunks/3zs1iga1tih_5.js","async":true}]],"template":["$","$Lb",null,{}],"notFound":[["$","div",null,{"className":"relative flex min-h-dvh flex-col items-center justify-center gap-16 px-16 py-24","children":[["$","div",null,{"aria-hidden":true,"className":"fixed inset-0 -z-10 bg-(image:--gradient-app)"}],["$","main",null,{"className":"flex w-full max-w-(--grid-narrow) flex-col gap-16","children":[["$","div",null,{"className":"flex flex-wrap items-center justify-between gap-12","children":[["$","span",null,{"className":"flex items-center gap-12","children":[["$","span",null,{"aria-hidden":true,"className":"flex size-[30px] shrink-0 items-center justify-center rounded-sm bg-accent text-small-strong text-on-accent","children":"S"}],["$","span",null,{"className":"text-body-strong","children":"Stellas"}]]}],null,["$","$Lc",null,{}]]}],["$","section",null,{"className":"flex min-w-0 flex-col gap-12 rounded-lg p-20 md:p-24 bg-surface shadow-[inset_0_0_0_1px_var(--border-card)]","children":[["$","div",null,{"className":"flex flex-col gap-8","children":["$undefined",["$","h1",null,{"className":"text-h1","children":"This page doesn't exist"}],false,["$","p",null,{"className":"card-description text-body text-secondary","children":"The link may be out of date."}]]}],["$","$Ld",null,{"href":"/plan","className":"inline-flex h-[46px] items-center justify-center gap-8 rounded-button text-center text-body-strong transition-[color,background-color,scale] active:scale-[0.97] btn-primary bg-accent px-20 text-on-accent hover:bg-accent-hover w-full","children":["$undefined","Go to plan"]}]]}]]}]]}],[]]}]}],["$","$Le",null,{}]]}]}]]}],"p":"$@f","v":null,"s":"$10"},"c":"$Q11"},"h":{"r":["$","$1","h",{"children":[null,["$","$L24",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1, viewport-fit=cover"}]]}],["$","$L26",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$27",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Medien und Internet, B1 · Stellas"}],["$","meta","1",{"name":"description","content":"Medien und Internet: a level B1 topic explained with examples and a quiz. German for English speakers."}],["$","meta","2",{"name":"robots","content":"noindex, nofollow"}],["$","link","3",{"rel":"canonical","href":"https://stellasdeutsch-dev.github.io/stellas-demo/en/guide/view/l-209/"}],["$","link","4",{"rel":"alternate","hrefLang":"ru","href":"https://stellasdeutsch-dev.github.io/stellas-demo/guide/view/l-209/"}],["$","link","5",{"rel":"alternate","hrefLang":"en","href":"https://stellasdeutsch-dev.github.io/stellas-demo/en/guide/view/l-209/"}],["$","meta","6",{"property":"og:title","content":"Medien und Internet, B1 · Stellas"}],["$","meta","7",{"property":"og:description","content":"Medien und Internet: a level B1 topic explained with examples and a quiz. German for English speakers."}],["$","meta","8",{"property":"og:url","content":"https://stellasdeutsch-dev.github.io/stellas-demo/en/guide/view/l-209/"}],["$","meta","9",{"property":"og:image","content":"https://stellasdeutsch-dev.github.io/stellas-demo/en/og.png"}],["$","meta","10",{"property":"og:image:width","content":"1200"}],["$","meta","11",{"property":"og:image:height","content":"630"}],["$","meta","12",{"property":"og:image:alt","content":"Stellas"}],"$L28","$L29","$L2a","$L2b","$L2c","$L2d","$L2e","$L2f","$L30","$L31"]}]}],null]}],null]}],"p":"$@32","v":null,"s":"$10"}},"a":"$@33","u":"$@34","b":"cL4Fgd9qwJaHwD63WqEA8"}
-35:I[26441,["$2","$3","$4","$5"],"OutletBoundary"]
-37:I[5634,["$2","$3","$4","$5"],"IconMark"]
-1e:["$","script","script-0",{"src":"/stellas-demo/en/_next/static/chunks/0ze9xb2t81h2h.js","async":true}]
-1f:["$","script","script-1",{"src":"/stellas-demo/en/_next/static/chunks/3umu__pzp3e0y.js","async":true}]
-20:["$","script","script-2",{"src":"/stellas-demo/en/_next/static/chunks/2zx9it8hm3949.js","async":true}]
-21:["$","$L35",null,{"children":["$","$27",null,{"name":"Next.MetadataOutlet","children":"$@36"}]}]
-28:["$","meta","13",{"name":"twitter:card","content":"summary_large_image"}]
-29:["$","meta","14",{"name":"twitter:title","content":"Medien und Internet, B1 · Stellas"}]
-2a:["$","meta","15",{"name":"twitter:description","content":"Medien und Internet: a level B1 topic explained with examples and a quiz. German for English speakers."}]
-2b:["$","meta","16",{"name":"twitter:image","content":"https://stellasdeutsch-dev.github.io/stellas-demo/en/og.png"}]
-2c:["$","meta","17",{"name":"twitter:image:alt","content":"Stellas"}]
-2d:["$","meta","18",{"name":"twitter:image:width","content":"1200"}]
-2e:["$","meta","19",{"name":"twitter:image:height","content":"630"}]
-2f:["$","link","20",{"rel":"icon","href":"/stellas-demo/en/icon.svg"}]
-30:["$","link","21",{"rel":"apple-touch-icon","href":"/stellas-demo/en/apple-touch-icon.png"}]
-31:["$","$L37","22",{}]
+0:{"t":{"t":{"s":"","h":80,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/stellas-demo/en/_next/static/chunks/1-g1bichyt2uf.css","precedence":"next"}],["$","link","1",{"rel":"stylesheet","href":"/stellas-demo/en/_next/static/chunks/1j37cin-qjvdc.css","precedence":"next"}],["$","script","script-0",{"src":"/stellas-demo/en/_next/static/chunks/092e1s40qh5wb.js","async":true}],["$","script","script-1",{"src":"/stellas-demo/en/_next/static/chunks/0a5j132hnxftz.js","async":true}],["$","script","script-2",{"src":"/stellas-demo/en/_next/static/chunks/3h_e6s3_hsl6s.js","async":true}],["$","script","script-3",{"src":"/stellas-demo/en/_next/static/chunks/0nt-bliao0qqa.js","async":true}]],["$","html",null,{"lang":"en","data-brand":"stellas","children":["$","body",null,{"children":[["$","$L6",null,{}],["$","$L7",null,{"children":["$","$L8",null,{"parallelRouterKey":"children","error":"$a","errorStyles":[],"errorScripts":[["$","script","script-0",{"src":"/stellas-demo/en/_next/static/chunks/3zs1iga1tih_5.js","async":true}]],"template":["$","$Lb",null,{}],"notFound":[["$","div",null,{"className":"relative flex min-h-dvh flex-col items-center justify-center gap-16 px-16 py-24","children":[["$","div",null,{"aria-hidden":true,"className":"fixed inset-0 -z-10 bg-(image:--gradient-app)"}],["$","main",null,{"className":"flex w-full max-w-(--grid-narrow) flex-col gap-16","children":[["$","div",null,{"className":"flex flex-wrap items-center justify-between gap-12","children":[["$","span",null,{"className":"flex items-center gap-12","children":[["$","span",null,{"aria-hidden":true,"className":"flex size-[30px] shrink-0 items-center justify-center rounded-sm bg-accent text-small-strong text-on-accent","children":"S"}],["$","span",null,{"className":"text-body-strong","children":"Stellas"}]]}],null,["$","$Lc",null,{}]]}],["$","section",null,{"className":"flex min-w-0 flex-col gap-12 rounded-lg p-20 md:p-24 bg-surface shadow-[inset_0_0_0_1px_var(--border-card)]","children":[["$","div",null,{"className":"flex flex-col gap-8","children":["$undefined",["$","h1",null,{"className":"text-h1","children":"This page doesn't exist"}],false,["$","p",null,{"className":"card-description text-body text-secondary","children":"The link may be out of date."}]]}],["$","$Ld",null,{"href":"/plan","className":"inline-flex h-[46px] items-center justify-center gap-8 rounded-button text-center text-body-strong transition-[color,background-color,scale] active:scale-[0.97] btn-primary bg-accent px-20 text-on-accent hover:bg-accent-hover w-full","children":["$undefined","Go to plan"]}]]}]]}]]}],[]]}]}],["$","$Le",null,{}]]}]}]]}],"p":"$@f","v":null,"s":"$10"},"c":"$Q11"},"h":{"r":["$","$1","h",{"children":[null,["$","$L22",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1, viewport-fit=cover"}]]}],["$","$L24",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$1e",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Medien und Internet, B1 · Stellas"}],["$","meta","1",{"name":"description","content":"Medien und Internet: a level B1 topic explained with examples and a quiz. German for English speakers."}],["$","meta","2",{"name":"robots","content":"noindex, nofollow"}],["$","link","3",{"rel":"canonical","href":"https://stellasdeutsch-dev.github.io/stellas-demo/en/guide/view/l-209/"}],["$","link","4",{"rel":"alternate","hrefLang":"ru","href":"https://stellasdeutsch-dev.github.io/stellas-demo/guide/view/l-209/"}],["$","link","5",{"rel":"alternate","hrefLang":"en","href":"https://stellasdeutsch-dev.github.io/stellas-demo/en/guide/view/l-209/"}],["$","meta","6",{"property":"og:title","content":"Medien und Internet, B1 · Stellas"}],["$","meta","7",{"property":"og:description","content":"Medien und Internet: a level B1 topic explained with examples and a quiz. German for English speakers."}],["$","meta","8",{"property":"og:url","content":"https://stellasdeutsch-dev.github.io/stellas-demo/en/guide/view/l-209/"}],["$","meta","9",{"property":"og:image","content":"https://stellasdeutsch-dev.github.io/stellas-demo/en/og.png"}],["$","meta","10",{"property":"og:image:width","content":"1200"}],["$","meta","11",{"property":"og:image:height","content":"630"}],["$","meta","12",{"property":"og:image:alt","content":"Stellas"}],"$L25","$L26","$L27","$L28","$L29","$L2a","$L2b","$L2c","$L2d","$L2e"]}]}],null]}],null]}],"p":"$@2f","v":null,"s":"$10"}},"a":"$@30","u":"$@31","b":"0y-j3W1v5hYotFlhjOUVq"}
+32:I[5634,["$2","$3","$4","$5"],"IconMark"]
+1f:null
+25:["$","meta","13",{"name":"twitter:card","content":"summary_large_image"}]
+26:["$","meta","14",{"name":"twitter:title","content":"Medien und Internet, B1 · Stellas"}]
+27:["$","meta","15",{"name":"twitter:description","content":"Medien und Internet: a level B1 topic explained with examples and a quiz. German for English speakers."}]
+28:["$","meta","16",{"name":"twitter:image","content":"https://stellasdeutsch-dev.github.io/stellas-demo/en/og.png"}]
+29:["$","meta","17",{"name":"twitter:image:alt","content":"Stellas"}]
+2a:["$","meta","18",{"name":"twitter:image:width","content":"1200"}]
+2b:["$","meta","19",{"name":"twitter:image:height","content":"630"}]
+2c:["$","link","20",{"rel":"icon","href":"/stellas-demo/en/icon.svg"}]
+2d:["$","link","21",{"rel":"apple-touch-icon","href":"/stellas-demo/en/apple-touch-icon.png"}]
+2e:["$","$L32","22",{}]
 10:300
-36:null
-34:true
+31:true
 10:C
-33:0
+30:0
 17:"$undefined"
 15:"$undefined"
 12:"$undefined"
 f:"$undefined"
-32:"$undefined"
-22:"$undefined"
+2f:"$undefined"
+20:"$undefined"

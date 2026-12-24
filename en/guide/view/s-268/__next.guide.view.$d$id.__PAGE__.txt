@@ -1,8 +1,8 @@
 1:"$Sreact.fragment"
 2:"/stellas-demo/en/_next/static/chunks/092e1s40qh5wb.js"
-3:"/stellas-demo/en/_next/static/chunks/2yde96ua88x1g.js"
-4:"/stellas-demo/en/_next/static/chunks/0nt-bliao0qqa.js"
-5:"/stellas-demo/en/_next/static/chunks/42z1qy6sgwff-.js"
+3:"/stellas-demo/en/_next/static/chunks/0a5j132hnxftz.js"
+4:"/stellas-demo/en/_next/static/chunks/3h_e6s3_hsl6s.js"
+5:"/stellas-demo/en/_next/static/chunks/0nt-bliao0qqa.js"
 6:I[32818,["$2","$3","$4","$5"],"TimeTracker"]
 7:I[47168,["$2","$3","$4","$5"],"LiveProvider"]
 8:I[77511,["$2","$3","$4","$5"],"default"]
@@ -12,372 +12,47 @@ b:I[82787,["$2","$3","$4","$5"],"default"]
 c:I[68546,["$2","$3","$4","$5"],"LanguageSwitch"]
 d:I[64482,["$2","$3","$4","$5"],""]
 e:I[45844,["$2","$3","$4","$5"],"SiteSearch"]
-19:"/stellas-demo/en/_next/static/chunks/0ze9xb2t81h2h.js"
+19:"/stellas-demo/en/_next/static/chunks/1yw892uy757xi.js"
 1a:"/stellas-demo/en/_next/static/chunks/3umu__pzp3e0y.js"
 1b:"/stellas-demo/en/_next/static/chunks/2zx9it8hm3949.js"
 1c:I[343,["$2","$3","$4","$5","$19","$1a","$1b"],"GuideView"]
-23:"ViewportBoundary"
+1d:I[26441,["$2","$3","$4","$5"],"OutletBoundary"]
+1e:"$Sreact.suspense"
+21:"ViewportBoundary"
+22:I[26441,["$2","$3","$4","$5"],"$21"]
+23:"MetadataBoundary"
 24:I[26441,["$2","$3","$4","$5"],"$23"]
-25:"MetadataBoundary"
-26:I[26441,["$2","$3","$4","$5"],"$25"]
-27:"$Sreact.suspense"
 :HL["/stellas-demo/en/_next/static/chunks/1-g1bichyt2uf.css","style"]
-:HL["/stellas-demo/en/_next/static/chunks/1tr4hlksj7aod.css","style"]
+:HL["/stellas-demo/en/_next/static/chunks/1j37cin-qjvdc.css","style"]
 10:X
 13:X
 13:C
-1d:T24e3,<p>The <strong>Elternsprechtag</strong> works like speed dating with teachers. You get about ten minutes, a chair in the hallway and one goal: to find out how your child is really doing. Come with two or three questions, and come with these words.</p>
-<h2>Words you need</h2>
-<h3>Grades and work</h3>
-<div class="guide-table" tabindex="0" role="region" aria-label="Table"><table>
-<thead>
-<tr>
-<th>German</th>
-<th>English</th>
-</tr>
-</thead>
-<tbody><tr>
-<td lang="de">der Elternsprechtag, -e</td>
-<td>parent-teacher day</td>
-</tr>
-<tr>
-<td lang="de">der Elternabend, -e</td>
-<td>parents&#39; meeting</td>
-</tr>
-<tr>
-<td lang="de">der Klassenlehrer, -</td>
-<td>homeroom teacher (man)</td>
-</tr>
-<tr>
-<td lang="de">die Klassenlehrerin, -nen</td>
-<td>homeroom teacher (woman)</td>
-</tr>
-<tr>
-<td lang="de">die Note, -n</td>
-<td>grade</td>
-</tr>
-<tr>
-<td lang="de">das Zeugnis, -se</td>
-<td>report card</td>
-</tr>
-<tr>
-<td lang="de">die Hausaufgabe, -n</td>
-<td>homework</td>
-</tr>
-<tr>
-<td lang="de">die Nachhilfe (sg.)</td>
-<td>tutoring</td>
-</tr>
-<tr>
-<td lang="de">die Leistung, -en</td>
-<td>performance</td>
-</tr>
-<tr>
-<td lang="de">mündlich</td>
-<td>oral</td>
-</tr>
-<tr>
-<td lang="de">schriftlich</td>
-<td>written</td>
-</tr>
-</tbody></table></div>
-<h3>How it is going</h3>
-<div class="guide-table" tabindex="0" role="region" aria-label="Table"><table>
-<thead>
-<tr>
-<th>German</th>
-<th>English</th>
-</tr>
-</thead>
-<tbody><tr>
-<td lang="de">die Stärke, -n</td>
-<td>strength</td>
-</tr>
-<tr>
-<td lang="de">die Schwäche, -n</td>
-<td>weakness</td>
-</tr>
-<tr>
-<td lang="de">die Entschuldigung, -en</td>
-<td>note of absence, excuse</td>
-</tr>
-<tr>
-<td lang="de">fleißig</td>
-<td>hardworking</td>
-</tr>
-<tr>
-<td lang="de">unkonzentriert</td>
-<td>unfocused</td>
-</tr>
-<tr>
-<td lang="de">sich verbessern</td>
-<td>to improve</td>
-</tr>
-<tr>
-<td lang="de">stören</td>
-<td>to disturb</td>
-</tr>
-<tr>
-<td lang="de">fehlen</td>
-<td>to be absent</td>
-</tr>
-<tr>
-<td lang="de">helfen (hat geholfen)</td>
-<td>to help</td>
-</tr>
-<tr>
-<td lang="de">versetzt werden</td>
-<td>to move up to the next grade</td>
-</tr>
-</tbody></table></div>
-<h2>What you say</h2>
-<div class="guide-table" tabindex="0" role="region" aria-label="Table"><table>
-<thead>
-<tr>
-<th>German</th>
-<th>English</th>
-</tr>
-</thead>
-<tbody><tr>
-<td lang="de">Ich bin die Mutter von Daniel aus der 5a.</td>
-<td>I&#39;m Daniel&#39;s mother, from class 5a.</td>
-</tr>
-<tr>
-<td lang="de">Wie sind seine Leistungen in Mathe?</td>
-<td>How is he doing in math?</td>
-</tr>
-<tr>
-<td lang="de">Macht er im Unterricht mit?</td>
-<td>Does he participate in class?</td>
-</tr>
-<tr>
-<td lang="de">Er versteht die Texte nicht immer.</td>
-<td>He doesn&#39;t always understand the texts.</td>
-</tr>
-<tr>
-<td lang="de">Braucht er Nachhilfe?</td>
-<td>Does he need tutoring?</td>
-</tr>
-<tr>
-<td lang="de">Wie können wir ihm zu Hause helfen?</td>
-<td>How can we help him at home?</td>
-</tr>
-<tr>
-<td lang="de">Er hat Probleme mit einem Mitschüler.</td>
-<td>He has problems with a classmate.</td>
-</tr>
-<tr>
-<td lang="de">Daniel war krank. Hier ist die Entschuldigung.</td>
-<td>Daniel was sick. Here is the note.</td>
-</tr>
-<tr>
-<td lang="de">Wie kann ich Sie am besten erreichen?</td>
-<td>What&#39;s the best way to reach you?</td>
-</tr>
-</tbody></table></div>
-<h2>What you hear</h2>
-<div class="guide-table" tabindex="0" role="region" aria-label="Table"><table>
-<thead>
-<tr>
-<th>German</th>
-<th>English</th>
-</tr>
-</thead>
-<tbody><tr>
-<td lang="de">Daniel ist fleißig und freundlich.</td>
-<td>Daniel is hardworking and friendly.</td>
-</tr>
-<tr>
-<td lang="de">Mündlich ist er gut, schriftlich hat er Schwierigkeiten.</td>
-<td>He&#39;s good orally, but has difficulties in writing.</td>
-</tr>
-<tr>
-<td lang="de">Er macht seine Hausaufgaben nicht immer.</td>
-<td>He doesn&#39;t always do his homework.</td>
-</tr>
-<tr>
-<td lang="de">Er redet oft mit seinem Nachbarn.</td>
-<td>He often talks to the boy next to him.</td>
-</tr>
-<tr>
-<td lang="de">Die Note ist besser als im letzten Jahr.</td>
-<td>The grade is better than last year.</td>
-</tr>
-<tr>
-<td lang="de">Er sollte jeden Tag ein bisschen lesen.</td>
-<td>He should read a little every day.</td>
-</tr>
-<tr>
-<td lang="de">Melden Sie sich bitte, wenn Sie Fragen haben.</td>
-<td>Please get in touch if you have questions.</td>
-</tr>
-</tbody></table></div>
-<h2>Dialogue</h2>
-<div class="guide-table" tabindex="0" role="region" aria-label="Table"><table>
-<thead>
-<tr>
-<th>German</th>
-<th>English</th>
-</tr>
-</thead>
-<tbody><tr>
-<td lang="de"><strong>Herr Franke:</strong> Guten Tag, Frau Cooper. Setzen Sie sich bitte.</td>
-<td>Hello, Ms. Cooper. Please have a seat.</td>
-</tr>
-<tr>
-<td lang="de"><strong>Frau Cooper:</strong> Guten Tag. Ich möchte wissen, wie es Daniel in der Schule geht.</td>
-<td>Hello. I&#39;d like to know how Daniel is doing at school.</td>
-</tr>
-<tr>
-<td lang="de"><strong>Herr Franke:</strong> Er ist freundlich und hat schon viele Freunde. In Englisch hat er natürlich eine Eins.</td>
-<td>He&#39;s friendly and already has a lot of friends. In English, of course, he has an A.</td>
-</tr>
-<tr>
-<td lang="de"><strong>Frau Cooper:</strong> Das überrascht mich nicht. Und in Mathe?</td>
-<td>That doesn&#39;t surprise me. And in math?</td>
-</tr>
-<tr>
-<td lang="de"><strong>Herr Franke:</strong> Er rechnet gut, aber die Textaufgaben sind schwer für ihn.</td>
-<td>He&#39;s good at calculating, but the word problems are hard for him.</td>
-</tr>
-<tr>
-<td lang="de"><strong>Frau Cooper:</strong> Liegt das an der Sprache?</td>
-<td>Is that because of the language?</td>
-</tr>
-<tr>
-<td lang="de"><strong>Herr Franke:</strong> Ich glaube schon. Er liest langsam und gibt dann auf.</td>
-<td>I think so. He reads slowly and then gives up.</td>
-</tr>
-<tr>
-<td lang="de"><strong>Frau Cooper:</strong> Wie können wir ihm helfen?</td>
-<td>How can we help him?</td>
-</tr>
-<tr>
-<td lang="de"><strong>Herr Franke:</strong> Lesen Sie jeden Abend zehn Minuten mit ihm. Es gibt auch einen Förderkurs am Dienstag.</td>
-<td>Read with him for ten minutes every evening. There&#39;s also a support class on Tuesdays.</td>
-</tr>
-<tr>
-<td lang="de"><strong>Frau Cooper:</strong> Kostet der Kurs etwas?</td>
-<td>Does the class cost anything?</td>
-</tr>
-<tr>
-<td lang="de"><strong>Herr Franke:</strong> Nein, die Schule bietet ihn an. Hier ist das Formular.</td>
-<td>No, the school offers it. Here is the form.</td>
-</tr>
-<tr>
-<td lang="de"><strong>Frau Cooper:</strong> Danke, das hilft uns sehr. Wann sprechen wir wieder?</td>
-<td>Thank you, that helps us a lot. When shall we talk again?</td>
-</tr>
-<tr>
-<td lang="de"><strong>Herr Franke:</strong> Schreiben Sie mir im März eine E-Mail, dann machen wir einen Termin.</td>
-<td>Send me an email in March, and we&#39;ll make an appointment.</td>
-</tr>
-</tbody></table></div>
-<h2>Good to know</h2>
-<ul>
-<li><strong>The scale is upside down.</strong> In Germany <strong>eine Eins</strong> is the best grade and <strong>eine Sechs</strong> the worst. In Switzerland it is the other way around: six is the top. Austria goes from one to five.</li>
-<li><strong>Oral work counts.</strong> In many subjects <strong>die mündliche Mitarbeit</strong> is part of the grade. A quiet child with perfect tests can be surprised by the report card.</li>
-<li><strong>Elternabend and Elternsprechtag differ.</strong> The first is a meeting of all parents, the second is a private talk about your child.</li>
-<li><strong>If your child is sick,</strong> tell the school on the first morning. Ask how they want it: by phone, by app or on paper.</li>
-</ul>
-<h2>Grammar: helfen and friends take the Dativ</h2>
-<p>Most verbs take the Akkusativ. A small group wants the <strong>Dativ</strong>, and a parent needs it daily: <strong>helfen, gefallen, gehören, danken, zuhören, passen</strong>.</p>
-<div class="guide-table" tabindex="0" role="region" aria-label="Table"><table>
-<thead>
-<tr>
-<th>Nominativ</th>
-<th>Dativ</th>
-</tr>
-</thead>
-<tbody><tr>
-<td>er</td>
-<td>Wir helfen <strong>ihm</strong>.</td>
-</tr>
-<tr>
-<td>sie (she)</td>
-<td>Die Schule gefällt <strong>ihr</strong>.</td>
-</tr>
-<tr>
-<td>sie (they)</td>
-<td>Ich danke <strong>ihnen</strong>.</td>
-</tr>
-<tr>
-<td>Sie</td>
-<td>Das Heft gehört <strong>Ihnen</strong>.</td>
-</tr>
-<tr>
-<td>mein Sohn</td>
-<td>Ich helfe <strong>meinem</strong> Sohn.</td>
-</tr>
-<tr>
-<td>meine Tochter</td>
-<td>Ich helfe <strong>meiner</strong> Tochter.</td>
-</tr>
-</tbody></table></div>
-<h2>Practice</h2>
-<p><strong>Fill in the Dativ:</strong></p>
-<ol>
-<li>Daniel hat Probleme in Mathe. Können Sie ___ helfen?</li>
-<li>Unsere Tochter ist neu hier. Die Klasse gefällt ___ sehr.</li>
-<li>Frau Weber, ich danke ___ für das Gespräch.</li>
-<li>Ich helfe ___ Sohn jeden Abend. (mein)</li>
-</ol>
-<p><strong>Good news or bad news? Write gut or schlecht. The school is in Germany.</strong></p>
-<ol start="5">
-<li>Ihre Tochter hat eine Eins in Deutsch.</li>
-<li>Ihr Sohn stört oft den Unterricht.</li>
-<li>Er hat sich in Physik verbessert.</li>
-<li>Sie hat im Zeugnis eine Fünf in Biologie.</li>
-</ol>
-<p><strong>Say it in German:</strong></p>
-<ol start="9">
-<li>Does he need tutoring?</li>
-<li>Does he participate in class?</li>
-</ol>
-<h2>Answers</h2><details><summary>Show answers</summary>
-<ol>
-<li>ihm</li>
-<li>ihr</li>
-<li>Ihnen</li>
-<li>meinem</li>
-<li>gut</li>
-<li>schlecht</li>
-<li>gut</li>
-<li>schlecht</li>
-<li>Braucht er Nachhilfe?</li>
-<li>Macht er im Unterricht mit?</li>
-</ol>
-</details>18:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[["$","$L1c",null,{"id":"s-268","guide":{"title":"Talking to a teacher at school (as a parent)","kind":"lexicon","level":"A2","meta":"Lesson","html":"$1d","materials":[]},"next":{"title":"Family and children","href":"/guide/view/s-269"}}],["$L1e","$L1f","$L20"],"$L21"]}],"p":"$@22","v":null,"s":"$10"}}]]
+18:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[["$","$L1c",null,{"id":"s-268","guide":{"title":"Talking to a teacher at school (as a parent)","kind":"lexicon","level":"A2","meta":"Interactive lesson","url":"https://stellasdeutsch-dev.github.io/stellas-guides/en/school-teacher-talk/","materials":[{"label":"Study notes with exercises and answers","url":"https://stellasdeutsch-dev.github.io/stellas-guides/en/notes/s-268/"}]},"next":{"title":"Family and children","href":"/guide/view/s-269"}}],[["$","script","script-0",{"src":"/stellas-demo/en/_next/static/chunks/1yw892uy757xi.js","async":true}],["$","script","script-1",{"src":"/stellas-demo/en/_next/static/chunks/3umu__pzp3e0y.js","async":true}],["$","script","script-2",{"src":"/stellas-demo/en/_next/static/chunks/2zx9it8hm3949.js","async":true}]],["$","$L1d",null,{"children":["$","$1e",null,{"name":"Next.MetadataOutlet","children":"$@1f"}]}]]}],"p":"$@20","v":null,"s":"$10"}}]]
 16:[["children",{"s":{"n":"id","t":"d","k":"s-268","s":[]},"h":96,"d":{"r":["$","$1","c",{"children":[null,["$","$L8",null,{"parallelRouterKey":"children","template":["$","$Lb",null,{}]}]]}],"p":"$@17","v":"$13","s":"$10"},"c":"$Q18"}]]
 14:[["children",{"s":"view","h":96,"d":{"r":["$","$1","c",{"children":[null,["$","$L8",null,{"parallelRouterKey":"children","template":["$","$Lb",null,{}]}]]}],"p":"$@15","v":"$13","s":"$10"},"c":"$Q16"}]]
 11:[["children",{"s":"guide","h":96,"d":{"r":["$","$1","c",{"children":[null,["$","$L8",null,{"parallelRouterKey":"children","template":["$","$Lb",null,{}]}]]}],"p":"$@12","v":"$13","s":"$10"},"c":"$Q14"}]]
-0:{"t":{"t":{"s":"","h":80,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/stellas-demo/en/_next/static/chunks/1-g1bichyt2uf.css","precedence":"next"}],["$","link","1",{"rel":"stylesheet","href":"/stellas-demo/en/_next/static/chunks/1tr4hlksj7aod.css","precedence":"next"}],["$","script","script-0",{"src":"/stellas-demo/en/_next/static/chunks/092e1s40qh5wb.js","async":true}],["$","script","script-1",{"src":"/stellas-demo/en/_next/static/chunks/2yde96ua88x1g.js","async":true}],["$","script","script-2",{"src":"/stellas-demo/en/_next/static/chunks/0nt-bliao0qqa.js","async":true}],["$","script","script-3",{"src":"/stellas-demo/en/_next/static/chunks/42z1qy6sgwff-.js","async":true}]],["$","html",null,{"lang":"en","data-brand":"stellas","children":["$","body",null,{"children":[["$","$L6",null,{}],["$","$L7",null,{"children":["$","$L8",null,{"parallelRouterKey":"children","error":"$a","errorStyles":[],"errorScripts":[["$","script","script-0",{"src":"/stellas-demo/en/_next/static/chunks/3zs1iga1tih_5.js","async":true}]],"template":["$","$Lb",null,{}],"notFound":[["$","div",null,{"className":"relative flex min-h-dvh flex-col items-center justify-center gap-16 px-16 py-24","children":[["$","div",null,{"aria-hidden":true,"className":"fixed inset-0 -z-10 bg-(image:--gradient-app)"}],["$","main",null,{"className":"flex w-full max-w-(--grid-narrow) flex-col gap-16","children":[["$","div",null,{"className":"flex flex-wrap items-center justify-between gap-12","children":[["$","span",null,{"className":"flex items-center gap-12","children":[["$","span",null,{"aria-hidden":true,"className":"flex size-[30px] shrink-0 items-center justify-center rounded-sm bg-accent text-small-strong text-on-accent","children":"S"}],["$","span",null,{"className":"text-body-strong","children":"Stellas"}]]}],null,["$","$Lc",null,{}]]}],["$","section",null,{"className":"flex min-w-0 flex-col gap-12 rounded-lg p-20 md:p-24 bg-surface shadow-[inset_0_0_0_1px_var(--border-card)]","children":[["$","div",null,{"className":"flex flex-col gap-8","children":["$undefined",["$","h1",null,{"className":"text-h1","children":"This page doesn't exist"}],false,["$","p",null,{"className":"card-description text-body text-secondary","children":"The link may be out of date."}]]}],["$","$Ld",null,{"href":"/plan","className":"inline-flex h-[46px] items-center justify-center gap-8 rounded-button text-center text-body-strong transition-[color,background-color,scale] active:scale-[0.97] btn-primary bg-accent px-20 text-on-accent hover:bg-accent-hover w-full","children":["$undefined","Go to plan"]}]]}]]}]]}],[]]}]}],["$","$Le",null,{}]]}]}]]}],"p":"$@f","v":null,"s":"$10"},"c":"$Q11"},"h":{"r":["$","$1","h",{"children":[null,["$","$L24",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1, viewport-fit=cover"}]]}],["$","$L26",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$27",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Talking to a teacher at school (as a parent), A2 · Stellas"}],["$","meta","1",{"name":"description","content":"Talking to a teacher at school (as a parent): a level A2 topic explained with examples and a quiz. German for English speakers."}],["$","meta","2",{"name":"robots","content":"noindex, nofollow"}],["$","link","3",{"rel":"canonical","href":"https://stellasdeutsch-dev.github.io/stellas-demo/en/guide/view/s-268/"}],["$","link","4",{"rel":"alternate","hrefLang":"ru","href":"https://stellasdeutsch-dev.github.io/stellas-demo/guide/view/s-268/"}],["$","link","5",{"rel":"alternate","hrefLang":"en","href":"https://stellasdeutsch-dev.github.io/stellas-demo/en/guide/view/s-268/"}],["$","meta","6",{"property":"og:title","content":"Talking to a teacher at school (as a parent), A2 · Stellas"}],["$","meta","7",{"property":"og:description","content":"Talking to a teacher at school (as a parent): a level A2 topic explained with examples and a quiz. German for English speakers."}],["$","meta","8",{"property":"og:url","content":"https://stellasdeutsch-dev.github.io/stellas-demo/en/guide/view/s-268/"}],["$","meta","9",{"property":"og:image","content":"https://stellasdeutsch-dev.github.io/stellas-demo/en/og.png"}],["$","meta","10",{"property":"og:image:width","content":"1200"}],"$L28","$L29","$L2a","$L2b","$L2c","$L2d","$L2e","$L2f","$L30","$L31","$L32","$L33"]}]}],null]}],null]}],"p":"$@34","v":null,"s":"$10"}},"a":"$@35","u":"$@36","b":"cL4Fgd9qwJaHwD63WqEA8"}
-37:I[26441,["$2","$3","$4","$5"],"OutletBoundary"]
-39:I[5634,["$2","$3","$4","$5"],"IconMark"]
-1e:["$","script","script-0",{"src":"/stellas-demo/en/_next/static/chunks/0ze9xb2t81h2h.js","async":true}]
-1f:["$","script","script-1",{"src":"/stellas-demo/en/_next/static/chunks/3umu__pzp3e0y.js","async":true}]
-20:["$","script","script-2",{"src":"/stellas-demo/en/_next/static/chunks/2zx9it8hm3949.js","async":true}]
-21:["$","$L37",null,{"children":["$","$27",null,{"name":"Next.MetadataOutlet","children":"$@38"}]}]
-28:["$","meta","11",{"property":"og:image:height","content":"630"}]
-29:["$","meta","12",{"property":"og:image:alt","content":"Stellas"}]
-2a:["$","meta","13",{"name":"twitter:card","content":"summary_large_image"}]
-2b:["$","meta","14",{"name":"twitter:title","content":"Talking to a teacher at school (as a parent), A2 · Stellas"}]
-2c:["$","meta","15",{"name":"twitter:description","content":"Talking to a teacher at school (as a parent): a level A2 topic explained with examples and a quiz. German for English speakers."}]
-2d:["$","meta","16",{"name":"twitter:image","content":"https://stellasdeutsch-dev.github.io/stellas-demo/en/og.png"}]
-2e:["$","meta","17",{"name":"twitter:image:alt","content":"Stellas"}]
-2f:["$","meta","18",{"name":"twitter:image:width","content":"1200"}]
-30:["$","meta","19",{"name":"twitter:image:height","content":"630"}]
-31:["$","link","20",{"rel":"icon","href":"/stellas-demo/en/icon.svg"}]
-32:["$","link","21",{"rel":"apple-touch-icon","href":"/stellas-demo/en/apple-touch-icon.png"}]
-33:["$","$L39","22",{}]
+0:{"t":{"t":{"s":"","h":80,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/stellas-demo/en/_next/static/chunks/1-g1bichyt2uf.css","precedence":"next"}],["$","link","1",{"rel":"stylesheet","href":"/stellas-demo/en/_next/static/chunks/1j37cin-qjvdc.css","precedence":"next"}],["$","script","script-0",{"src":"/stellas-demo/en/_next/static/chunks/092e1s40qh5wb.js","async":true}],["$","script","script-1",{"src":"/stellas-demo/en/_next/static/chunks/0a5j132hnxftz.js","async":true}],["$","script","script-2",{"src":"/stellas-demo/en/_next/static/chunks/3h_e6s3_hsl6s.js","async":true}],["$","script","script-3",{"src":"/stellas-demo/en/_next/static/chunks/0nt-bliao0qqa.js","async":true}]],["$","html",null,{"lang":"en","data-brand":"stellas","children":["$","body",null,{"children":[["$","$L6",null,{}],["$","$L7",null,{"children":["$","$L8",null,{"parallelRouterKey":"children","error":"$a","errorStyles":[],"errorScripts":[["$","script","script-0",{"src":"/stellas-demo/en/_next/static/chunks/3zs1iga1tih_5.js","async":true}]],"template":["$","$Lb",null,{}],"notFound":[["$","div",null,{"className":"relative flex min-h-dvh flex-col items-center justify-center gap-16 px-16 py-24","children":[["$","div",null,{"aria-hidden":true,"className":"fixed inset-0 -z-10 bg-(image:--gradient-app)"}],["$","main",null,{"className":"flex w-full max-w-(--grid-narrow) flex-col gap-16","children":[["$","div",null,{"className":"flex flex-wrap items-center justify-between gap-12","children":[["$","span",null,{"className":"flex items-center gap-12","children":[["$","span",null,{"aria-hidden":true,"className":"flex size-[30px] shrink-0 items-center justify-center rounded-sm bg-accent text-small-strong text-on-accent","children":"S"}],["$","span",null,{"className":"text-body-strong","children":"Stellas"}]]}],null,["$","$Lc",null,{}]]}],["$","section",null,{"className":"flex min-w-0 flex-col gap-12 rounded-lg p-20 md:p-24 bg-surface shadow-[inset_0_0_0_1px_var(--border-card)]","children":[["$","div",null,{"className":"flex flex-col gap-8","children":["$undefined",["$","h1",null,{"className":"text-h1","children":"This page doesn't exist"}],false,["$","p",null,{"className":"card-description text-body text-secondary","children":"The link may be out of date."}]]}],["$","$Ld",null,{"href":"/plan","className":"inline-flex h-[46px] items-center justify-center gap-8 rounded-button text-center text-body-strong transition-[color,background-color,scale] active:scale-[0.97] btn-primary bg-accent px-20 text-on-accent hover:bg-accent-hover w-full","children":["$undefined","Go to plan"]}]]}]]}]]}],[]]}]}],["$","$Le",null,{}]]}]}]]}],"p":"$@f","v":null,"s":"$10"},"c":"$Q11"},"h":{"r":["$","$1","h",{"children":[null,["$","$L22",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1, viewport-fit=cover"}]]}],["$","$L24",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$1e",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Talking to a teacher at school (as a parent), A2 · Stellas"}],["$","meta","1",{"name":"description","content":"Talking to a teacher at school (as a parent): a level A2 topic explained with examples and a quiz. German for English speakers."}],["$","meta","2",{"name":"robots","content":"noindex, nofollow"}],["$","link","3",{"rel":"canonical","href":"https://stellasdeutsch-dev.github.io/stellas-demo/en/guide/view/s-268/"}],["$","link","4",{"rel":"alternate","hrefLang":"ru","href":"https://stellasdeutsch-dev.github.io/stellas-demo/guide/view/s-268/"}],["$","link","5",{"rel":"alternate","hrefLang":"en","href":"https://stellasdeutsch-dev.github.io/stellas-demo/en/guide/view/s-268/"}],["$","meta","6",{"property":"og:title","content":"Talking to a teacher at school (as a parent), A2 · Stellas"}],["$","meta","7",{"property":"og:description","content":"Talking to a teacher at school (as a parent): a level A2 topic explained with examples and a quiz. German for English speakers."}],["$","meta","8",{"property":"og:url","content":"https://stellasdeutsch-dev.github.io/stellas-demo/en/guide/view/s-268/"}],["$","meta","9",{"property":"og:image","content":"https://stellasdeutsch-dev.github.io/stellas-demo/en/og.png"}],["$","meta","10",{"property":"og:image:width","content":"1200"}],"$L25","$L26","$L27","$L28","$L29","$L2a","$L2b","$L2c","$L2d","$L2e","$L2f","$L30"]}]}],null]}],null]}],"p":"$@31","v":null,"s":"$10"}},"a":"$@32","u":"$@33","b":"0y-j3W1v5hYotFlhjOUVq"}
+34:I[5634,["$2","$3","$4","$5"],"IconMark"]
+1f:null
+25:["$","meta","11",{"property":"og:image:height","content":"630"}]
+26:["$","meta","12",{"property":"og:image:alt","content":"Stellas"}]
+27:["$","meta","13",{"name":"twitter:card","content":"summary_large_image"}]
+28:["$","meta","14",{"name":"twitter:title","content":"Talking to a teacher at school (as a parent), A2 · Stellas"}]
+29:["$","meta","15",{"name":"twitter:description","content":"Talking to a teacher at school (as a parent): a level A2 topic explained with examples and a quiz. German for English speakers."}]
+2a:["$","meta","16",{"name":"twitter:image","content":"https://stellasdeutsch-dev.github.io/stellas-demo/en/og.png"}]
+2b:["$","meta","17",{"name":"twitter:image:alt","content":"Stellas"}]
+2c:["$","meta","18",{"name":"twitter:image:width","content":"1200"}]
+2d:["$","meta","19",{"name":"twitter:image:height","content":"630"}]
+2e:["$","link","20",{"rel":"icon","href":"/stellas-demo/en/icon.svg"}]
+2f:["$","link","21",{"rel":"apple-touch-icon","href":"/stellas-demo/en/apple-touch-icon.png"}]
+30:["$","$L34","22",{}]
 10:300
-38:null
-36:true
+33:true
 10:C
-35:0
+32:0
 17:"$undefined"
 15:"$undefined"
 12:"$undefined"
 f:"$undefined"
-34:"$undefined"
-22:"$undefined"
+31:"$undefined"
+20:"$undefined"

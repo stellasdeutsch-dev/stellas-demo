@@ -1,8 +1,8 @@
 1:"$Sreact.fragment"
 2:"/stellas-demo/en/_next/static/chunks/092e1s40qh5wb.js"
-3:"/stellas-demo/en/_next/static/chunks/2yde96ua88x1g.js"
-4:"/stellas-demo/en/_next/static/chunks/0nt-bliao0qqa.js"
-5:"/stellas-demo/en/_next/static/chunks/42z1qy6sgwff-.js"
+3:"/stellas-demo/en/_next/static/chunks/0a5j132hnxftz.js"
+4:"/stellas-demo/en/_next/static/chunks/3h_e6s3_hsl6s.js"
+5:"/stellas-demo/en/_next/static/chunks/0nt-bliao0qqa.js"
 6:I[32818,["$2","$3","$4","$5"],"TimeTracker"]
 7:I[47168,["$2","$3","$4","$5"],"LiveProvider"]
 8:I[77511,["$2","$3","$4","$5"],"default"]
@@ -21,278 +21,21 @@ e:I[45844,["$2","$3","$4","$5"],"SiteSearch"]
 1e:"/stellas-demo/en/_next/static/chunks/2jng3-8iq9ftp.js"
 1f:I[63491,["$2","$3","$4","$5","$1e"],"default"]
 :HL["/stellas-demo/en/_next/static/chunks/1-g1bichyt2uf.css","style"]
-:HL["/stellas-demo/en/_next/static/chunks/1tr4hlksj7aod.css","style"]
+:HL["/stellas-demo/en/_next/static/chunks/1j37cin-qjvdc.css","style"]
 :HC["/",""]
 10:X
-13:[["children",{"s":"__PAGE__","h":512,"d":{"r":["$","$1","c",{"children":["$L14",[["$","script","script-0",{"src":"/stellas-demo/en/_next/static/chunks/0ze9xb2t81h2h.js","async":true,"nonce":"$undefined"}],["$","script","script-1",{"src":"/stellas-demo/en/_next/static/chunks/3umu__pzp3e0y.js","async":true,"nonce":"$undefined"}],["$","script","script-2",{"src":"/stellas-demo/en/_next/static/chunks/2zx9it8hm3949.js","async":true,"nonce":"$undefined"}]],["$","$L15",null,{"children":["$","$16",null,{"name":"Next.MetadataOutlet","children":"$@17"}]}]]}],"p":false,"v":null}}]]
+13:[["children",{"s":"__PAGE__","h":512,"d":{"r":["$","$1","c",{"children":["$L14",[["$","script","script-0",{"src":"/stellas-demo/en/_next/static/chunks/1yw892uy757xi.js","async":true,"nonce":"$undefined"}],["$","script","script-1",{"src":"/stellas-demo/en/_next/static/chunks/3umu__pzp3e0y.js","async":true,"nonce":"$undefined"}],["$","script","script-2",{"src":"/stellas-demo/en/_next/static/chunks/2zx9it8hm3949.js","async":true,"nonce":"$undefined"}]],["$","$L15",null,{"children":["$","$16",null,{"name":"Next.MetadataOutlet","children":"$@17"}]}]]}],"p":false,"v":null}}]]
 12:[["children",{"s":{"n":"id","t":"d","k":"l-193","s":[]},"h":512,"d":{"r":["$","$1","c",{"children":[null,["$","$L8",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$Lb",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":"$10"},"c":"$Q13"}]]
 11:[["children",{"s":"view","h":512,"d":{"r":["$","$1","c",{"children":[null,["$","$L8",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$Lb",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":"$10"},"c":"$Q12"}]]
 f:[["children",{"s":"guide","h":512,"d":{"r":["$","$1","c",{"children":[null,["$","$L8",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$Lb",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":"$10"},"c":"$Q11"}]]
-0:{"P":null,"c":["","guide","view","l-193",""],"q":"","i":false,"t":{"t":{"s":"","h":528,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/stellas-demo/en/_next/static/chunks/1-g1bichyt2uf.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","link","1",{"rel":"stylesheet","href":"/stellas-demo/en/_next/static/chunks/1tr4hlksj7aod.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","script","script-0",{"src":"/stellas-demo/en/_next/static/chunks/092e1s40qh5wb.js","async":true,"nonce":"$undefined"}],["$","script","script-1",{"src":"/stellas-demo/en/_next/static/chunks/2yde96ua88x1g.js","async":true,"nonce":"$undefined"}],["$","script","script-2",{"src":"/stellas-demo/en/_next/static/chunks/0nt-bliao0qqa.js","async":true,"nonce":"$undefined"}],["$","script","script-3",{"src":"/stellas-demo/en/_next/static/chunks/42z1qy6sgwff-.js","async":true,"nonce":"$undefined"}]],["$","html",null,{"lang":"en","data-brand":"stellas","children":["$","body",null,{"children":[["$","$L6",null,{}],["$","$L7",null,{"children":["$","$L8",null,{"parallelRouterKey":"children","error":"$a","errorStyles":[],"errorScripts":[["$","script","script-0",{"src":"/stellas-demo/en/_next/static/chunks/3zs1iga1tih_5.js","async":true,"nonce":"$undefined"}]],"template":["$","$Lb",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[["$","div",null,{"className":"relative flex min-h-dvh flex-col items-center justify-center gap-16 px-16 py-24","children":[["$","div",null,{"aria-hidden":true,"className":"fixed inset-0 -z-10 bg-(image:--gradient-app)"}],["$","main",null,{"className":"flex w-full max-w-(--grid-narrow) flex-col gap-16","children":[["$","div",null,{"className":"flex flex-wrap items-center justify-between gap-12","children":[["$","span",null,{"className":"flex items-center gap-12","children":[["$","span",null,{"aria-hidden":true,"className":"flex size-[30px] shrink-0 items-center justify-center rounded-sm bg-accent text-small-strong text-on-accent","children":"S"}],["$","span",null,{"className":"text-body-strong","children":"Stellas"}]]}],null,["$","$Lc",null,{}]]}],["$","section",null,{"className":"flex min-w-0 flex-col gap-12 rounded-lg p-20 md:p-24 bg-surface shadow-[inset_0_0_0_1px_var(--border-card)]","children":[["$","div",null,{"className":"flex flex-col gap-8","children":["$undefined",["$","h1",null,{"className":"text-h1","children":"This page doesn't exist"}],false,["$","p",null,{"className":"card-description text-body text-secondary","children":"The link may be out of date."}]]}],["$","$Ld",null,{"href":"/plan","className":"inline-flex h-[46px] items-center justify-center gap-8 rounded-button text-center text-body-strong transition-[color,background-color,scale] active:scale-[0.97] btn-primary bg-accent px-20 text-on-accent hover:bg-accent-hover w-full","children":["$undefined","Go to plan"]}]]}]]}]]}],[]],"forbidden":"$undefined","unauthorized":"$undefined"}]}],["$","$Le",null,{}]]}]}]]}],"p":false,"v":null},"c":"$Qf"},"h":{"r":["$","$1","h",{"children":[null,["$","$L19",null,{"children":"$L1a"}],["$","$L1c",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$16",null,{"name":"Next.Metadata","children":"$L1d"}]}],null]}],null]}],"p":false,"v":null}},"m":"$undefined","G":["$1f",[["$","link","0",{"rel":"stylesheet","href":"/stellas-demo/en/_next/static/chunks/1-g1bichyt2uf.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","link","1",{"rel":"stylesheet","href":"/stellas-demo/en/_next/static/chunks/1tr4hlksj7aod.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]]],"S":true,"r":"$undefined","s":"$undefined","a":"$undefined","l":"$undefined","p":"$undefined","d":"$undefined","b":"cL4Fgd9qwJaHwD63WqEA8"}
-20:"/stellas-demo/en/_next/static/chunks/0ze9xb2t81h2h.js"
+0:{"P":null,"c":["","guide","view","l-193",""],"q":"","i":false,"t":{"t":{"s":"","h":528,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/stellas-demo/en/_next/static/chunks/1-g1bichyt2uf.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","link","1",{"rel":"stylesheet","href":"/stellas-demo/en/_next/static/chunks/1j37cin-qjvdc.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","script","script-0",{"src":"/stellas-demo/en/_next/static/chunks/092e1s40qh5wb.js","async":true,"nonce":"$undefined"}],["$","script","script-1",{"src":"/stellas-demo/en/_next/static/chunks/0a5j132hnxftz.js","async":true,"nonce":"$undefined"}],["$","script","script-2",{"src":"/stellas-demo/en/_next/static/chunks/3h_e6s3_hsl6s.js","async":true,"nonce":"$undefined"}],["$","script","script-3",{"src":"/stellas-demo/en/_next/static/chunks/0nt-bliao0qqa.js","async":true,"nonce":"$undefined"}]],["$","html",null,{"lang":"en","data-brand":"stellas","children":["$","body",null,{"children":[["$","$L6",null,{}],["$","$L7",null,{"children":["$","$L8",null,{"parallelRouterKey":"children","error":"$a","errorStyles":[],"errorScripts":[["$","script","script-0",{"src":"/stellas-demo/en/_next/static/chunks/3zs1iga1tih_5.js","async":true,"nonce":"$undefined"}]],"template":["$","$Lb",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[["$","div",null,{"className":"relative flex min-h-dvh flex-col items-center justify-center gap-16 px-16 py-24","children":[["$","div",null,{"aria-hidden":true,"className":"fixed inset-0 -z-10 bg-(image:--gradient-app)"}],["$","main",null,{"className":"flex w-full max-w-(--grid-narrow) flex-col gap-16","children":[["$","div",null,{"className":"flex flex-wrap items-center justify-between gap-12","children":[["$","span",null,{"className":"flex items-center gap-12","children":[["$","span",null,{"aria-hidden":true,"className":"flex size-[30px] shrink-0 items-center justify-center rounded-sm bg-accent text-small-strong text-on-accent","children":"S"}],["$","span",null,{"className":"text-body-strong","children":"Stellas"}]]}],null,["$","$Lc",null,{}]]}],["$","section",null,{"className":"flex min-w-0 flex-col gap-12 rounded-lg p-20 md:p-24 bg-surface shadow-[inset_0_0_0_1px_var(--border-card)]","children":[["$","div",null,{"className":"flex flex-col gap-8","children":["$undefined",["$","h1",null,{"className":"text-h1","children":"This page doesn't exist"}],false,["$","p",null,{"className":"card-description text-body text-secondary","children":"The link may be out of date."}]]}],["$","$Ld",null,{"href":"/plan","className":"inline-flex h-[46px] items-center justify-center gap-8 rounded-button text-center text-body-strong transition-[color,background-color,scale] active:scale-[0.97] btn-primary bg-accent px-20 text-on-accent hover:bg-accent-hover w-full","children":["$undefined","Go to plan"]}]]}]]}]]}],[]],"forbidden":"$undefined","unauthorized":"$undefined"}]}],["$","$Le",null,{}]]}]}]]}],"p":false,"v":null},"c":"$Qf"},"h":{"r":["$","$1","h",{"children":[null,["$","$L19",null,{"children":"$L1a"}],["$","$L1c",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$16",null,{"name":"Next.Metadata","children":"$L1d"}]}],null]}],null]}],"p":false,"v":null}},"m":"$undefined","G":["$1f",[["$","link","0",{"rel":"stylesheet","href":"/stellas-demo/en/_next/static/chunks/1-g1bichyt2uf.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","link","1",{"rel":"stylesheet","href":"/stellas-demo/en/_next/static/chunks/1j37cin-qjvdc.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]]],"S":true,"r":"$undefined","s":"$undefined","a":"$undefined","l":"$undefined","p":"$undefined","d":"$undefined","b":"0y-j3W1v5hYotFlhjOUVq"}
+20:"/stellas-demo/en/_next/static/chunks/1yw892uy757xi.js"
 21:"/stellas-demo/en/_next/static/chunks/3umu__pzp3e0y.js"
 22:"/stellas-demo/en/_next/static/chunks/2zx9it8hm3949.js"
 23:I[343,["$2","$3","$4","$5","$20","$21","$22"],"GuideView"]
 10:C
-24:T210e,<p>German has one word, <strong>Freund</strong>, for the man you play cards with and the man you want to marry. The difference is a small pronoun, and people have blushed over it. This lesson covers friends, partners and family: getting close, falling out and making up.</p>
-<h2>Core words</h2>
-<h3>People</h3>
-<div class="guide-table" tabindex="0" role="region" aria-label="Table"><table>
-<thead>
-<tr>
-<th>German</th>
-<th>English</th>
-</tr>
-</thead>
-<tbody><tr>
-<td lang="de">der Bekannte, -n</td>
-<td>acquaintance (man)</td>
-</tr>
-<tr>
-<td lang="de">die Bekannte, -n</td>
-<td>acquaintance (woman)</td>
-</tr>
-<tr>
-<td lang="de">der Partner, -</td>
-<td>partner</td>
-</tr>
-<tr>
-<td lang="de">das Paar, -e</td>
-<td>couple</td>
-</tr>
-<tr>
-<td lang="de">die Ehe, -n</td>
-<td>marriage</td>
-</tr>
-<tr>
-<td lang="de">der Verwandte, -n</td>
-<td>relative</td>
-</tr>
-<tr>
-<td lang="de">der Single, -s</td>
-<td>single person</td>
-</tr>
-<tr>
-<td lang="de">die Generation, -en</td>
-<td>generation</td>
-</tr>
-<tr>
-<td lang="de">die Patchworkfamilie, -n</td>
-<td>blended family</td>
-</tr>
-</tbody></table></div>
-<h3>Feelings and character</h3>
-<div class="guide-table" tabindex="0" role="region" aria-label="Table"><table>
-<thead>
-<tr>
-<th>German</th>
-<th>English</th>
-</tr>
-</thead>
-<tbody><tr>
-<td lang="de">das Vertrauen (sg.)</td>
-<td>trust</td>
-</tr>
-<tr>
-<td lang="de">die Eifersucht (sg.)</td>
-<td>jealousy</td>
-</tr>
-<tr>
-<td lang="de">die Unterstützung (sg.)</td>
-<td>support</td>
-</tr>
-<tr>
-<td lang="de">das Verständnis (sg.)</td>
-<td>understanding</td>
-</tr>
-<tr>
-<td lang="de">die Nähe (sg.)</td>
-<td>closeness</td>
-</tr>
-<tr>
-<td lang="de">ehrlich</td>
-<td>honest</td>
-</tr>
-<tr>
-<td lang="de">zuverlässig</td>
-<td>reliable</td>
-</tr>
-<tr>
-<td lang="de">treu</td>
-<td>faithful</td>
-</tr>
-<tr>
-<td lang="de">eifersüchtig</td>
-<td>jealous</td>
-</tr>
-<tr>
-<td lang="de">gemeinsam</td>
-<td>shared, together</td>
-</tr>
-</tbody></table></div>
-<h3>Beginnings and endings</h3>
-<div class="guide-table" tabindex="0" role="region" aria-label="Table"><table>
-<thead>
-<tr>
-<th>German</th>
-<th>English</th>
-</tr>
-</thead>
-<tbody><tr>
-<td lang="de">kennenlernen</td>
-<td>to get to know, to meet</td>
-</tr>
-<tr>
-<td lang="de">sich verlieben in</td>
-<td>to fall in love with</td>
-</tr>
-<tr>
-<td lang="de">sich verloben mit</td>
-<td>to get engaged to</td>
-</tr>
-<tr>
-<td lang="de">heiraten</td>
-<td>to marry</td>
-</tr>
-<tr>
-<td lang="de">sich gewöhnen an</td>
-<td>to get used to</td>
-</tr>
-<tr>
-<td lang="de">sich streiten (hat sich gestritten)</td>
-<td>to argue</td>
-</tr>
-<tr>
-<td lang="de">sich versöhnen</td>
-<td>to make up</td>
-</tr>
-<tr>
-<td lang="de">sich trennen von</td>
-<td>to split up with</td>
-</tr>
-<tr>
-<td lang="de">die Scheidung, -en</td>
-<td>divorce</td>
-</tr>
-<tr>
-<td lang="de">verzeihen (hat verziehen)</td>
-<td>to forgive</td>
-</tr>
-</tbody></table></div>
-<h2>Set phrases</h2>
-<div class="guide-table" tabindex="0" role="region" aria-label="Table"><table>
-<thead>
-<tr>
-<th>German</th>
-<th>English</th>
-</tr>
-</thead>
-<tbody><tr>
-<td lang="de">Zeit verbringen: Am Wochenende verbringen wir viel Zeit zusammen.</td>
-<td>to spend time: On weekends we spend a lot of time together.</td>
-</tr>
-<tr>
-<td lang="de">eine Beziehung führen: Sie führen seit zwei Jahren eine Fernbeziehung.</td>
-<td>to have a relationship: They&#39;ve been in a long-distance relationship for two years.</td>
-</tr>
-<tr>
-<td lang="de">sich gut verstehen: Ich verstehe mich gut mit meinen Schwiegereltern.</td>
-<td>to get along well: I get along well with my in-laws.</td>
-</tr>
-<tr>
-<td lang="de">Rücksicht nehmen auf: Bitte nimm Rücksicht auf deine kleine Schwester.</td>
-<td>to be considerate of: Please be considerate of your little sister.</td>
-</tr>
-<tr>
-<td lang="de">eine Familie gründen: Viele möchten erst später eine Familie gründen.</td>
-<td>to start a family: Many want to start a family only later.</td>
-</tr>
-<tr>
-<td lang="de">sich verlassen auf: Auf Jana kann ich mich immer verlassen.</td>
-<td>to rely on: I can always rely on Jana.</td>
-</tr>
-<tr>
-<td lang="de">den Kontakt verlieren: Leider haben wir den Kontakt verloren.</td>
-<td>to lose touch: Unfortunately we lost touch.</td>
-</tr>
-</tbody></table></div>
-<h2>Text</h2>
-<p>Mein Großvater und ich haben früher wenig miteinander gesprochen. Er fand, dass ich zu viel am Handy bin, und ich fand, dass er zu viel meckert. Vor einem Jahr ist er in unsere Nähe gezogen, und meine Mutter hat mich gebeten, ihm einmal pro Woche beim Einkaufen zu helfen.</p>
-<p>Am Anfang war das nur eine Pflicht. Dann haben wir angefangen, danach zusammen Kaffee zu trinken. Er hat mir erzählt, wie er meine Großmutter in einer Tanzschule kennengelernt hat, obwohl er gar nicht tanzen konnte. Ich habe ihm gezeigt, wie man Fotos verschickt. Seitdem bekomme ich jeden Morgen ein Bild von seinem Frühstück.</p>
-<p>Wir streiten uns immer noch manchmal, meistens über Politik. Aber ich weiß jetzt, dass ich mich auf ihn verlassen kann.</p>
-<p><strong>Translation:</strong> My grandfather and I used to talk very little. He thought I was on my phone too much, and I thought he grumbled too much. A year ago he moved close to us, and my mother asked me to help him with the shopping once a week.</p>
-<p>At first it was only a duty. Then we started having coffee together afterward. He told me how he met my grandmother at a dance school, although he couldn&#39;t dance at all. I showed him how to send photos. Since then I&#39;ve been getting a picture of his breakfast every morning.</p>
-<p>We still argue sometimes, mostly about politics. But now I know that I can rely on him.</p>
-<h2>Watch out: friends, love and pronouns</h2>
-<div class="guide-table" tabindex="0" role="region" aria-label="Table"><table>
-<thead>
-<tr>
-<th>German</th>
-<th>What people hear</th>
-</tr>
-</thead>
-<tbody><tr>
-<td lang="de">mein Freund, meine Freundin</td>
-<td>usually: my boyfriend, my girlfriend</td>
-</tr>
-<tr>
-<td lang="de">ein Freund von mir, eine Freundin von mir</td>
-<td>a friend of mine</td>
-</tr>
-<tr>
-<td lang="de">ein Bekannter von mir</td>
-<td>someone I know, no closer</td>
-</tr>
-</tbody></table></div>
-<ul>
-<li><strong>Kennen</strong> is to know, <strong>kennenlernen</strong> is to meet for the first time: Ich habe sie 2019 kennengelernt. Ich kenne sie gut.</li>
-<li><strong>Lieben</strong> is strong. For a friend you say <strong>Ich hab dich lieb</strong>, for coffee <strong>Ich mag Kaffee</strong>.</li>
-<li><strong>Heiraten</strong> takes no preposition: Er heiratet <strong>sie</strong>. After the wedding he is <strong>verheiratet mit</strong> ihr.</li>
-</ul>
-<h2>Talk about it</h2>
-<ol>
-<li>Was ist Ihnen in einer Freundschaft besonders wichtig?</li>
-<li>Wie haben Sie Ihren besten Freund oder Ihre beste Freundin kennengelernt?</li>
-<li>Worüber streitet man in Familien oft?</li>
-<li>Sollten mehrere Generationen zusammen in einem Haus wohnen?</li>
-<li>Kann eine Fernbeziehung funktionieren?</li>
-</ol>
-<p><strong>A model answer to question 1:</strong> Am wichtigsten ist mir Vertrauen. Ich möchte mit einem Freund über alles reden können, auch über Fehler. Außerdem finde ich Zuverlässigkeit wichtig: Wenn wir uns verabreden, soll er auch kommen. Man muss sich aber nicht jeden Tag sehen. Meine beste Freundin wohnt in einer anderen Stadt, und wir verstehen uns trotzdem sehr gut.</p>
-<h2>Practice</h2>
-<p><strong>Fill in the preposition:</strong> auf, in, mit, von, an</p>
-<ol>
-<li>Er hat sich ___ seine Nachbarin verliebt.</li>
-<li>Sie hat sich ___ ihrem Mann getrennt.</li>
-<li>Ich verstehe mich gut ___ meinem Bruder.</li>
-<li>___ dich kann ich mich immer verlassen.</li>
-<li>Wir müssen uns erst ___ das Leben mit einem Baby gewöhnen.</li>
-</ol>
-<p><strong>Choose the right word:</strong></p>
-<ol start="6">
-<li>Ich habe meine Frau im Studium (gekannt / kennengelernt).</li>
-<li>Sie ist seit zehn Jahren (geheiratet / verheiratet).</li>
-<li>Nach dem Streit haben sie sich zum Glück wieder (versöhnt / verlobt).</li>
-</ol>
-<p><strong>Say it in German:</strong></p>
-<ol start="9">
-<li>A friend of mine lives in Vienna. (a woman)</li>
-<li>Unfortunately we lost touch.</li>
-</ol>
-<h2>Answers</h2><details><summary>Show answers</summary>
-<ol>
-<li>in</li>
-<li>von</li>
-<li>mit</li>
-<li>Auf</li>
-<li>an</li>
-<li>kennengelernt</li>
-<li>verheiratet</li>
-<li>versöhnt</li>
-<li>Eine Freundin von mir wohnt in Wien. (lebt is also correct)</li>
-<li>Leider haben wir den Kontakt verloren.</li>
-</ol>
-</details>14:["$","$L23",null,{"id":"l-193","guide":{"title":"Beziehungen & Familie","kind":"lexicon","level":"B1","meta":"Lesson","html":"$24","materials":[{"label":"Video 1: Beziehungen & Familie","url":"https://youtu.be/Bp2SzIQDjC0?si=MDusfDTt3kp6Q6GB"},{"label":"Video 2: Beziehungen & Familie","url":"https://youtu.be/LU-x-GCa9YE?si=fWC0TGgTxfS6DnSa"},{"label":"Video 3: Beziehungen & Familie","url":"https://youtu.be/szljLwxRJco?si=DkEJMhqF6O3tswSb"}]},"next":{"title":"Persönlichkeit & Charakter","href":"/guide/view/l-194"}}]
+14:["$","$L23",null,{"id":"l-193","guide":{"title":"Beziehungen & Familie","kind":"lexicon","level":"B1","meta":"Interactive page and videos","url":"https://stellasdeutsch-dev.github.io/stellas-guides/en/relationships-and-family/","materials":[{"label":"Study notes with exercises and answers","url":"https://stellasdeutsch-dev.github.io/stellas-guides/en/notes/l-193/"},{"label":"Video 1: Beziehungen & Familie","url":"https://youtu.be/Bp2SzIQDjC0?si=MDusfDTt3kp6Q6GB"},{"label":"Video 2: Beziehungen & Familie","url":"https://youtu.be/LU-x-GCa9YE?si=fWC0TGgTxfS6DnSa"},{"label":"Video 3: Beziehungen & Familie","url":"https://youtu.be/szljLwxRJco?si=DkEJMhqF6O3tswSb"}]},"next":{"title":"Persönlichkeit & Charakter","href":"/guide/view/l-194"}}]
 1a:[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1, viewport-fit=cover"}]]
-25:I[5634,["$2","$3","$4","$5"],"IconMark"]
+24:I[5634,["$2","$3","$4","$5"],"IconMark"]
 17:null
-1d:[["$","title","0",{"children":"Beziehungen & Familie, B1 · Stellas"}],["$","meta","1",{"name":"description","content":"Beziehungen & Familie: a level B1 topic explained with examples and a quiz. German for English speakers."}],["$","meta","2",{"name":"robots","content":"noindex, nofollow"}],["$","link","3",{"rel":"canonical","href":"https://stellasdeutsch-dev.github.io/stellas-demo/en/guide/view/l-193/"}],["$","link","4",{"rel":"alternate","hrefLang":"ru","href":"https://stellasdeutsch-dev.github.io/stellas-demo/guide/view/l-193/"}],["$","link","5",{"rel":"alternate","hrefLang":"en","href":"https://stellasdeutsch-dev.github.io/stellas-demo/en/guide/view/l-193/"}],["$","meta","6",{"property":"og:title","content":"Beziehungen & Familie, B1 · Stellas"}],["$","meta","7",{"property":"og:description","content":"Beziehungen & Familie: a level B1 topic explained with examples and a quiz. German for English speakers."}],["$","meta","8",{"property":"og:url","content":"https://stellasdeutsch-dev.github.io/stellas-demo/en/guide/view/l-193/"}],["$","meta","9",{"property":"og:image","content":"https://stellasdeutsch-dev.github.io/stellas-demo/en/og.png"}],["$","meta","10",{"property":"og:image:width","content":"1200"}],["$","meta","11",{"property":"og:image:height","content":"630"}],["$","meta","12",{"property":"og:image:alt","content":"Stellas"}],["$","meta","13",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","14",{"name":"twitter:title","content":"Beziehungen & Familie, B1 · Stellas"}],["$","meta","15",{"name":"twitter:description","content":"Beziehungen & Familie: a level B1 topic explained with examples and a quiz. German for English speakers."}],["$","meta","16",{"name":"twitter:image","content":"https://stellasdeutsch-dev.github.io/stellas-demo/en/og.png"}],["$","meta","17",{"name":"twitter:image:alt","content":"Stellas"}],["$","meta","18",{"name":"twitter:image:width","content":"1200"}],["$","meta","19",{"name":"twitter:image:height","content":"630"}],["$","link","20",{"rel":"icon","href":"/stellas-demo/en/icon.svg"}],["$","link","21",{"rel":"apple-touch-icon","href":"/stellas-demo/en/apple-touch-icon.png"}],["$","$L25","22",{}]]
+1d:[["$","title","0",{"children":"Beziehungen & Familie, B1 · Stellas"}],["$","meta","1",{"name":"description","content":"Beziehungen & Familie: a level B1 topic explained with examples and a quiz. German for English speakers."}],["$","meta","2",{"name":"robots","content":"noindex, nofollow"}],["$","link","3",{"rel":"canonical","href":"https://stellasdeutsch-dev.github.io/stellas-demo/en/guide/view/l-193/"}],["$","link","4",{"rel":"alternate","hrefLang":"ru","href":"https://stellasdeutsch-dev.github.io/stellas-demo/guide/view/l-193/"}],["$","link","5",{"rel":"alternate","hrefLang":"en","href":"https://stellasdeutsch-dev.github.io/stellas-demo/en/guide/view/l-193/"}],["$","meta","6",{"property":"og:title","content":"Beziehungen & Familie, B1 · Stellas"}],["$","meta","7",{"property":"og:description","content":"Beziehungen & Familie: a level B1 topic explained with examples and a quiz. German for English speakers."}],["$","meta","8",{"property":"og:url","content":"https://stellasdeutsch-dev.github.io/stellas-demo/en/guide/view/l-193/"}],["$","meta","9",{"property":"og:image","content":"https://stellasdeutsch-dev.github.io/stellas-demo/en/og.png"}],["$","meta","10",{"property":"og:image:width","content":"1200"}],["$","meta","11",{"property":"og:image:height","content":"630"}],["$","meta","12",{"property":"og:image:alt","content":"Stellas"}],["$","meta","13",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","14",{"name":"twitter:title","content":"Beziehungen & Familie, B1 · Stellas"}],["$","meta","15",{"name":"twitter:description","content":"Beziehungen & Familie: a level B1 topic explained with examples and a quiz. German for English speakers."}],["$","meta","16",{"name":"twitter:image","content":"https://stellasdeutsch-dev.github.io/stellas-demo/en/og.png"}],["$","meta","17",{"name":"twitter:image:alt","content":"Stellas"}],["$","meta","18",{"name":"twitter:image:width","content":"1200"}],["$","meta","19",{"name":"twitter:image:height","content":"630"}],["$","link","20",{"rel":"icon","href":"/stellas-demo/en/icon.svg"}],["$","link","21",{"rel":"apple-touch-icon","href":"/stellas-demo/en/apple-touch-icon.png"}],["$","$L24","22",{}]]

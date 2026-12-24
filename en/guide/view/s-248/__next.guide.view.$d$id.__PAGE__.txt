@@ -1,8 +1,8 @@
 1:"$Sreact.fragment"
 2:"/stellas-demo/en/_next/static/chunks/092e1s40qh5wb.js"
-3:"/stellas-demo/en/_next/static/chunks/2yde96ua88x1g.js"
-4:"/stellas-demo/en/_next/static/chunks/0nt-bliao0qqa.js"
-5:"/stellas-demo/en/_next/static/chunks/42z1qy6sgwff-.js"
+3:"/stellas-demo/en/_next/static/chunks/0a5j132hnxftz.js"
+4:"/stellas-demo/en/_next/static/chunks/3h_e6s3_hsl6s.js"
+5:"/stellas-demo/en/_next/static/chunks/0nt-bliao0qqa.js"
 6:I[32818,["$2","$3","$4","$5"],"TimeTracker"]
 7:I[47168,["$2","$3","$4","$5"],"LiveProvider"]
 8:I[77511,["$2","$3","$4","$5"],"default"]
@@ -12,408 +12,45 @@ b:I[82787,["$2","$3","$4","$5"],"default"]
 c:I[68546,["$2","$3","$4","$5"],"LanguageSwitch"]
 d:I[64482,["$2","$3","$4","$5"],""]
 e:I[45844,["$2","$3","$4","$5"],"SiteSearch"]
-19:"/stellas-demo/en/_next/static/chunks/0ze9xb2t81h2h.js"
+19:"/stellas-demo/en/_next/static/chunks/1yw892uy757xi.js"
 1a:"/stellas-demo/en/_next/static/chunks/3umu__pzp3e0y.js"
 1b:"/stellas-demo/en/_next/static/chunks/2zx9it8hm3949.js"
 1c:I[343,["$2","$3","$4","$5","$19","$1a","$1b"],"GuideView"]
-23:"ViewportBoundary"
+1d:I[26441,["$2","$3","$4","$5"],"OutletBoundary"]
+1e:"$Sreact.suspense"
+21:"ViewportBoundary"
+22:I[26441,["$2","$3","$4","$5"],"$21"]
+23:"MetadataBoundary"
 24:I[26441,["$2","$3","$4","$5"],"$23"]
-25:"MetadataBoundary"
-26:I[26441,["$2","$3","$4","$5"],"$25"]
-27:"$Sreact.suspense"
 :HL["/stellas-demo/en/_next/static/chunks/1-g1bichyt2uf.css","style"]
-:HL["/stellas-demo/en/_next/static/chunks/1tr4hlksj7aod.css","style"]
+:HL["/stellas-demo/en/_next/static/chunks/1j37cin-qjvdc.css","style"]
 10:X
 13:X
 13:C
-1d:T245d,<p>You want to get from here to there by train, and somebody wants to sell you a ticket. It may be a person at the counter or a machine with too many buttons. Both ask the same things: where to, when, one way or round trip, which class.</p>
-<h2>Words you need</h2>
-<h3>The ticket</h3>
-<div class="guide-table" tabindex="0" role="region" aria-label="Table"><table>
-<thead>
-<tr>
-<th>German</th>
-<th>English</th>
-</tr>
-</thead>
-<tbody><tr>
-<td lang="de">das Ticket, -s</td>
-<td>ticket</td>
-</tr>
-<tr>
-<td lang="de">einfach</td>
-<td>one way</td>
-</tr>
-<tr>
-<td lang="de">hin und zurück</td>
-<td>round trip</td>
-</tr>
-<tr>
-<td lang="de">die Klasse, -n</td>
-<td>class</td>
-</tr>
-<tr>
-<td lang="de">die Tageskarte, -n</td>
-<td>day pass</td>
-</tr>
-<tr>
-<td lang="de">die Gruppe, -n</td>
-<td>group</td>
-</tr>
-<tr>
-<td lang="de">der Erwachsene, -n</td>
-<td>adult</td>
-</tr>
-<tr>
-<td lang="de">das Kind, -er</td>
-<td>child</td>
-</tr>
-<tr>
-<td lang="de">die Ermäßigung, -en</td>
-<td>discount</td>
-</tr>
-<tr>
-<td lang="de">die Reservierung, -en</td>
-<td>seat reservation</td>
-</tr>
-</tbody></table></div>
-<h3>Buying it</h3>
-<div class="guide-table" tabindex="0" role="region" aria-label="Table"><table>
-<thead>
-<tr>
-<th>German</th>
-<th>English</th>
-</tr>
-</thead>
-<tbody><tr>
-<td lang="de">der Schalter, -</td>
-<td>counter, ticket window</td>
-</tr>
-<tr>
-<td lang="de">der Automat, -en</td>
-<td>machine</td>
-</tr>
-<tr>
-<td lang="de">der Zug, Züge</td>
-<td>train</td>
-</tr>
-<tr>
-<td lang="de">die Abfahrt, -en</td>
-<td>departure</td>
-</tr>
-<tr>
-<td lang="de">die Ankunft, Ankünfte</td>
-<td>arrival</td>
-</tr>
-<tr>
-<td lang="de">der Fensterplatz, -plätze</td>
-<td>window seat</td>
-</tr>
-<tr>
-<td lang="de">der Preis, -e</td>
-<td>price</td>
-</tr>
-<tr>
-<td lang="de">bar</td>
-<td>in cash</td>
-</tr>
-<tr>
-<td lang="de">die Karte, -n</td>
-<td>card</td>
-</tr>
-<tr>
-<td lang="de">kaufen</td>
-<td>to buy</td>
-</tr>
-<tr>
-<td lang="de">kosten</td>
-<td>to cost</td>
-</tr>
-<tr>
-<td lang="de">drücken</td>
-<td>to press</td>
-</tr>
-</tbody></table></div>
-<h2>What you say</h2>
-<div class="guide-table" tabindex="0" role="region" aria-label="Table"><table>
-<thead>
-<tr>
-<th>German</th>
-<th>English</th>
-</tr>
-</thead>
-<tbody><tr>
-<td lang="de">Ich möchte ein Ticket nach Dresden kaufen.</td>
-<td>I&#39;d like to buy a ticket to Dresden.</td>
-</tr>
-<tr>
-<td lang="de">Einmal nach Köln, bitte.</td>
-<td>One to Cologne, please.</td>
-</tr>
-<tr>
-<td lang="de">Zwei Erwachsene und ein Kind.</td>
-<td>Two adults and one child.</td>
-</tr>
-<tr>
-<td lang="de">Hin und zurück, bitte.</td>
-<td>Round trip, please.</td>
-</tr>
-<tr>
-<td lang="de">Ich möchte morgen früh fahren.</td>
-<td>I&#39;d like to go tomorrow morning.</td>
-</tr>
-<tr>
-<td lang="de">Was kostet das?</td>
-<td>How much is that?</td>
-</tr>
-<tr>
-<td lang="de">Gibt es ein Ticket für Gruppen?</td>
-<td>Is there a ticket for groups?</td>
-</tr>
-<tr>
-<td lang="de">Ich möchte einen Platz am Fenster reservieren.</td>
-<td>I&#39;d like to reserve a window seat.</td>
-</tr>
-<tr>
-<td lang="de">Kann ich mit Karte bezahlen?</td>
-<td>Can I pay by card?</td>
-</tr>
-<tr>
-<td lang="de">Der Automat nimmt mein Geld nicht.</td>
-<td>The machine won&#39;t take my money.</td>
-</tr>
-</tbody></table></div>
-<h2>What you hear</h2>
-<div class="guide-table" tabindex="0" role="region" aria-label="Table"><table>
-<thead>
-<tr>
-<th>German</th>
-<th>English</th>
-</tr>
-</thead>
-<tbody><tr>
-<td lang="de">Wohin möchten Sie fahren?</td>
-<td>Where would you like to go?</td>
-</tr>
-<tr>
-<td lang="de">Einfach oder hin und zurück?</td>
-<td>One way or round trip?</td>
-</tr>
-<tr>
-<td lang="de">Wann möchten Sie fahren?</td>
-<td>When would you like to go?</td>
-</tr>
-<tr>
-<td lang="de">Erste oder zweite Klasse?</td>
-<td>First or second class?</td>
-</tr>
-<tr>
-<td lang="de">Haben Sie eine BahnCard?</td>
-<td>Do you have a BahnCard?</td>
-</tr>
-<tr>
-<td lang="de">Mit diesem Ticket können Sie nur diesen Zug nehmen.</td>
-<td>With this ticket you can only take this train.</td>
-</tr>
-<tr>
-<td lang="de">Zahlen Sie bar oder mit Karte?</td>
-<td>Are you paying cash or by card?</td>
-</tr>
-</tbody></table></div>
-<h2>Dialogue</h2>
-<div class="guide-table" tabindex="0" role="region" aria-label="Table"><table>
-<thead>
-<tr>
-<th>German</th>
-<th>English</th>
-</tr>
-</thead>
-<tbody><tr>
-<td lang="de"><strong>Verkäufer:</strong> Guten Tag! Wohin möchten Sie fahren?</td>
-<td>Hello! Where would you like to go?</td>
-</tr>
-<tr>
-<td lang="de"><strong>Priya:</strong> Nach Hamburg, bitte.</td>
-<td>To Hamburg, please.</td>
-</tr>
-<tr>
-<td lang="de"><strong>Verkäufer:</strong> Wann möchten Sie fahren?</td>
-<td>When would you like to go?</td>
-</tr>
-<tr>
-<td lang="de"><strong>Priya:</strong> Am Freitag, am Nachmittag.</td>
-<td>On Friday, in the afternoon.</td>
-</tr>
-<tr>
-<td lang="de"><strong>Verkäufer:</strong> Einfach oder hin und zurück?</td>
-<td>One way or round trip?</td>
-</tr>
-<tr>
-<td lang="de"><strong>Priya:</strong> Hin und zurück. Ich komme am Sonntag zurück.</td>
-<td>Round trip. I&#39;m coming back on Sunday.</td>
-</tr>
-<tr>
-<td lang="de"><strong>Verkäufer:</strong> Für eine Person?</td>
-<td>For one person?</td>
-</tr>
-<tr>
-<td lang="de"><strong>Priya:</strong> Nein, für zwei Erwachsene.</td>
-<td>No, for two adults.</td>
-</tr>
-<tr>
-<td lang="de"><strong>Verkäufer:</strong> Haben Sie eine BahnCard?</td>
-<td>Do you have a BahnCard?</td>
-</tr>
-<tr>
-<td lang="de"><strong>Priya:</strong> Nein, leider nicht.</td>
-<td>No, unfortunately not.</td>
-</tr>
-<tr>
-<td lang="de"><strong>Verkäufer:</strong> Es gibt einen Zug um 14 Uhr 10. Er ist günstig, aber Sie können dann nur diesen Zug nehmen.</td>
-<td>There&#39;s a train at 2:10 p.m. It&#39;s a good price, but then you can only take that train.</td>
-</tr>
-<tr>
-<td lang="de"><strong>Priya:</strong> Das ist in Ordnung. Ich möchte auch zwei Plätze reservieren.</td>
-<td>That&#39;s fine. I&#39;d like to reserve two seats too.</td>
-</tr>
-<tr>
-<td lang="de"><strong>Verkäufer:</strong> Gern. Zahlen Sie bar oder mit Karte?</td>
-<td>Sure. Are you paying cash or by card?</td>
-</tr>
-<tr>
-<td lang="de"><strong>Priya:</strong> Mit Karte, bitte.</td>
-<td>By card, please.</td>
-</tr>
-<tr>
-<td lang="de"><strong>Verkäufer:</strong> So, hier sind Ihre Tickets. Gute Reise!</td>
-<td>There, here are your tickets. Have a good trip!</td>
-</tr>
-</tbody></table></div>
-<h2>Good to know</h2>
-<ul>
-<li><strong>Fahrkarte, Fahrschein, Ticket:</strong> all three mean the same thing. Ticket is the shortest, and everyone understands it.</li>
-<li><strong>The cheapest long-distance tickets usually tie you to one train.</strong> The word is <strong>Zugbindung</strong>. The flexible ticket costs more and lets you change your mind.</li>
-<li><strong>A seat is extra.</strong> In German long-distance trains, a normal second-class ticket does not include a reserved seat. The display above or beside the seat shows if it is taken.</li>
-<li><strong>The Deutschlandticket</strong> is a monthly subscription for local and regional transport in all of Germany. It does not cover ICE and IC trains in general. Check the current price and rules.</li>
-<li><strong>24-hour clock.</strong> Timetables say 14:10, never 2:10 p.m.</li>
-</ul>
-<h2>Grammar: möchte, and the second verb at the end</h2>
-<p>After <strong>möchte</strong> and <strong>können</strong>, the second verb goes to the end in its basic form. Everything else sits in between.</p>
-<div class="guide-table" tabindex="0" role="region" aria-label="Table"><table>
-<thead>
-<tr>
-<th>Start</th>
-<th>Modal verb</th>
-<th>Middle</th>
-<th>End</th>
-</tr>
-</thead>
-<tbody><tr>
-<td>Ich</td>
-<td>möchte</td>
-<td>ein Ticket</td>
-<td>kaufen.</td>
-</tr>
-<tr>
-<td>Wir</td>
-<td>möchten</td>
-<td>am Freitag</td>
-<td>fahren.</td>
-</tr>
-<tr>
-<td>Sie</td>
-<td>können</td>
-<td>hier mit Karte</td>
-<td>bezahlen.</td>
-</tr>
-</tbody></table></div>
-<p>If the meaning is clear, you can drop the last verb: Ich möchte ein Ticket nach Bonn.</p>
-<h2>Practice</h2>
-<p><strong>Put the words in order.</strong> Start with Ich, Wir or Kann.</p>
-<ol>
-<li>nach Berlin / Ich / fahren / möchte</li>
-<li>zwei Tickets / möchten / Wir / kaufen</li>
-<li>bezahlen / Kann / mit Karte / ich</li>
-<li>einen Platz / möchte / reservieren / Ich</li>
-</ol>
-<p><strong>Match the reply.</strong> Write the letter.</p>
-<ol start="5">
-<li>Einfach oder hin und zurück?</li>
-<li>Wohin möchten Sie fahren?</li>
-<li>Für wie viele Personen?</li>
-<li>Zahlen Sie bar?</li>
-</ol>
-<div class="guide-table" tabindex="0" role="region" aria-label="Table"><table>
-<thead>
-<tr>
-<th>Letter</th>
-<th>Reply</th>
-</tr>
-</thead>
-<tbody><tr>
-<td>a</td>
-<td>Für einen Erwachsenen und zwei Kinder.</td>
-</tr>
-<tr>
-<td>b</td>
-<td>Nein, mit Karte.</td>
-</tr>
-<tr>
-<td>c</td>
-<td>Einfach, bitte. Ich bleibe dort.</td>
-</tr>
-<tr>
-<td>d</td>
-<td>Nach Stuttgart, bitte.</td>
-</tr>
-</tbody></table></div>
-<p><strong>Say it in German:</strong></p>
-<ol start="9">
-<li>Round trip, please.</li>
-<li>How much is that?</li>
-</ol>
-<h2>Answers</h2><details><summary>Show answers</summary>
-<ol>
-<li>Ich möchte nach Berlin fahren.</li>
-<li>Wir möchten zwei Tickets kaufen.</li>
-<li>Kann ich mit Karte bezahlen?</li>
-<li>Ich möchte einen Platz reservieren.</li>
-<li>c</li>
-<li>d</li>
-<li>a</li>
-<li>b</li>
-<li>Hin und zurück, bitte.</li>
-<li>Was kostet das?</li>
-</ol>
-</details>18:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[["$","$L1c",null,{"id":"s-248","guide":{"title":"Buying a ticket","kind":"lexicon","level":"A1","meta":"Lesson","html":"$1d","materials":[]},"next":{"title":"Transportation and the city","href":"/guide/view/s-249"}}],["$L1e","$L1f","$L20"],"$L21"]}],"p":"$@22","v":null,"s":"$10"}}]]
+18:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[["$","$L1c",null,{"id":"s-248","guide":{"title":"Buying a ticket","kind":"lexicon","level":"A1","meta":"Interactive lesson","url":"https://stellasdeutsch-dev.github.io/stellas-guides/en/buying-a-ticket/","materials":[{"label":"Study notes with exercises and answers","url":"https://stellasdeutsch-dev.github.io/stellas-guides/en/notes/s-248/"}]},"next":{"title":"Transportation and the city","href":"/guide/view/s-249"}}],[["$","script","script-0",{"src":"/stellas-demo/en/_next/static/chunks/1yw892uy757xi.js","async":true}],["$","script","script-1",{"src":"/stellas-demo/en/_next/static/chunks/3umu__pzp3e0y.js","async":true}],["$","script","script-2",{"src":"/stellas-demo/en/_next/static/chunks/2zx9it8hm3949.js","async":true}]],["$","$L1d",null,{"children":["$","$1e",null,{"name":"Next.MetadataOutlet","children":"$@1f"}]}]]}],"p":"$@20","v":null,"s":"$10"}}]]
 16:[["children",{"s":{"n":"id","t":"d","k":"s-248","s":[]},"h":96,"d":{"r":["$","$1","c",{"children":[null,["$","$L8",null,{"parallelRouterKey":"children","template":["$","$Lb",null,{}]}]]}],"p":"$@17","v":"$13","s":"$10"},"c":"$Q18"}]]
 14:[["children",{"s":"view","h":96,"d":{"r":["$","$1","c",{"children":[null,["$","$L8",null,{"parallelRouterKey":"children","template":["$","$Lb",null,{}]}]]}],"p":"$@15","v":"$13","s":"$10"},"c":"$Q16"}]]
 11:[["children",{"s":"guide","h":96,"d":{"r":["$","$1","c",{"children":[null,["$","$L8",null,{"parallelRouterKey":"children","template":["$","$Lb",null,{}]}]]}],"p":"$@12","v":"$13","s":"$10"},"c":"$Q14"}]]
-0:{"t":{"t":{"s":"","h":80,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/stellas-demo/en/_next/static/chunks/1-g1bichyt2uf.css","precedence":"next"}],["$","link","1",{"rel":"stylesheet","href":"/stellas-demo/en/_next/static/chunks/1tr4hlksj7aod.css","precedence":"next"}],["$","script","script-0",{"src":"/stellas-demo/en/_next/static/chunks/092e1s40qh5wb.js","async":true}],["$","script","script-1",{"src":"/stellas-demo/en/_next/static/chunks/2yde96ua88x1g.js","async":true}],["$","script","script-2",{"src":"/stellas-demo/en/_next/static/chunks/0nt-bliao0qqa.js","async":true}],["$","script","script-3",{"src":"/stellas-demo/en/_next/static/chunks/42z1qy6sgwff-.js","async":true}]],["$","html",null,{"lang":"en","data-brand":"stellas","children":["$","body",null,{"children":[["$","$L6",null,{}],["$","$L7",null,{"children":["$","$L8",null,{"parallelRouterKey":"children","error":"$a","errorStyles":[],"errorScripts":[["$","script","script-0",{"src":"/stellas-demo/en/_next/static/chunks/3zs1iga1tih_5.js","async":true}]],"template":["$","$Lb",null,{}],"notFound":[["$","div",null,{"className":"relative flex min-h-dvh flex-col items-center justify-center gap-16 px-16 py-24","children":[["$","div",null,{"aria-hidden":true,"className":"fixed inset-0 -z-10 bg-(image:--gradient-app)"}],["$","main",null,{"className":"flex w-full max-w-(--grid-narrow) flex-col gap-16","children":[["$","div",null,{"className":"flex flex-wrap items-center justify-between gap-12","children":[["$","span",null,{"className":"flex items-center gap-12","children":[["$","span",null,{"aria-hidden":true,"className":"flex size-[30px] shrink-0 items-center justify-center rounded-sm bg-accent text-small-strong text-on-accent","children":"S"}],["$","span",null,{"className":"text-body-strong","children":"Stellas"}]]}],null,["$","$Lc",null,{}]]}],["$","section",null,{"className":"flex min-w-0 flex-col gap-12 rounded-lg p-20 md:p-24 bg-surface shadow-[inset_0_0_0_1px_var(--border-card)]","children":[["$","div",null,{"className":"flex flex-col gap-8","children":["$undefined",["$","h1",null,{"className":"text-h1","children":"This page doesn't exist"}],false,["$","p",null,{"className":"card-description text-body text-secondary","children":"The link may be out of date."}]]}],["$","$Ld",null,{"href":"/plan","className":"inline-flex h-[46px] items-center justify-center gap-8 rounded-button text-center text-body-strong transition-[color,background-color,scale] active:scale-[0.97] btn-primary bg-accent px-20 text-on-accent hover:bg-accent-hover w-full","children":["$undefined","Go to plan"]}]]}]]}]]}],[]]}]}],["$","$Le",null,{}]]}]}]]}],"p":"$@f","v":null,"s":"$10"},"c":"$Q11"},"h":{"r":["$","$1","h",{"children":[null,["$","$L24",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1, viewport-fit=cover"}]]}],["$","$L26",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$27",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Buying a ticket, A1 · Stellas"}],["$","meta","1",{"name":"description","content":"Buying a ticket: a level A1 topic explained with examples and a quiz. German for English speakers."}],["$","meta","2",{"name":"robots","content":"noindex, nofollow"}],["$","link","3",{"rel":"canonical","href":"https://stellasdeutsch-dev.github.io/stellas-demo/en/guide/view/s-248/"}],["$","link","4",{"rel":"alternate","hrefLang":"ru","href":"https://stellasdeutsch-dev.github.io/stellas-demo/guide/view/s-248/"}],["$","link","5",{"rel":"alternate","hrefLang":"en","href":"https://stellasdeutsch-dev.github.io/stellas-demo/en/guide/view/s-248/"}],["$","meta","6",{"property":"og:title","content":"Buying a ticket, A1 · Stellas"}],["$","meta","7",{"property":"og:description","content":"Buying a ticket: a level A1 topic explained with examples and a quiz. German for English speakers."}],["$","meta","8",{"property":"og:url","content":"https://stellasdeutsch-dev.github.io/stellas-demo/en/guide/view/s-248/"}],["$","meta","9",{"property":"og:image","content":"https://stellasdeutsch-dev.github.io/stellas-demo/en/og.png"}],["$","meta","10",{"property":"og:image:width","content":"1200"}],["$","meta","11",{"property":"og:image:height","content":"630"}],["$","meta","12",{"property":"og:image:alt","content":"Stellas"}],"$L28","$L29","$L2a","$L2b","$L2c","$L2d","$L2e","$L2f","$L30","$L31"]}]}],null]}],null]}],"p":"$@32","v":null,"s":"$10"}},"a":"$@33","u":"$@34","b":"cL4Fgd9qwJaHwD63WqEA8"}
-35:I[26441,["$2","$3","$4","$5"],"OutletBoundary"]
-37:I[5634,["$2","$3","$4","$5"],"IconMark"]
-1e:["$","script","script-0",{"src":"/stellas-demo/en/_next/static/chunks/0ze9xb2t81h2h.js","async":true}]
-1f:["$","script","script-1",{"src":"/stellas-demo/en/_next/static/chunks/3umu__pzp3e0y.js","async":true}]
-20:["$","script","script-2",{"src":"/stellas-demo/en/_next/static/chunks/2zx9it8hm3949.js","async":true}]
-21:["$","$L35",null,{"children":["$","$27",null,{"name":"Next.MetadataOutlet","children":"$@36"}]}]
-28:["$","meta","13",{"name":"twitter:card","content":"summary_large_image"}]
-29:["$","meta","14",{"name":"twitter:title","content":"Buying a ticket, A1 · Stellas"}]
-2a:["$","meta","15",{"name":"twitter:description","content":"Buying a ticket: a level A1 topic explained with examples and a quiz. German for English speakers."}]
-2b:["$","meta","16",{"name":"twitter:image","content":"https://stellasdeutsch-dev.github.io/stellas-demo/en/og.png"}]
-2c:["$","meta","17",{"name":"twitter:image:alt","content":"Stellas"}]
-2d:["$","meta","18",{"name":"twitter:image:width","content":"1200"}]
-2e:["$","meta","19",{"name":"twitter:image:height","content":"630"}]
-2f:["$","link","20",{"rel":"icon","href":"/stellas-demo/en/icon.svg"}]
-30:["$","link","21",{"rel":"apple-touch-icon","href":"/stellas-demo/en/apple-touch-icon.png"}]
-31:["$","$L37","22",{}]
+0:{"t":{"t":{"s":"","h":80,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/stellas-demo/en/_next/static/chunks/1-g1bichyt2uf.css","precedence":"next"}],["$","link","1",{"rel":"stylesheet","href":"/stellas-demo/en/_next/static/chunks/1j37cin-qjvdc.css","precedence":"next"}],["$","script","script-0",{"src":"/stellas-demo/en/_next/static/chunks/092e1s40qh5wb.js","async":true}],["$","script","script-1",{"src":"/stellas-demo/en/_next/static/chunks/0a5j132hnxftz.js","async":true}],["$","script","script-2",{"src":"/stellas-demo/en/_next/static/chunks/3h_e6s3_hsl6s.js","async":true}],["$","script","script-3",{"src":"/stellas-demo/en/_next/static/chunks/0nt-bliao0qqa.js","async":true}]],["$","html",null,{"lang":"en","data-brand":"stellas","children":["$","body",null,{"children":[["$","$L6",null,{}],["$","$L7",null,{"children":["$","$L8",null,{"parallelRouterKey":"children","error":"$a","errorStyles":[],"errorScripts":[["$","script","script-0",{"src":"/stellas-demo/en/_next/static/chunks/3zs1iga1tih_5.js","async":true}]],"template":["$","$Lb",null,{}],"notFound":[["$","div",null,{"className":"relative flex min-h-dvh flex-col items-center justify-center gap-16 px-16 py-24","children":[["$","div",null,{"aria-hidden":true,"className":"fixed inset-0 -z-10 bg-(image:--gradient-app)"}],["$","main",null,{"className":"flex w-full max-w-(--grid-narrow) flex-col gap-16","children":[["$","div",null,{"className":"flex flex-wrap items-center justify-between gap-12","children":[["$","span",null,{"className":"flex items-center gap-12","children":[["$","span",null,{"aria-hidden":true,"className":"flex size-[30px] shrink-0 items-center justify-center rounded-sm bg-accent text-small-strong text-on-accent","children":"S"}],["$","span",null,{"className":"text-body-strong","children":"Stellas"}]]}],null,["$","$Lc",null,{}]]}],["$","section",null,{"className":"flex min-w-0 flex-col gap-12 rounded-lg p-20 md:p-24 bg-surface shadow-[inset_0_0_0_1px_var(--border-card)]","children":[["$","div",null,{"className":"flex flex-col gap-8","children":["$undefined",["$","h1",null,{"className":"text-h1","children":"This page doesn't exist"}],false,["$","p",null,{"className":"card-description text-body text-secondary","children":"The link may be out of date."}]]}],["$","$Ld",null,{"href":"/plan","className":"inline-flex h-[46px] items-center justify-center gap-8 rounded-button text-center text-body-strong transition-[color,background-color,scale] active:scale-[0.97] btn-primary bg-accent px-20 text-on-accent hover:bg-accent-hover w-full","children":["$undefined","Go to plan"]}]]}]]}]]}],[]]}]}],["$","$Le",null,{}]]}]}]]}],"p":"$@f","v":null,"s":"$10"},"c":"$Q11"},"h":{"r":["$","$1","h",{"children":[null,["$","$L22",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1, viewport-fit=cover"}]]}],["$","$L24",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$1e",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Buying a ticket, A1 · Stellas"}],["$","meta","1",{"name":"description","content":"Buying a ticket: a level A1 topic explained with examples and a quiz. German for English speakers."}],["$","meta","2",{"name":"robots","content":"noindex, nofollow"}],["$","link","3",{"rel":"canonical","href":"https://stellasdeutsch-dev.github.io/stellas-demo/en/guide/view/s-248/"}],["$","link","4",{"rel":"alternate","hrefLang":"ru","href":"https://stellasdeutsch-dev.github.io/stellas-demo/guide/view/s-248/"}],["$","link","5",{"rel":"alternate","hrefLang":"en","href":"https://stellasdeutsch-dev.github.io/stellas-demo/en/guide/view/s-248/"}],["$","meta","6",{"property":"og:title","content":"Buying a ticket, A1 · Stellas"}],["$","meta","7",{"property":"og:description","content":"Buying a ticket: a level A1 topic explained with examples and a quiz. German for English speakers."}],["$","meta","8",{"property":"og:url","content":"https://stellasdeutsch-dev.github.io/stellas-demo/en/guide/view/s-248/"}],["$","meta","9",{"property":"og:image","content":"https://stellasdeutsch-dev.github.io/stellas-demo/en/og.png"}],["$","meta","10",{"property":"og:image:width","content":"1200"}],["$","meta","11",{"property":"og:image:height","content":"630"}],["$","meta","12",{"property":"og:image:alt","content":"Stellas"}],"$L25","$L26","$L27","$L28","$L29","$L2a","$L2b","$L2c","$L2d","$L2e"]}]}],null]}],null]}],"p":"$@2f","v":null,"s":"$10"}},"a":"$@30","u":"$@31","b":"0y-j3W1v5hYotFlhjOUVq"}
+32:I[5634,["$2","$3","$4","$5"],"IconMark"]
+1f:null
+25:["$","meta","13",{"name":"twitter:card","content":"summary_large_image"}]
+26:["$","meta","14",{"name":"twitter:title","content":"Buying a ticket, A1 · Stellas"}]
+27:["$","meta","15",{"name":"twitter:description","content":"Buying a ticket: a level A1 topic explained with examples and a quiz. German for English speakers."}]
+28:["$","meta","16",{"name":"twitter:image","content":"https://stellasdeutsch-dev.github.io/stellas-demo/en/og.png"}]
+29:["$","meta","17",{"name":"twitter:image:alt","content":"Stellas"}]
+2a:["$","meta","18",{"name":"twitter:image:width","content":"1200"}]
+2b:["$","meta","19",{"name":"twitter:image:height","content":"630"}]
+2c:["$","link","20",{"rel":"icon","href":"/stellas-demo/en/icon.svg"}]
+2d:["$","link","21",{"rel":"apple-touch-icon","href":"/stellas-demo/en/apple-touch-icon.png"}]
+2e:["$","$L32","22",{}]
 10:300
-36:null
-34:true
+31:true
 10:C
-33:0
+30:0
 17:"$undefined"
 15:"$undefined"
 12:"$undefined"
 f:"$undefined"
-32:"$undefined"
-22:"$undefined"
+2f:"$undefined"
+20:"$undefined"

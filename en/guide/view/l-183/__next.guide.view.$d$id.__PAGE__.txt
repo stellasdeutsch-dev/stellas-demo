@@ -1,8 +1,8 @@
 1:"$Sreact.fragment"
 2:"/stellas-demo/en/_next/static/chunks/092e1s40qh5wb.js"
-3:"/stellas-demo/en/_next/static/chunks/2yde96ua88x1g.js"
-4:"/stellas-demo/en/_next/static/chunks/0nt-bliao0qqa.js"
-5:"/stellas-demo/en/_next/static/chunks/42z1qy6sgwff-.js"
+3:"/stellas-demo/en/_next/static/chunks/0a5j132hnxftz.js"
+4:"/stellas-demo/en/_next/static/chunks/3h_e6s3_hsl6s.js"
+5:"/stellas-demo/en/_next/static/chunks/0nt-bliao0qqa.js"
 6:I[32818,["$2","$3","$4","$5"],"TimeTracker"]
 7:I[47168,["$2","$3","$4","$5"],"LiveProvider"]
 8:I[77511,["$2","$3","$4","$5"],"default"]
@@ -12,378 +12,44 @@ b:I[82787,["$2","$3","$4","$5"],"default"]
 c:I[68546,["$2","$3","$4","$5"],"LanguageSwitch"]
 d:I[64482,["$2","$3","$4","$5"],""]
 e:I[45844,["$2","$3","$4","$5"],"SiteSearch"]
-19:"/stellas-demo/en/_next/static/chunks/0ze9xb2t81h2h.js"
+19:"/stellas-demo/en/_next/static/chunks/1yw892uy757xi.js"
 1a:"/stellas-demo/en/_next/static/chunks/3umu__pzp3e0y.js"
 1b:"/stellas-demo/en/_next/static/chunks/2zx9it8hm3949.js"
 1c:I[343,["$2","$3","$4","$5","$19","$1a","$1b"],"GuideView"]
-23:"ViewportBoundary"
+1d:I[26441,["$2","$3","$4","$5"],"OutletBoundary"]
+1e:"$Sreact.suspense"
+21:"ViewportBoundary"
+22:I[26441,["$2","$3","$4","$5"],"$21"]
+23:"MetadataBoundary"
 24:I[26441,["$2","$3","$4","$5"],"$23"]
-25:"MetadataBoundary"
-26:I[26441,["$2","$3","$4","$5"],"$25"]
-27:"$Sreact.suspense"
 :HL["/stellas-demo/en/_next/static/chunks/1-g1bichyt2uf.css","style"]
-:HL["/stellas-demo/en/_next/static/chunks/1tr4hlksj7aod.css","style"]
+:HL["/stellas-demo/en/_next/static/chunks/1j37cin-qjvdc.css","style"]
 10:X
 13:X
 13:C
-1d:T24ff,<p>Hotel staff in Germany usually speak English, and they switch the moment you hesitate. So the trick is to start fast. Say your first sentence without a pause, and the rest of the check-in will stay in German.</p>
-<h2>Words you need</h2>
-<h3>At the front desk</h3>
-<div class="guide-table" tabindex="0" role="region" aria-label="Table"><table>
-<thead>
-<tr>
-<th>German</th>
-<th>English</th>
-</tr>
-</thead>
-<tbody><tr>
-<td lang="de">das Hotel, -s</td>
-<td>hotel</td>
-</tr>
-<tr>
-<td lang="de">die Rezeption, -en</td>
-<td>front desk</td>
-</tr>
-<tr>
-<td lang="de">die Reservierung, -en</td>
-<td>reservation</td>
-</tr>
-<tr>
-<td lang="de">das Einzelzimmer, -</td>
-<td>single room</td>
-</tr>
-<tr>
-<td lang="de">das Doppelzimmer, -</td>
-<td>double room</td>
-</tr>
-<tr>
-<td lang="de">die Übernachtung, -en</td>
-<td>overnight stay</td>
-</tr>
-<tr>
-<td lang="de">der Ausweis, -e</td>
-<td>ID</td>
-</tr>
-<tr>
-<td lang="de">das Formular, -e</td>
-<td>form</td>
-</tr>
-<tr>
-<td lang="de">der Schlüssel, -</td>
-<td>key</td>
-</tr>
-<tr>
-<td lang="de">die Schlüsselkarte, -n</td>
-<td>key card</td>
-</tr>
-<tr>
-<td lang="de">das Gepäck (sg.)</td>
-<td>luggage</td>
-</tr>
-<tr>
-<td lang="de">die Rechnung, -en</td>
-<td>bill</td>
-</tr>
-</tbody></table></div>
-<h3>In the room</h3>
-<div class="guide-table" tabindex="0" role="region" aria-label="Table"><table>
-<thead>
-<tr>
-<th>German</th>
-<th>English</th>
-</tr>
-</thead>
-<tbody><tr>
-<td lang="de">das Handtuch, -tücher</td>
-<td>towel</td>
-</tr>
-<tr>
-<td lang="de">die Bettdecke, -n</td>
-<td>comforter</td>
-</tr>
-<tr>
-<td lang="de">das Kopfkissen, -</td>
-<td>pillow</td>
-</tr>
-<tr>
-<td lang="de">die Heizung, -en</td>
-<td>heating</td>
-</tr>
-<tr>
-<td lang="de">die Klimaanlage, -n</td>
-<td>air conditioning</td>
-</tr>
-<tr>
-<td lang="de">der Aufzug, Aufzüge</td>
-<td>elevator</td>
-</tr>
-<tr>
-<td lang="de">der Stock, -</td>
-<td>floor</td>
-</tr>
-<tr>
-<td lang="de">laut</td>
-<td>loud</td>
-</tr>
-<tr>
-<td lang="de">anreisen (ist angereist)</td>
-<td>to arrive</td>
-</tr>
-<tr>
-<td lang="de">abreisen (ist abgereist)</td>
-<td>to depart</td>
-</tr>
-</tbody></table></div>
-<h2>What you say</h2>
-<div class="guide-table" tabindex="0" role="region" aria-label="Table"><table>
-<thead>
-<tr>
-<th>German</th>
-<th>English</th>
-</tr>
-</thead>
-<tbody><tr>
-<td lang="de">Guten Tag, ich habe ein Zimmer reserviert.</td>
-<td>Hello, I have reserved a room.</td>
-</tr>
-<tr>
-<td lang="de">Auf den Namen Miller.</td>
-<td>Under the name Miller.</td>
-</tr>
-<tr>
-<td lang="de">Haben Sie noch ein Zimmer frei?</td>
-<td>Do you have a room available?</td>
-</tr>
-<tr>
-<td lang="de">Für zwei Nächte, bitte.</td>
-<td>For two nights, please.</td>
-</tr>
-<tr>
-<td lang="de">Ist das Frühstück inklusive?</td>
-<td>Is breakfast included?</td>
-</tr>
-<tr>
-<td lang="de">Kann ich mein Gepäck hierlassen?</td>
-<td>Can I leave my luggage here?</td>
-</tr>
-<tr>
-<td lang="de">Die Heizung funktioniert nicht.</td>
-<td>The heating isn&#39;t working.</td>
-</tr>
-<tr>
-<td lang="de">Das Zimmer ist zu laut. Haben Sie ein anderes?</td>
-<td>The room is too loud. Do you have another one?</td>
-</tr>
-<tr>
-<td lang="de">Könnte ich bitte noch ein Handtuch bekommen?</td>
-<td>Could I have another towel, please?</td>
-</tr>
-<tr>
-<td lang="de">Ich möchte auschecken.</td>
-<td>I&#39;d like to check out.</td>
-</tr>
-</tbody></table></div>
-<h2>What you hear</h2>
-<div class="guide-table" tabindex="0" role="region" aria-label="Table"><table>
-<thead>
-<tr>
-<th>German</th>
-<th>English</th>
-</tr>
-</thead>
-<tbody><tr>
-<td lang="de">Haben Sie reserviert?</td>
-<td>Do you have a reservation?</td>
-</tr>
-<tr>
-<td lang="de">Wie lange bleiben Sie?</td>
-<td>How long are you staying?</td>
-</tr>
-<tr>
-<td lang="de">Füllen Sie bitte dieses Formular aus.</td>
-<td>Please fill out this form.</td>
-</tr>
-<tr>
-<td lang="de">Ihr Zimmer ist noch nicht fertig.</td>
-<td>Your room isn&#39;t ready yet.</td>
-</tr>
-<tr>
-<td lang="de">Ihr Zimmer ist im zweiten Stock.</td>
-<td>Your room is on the third floor.</td>
-</tr>
-<tr>
-<td lang="de">Frühstück gibt es von sieben bis zehn Uhr.</td>
-<td>Breakfast is from seven to ten.</td>
-</tr>
-<tr>
-<td lang="de">Wir schicken sofort jemanden.</td>
-<td>We&#39;ll send someone right away.</td>
-</tr>
-<tr>
-<td lang="de">Hatten Sie etwas aus der Minibar?</td>
-<td>Did you have anything from the minibar?</td>
-</tr>
-</tbody></table></div>
-<h2>Dialogue</h2>
-<div class="guide-table" tabindex="0" role="region" aria-label="Table"><table>
-<thead>
-<tr>
-<th>German</th>
-<th>English</th>
-</tr>
-</thead>
-<tbody><tr>
-<td lang="de"><strong>Rezeptionist:</strong> Guten Abend und herzlich willkommen!</td>
-<td>Good evening and welcome!</td>
-</tr>
-<tr>
-<td lang="de"><strong>Sarah:</strong> Guten Abend. Ich habe ein Einzelzimmer reserviert, auf den Namen Miller.</td>
-<td>Good evening. I have reserved a single room under the name Miller.</td>
-</tr>
-<tr>
-<td lang="de"><strong>Rezeptionist:</strong> Einen Moment, bitte. Ja, zwei Nächte, bis Sonntag.</td>
-<td>One moment, please. Yes, two nights, until Sunday.</td>
-</tr>
-<tr>
-<td lang="de"><strong>Sarah:</strong> Genau. Ist das Frühstück inklusive?</td>
-<td>Exactly. Is breakfast included?</td>
-</tr>
-<tr>
-<td lang="de"><strong>Rezeptionist:</strong> Ja, von sieben bis zehn Uhr, hier im Erdgeschoss.</td>
-<td>Yes, from seven to ten, here on the ground floor.</td>
-</tr>
-<tr>
-<td lang="de"><strong>Sarah:</strong> Können Sie mir sagen, wie das WLAN-Passwort ist?</td>
-<td>Can you tell me what the Wi-Fi password is?</td>
-</tr>
-<tr>
-<td lang="de"><strong>Rezeptionist:</strong> Es steht auf Ihrer Schlüsselkarte. Zimmer 304, im dritten Stock.</td>
-<td>It&#39;s on your key card. Room 304, on the fourth floor.</td>
-</tr>
-<tr>
-<td lang="de"><strong>Sarah:</strong> Danke.</td>
-<td>Thank you.</td>
-</tr>
-<tr>
-<td lang="de"><strong>Sarah (später):</strong> Entschuldigung, ich bin es noch einmal. Die Heizung funktioniert nicht.</td>
-<td>Excuse me, it&#39;s me again. The heating isn&#39;t working.</td>
-</tr>
-<tr>
-<td lang="de"><strong>Rezeptionist:</strong> Oh, das tut mir leid. Haben Sie die Heizung aufgedreht?</td>
-<td>Oh, I&#39;m sorry. Did you turn the heating up?</td>
-</tr>
-<tr>
-<td lang="de"><strong>Sarah:</strong> Ja, aber sie bleibt kalt.</td>
-<td>Yes, but it stays cold.</td>
-</tr>
-<tr>
-<td lang="de"><strong>Rezeptionist:</strong> Dann gebe ich Ihnen ein anderes Zimmer. Hier ist die neue Karte.</td>
-<td>Then I&#39;ll give you another room. Here is the new card.</td>
-</tr>
-<tr>
-<td lang="de"><strong>Sarah:</strong> Vielen Dank, das ist sehr nett.</td>
-<td>Thank you very much, that&#39;s very kind.</td>
-</tr>
-</tbody></table></div>
-<h2>Good to know</h2>
-<ul>
-<li><strong>Two beds or one?</strong> A <strong>Doppelzimmer</strong> often has two mattresses side by side, each with its own comforter. If you want separate beds, ask for <strong>getrennte Betten</strong>.</li>
-<li><strong>A Garni hotel</strong> serves breakfast but has no full restaurant. Plan dinner elsewhere.</li>
-<li><strong>Many towns charge a visitor&#39;s tax</strong>, called <strong>Kurtaxe</strong>, <strong>City Tax</strong> or something similar. It may appear separately on the bill.</li>
-<li><strong>Bitte nicht stören</strong> on the door means “Please do not disturb.” The word is stören, with an umlaut and no mercy.</li>
-<li><strong>Halbpension</strong> is breakfast plus one other meal, usually dinner. <strong>Vollpension</strong> is all three meals.</li>
-</ul>
-<h2>Grammar: polite indirect questions</h2>
-<p>A direct question is fine. A question that starts with <strong>Können Sie mir sagen</strong> sounds softer. The price for politeness: the verb goes to the end.</p>
-<div class="guide-table" tabindex="0" role="region" aria-label="Table"><table>
-<thead>
-<tr>
-<th>Direct</th>
-<th>Indirect</th>
-</tr>
-</thead>
-<tbody><tr>
-<td>Wann gibt es Frühstück?</td>
-<td>Können Sie mir sagen, wann es Frühstück <strong>gibt</strong>?</td>
-</tr>
-<tr>
-<td>Wo ist der Aufzug?</td>
-<td>Können Sie mir sagen, wo der Aufzug <strong>ist</strong>?</td>
-</tr>
-<tr>
-<td>Ist das Frühstück inklusive?</td>
-<td>Können Sie mir sagen, <strong>ob</strong> das Frühstück inklusive <strong>ist</strong>?</td>
-</tr>
-</tbody></table></div>
-<p>If there is no question word, use <strong>ob</strong> (whether).</p>
-<h2>Practice</h2>
-<p><strong>Find the right reply (a to e):</strong></p>
-<ol>
-<li>Wie lange bleiben Sie?</li>
-<li>Haben Sie reserviert?</li>
-<li>Hatten Sie etwas aus der Minibar?</li>
-<li>Wo ist mein Zimmer?</li>
-<li>Die Dusche funktioniert nicht.</li>
-</ol>
-<ul>
-<li>a) Ja, eine Flasche Wasser.</li>
-<li>b) Im ersten Stock, rechts.</li>
-<li>c) Das tut mir leid, wir schicken sofort jemanden.</li>
-<li>d) Drei Nächte, bis Montag.</li>
-<li>e) Ja, auf den Namen Brown.</li>
-</ul>
-<p><strong>Make it polite. Start with Können Sie mir sagen:</strong></p>
-<ol start="6">
-<li>Wo ist die Rezeption?</li>
-<li>Wann muss ich auschecken?</li>
-<li>Gibt es hier einen Parkplatz?</li>
-</ol>
-<p><strong>Say it in German:</strong></p>
-<ol start="9">
-<li>Could I have another pillow, please?</li>
-<li>Can I leave my luggage here?</li>
-</ol>
-<h2>Answers</h2><details><summary>Show answers</summary>
-<ol>
-<li>d</li>
-<li>e</li>
-<li>a</li>
-<li>b</li>
-<li>c</li>
-<li>Können Sie mir sagen, wo die Rezeption ist?</li>
-<li>Können Sie mir sagen, wann ich auschecken muss?</li>
-<li>Können Sie mir sagen, ob es hier einen Parkplatz gibt?</li>
-<li>Könnte ich bitte noch ein Kopfkissen bekommen?</li>
-<li>Kann ich mein Gepäck hierlassen?</li>
-</ol>
-</details>18:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[["$","$L1c",null,{"id":"l-183","guide":{"title":"Hotel","kind":"lexicon","level":"A2","meta":"Lesson","html":"$1d","materials":[]},"next":{"title":"In nature","href":"/guide/view/l-184"}}],["$L1e","$L1f","$L20"],"$L21"]}],"p":"$@22","v":null,"s":"$10"}}]]
+18:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[["$","$L1c",null,{"id":"l-183","guide":{"title":"Hotel","kind":"lexicon","level":"A2","meta":"Materials","url":"https://stellasdeutsch-dev.github.io/stellas-guides/en/hotel/","materials":[{"label":"Study notes with exercises and answers","url":"https://stellasdeutsch-dev.github.io/stellas-guides/en/notes/l-183/"}]},"next":{"title":"In nature","href":"/guide/view/l-184"}}],[["$","script","script-0",{"src":"/stellas-demo/en/_next/static/chunks/1yw892uy757xi.js","async":true}],["$","script","script-1",{"src":"/stellas-demo/en/_next/static/chunks/3umu__pzp3e0y.js","async":true}],["$","script","script-2",{"src":"/stellas-demo/en/_next/static/chunks/2zx9it8hm3949.js","async":true}]],["$","$L1d",null,{"children":["$","$1e",null,{"name":"Next.MetadataOutlet","children":"$@1f"}]}]]}],"p":"$@20","v":null,"s":"$10"}}]]
 16:[["children",{"s":{"n":"id","t":"d","k":"l-183","s":[]},"h":96,"d":{"r":["$","$1","c",{"children":[null,["$","$L8",null,{"parallelRouterKey":"children","template":["$","$Lb",null,{}]}]]}],"p":"$@17","v":"$13","s":"$10"},"c":"$Q18"}]]
 14:[["children",{"s":"view","h":96,"d":{"r":["$","$1","c",{"children":[null,["$","$L8",null,{"parallelRouterKey":"children","template":["$","$Lb",null,{}]}]]}],"p":"$@15","v":"$13","s":"$10"},"c":"$Q16"}]]
 11:[["children",{"s":"guide","h":96,"d":{"r":["$","$1","c",{"children":[null,["$","$L8",null,{"parallelRouterKey":"children","template":["$","$Lb",null,{}]}]]}],"p":"$@12","v":"$13","s":"$10"},"c":"$Q14"}]]
-0:{"t":{"t":{"s":"","h":80,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/stellas-demo/en/_next/static/chunks/1-g1bichyt2uf.css","precedence":"next"}],["$","link","1",{"rel":"stylesheet","href":"/stellas-demo/en/_next/static/chunks/1tr4hlksj7aod.css","precedence":"next"}],["$","script","script-0",{"src":"/stellas-demo/en/_next/static/chunks/092e1s40qh5wb.js","async":true}],["$","script","script-1",{"src":"/stellas-demo/en/_next/static/chunks/2yde96ua88x1g.js","async":true}],["$","script","script-2",{"src":"/stellas-demo/en/_next/static/chunks/0nt-bliao0qqa.js","async":true}],["$","script","script-3",{"src":"/stellas-demo/en/_next/static/chunks/42z1qy6sgwff-.js","async":true}]],["$","html",null,{"lang":"en","data-brand":"stellas","children":["$","body",null,{"children":[["$","$L6",null,{}],["$","$L7",null,{"children":["$","$L8",null,{"parallelRouterKey":"children","error":"$a","errorStyles":[],"errorScripts":[["$","script","script-0",{"src":"/stellas-demo/en/_next/static/chunks/3zs1iga1tih_5.js","async":true}]],"template":["$","$Lb",null,{}],"notFound":[["$","div",null,{"className":"relative flex min-h-dvh flex-col items-center justify-center gap-16 px-16 py-24","children":[["$","div",null,{"aria-hidden":true,"className":"fixed inset-0 -z-10 bg-(image:--gradient-app)"}],["$","main",null,{"className":"flex w-full max-w-(--grid-narrow) flex-col gap-16","children":[["$","div",null,{"className":"flex flex-wrap items-center justify-between gap-12","children":[["$","span",null,{"className":"flex items-center gap-12","children":[["$","span",null,{"aria-hidden":true,"className":"flex size-[30px] shrink-0 items-center justify-center rounded-sm bg-accent text-small-strong text-on-accent","children":"S"}],["$","span",null,{"className":"text-body-strong","children":"Stellas"}]]}],null,["$","$Lc",null,{}]]}],["$","section",null,{"className":"flex min-w-0 flex-col gap-12 rounded-lg p-20 md:p-24 bg-surface shadow-[inset_0_0_0_1px_var(--border-card)]","children":[["$","div",null,{"className":"flex flex-col gap-8","children":["$undefined",["$","h1",null,{"className":"text-h1","children":"This page doesn't exist"}],false,["$","p",null,{"className":"card-description text-body text-secondary","children":"The link may be out of date."}]]}],["$","$Ld",null,{"href":"/plan","className":"inline-flex h-[46px] items-center justify-center gap-8 rounded-button text-center text-body-strong transition-[color,background-color,scale] active:scale-[0.97] btn-primary bg-accent px-20 text-on-accent hover:bg-accent-hover w-full","children":["$undefined","Go to plan"]}]]}]]}]]}],[]]}]}],["$","$Le",null,{}]]}]}]]}],"p":"$@f","v":null,"s":"$10"},"c":"$Q11"},"h":{"r":["$","$1","h",{"children":[null,["$","$L24",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1, viewport-fit=cover"}]]}],["$","$L26",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$27",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Hotel, A2 · Stellas"}],["$","meta","1",{"name":"description","content":"Hotel: a level A2 topic explained with examples and a quiz. German for English speakers."}],["$","meta","2",{"name":"robots","content":"noindex, nofollow"}],["$","link","3",{"rel":"canonical","href":"https://stellasdeutsch-dev.github.io/stellas-demo/en/guide/view/l-183/"}],["$","link","4",{"rel":"alternate","hrefLang":"ru","href":"https://stellasdeutsch-dev.github.io/stellas-demo/guide/view/l-183/"}],["$","link","5",{"rel":"alternate","hrefLang":"en","href":"https://stellasdeutsch-dev.github.io/stellas-demo/en/guide/view/l-183/"}],["$","meta","6",{"property":"og:title","content":"Hotel, A2 · Stellas"}],["$","meta","7",{"property":"og:description","content":"Hotel: a level A2 topic explained with examples and a quiz. German for English speakers."}],["$","meta","8",{"property":"og:url","content":"https://stellasdeutsch-dev.github.io/stellas-demo/en/guide/view/l-183/"}],["$","meta","9",{"property":"og:image","content":"https://stellasdeutsch-dev.github.io/stellas-demo/en/og.png"}],["$","meta","10",{"property":"og:image:width","content":"1200"}],["$","meta","11",{"property":"og:image:height","content":"630"}],["$","meta","12",{"property":"og:image:alt","content":"Stellas"}],["$","meta","13",{"name":"twitter:card","content":"summary_large_image"}],"$L28","$L29","$L2a","$L2b","$L2c","$L2d","$L2e","$L2f","$L30"]}]}],null]}],null]}],"p":"$@31","v":null,"s":"$10"}},"a":"$@32","u":"$@33","b":"cL4Fgd9qwJaHwD63WqEA8"}
-34:I[26441,["$2","$3","$4","$5"],"OutletBoundary"]
-36:I[5634,["$2","$3","$4","$5"],"IconMark"]
-1e:["$","script","script-0",{"src":"/stellas-demo/en/_next/static/chunks/0ze9xb2t81h2h.js","async":true}]
-1f:["$","script","script-1",{"src":"/stellas-demo/en/_next/static/chunks/3umu__pzp3e0y.js","async":true}]
-20:["$","script","script-2",{"src":"/stellas-demo/en/_next/static/chunks/2zx9it8hm3949.js","async":true}]
-21:["$","$L34",null,{"children":["$","$27",null,{"name":"Next.MetadataOutlet","children":"$@35"}]}]
-28:["$","meta","14",{"name":"twitter:title","content":"Hotel, A2 · Stellas"}]
-29:["$","meta","15",{"name":"twitter:description","content":"Hotel: a level A2 topic explained with examples and a quiz. German for English speakers."}]
-2a:["$","meta","16",{"name":"twitter:image","content":"https://stellasdeutsch-dev.github.io/stellas-demo/en/og.png"}]
-2b:["$","meta","17",{"name":"twitter:image:alt","content":"Stellas"}]
-2c:["$","meta","18",{"name":"twitter:image:width","content":"1200"}]
-2d:["$","meta","19",{"name":"twitter:image:height","content":"630"}]
-2e:["$","link","20",{"rel":"icon","href":"/stellas-demo/en/icon.svg"}]
-2f:["$","link","21",{"rel":"apple-touch-icon","href":"/stellas-demo/en/apple-touch-icon.png"}]
-30:["$","$L36","22",{}]
+0:{"t":{"t":{"s":"","h":80,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/stellas-demo/en/_next/static/chunks/1-g1bichyt2uf.css","precedence":"next"}],["$","link","1",{"rel":"stylesheet","href":"/stellas-demo/en/_next/static/chunks/1j37cin-qjvdc.css","precedence":"next"}],["$","script","script-0",{"src":"/stellas-demo/en/_next/static/chunks/092e1s40qh5wb.js","async":true}],["$","script","script-1",{"src":"/stellas-demo/en/_next/static/chunks/0a5j132hnxftz.js","async":true}],["$","script","script-2",{"src":"/stellas-demo/en/_next/static/chunks/3h_e6s3_hsl6s.js","async":true}],["$","script","script-3",{"src":"/stellas-demo/en/_next/static/chunks/0nt-bliao0qqa.js","async":true}]],["$","html",null,{"lang":"en","data-brand":"stellas","children":["$","body",null,{"children":[["$","$L6",null,{}],["$","$L7",null,{"children":["$","$L8",null,{"parallelRouterKey":"children","error":"$a","errorStyles":[],"errorScripts":[["$","script","script-0",{"src":"/stellas-demo/en/_next/static/chunks/3zs1iga1tih_5.js","async":true}]],"template":["$","$Lb",null,{}],"notFound":[["$","div",null,{"className":"relative flex min-h-dvh flex-col items-center justify-center gap-16 px-16 py-24","children":[["$","div",null,{"aria-hidden":true,"className":"fixed inset-0 -z-10 bg-(image:--gradient-app)"}],["$","main",null,{"className":"flex w-full max-w-(--grid-narrow) flex-col gap-16","children":[["$","div",null,{"className":"flex flex-wrap items-center justify-between gap-12","children":[["$","span",null,{"className":"flex items-center gap-12","children":[["$","span",null,{"aria-hidden":true,"className":"flex size-[30px] shrink-0 items-center justify-center rounded-sm bg-accent text-small-strong text-on-accent","children":"S"}],["$","span",null,{"className":"text-body-strong","children":"Stellas"}]]}],null,["$","$Lc",null,{}]]}],["$","section",null,{"className":"flex min-w-0 flex-col gap-12 rounded-lg p-20 md:p-24 bg-surface shadow-[inset_0_0_0_1px_var(--border-card)]","children":[["$","div",null,{"className":"flex flex-col gap-8","children":["$undefined",["$","h1",null,{"className":"text-h1","children":"This page doesn't exist"}],false,["$","p",null,{"className":"card-description text-body text-secondary","children":"The link may be out of date."}]]}],["$","$Ld",null,{"href":"/plan","className":"inline-flex h-[46px] items-center justify-center gap-8 rounded-button text-center text-body-strong transition-[color,background-color,scale] active:scale-[0.97] btn-primary bg-accent px-20 text-on-accent hover:bg-accent-hover w-full","children":["$undefined","Go to plan"]}]]}]]}]]}],[]]}]}],["$","$Le",null,{}]]}]}]]}],"p":"$@f","v":null,"s":"$10"},"c":"$Q11"},"h":{"r":["$","$1","h",{"children":[null,["$","$L22",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1, viewport-fit=cover"}]]}],["$","$L24",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$1e",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Hotel, A2 · Stellas"}],["$","meta","1",{"name":"description","content":"Hotel: a level A2 topic explained with examples and a quiz. German for English speakers."}],["$","meta","2",{"name":"robots","content":"noindex, nofollow"}],["$","link","3",{"rel":"canonical","href":"https://stellasdeutsch-dev.github.io/stellas-demo/en/guide/view/l-183/"}],["$","link","4",{"rel":"alternate","hrefLang":"ru","href":"https://stellasdeutsch-dev.github.io/stellas-demo/guide/view/l-183/"}],["$","link","5",{"rel":"alternate","hrefLang":"en","href":"https://stellasdeutsch-dev.github.io/stellas-demo/en/guide/view/l-183/"}],["$","meta","6",{"property":"og:title","content":"Hotel, A2 · Stellas"}],["$","meta","7",{"property":"og:description","content":"Hotel: a level A2 topic explained with examples and a quiz. German for English speakers."}],["$","meta","8",{"property":"og:url","content":"https://stellasdeutsch-dev.github.io/stellas-demo/en/guide/view/l-183/"}],["$","meta","9",{"property":"og:image","content":"https://stellasdeutsch-dev.github.io/stellas-demo/en/og.png"}],["$","meta","10",{"property":"og:image:width","content":"1200"}],["$","meta","11",{"property":"og:image:height","content":"630"}],["$","meta","12",{"property":"og:image:alt","content":"Stellas"}],["$","meta","13",{"name":"twitter:card","content":"summary_large_image"}],"$L25","$L26","$L27","$L28","$L29","$L2a","$L2b","$L2c","$L2d"]}]}],null]}],null]}],"p":"$@2e","v":null,"s":"$10"}},"a":"$@2f","u":"$@30","b":"0y-j3W1v5hYotFlhjOUVq"}
+31:I[5634,["$2","$3","$4","$5"],"IconMark"]
+1f:null
+25:["$","meta","14",{"name":"twitter:title","content":"Hotel, A2 · Stellas"}]
+26:["$","meta","15",{"name":"twitter:description","content":"Hotel: a level A2 topic explained with examples and a quiz. German for English speakers."}]
+27:["$","meta","16",{"name":"twitter:image","content":"https://stellasdeutsch-dev.github.io/stellas-demo/en/og.png"}]
+28:["$","meta","17",{"name":"twitter:image:alt","content":"Stellas"}]
+29:["$","meta","18",{"name":"twitter:image:width","content":"1200"}]
+2a:["$","meta","19",{"name":"twitter:image:height","content":"630"}]
+2b:["$","link","20",{"rel":"icon","href":"/stellas-demo/en/icon.svg"}]
+2c:["$","link","21",{"rel":"apple-touch-icon","href":"/stellas-demo/en/apple-touch-icon.png"}]
+2d:["$","$L31","22",{}]
 10:300
-35:null
-33:true
+30:true
 10:C
-32:0
+2f:0
 17:"$undefined"
 15:"$undefined"
 12:"$undefined"
 f:"$undefined"
-31:"$undefined"
-22:"$undefined"
+2e:"$undefined"
+20:"$undefined"

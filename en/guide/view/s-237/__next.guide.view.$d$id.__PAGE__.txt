@@ -1,8 +1,8 @@
 1:"$Sreact.fragment"
 2:"/stellas-demo/en/_next/static/chunks/092e1s40qh5wb.js"
-3:"/stellas-demo/en/_next/static/chunks/2yde96ua88x1g.js"
-4:"/stellas-demo/en/_next/static/chunks/0nt-bliao0qqa.js"
-5:"/stellas-demo/en/_next/static/chunks/42z1qy6sgwff-.js"
+3:"/stellas-demo/en/_next/static/chunks/0a5j132hnxftz.js"
+4:"/stellas-demo/en/_next/static/chunks/3h_e6s3_hsl6s.js"
+5:"/stellas-demo/en/_next/static/chunks/0nt-bliao0qqa.js"
 6:I[32818,["$2","$3","$4","$5"],"TimeTracker"]
 7:I[47168,["$2","$3","$4","$5"],"LiveProvider"]
 8:I[77511,["$2","$3","$4","$5"],"default"]
@@ -12,384 +12,45 @@ b:I[82787,["$2","$3","$4","$5"],"default"]
 c:I[68546,["$2","$3","$4","$5"],"LanguageSwitch"]
 d:I[64482,["$2","$3","$4","$5"],""]
 e:I[45844,["$2","$3","$4","$5"],"SiteSearch"]
-19:"/stellas-demo/en/_next/static/chunks/0ze9xb2t81h2h.js"
+19:"/stellas-demo/en/_next/static/chunks/1yw892uy757xi.js"
 1a:"/stellas-demo/en/_next/static/chunks/3umu__pzp3e0y.js"
 1b:"/stellas-demo/en/_next/static/chunks/2zx9it8hm3949.js"
 1c:I[343,["$2","$3","$4","$5","$19","$1a","$1b"],"GuideView"]
-23:"ViewportBoundary"
+1d:I[26441,["$2","$3","$4","$5"],"OutletBoundary"]
+1e:"$Sreact.suspense"
+21:"ViewportBoundary"
+22:I[26441,["$2","$3","$4","$5"],"$21"]
+23:"MetadataBoundary"
 24:I[26441,["$2","$3","$4","$5"],"$23"]
-25:"MetadataBoundary"
-26:I[26441,["$2","$3","$4","$5"],"$25"]
-27:"$Sreact.suspense"
 :HL["/stellas-demo/en/_next/static/chunks/1-g1bichyt2uf.css","style"]
-:HL["/stellas-demo/en/_next/static/chunks/1tr4hlksj7aod.css","style"]
+:HL["/stellas-demo/en/_next/static/chunks/1j37cin-qjvdc.css","style"]
 10:X
 13:X
 13:C
-1d:T23a3,<p>A language mistake in a restaurant costs you a strange dinner. A language mistake at the barbershop costs you six weeks. So learn the numbers, the words for the sides and the top, and above all the word <strong>Stopp</strong>.</p>
-<h2>Words you need</h2>
-<h3>Hair and beard</h3>
-<div class="guide-table" tabindex="0" role="region" aria-label="Table"><table>
-<thead>
-<tr>
-<th>German</th>
-<th>English</th>
-</tr>
-</thead>
-<tbody><tr>
-<td lang="de">der Haarschnitt, -e</td>
-<td>haircut</td>
-</tr>
-<tr>
-<td lang="de">die Haare (pl.)</td>
-<td>hair</td>
-</tr>
-<tr>
-<td lang="de">der Bart, Bärte</td>
-<td>beard</td>
-</tr>
-<tr>
-<td lang="de">der Schnurrbart, -bärte</td>
-<td>mustache</td>
-</tr>
-<tr>
-<td lang="de">die Koteletten (pl.)</td>
-<td>sideburns</td>
-</tr>
-<tr>
-<td lang="de">der Nacken, -</td>
-<td>back of the neck</td>
-</tr>
-<tr>
-<td lang="de">der Scheitel, -</td>
-<td>part (in the hair)</td>
-</tr>
-<tr>
-<td lang="de">der Übergang, -gänge</td>
-<td>fade, transition</td>
-</tr>
-<tr>
-<td lang="de">die Spitzen (pl.)</td>
-<td>tips, ends</td>
-</tr>
-</tbody></table></div>
-<h3>Tools and actions</h3>
-<div class="guide-table" tabindex="0" role="region" aria-label="Table"><table>
-<thead>
-<tr>
-<th>German</th>
-<th>English</th>
-</tr>
-</thead>
-<tbody><tr>
-<td lang="de">der Friseur, -e</td>
-<td>hairdresser</td>
-</tr>
-<tr>
-<td lang="de">die Schere, -n</td>
-<td>scissors</td>
-</tr>
-<tr>
-<td lang="de">die Maschine, -n</td>
-<td>clippers</td>
-</tr>
-<tr>
-<td lang="de">das Rasiermesser, -</td>
-<td>straight razor</td>
-</tr>
-<tr>
-<td lang="de">der Umhang, Umhänge</td>
-<td>cape</td>
-</tr>
-<tr>
-<td lang="de">schneiden (hat geschnitten)</td>
-<td>to cut</td>
-</tr>
-<tr>
-<td lang="de">rasieren (hat rasiert)</td>
-<td>to shave</td>
-</tr>
-<tr>
-<td lang="de">stutzen (hat gestutzt)</td>
-<td>to trim</td>
-</tr>
-<tr>
-<td lang="de">föhnen (hat geföhnt)</td>
-<td>to blow-dry</td>
-</tr>
-<tr>
-<td lang="de">kurz</td>
-<td>short</td>
-</tr>
-<tr>
-<td lang="de">gleichmäßig</td>
-<td>even</td>
-</tr>
-</tbody></table></div>
-<h2>What you say</h2>
-<div class="guide-table" tabindex="0" role="region" aria-label="Table"><table>
-<thead>
-<tr>
-<th>German</th>
-<th>English</th>
-</tr>
-</thead>
-<tbody><tr>
-<td lang="de">Einmal schneiden, bitte.</td>
-<td>Just a haircut, please.</td>
-</tr>
-<tr>
-<td lang="de">An den Seiten kurz, oben etwas länger.</td>
-<td>Short on the sides, a bit longer on top.</td>
-</tr>
-<tr>
-<td lang="de">Nur die Spitzen, bitte.</td>
-<td>Just the ends, please.</td>
-</tr>
-<tr>
-<td lang="de">Drei Millimeter an den Seiten.</td>
-<td>Three millimeters on the sides.</td>
-</tr>
-<tr>
-<td lang="de">Bitte nicht zu kurz.</td>
-<td>Not too short, please.</td>
-</tr>
-<tr>
-<td lang="de">Können Sie auch den Bart stutzen?</td>
-<td>Can you trim the beard too?</td>
-</tr>
-<tr>
-<td lang="de">Ich habe ein Foto dabei.</td>
-<td>I have a photo with me.</td>
-</tr>
-<tr>
-<td lang="de">Hinten noch ein bisschen kürzer.</td>
-<td>A little shorter at the back.</td>
-</tr>
-<tr>
-<td lang="de">Kein Gel, danke.</td>
-<td>No gel, thanks.</td>
-</tr>
-<tr>
-<td lang="de">So ist es perfekt.</td>
-<td>It&#39;s perfect like this.</td>
-</tr>
-</tbody></table></div>
-<h2>What you hear</h2>
-<div class="guide-table" tabindex="0" role="region" aria-label="Table"><table>
-<thead>
-<tr>
-<th>German</th>
-<th>English</th>
-</tr>
-</thead>
-<tbody><tr>
-<td lang="de">Haben Sie einen Termin?</td>
-<td>Do you have an appointment?</td>
-</tr>
-<tr>
-<td lang="de">Wie hätten Sie es gern?</td>
-<td>How would you like it?</td>
-</tr>
-<tr>
-<td lang="de">Mit der Maschine oder mit der Schere?</td>
-<td>With clippers or scissors?</td>
-</tr>
-<tr>
-<td lang="de">Wie viel soll ab?</td>
-<td>How much should come off?</td>
-</tr>
-<tr>
-<td lang="de">Soll ich die Haare auch waschen?</td>
-<td>Should I wash your hair too?</td>
-</tr>
-<tr>
-<td lang="de">Halten Sie bitte den Kopf gerade.</td>
-<td>Please keep your head straight.</td>
-</tr>
-<tr>
-<td lang="de">Ist die Länge so okay?</td>
-<td>Is the length okay like this?</td>
-</tr>
-<tr>
-<td lang="de">Möchten Sie etwas Wachs?</td>
-<td>Would you like some wax?</td>
-</tr>
-</tbody></table></div>
-<h2>Dialogue</h2>
-<div class="guide-table" tabindex="0" role="region" aria-label="Table"><table>
-<thead>
-<tr>
-<th>German</th>
-<th>English</th>
-</tr>
-</thead>
-<tbody><tr>
-<td lang="de"><strong>Friseur:</strong> Hallo! Haben Sie einen Termin?</td>
-<td>Hello! Do you have an appointment?</td>
-</tr>
-<tr>
-<td lang="de"><strong>Mike:</strong> Nein. Geht es auch ohne?</td>
-<td>No. Is it possible without one?</td>
-</tr>
-<tr>
-<td lang="de"><strong>Friseur:</strong> Ja, nehmen Sie Platz. Wie hätten Sie es gern?</td>
-<td>Yes, have a seat. How would you like it?</td>
-</tr>
-<tr>
-<td lang="de"><strong>Mike:</strong> An den Seiten kurz, oben etwas länger.</td>
-<td>Short on the sides, a bit longer on top.</td>
-</tr>
-<tr>
-<td lang="de"><strong>Friseur:</strong> An den Seiten drei Millimeter?</td>
-<td>Three millimeters on the sides?</td>
-</tr>
-<tr>
-<td lang="de"><strong>Mike:</strong> Lieber sechs. Letztes Mal war es zu kurz.</td>
-<td>Six, please. Last time it was too short.</td>
-</tr>
-<tr>
-<td lang="de"><strong>Friseur:</strong> Kein Problem. Und oben?</td>
-<td>No problem. And on top?</td>
-</tr>
-<tr>
-<td lang="de"><strong>Mike:</strong> Nur zwei Zentimeter ab, mit der Schere, bitte.</td>
-<td>Just two centimeters off, with scissors, please.</td>
-</tr>
-<tr>
-<td lang="de"><strong>Friseur:</strong> Und der Bart?</td>
-<td>And the beard?</td>
-</tr>
-<tr>
-<td lang="de"><strong>Mike:</strong> Der bleibt, aber bitte ein bisschen stutzen.</td>
-<td>It stays, but please trim it a little.</td>
-</tr>
-<tr>
-<td lang="de"><strong>Friseur:</strong> So, schauen Sie mal in den Spiegel. Ist es hinten gut so?</td>
-<td>There, take a look in the mirror. Is it good like this at the back?</td>
-</tr>
-<tr>
-<td lang="de"><strong>Mike:</strong> Hinten noch ein bisschen kürzer, bitte.</td>
-<td>A little shorter at the back, please.</td>
-</tr>
-<tr>
-<td lang="de"><strong>Friseur:</strong> Gern. Möchten Sie etwas Wachs?</td>
-<td>Sure. Would you like some wax?</td>
-</tr>
-<tr>
-<td lang="de"><strong>Mike:</strong> Nein, danke. So ist es perfekt.</td>
-<td>No, thank you. It&#39;s perfect like this.</td>
-</tr>
-</tbody></table></div>
-<h2>Good to know</h2>
-<ul>
-<li><strong>Millimeters rule.</strong> American clipper numbers mean little here. A number 1 is roughly 3 millimeters, a number 2 roughly 6. Say the millimeters, or show a photo.</li>
-<li><strong>Two spellings:</strong> Friseur and <strong>Frisör</strong>. Same job. The sign may also say <strong>Barbershop</strong>, and then the beard is taken seriously.</li>
-<li><strong>Ohne Termin</strong> in the window means that walk-ins are welcome.</li>
-<li><strong>Trinkgeld</strong>, a tip, is common. Many people round up or add a little. If you pay by card, ask first: Kann ich das Trinkgeld auch mit Karte geben?</li>
-<li><strong>Many hair salons close on Mondays.</strong> Plan your emergency for another day.</li>
-</ul>
-<h2>Grammar: shorter, longer, not as short as</h2>
-<p>To correct a haircut you need the comparative. Add <strong>-er</strong>. Short words often take an umlaut on the way.</p>
-<div class="guide-table" tabindex="0" role="region" aria-label="Table"><table>
-<thead>
-<tr>
-<th>Basic</th>
-<th>Comparative</th>
-</tr>
-</thead>
-<tbody><tr>
-<td>kurz</td>
-<td>kürz<strong>er</strong></td>
-</tr>
-<tr>
-<td>lang</td>
-<td>läng<strong>er</strong></td>
-</tr>
-<tr>
-<td>schmal (narrow)</td>
-<td>schmal<strong>er</strong></td>
-</tr>
-<tr>
-<td>dunkel</td>
-<td>dunkl<strong>er</strong></td>
-</tr>
-<tr>
-<td>gut</td>
-<td><strong>besser</strong></td>
-</tr>
-<tr>
-<td>viel</td>
-<td><strong>mehr</strong></td>
-</tr>
-</tbody></table></div>
-<p>Compare with <strong>als</strong>: Links ist es länger <strong>als</strong> rechts. If both sides are the same, use <strong>so … wie</strong>: Links ist es <strong>so</strong> kurz <strong>wie</strong> rechts. And your safety sentence: Bitte <strong>nicht so</strong> kurz <strong>wie</strong> letztes Mal!</p>
-<h2>Practice</h2>
-<p><strong>Fill in the comparative:</strong></p>
-<ol>
-<li>Hinten bitte noch ein bisschen ___. (kurz)</li>
-<li>Rechts sind die Haare ___ als links. (lang)</li>
-<li>Mit Bart gefällst du mir ___. (gut)</li>
-</ol>
-<p><strong>als or wie?</strong></p>
-<ol start="4">
-<li>Bitte nicht so kurz ___ letztes Mal.</li>
-<li>Oben länger ___ an den Seiten, bitte.</li>
-</ol>
-<p><strong>Read the order and answer in German with a short phrase:</strong></p>
-<p>Ich hätte gern neun Millimeter an den Seiten. Oben bitte nur die Spitzen, mit der Schere. Der Bart soll ganz ab.</p>
-<ol start="6">
-<li>Wie lang sollen die Seiten sein?</li>
-<li>Was soll oben ab?</li>
-<li>Was passiert mit dem Bart, stutzen oder rasieren?</li>
-</ol>
-<p><strong>Say it in German:</strong></p>
-<ol start="9">
-<li>Not too short, please.</li>
-<li>Can you trim the beard too?</li>
-</ol>
-<h2>Answers</h2><details><summary>Show answers</summary>
-<ol>
-<li>kürzer</li>
-<li>länger</li>
-<li>besser</li>
-<li>wie</li>
-<li>als</li>
-<li>neun Millimeter</li>
-<li>nur die Spitzen</li>
-<li>rasieren</li>
-<li>Bitte nicht zu kurz.</li>
-<li>Können Sie auch den Bart stutzen?</li>
-</ol>
-</details>18:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[["$","$L1c",null,{"id":"s-237","guide":{"title":"At the barbershop","kind":"lexicon","level":"A2","meta":"Lesson","html":"$1d","materials":[]},"next":{"title":"At the beauty salon","href":"/guide/view/s-238"}}],["$L1e","$L1f","$L20"],"$L21"]}],"p":"$@22","v":null,"s":"$10"}}]]
+18:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[["$","$L1c",null,{"id":"s-237","guide":{"title":"At the barbershop","kind":"lexicon","level":"A2","meta":"Interactive lesson","url":"https://stellasdeutsch-dev.github.io/stellas-guides/en/at-the-barbershop/","materials":[{"label":"Study notes with exercises and answers","url":"https://stellasdeutsch-dev.github.io/stellas-guides/en/notes/s-237/"}]},"next":{"title":"At the beauty salon","href":"/guide/view/s-238"}}],[["$","script","script-0",{"src":"/stellas-demo/en/_next/static/chunks/1yw892uy757xi.js","async":true}],["$","script","script-1",{"src":"/stellas-demo/en/_next/static/chunks/3umu__pzp3e0y.js","async":true}],["$","script","script-2",{"src":"/stellas-demo/en/_next/static/chunks/2zx9it8hm3949.js","async":true}]],["$","$L1d",null,{"children":["$","$1e",null,{"name":"Next.MetadataOutlet","children":"$@1f"}]}]]}],"p":"$@20","v":null,"s":"$10"}}]]
 16:[["children",{"s":{"n":"id","t":"d","k":"s-237","s":[]},"h":96,"d":{"r":["$","$1","c",{"children":[null,["$","$L8",null,{"parallelRouterKey":"children","template":["$","$Lb",null,{}]}]]}],"p":"$@17","v":"$13","s":"$10"},"c":"$Q18"}]]
 14:[["children",{"s":"view","h":96,"d":{"r":["$","$1","c",{"children":[null,["$","$L8",null,{"parallelRouterKey":"children","template":["$","$Lb",null,{}]}]]}],"p":"$@15","v":"$13","s":"$10"},"c":"$Q16"}]]
 11:[["children",{"s":"guide","h":96,"d":{"r":["$","$1","c",{"children":[null,["$","$L8",null,{"parallelRouterKey":"children","template":["$","$Lb",null,{}]}]]}],"p":"$@12","v":"$13","s":"$10"},"c":"$Q14"}]]
-0:{"t":{"t":{"s":"","h":80,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/stellas-demo/en/_next/static/chunks/1-g1bichyt2uf.css","precedence":"next"}],["$","link","1",{"rel":"stylesheet","href":"/stellas-demo/en/_next/static/chunks/1tr4hlksj7aod.css","precedence":"next"}],["$","script","script-0",{"src":"/stellas-demo/en/_next/static/chunks/092e1s40qh5wb.js","async":true}],["$","script","script-1",{"src":"/stellas-demo/en/_next/static/chunks/2yde96ua88x1g.js","async":true}],["$","script","script-2",{"src":"/stellas-demo/en/_next/static/chunks/0nt-bliao0qqa.js","async":true}],["$","script","script-3",{"src":"/stellas-demo/en/_next/static/chunks/42z1qy6sgwff-.js","async":true}]],["$","html",null,{"lang":"en","data-brand":"stellas","children":["$","body",null,{"children":[["$","$L6",null,{}],["$","$L7",null,{"children":["$","$L8",null,{"parallelRouterKey":"children","error":"$a","errorStyles":[],"errorScripts":[["$","script","script-0",{"src":"/stellas-demo/en/_next/static/chunks/3zs1iga1tih_5.js","async":true}]],"template":["$","$Lb",null,{}],"notFound":[["$","div",null,{"className":"relative flex min-h-dvh flex-col items-center justify-center gap-16 px-16 py-24","children":[["$","div",null,{"aria-hidden":true,"className":"fixed inset-0 -z-10 bg-(image:--gradient-app)"}],["$","main",null,{"className":"flex w-full max-w-(--grid-narrow) flex-col gap-16","children":[["$","div",null,{"className":"flex flex-wrap items-center justify-between gap-12","children":[["$","span",null,{"className":"flex items-center gap-12","children":[["$","span",null,{"aria-hidden":true,"className":"flex size-[30px] shrink-0 items-center justify-center rounded-sm bg-accent text-small-strong text-on-accent","children":"S"}],["$","span",null,{"className":"text-body-strong","children":"Stellas"}]]}],null,["$","$Lc",null,{}]]}],["$","section",null,{"className":"flex min-w-0 flex-col gap-12 rounded-lg p-20 md:p-24 bg-surface shadow-[inset_0_0_0_1px_var(--border-card)]","children":[["$","div",null,{"className":"flex flex-col gap-8","children":["$undefined",["$","h1",null,{"className":"text-h1","children":"This page doesn't exist"}],false,["$","p",null,{"className":"card-description text-body text-secondary","children":"The link may be out of date."}]]}],["$","$Ld",null,{"href":"/plan","className":"inline-flex h-[46px] items-center justify-center gap-8 rounded-button text-center text-body-strong transition-[color,background-color,scale] active:scale-[0.97] btn-primary bg-accent px-20 text-on-accent hover:bg-accent-hover w-full","children":["$undefined","Go to plan"]}]]}]]}]]}],[]]}]}],["$","$Le",null,{}]]}]}]]}],"p":"$@f","v":null,"s":"$10"},"c":"$Q11"},"h":{"r":["$","$1","h",{"children":[null,["$","$L24",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1, viewport-fit=cover"}]]}],["$","$L26",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$27",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"At the barbershop, A2 · Stellas"}],["$","meta","1",{"name":"description","content":"At the barbershop: a level A2 topic explained with examples and a quiz. German for English speakers."}],["$","meta","2",{"name":"robots","content":"noindex, nofollow"}],["$","link","3",{"rel":"canonical","href":"https://stellasdeutsch-dev.github.io/stellas-demo/en/guide/view/s-237/"}],["$","link","4",{"rel":"alternate","hrefLang":"ru","href":"https://stellasdeutsch-dev.github.io/stellas-demo/guide/view/s-237/"}],["$","link","5",{"rel":"alternate","hrefLang":"en","href":"https://stellasdeutsch-dev.github.io/stellas-demo/en/guide/view/s-237/"}],["$","meta","6",{"property":"og:title","content":"At the barbershop, A2 · Stellas"}],["$","meta","7",{"property":"og:description","content":"At the barbershop: a level A2 topic explained with examples and a quiz. German for English speakers."}],["$","meta","8",{"property":"og:url","content":"https://stellasdeutsch-dev.github.io/stellas-demo/en/guide/view/s-237/"}],["$","meta","9",{"property":"og:image","content":"https://stellasdeutsch-dev.github.io/stellas-demo/en/og.png"}],["$","meta","10",{"property":"og:image:width","content":"1200"}],["$","meta","11",{"property":"og:image:height","content":"630"}],["$","meta","12",{"property":"og:image:alt","content":"Stellas"}],"$L28","$L29","$L2a","$L2b","$L2c","$L2d","$L2e","$L2f","$L30","$L31"]}]}],null]}],null]}],"p":"$@32","v":null,"s":"$10"}},"a":"$@33","u":"$@34","b":"cL4Fgd9qwJaHwD63WqEA8"}
-35:I[26441,["$2","$3","$4","$5"],"OutletBoundary"]
-37:I[5634,["$2","$3","$4","$5"],"IconMark"]
-1e:["$","script","script-0",{"src":"/stellas-demo/en/_next/static/chunks/0ze9xb2t81h2h.js","async":true}]
-1f:["$","script","script-1",{"src":"/stellas-demo/en/_next/static/chunks/3umu__pzp3e0y.js","async":true}]
-20:["$","script","script-2",{"src":"/stellas-demo/en/_next/static/chunks/2zx9it8hm3949.js","async":true}]
-21:["$","$L35",null,{"children":["$","$27",null,{"name":"Next.MetadataOutlet","children":"$@36"}]}]
-28:["$","meta","13",{"name":"twitter:card","content":"summary_large_image"}]
-29:["$","meta","14",{"name":"twitter:title","content":"At the barbershop, A2 · Stellas"}]
-2a:["$","meta","15",{"name":"twitter:description","content":"At the barbershop: a level A2 topic explained with examples and a quiz. German for English speakers."}]
-2b:["$","meta","16",{"name":"twitter:image","content":"https://stellasdeutsch-dev.github.io/stellas-demo/en/og.png"}]
-2c:["$","meta","17",{"name":"twitter:image:alt","content":"Stellas"}]
-2d:["$","meta","18",{"name":"twitter:image:width","content":"1200"}]
-2e:["$","meta","19",{"name":"twitter:image:height","content":"630"}]
-2f:["$","link","20",{"rel":"icon","href":"/stellas-demo/en/icon.svg"}]
-30:["$","link","21",{"rel":"apple-touch-icon","href":"/stellas-demo/en/apple-touch-icon.png"}]
-31:["$","$L37","22",{}]
+0:{"t":{"t":{"s":"","h":80,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/stellas-demo/en/_next/static/chunks/1-g1bichyt2uf.css","precedence":"next"}],["$","link","1",{"rel":"stylesheet","href":"/stellas-demo/en/_next/static/chunks/1j37cin-qjvdc.css","precedence":"next"}],["$","script","script-0",{"src":"/stellas-demo/en/_next/static/chunks/092e1s40qh5wb.js","async":true}],["$","script","script-1",{"src":"/stellas-demo/en/_next/static/chunks/0a5j132hnxftz.js","async":true}],["$","script","script-2",{"src":"/stellas-demo/en/_next/static/chunks/3h_e6s3_hsl6s.js","async":true}],["$","script","script-3",{"src":"/stellas-demo/en/_next/static/chunks/0nt-bliao0qqa.js","async":true}]],["$","html",null,{"lang":"en","data-brand":"stellas","children":["$","body",null,{"children":[["$","$L6",null,{}],["$","$L7",null,{"children":["$","$L8",null,{"parallelRouterKey":"children","error":"$a","errorStyles":[],"errorScripts":[["$","script","script-0",{"src":"/stellas-demo/en/_next/static/chunks/3zs1iga1tih_5.js","async":true}]],"template":["$","$Lb",null,{}],"notFound":[["$","div",null,{"className":"relative flex min-h-dvh flex-col items-center justify-center gap-16 px-16 py-24","children":[["$","div",null,{"aria-hidden":true,"className":"fixed inset-0 -z-10 bg-(image:--gradient-app)"}],["$","main",null,{"className":"flex w-full max-w-(--grid-narrow) flex-col gap-16","children":[["$","div",null,{"className":"flex flex-wrap items-center justify-between gap-12","children":[["$","span",null,{"className":"flex items-center gap-12","children":[["$","span",null,{"aria-hidden":true,"className":"flex size-[30px] shrink-0 items-center justify-center rounded-sm bg-accent text-small-strong text-on-accent","children":"S"}],["$","span",null,{"className":"text-body-strong","children":"Stellas"}]]}],null,["$","$Lc",null,{}]]}],["$","section",null,{"className":"flex min-w-0 flex-col gap-12 rounded-lg p-20 md:p-24 bg-surface shadow-[inset_0_0_0_1px_var(--border-card)]","children":[["$","div",null,{"className":"flex flex-col gap-8","children":["$undefined",["$","h1",null,{"className":"text-h1","children":"This page doesn't exist"}],false,["$","p",null,{"className":"card-description text-body text-secondary","children":"The link may be out of date."}]]}],["$","$Ld",null,{"href":"/plan","className":"inline-flex h-[46px] items-center justify-center gap-8 rounded-button text-center text-body-strong transition-[color,background-color,scale] active:scale-[0.97] btn-primary bg-accent px-20 text-on-accent hover:bg-accent-hover w-full","children":["$undefined","Go to plan"]}]]}]]}]]}],[]]}]}],["$","$Le",null,{}]]}]}]]}],"p":"$@f","v":null,"s":"$10"},"c":"$Q11"},"h":{"r":["$","$1","h",{"children":[null,["$","$L22",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1, viewport-fit=cover"}]]}],["$","$L24",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$1e",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"At the barbershop, A2 · Stellas"}],["$","meta","1",{"name":"description","content":"At the barbershop: a level A2 topic explained with examples and a quiz. German for English speakers."}],["$","meta","2",{"name":"robots","content":"noindex, nofollow"}],["$","link","3",{"rel":"canonical","href":"https://stellasdeutsch-dev.github.io/stellas-demo/en/guide/view/s-237/"}],["$","link","4",{"rel":"alternate","hrefLang":"ru","href":"https://stellasdeutsch-dev.github.io/stellas-demo/guide/view/s-237/"}],["$","link","5",{"rel":"alternate","hrefLang":"en","href":"https://stellasdeutsch-dev.github.io/stellas-demo/en/guide/view/s-237/"}],["$","meta","6",{"property":"og:title","content":"At the barbershop, A2 · Stellas"}],["$","meta","7",{"property":"og:description","content":"At the barbershop: a level A2 topic explained with examples and a quiz. German for English speakers."}],["$","meta","8",{"property":"og:url","content":"https://stellasdeutsch-dev.github.io/stellas-demo/en/guide/view/s-237/"}],["$","meta","9",{"property":"og:image","content":"https://stellasdeutsch-dev.github.io/stellas-demo/en/og.png"}],["$","meta","10",{"property":"og:image:width","content":"1200"}],["$","meta","11",{"property":"og:image:height","content":"630"}],["$","meta","12",{"property":"og:image:alt","content":"Stellas"}],"$L25","$L26","$L27","$L28","$L29","$L2a","$L2b","$L2c","$L2d","$L2e"]}]}],null]}],null]}],"p":"$@2f","v":null,"s":"$10"}},"a":"$@30","u":"$@31","b":"0y-j3W1v5hYotFlhjOUVq"}
+32:I[5634,["$2","$3","$4","$5"],"IconMark"]
+1f:null
+25:["$","meta","13",{"name":"twitter:card","content":"summary_large_image"}]
+26:["$","meta","14",{"name":"twitter:title","content":"At the barbershop, A2 · Stellas"}]
+27:["$","meta","15",{"name":"twitter:description","content":"At the barbershop: a level A2 topic explained with examples and a quiz. German for English speakers."}]
+28:["$","meta","16",{"name":"twitter:image","content":"https://stellasdeutsch-dev.github.io/stellas-demo/en/og.png"}]
+29:["$","meta","17",{"name":"twitter:image:alt","content":"Stellas"}]
+2a:["$","meta","18",{"name":"twitter:image:width","content":"1200"}]
+2b:["$","meta","19",{"name":"twitter:image:height","content":"630"}]
+2c:["$","link","20",{"rel":"icon","href":"/stellas-demo/en/icon.svg"}]
+2d:["$","link","21",{"rel":"apple-touch-icon","href":"/stellas-demo/en/apple-touch-icon.png"}]
+2e:["$","$L32","22",{}]
 10:300
-36:null
-34:true
+31:true
 10:C
-33:0
+30:0
 17:"$undefined"
 15:"$undefined"
 12:"$undefined"
 f:"$undefined"
-32:"$undefined"
-22:"$undefined"
+2f:"$undefined"
+20:"$undefined"

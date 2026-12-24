@@ -1,8 +1,8 @@
 1:"$Sreact.fragment"
 2:"/stellas-demo/en/_next/static/chunks/092e1s40qh5wb.js"
-3:"/stellas-demo/en/_next/static/chunks/2yde96ua88x1g.js"
-4:"/stellas-demo/en/_next/static/chunks/0nt-bliao0qqa.js"
-5:"/stellas-demo/en/_next/static/chunks/42z1qy6sgwff-.js"
+3:"/stellas-demo/en/_next/static/chunks/0a5j132hnxftz.js"
+4:"/stellas-demo/en/_next/static/chunks/3h_e6s3_hsl6s.js"
+5:"/stellas-demo/en/_next/static/chunks/0nt-bliao0qqa.js"
 6:I[32818,["$2","$3","$4","$5"],"TimeTracker"]
 7:I[47168,["$2","$3","$4","$5"],"LiveProvider"]
 8:I[77511,["$2","$3","$4","$5"],"default"]
@@ -21,284 +21,21 @@ e:I[45844,["$2","$3","$4","$5"],"SiteSearch"]
 1e:"/stellas-demo/en/_next/static/chunks/2jng3-8iq9ftp.js"
 1f:I[63491,["$2","$3","$4","$5","$1e"],"default"]
 :HL["/stellas-demo/en/_next/static/chunks/1-g1bichyt2uf.css","style"]
-:HL["/stellas-demo/en/_next/static/chunks/1tr4hlksj7aod.css","style"]
+:HL["/stellas-demo/en/_next/static/chunks/1j37cin-qjvdc.css","style"]
 :HC["/",""]
 10:X
-13:[["children",{"s":"__PAGE__","h":512,"d":{"r":["$","$1","c",{"children":["$L14",[["$","script","script-0",{"src":"/stellas-demo/en/_next/static/chunks/0ze9xb2t81h2h.js","async":true,"nonce":"$undefined"}],["$","script","script-1",{"src":"/stellas-demo/en/_next/static/chunks/3umu__pzp3e0y.js","async":true,"nonce":"$undefined"}],["$","script","script-2",{"src":"/stellas-demo/en/_next/static/chunks/2zx9it8hm3949.js","async":true,"nonce":"$undefined"}]],["$","$L15",null,{"children":["$","$16",null,{"name":"Next.MetadataOutlet","children":"$@17"}]}]]}],"p":false,"v":null}}]]
+13:[["children",{"s":"__PAGE__","h":512,"d":{"r":["$","$1","c",{"children":["$L14",[["$","script","script-0",{"src":"/stellas-demo/en/_next/static/chunks/1yw892uy757xi.js","async":true,"nonce":"$undefined"}],["$","script","script-1",{"src":"/stellas-demo/en/_next/static/chunks/3umu__pzp3e0y.js","async":true,"nonce":"$undefined"}],["$","script","script-2",{"src":"/stellas-demo/en/_next/static/chunks/2zx9it8hm3949.js","async":true,"nonce":"$undefined"}]],["$","$L15",null,{"children":["$","$16",null,{"name":"Next.MetadataOutlet","children":"$@17"}]}]]}],"p":false,"v":null}}]]
 12:[["children",{"s":{"n":"id","t":"d","k":"l-223","s":[]},"h":512,"d":{"r":["$","$1","c",{"children":[null,["$","$L8",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$Lb",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":"$10"},"c":"$Q13"}]]
 11:[["children",{"s":"view","h":512,"d":{"r":["$","$1","c",{"children":[null,["$","$L8",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$Lb",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":"$10"},"c":"$Q12"}]]
 f:[["children",{"s":"guide","h":512,"d":{"r":["$","$1","c",{"children":[null,["$","$L8",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$Lb",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":"$10"},"c":"$Q11"}]]
-0:{"P":null,"c":["","guide","view","l-223",""],"q":"","i":false,"t":{"t":{"s":"","h":528,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/stellas-demo/en/_next/static/chunks/1-g1bichyt2uf.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","link","1",{"rel":"stylesheet","href":"/stellas-demo/en/_next/static/chunks/1tr4hlksj7aod.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","script","script-0",{"src":"/stellas-demo/en/_next/static/chunks/092e1s40qh5wb.js","async":true,"nonce":"$undefined"}],["$","script","script-1",{"src":"/stellas-demo/en/_next/static/chunks/2yde96ua88x1g.js","async":true,"nonce":"$undefined"}],["$","script","script-2",{"src":"/stellas-demo/en/_next/static/chunks/0nt-bliao0qqa.js","async":true,"nonce":"$undefined"}],["$","script","script-3",{"src":"/stellas-demo/en/_next/static/chunks/42z1qy6sgwff-.js","async":true,"nonce":"$undefined"}]],["$","html",null,{"lang":"en","data-brand":"stellas","children":["$","body",null,{"children":[["$","$L6",null,{}],["$","$L7",null,{"children":["$","$L8",null,{"parallelRouterKey":"children","error":"$a","errorStyles":[],"errorScripts":[["$","script","script-0",{"src":"/stellas-demo/en/_next/static/chunks/3zs1iga1tih_5.js","async":true,"nonce":"$undefined"}]],"template":["$","$Lb",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[["$","div",null,{"className":"relative flex min-h-dvh flex-col items-center justify-center gap-16 px-16 py-24","children":[["$","div",null,{"aria-hidden":true,"className":"fixed inset-0 -z-10 bg-(image:--gradient-app)"}],["$","main",null,{"className":"flex w-full max-w-(--grid-narrow) flex-col gap-16","children":[["$","div",null,{"className":"flex flex-wrap items-center justify-between gap-12","children":[["$","span",null,{"className":"flex items-center gap-12","children":[["$","span",null,{"aria-hidden":true,"className":"flex size-[30px] shrink-0 items-center justify-center rounded-sm bg-accent text-small-strong text-on-accent","children":"S"}],["$","span",null,{"className":"text-body-strong","children":"Stellas"}]]}],null,["$","$Lc",null,{}]]}],["$","section",null,{"className":"flex min-w-0 flex-col gap-12 rounded-lg p-20 md:p-24 bg-surface shadow-[inset_0_0_0_1px_var(--border-card)]","children":[["$","div",null,{"className":"flex flex-col gap-8","children":["$undefined",["$","h1",null,{"className":"text-h1","children":"This page doesn't exist"}],false,["$","p",null,{"className":"card-description text-body text-secondary","children":"The link may be out of date."}]]}],["$","$Ld",null,{"href":"/plan","className":"inline-flex h-[46px] items-center justify-center gap-8 rounded-button text-center text-body-strong transition-[color,background-color,scale] active:scale-[0.97] btn-primary bg-accent px-20 text-on-accent hover:bg-accent-hover w-full","children":["$undefined","Go to plan"]}]]}]]}]]}],[]],"forbidden":"$undefined","unauthorized":"$undefined"}]}],["$","$Le",null,{}]]}]}]]}],"p":false,"v":null},"c":"$Qf"},"h":{"r":["$","$1","h",{"children":[null,["$","$L19",null,{"children":"$L1a"}],["$","$L1c",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$16",null,{"name":"Next.Metadata","children":"$L1d"}]}],null]}],null]}],"p":false,"v":null}},"m":"$undefined","G":["$1f",[["$","link","0",{"rel":"stylesheet","href":"/stellas-demo/en/_next/static/chunks/1-g1bichyt2uf.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","link","1",{"rel":"stylesheet","href":"/stellas-demo/en/_next/static/chunks/1tr4hlksj7aod.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]]],"S":true,"r":"$undefined","s":"$undefined","a":"$undefined","l":"$undefined","p":"$undefined","d":"$undefined","b":"cL4Fgd9qwJaHwD63WqEA8"}
-20:"/stellas-demo/en/_next/static/chunks/0ze9xb2t81h2h.js"
+0:{"P":null,"c":["","guide","view","l-223",""],"q":"","i":false,"t":{"t":{"s":"","h":528,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/stellas-demo/en/_next/static/chunks/1-g1bichyt2uf.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","link","1",{"rel":"stylesheet","href":"/stellas-demo/en/_next/static/chunks/1j37cin-qjvdc.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","script","script-0",{"src":"/stellas-demo/en/_next/static/chunks/092e1s40qh5wb.js","async":true,"nonce":"$undefined"}],["$","script","script-1",{"src":"/stellas-demo/en/_next/static/chunks/0a5j132hnxftz.js","async":true,"nonce":"$undefined"}],["$","script","script-2",{"src":"/stellas-demo/en/_next/static/chunks/3h_e6s3_hsl6s.js","async":true,"nonce":"$undefined"}],["$","script","script-3",{"src":"/stellas-demo/en/_next/static/chunks/0nt-bliao0qqa.js","async":true,"nonce":"$undefined"}]],["$","html",null,{"lang":"en","data-brand":"stellas","children":["$","body",null,{"children":[["$","$L6",null,{}],["$","$L7",null,{"children":["$","$L8",null,{"parallelRouterKey":"children","error":"$a","errorStyles":[],"errorScripts":[["$","script","script-0",{"src":"/stellas-demo/en/_next/static/chunks/3zs1iga1tih_5.js","async":true,"nonce":"$undefined"}]],"template":["$","$Lb",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[["$","div",null,{"className":"relative flex min-h-dvh flex-col items-center justify-center gap-16 px-16 py-24","children":[["$","div",null,{"aria-hidden":true,"className":"fixed inset-0 -z-10 bg-(image:--gradient-app)"}],["$","main",null,{"className":"flex w-full max-w-(--grid-narrow) flex-col gap-16","children":[["$","div",null,{"className":"flex flex-wrap items-center justify-between gap-12","children":[["$","span",null,{"className":"flex items-center gap-12","children":[["$","span",null,{"aria-hidden":true,"className":"flex size-[30px] shrink-0 items-center justify-center rounded-sm bg-accent text-small-strong text-on-accent","children":"S"}],["$","span",null,{"className":"text-body-strong","children":"Stellas"}]]}],null,["$","$Lc",null,{}]]}],["$","section",null,{"className":"flex min-w-0 flex-col gap-12 rounded-lg p-20 md:p-24 bg-surface shadow-[inset_0_0_0_1px_var(--border-card)]","children":[["$","div",null,{"className":"flex flex-col gap-8","children":["$undefined",["$","h1",null,{"className":"text-h1","children":"This page doesn't exist"}],false,["$","p",null,{"className":"card-description text-body text-secondary","children":"The link may be out of date."}]]}],["$","$Ld",null,{"href":"/plan","className":"inline-flex h-[46px] items-center justify-center gap-8 rounded-button text-center text-body-strong transition-[color,background-color,scale] active:scale-[0.97] btn-primary bg-accent px-20 text-on-accent hover:bg-accent-hover w-full","children":["$undefined","Go to plan"]}]]}]]}]]}],[]],"forbidden":"$undefined","unauthorized":"$undefined"}]}],["$","$Le",null,{}]]}]}]]}],"p":false,"v":null},"c":"$Qf"},"h":{"r":["$","$1","h",{"children":[null,["$","$L19",null,{"children":"$L1a"}],["$","$L1c",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$16",null,{"name":"Next.Metadata","children":"$L1d"}]}],null]}],null]}],"p":false,"v":null}},"m":"$undefined","G":["$1f",[["$","link","0",{"rel":"stylesheet","href":"/stellas-demo/en/_next/static/chunks/1-g1bichyt2uf.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","link","1",{"rel":"stylesheet","href":"/stellas-demo/en/_next/static/chunks/1j37cin-qjvdc.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]]],"S":true,"r":"$undefined","s":"$undefined","a":"$undefined","l":"$undefined","p":"$undefined","d":"$undefined","b":"0y-j3W1v5hYotFlhjOUVq"}
+20:"/stellas-demo/en/_next/static/chunks/1yw892uy757xi.js"
 21:"/stellas-demo/en/_next/static/chunks/3umu__pzp3e0y.js"
 22:"/stellas-demo/en/_next/static/chunks/2zx9it8hm3949.js"
 23:I[343,["$2","$3","$4","$5","$20","$21","$22"],"GuideView"]
 10:C
-24:T250f,<p>Sport in Germany is a hobby, an industry and a form of paperwork: whoever wants to play table tennis seriously joins a <strong>Verein</strong>, and a Verein has bylaws. This lesson covers the game, the body and the arguments around both.</p>
-<h2>Core words</h2>
-<h3>Competition</h3>
-<div class="guide-table" tabindex="0" role="region" aria-label="Table"><table>
-<thead>
-<tr>
-<th>German</th>
-<th>English</th>
-</tr>
-</thead>
-<tbody><tr>
-<td lang="de">der Wettkampf, -kämpfe</td>
-<td>competition</td>
-</tr>
-<tr>
-<td lang="de">der Leistungssport (sg.)</td>
-<td>competitive sport</td>
-</tr>
-<tr>
-<td lang="de">der Breitensport (sg.)</td>
-<td>recreational sport for all</td>
-</tr>
-<tr>
-<td lang="de">die Meisterschaft, -en</td>
-<td>championship</td>
-</tr>
-<tr>
-<td lang="de">der Gegner, -</td>
-<td>opponent</td>
-</tr>
-<tr>
-<td lang="de">die Niederlage, -n</td>
-<td>defeat</td>
-</tr>
-<tr>
-<td lang="de">das Unentschieden, -</td>
-<td>draw, tie</td>
-</tr>
-<tr>
-<td lang="de">der Schiedsrichter, -</td>
-<td>referee</td>
-</tr>
-<tr>
-<td lang="de">der Rekord, -e</td>
-<td>record</td>
-</tr>
-<tr>
-<td lang="de">antreten gegen (ist angetreten)</td>
-<td>to compete against</td>
-</tr>
-</tbody></table></div>
-<h3>Body and training</h3>
-<div class="guide-table" tabindex="0" role="region" aria-label="Table"><table>
-<thead>
-<tr>
-<th>German</th>
-<th>English</th>
-</tr>
-</thead>
-<tbody><tr>
-<td lang="de">die Ausdauer (sg.)</td>
-<td>endurance</td>
-</tr>
-<tr>
-<td lang="de">die Beweglichkeit (sg.)</td>
-<td>flexibility</td>
-</tr>
-<tr>
-<td lang="de">die Belastung, -en</td>
-<td>strain, load</td>
-</tr>
-<tr>
-<td lang="de">der Muskelkater (sg.)</td>
-<td>sore muscles</td>
-</tr>
-<tr>
-<td lang="de">die Zerrung, -en</td>
-<td>pulled muscle</td>
-</tr>
-<tr>
-<td lang="de">die Haltung, -en</td>
-<td>posture</td>
-</tr>
-<tr>
-<td lang="de">der Bewegungsmangel (sg.)</td>
-<td>lack of exercise</td>
-</tr>
-<tr>
-<td lang="de">sich aufwärmen (hat sich aufgewärmt)</td>
-<td>to warm up</td>
-</tr>
-<tr>
-<td lang="de">sich verausgaben (hat sich verausgabt)</td>
-<td>to exhaust oneself</td>
-</tr>
-<tr>
-<td lang="de">untrainiert</td>
-<td>out of shape</td>
-</tr>
-</tbody></table></div>
-<h3>Sport and society</h3>
-<div class="guide-table" tabindex="0" role="region" aria-label="Table"><table>
-<thead>
-<tr>
-<th>German</th>
-<th>English</th>
-</tr>
-</thead>
-<tbody><tr>
-<td lang="de">der Verein, -e</td>
-<td>club, association</td>
-</tr>
-<tr>
-<td lang="de">das Ehrenamt, -ämter</td>
-<td>volunteer position</td>
-</tr>
-<tr>
-<td lang="de">der Zuschauerrang, -ränge</td>
-<td>stand, tier</td>
-</tr>
-<tr>
-<td lang="de">der Ehrgeiz (sg.)</td>
-<td>ambition</td>
-</tr>
-<tr>
-<td lang="de">der Leistungsdruck (sg.)</td>
-<td>pressure to perform</td>
-</tr>
-<tr>
-<td lang="de">die Fairness (sg.)</td>
-<td>fair play</td>
-</tr>
-<tr>
-<td lang="de">die Vermarktung (sg.)</td>
-<td>marketing, commercialization</td>
-</tr>
-<tr>
-<td lang="de">die Bestechung, -en</td>
-<td>bribery</td>
-</tr>
-<tr>
-<td lang="de">leistungssteigernd</td>
-<td>performance-enhancing</td>
-</tr>
-<tr>
-<td lang="de">gemeinnützig</td>
-<td>non-profit</td>
-</tr>
-</tbody></table></div>
-<h2>Set phrases</h2>
-<div class="guide-table" tabindex="0" role="region" aria-label="Table"><table>
-<thead>
-<tr>
-<th>German</th>
-<th>English</th>
-</tr>
-</thead>
-<tbody><tr>
-<td lang="de"><strong>einen Rekord aufstellen:</strong> Sie stellte einen neuen Rekord auf.</td>
-<td>She set a new record.</td>
-</tr>
-<tr>
-<td lang="de"><strong>an seine Grenzen stoßen:</strong> Auf den letzten Kilometern stieß er an seine Grenzen.</td>
-<td>In the last few kilometers he reached his limits.</td>
-</tr>
-<tr>
-<td lang="de"><strong>eine Niederlage einstecken:</strong> Die Mannschaft musste eine bittere Niederlage einstecken.</td>
-<td>The team had to take a bitter defeat.</td>
-</tr>
-<tr>
-<td lang="de"><strong>am Ball bleiben:</strong> Wer eine Sprache lernt, muss am Ball bleiben.</td>
-<td>Anyone learning a language has to keep at it.</td>
-</tr>
-<tr>
-<td lang="de"><strong>den inneren Schweinehund überwinden:</strong> Heute habe ich den inneren Schweinehund überwunden.</td>
-<td>Today I overcame my inner couch potato.</td>
-</tr>
-<tr>
-<td lang="de"><strong>das Handtuch werfen:</strong> Kurz vor dem Ziel warf sie das Handtuch.</td>
-<td>Shortly before the finish she threw in the towel.</td>
-</tr>
-</tbody></table></div>
-<h2>Text</h2>
-<p>Der deutsche Sportverein ist eine Einrichtung, die Außenstehenden bisweilen Rätsel aufgibt. Trainiert wird in Hallen, deren Geruch sich seit Jahrzehnten nicht verändert hat, und getragen wird das Ganze von Menschen, die dafür kaum mehr als einen Händedruck erhalten. Jemand schließt um sechs die Halle auf, jemand wäscht die Trikots, jemand streitet sich mit der Gemeinde um neue Matten. Ohne dieses Ehrenamt käme der Breitensport vielerorts zum Erliegen. Umso schwerer wiegt es, dass sich immer seltener Nachfolger finden lassen. Zwar mangelt es nicht an Menschen, die sich bewegen möchten, doch viele bevorzugen Angebote ohne Verpflichtung, etwa das Fitnessstudio oder den Lauf im Park. Daran ist nichts auszusetzen. Verloren ginge allerdings ein Ort, an dem die Zahnärztin gegen den Dachdecker verliert und beide hinterher gemeinsam die Tore wegräumen.</p>
-<p><strong>In English:</strong> The German sports club is an institution that sometimes puzzles outsiders. Training takes place in gyms whose smell hasn&#39;t changed for decades, and the whole thing is carried by people who receive hardly more than a handshake for it. Someone unlocks the gym at six, someone washes the jerseys, someone argues with the municipality about new mats. Without this volunteer work, recreational sport would come to a standstill in many places. It is all the more serious that successors are ever harder to find. There is no shortage of people who want to exercise, but many prefer options without obligations, such as the gym or a run in the park. There is nothing wrong with that. What would be lost, though, is a place where the dentist loses to the roofer and both put away the goals together afterward.</p>
-<h2>Watch out: Sport takes machen or treiben</h2>
-<div class="guide-table" tabindex="0" role="region" aria-label="Table"><table>
-<thead>
-<tr>
-<th>English</th>
-<th>German</th>
-</tr>
-</thead>
-<tbody><tr>
-<td>to do sports</td>
-<td lang="de">Sport machen (everyday), Sport treiben (formal)</td>
-</tr>
-<tr>
-<td>to play tennis</td>
-<td lang="de">Tennis spielen</td>
-</tr>
-<tr>
-<td>to do yoga, judo</td>
-<td lang="de">Yoga, Judo machen</td>
-</tr>
-<tr>
-<td>to go swimming</td>
-<td lang="de">schwimmen gehen</td>
-</tr>
-</tbody></table></div>
-<ul>
-<li><strong>der Sport</strong> has no ordinary plural. Different sports are <strong>die Sportarten</strong>.</li>
-<li><strong>trainieren</strong> is what athletes do, <strong>üben</strong> is for a skill you repeat, <strong>ausüben</strong> for a sport or profession you practice: Sie übt diesen Sport seit Jahren aus.</li>
-<li><strong>gewinnen gegen</strong> and <strong>verlieren gegen</strong> take the Akkusativ: Wir haben <strong>gegen den</strong> Meister verloren. The score uses <strong>zu</strong>: drei <strong>zu</strong> eins.</li>
-<li><strong>Der Trainer</strong> is the person who shouts. <strong>Die Trainingsjacke</strong> is what the person wears.</li>
-<li><strong>Zwar ... doch/aber</strong> is a two-part structure: admit something first, then turn. Examiners notice it with pleasure.</li>
-</ul>
-<h2>Talk about it</h2>
-<ol>
-<li>Fördert Leistungssport den Charakter, oder schadet er ihm eher?</li>
-<li>Sollten Spitzensportler politische Stellung beziehen?</li>
-<li>Weshalb fällt es vielen schwer, sich regelmäßig zu bewegen?</li>
-<li>Welche Folgen hat die zunehmende Vermarktung des Sports?</li>
-</ol>
-<p><strong>Model answer to question 3:</strong> An mangelndem Wissen liegt es sicher nicht, denn dass Bewegung guttut, bestreitet kaum jemand. Entscheidender dürfte sein, dass der Alltag auf Bequemlichkeit ausgerichtet ist und Sport als zusätzlicher Termin empfunden wird. Mir selbst half eine feste Verabredung: Wer weiß, dass jemand im Regen auf ihn wartet, sagt seltener ab.</p>
-<h2>Practice</h2>
-<p><strong>Complete the idiom:</strong> Handtuch, Ball, Schweinehund, Grenzen</p>
-<ol>
-<li>Es regnet, und das Sofa ist weich, aber ich überwinde den inneren ___.</li>
-<li>Nach drei Niederlagen wollte er das ___ werfen.</li>
-<li>Du machst Fortschritte. Bleib am ___!</li>
-<li>Bei der Hitze stießen selbst die Profis an ihre ___.</li>
-</ol>
-<p><strong>Combine with</strong> zwar ... aber:</p>
-<ol start="5">
-<li>Er ist ehrgeizig. Er ist oft verletzt.</li>
-<li>Sie hat verloren. Sie ist zufrieden.</li>
-</ol>
-<p><strong>Choose:</strong></p>
-<ol start="7">
-<li>In Bayern treiben viele Leute ___. (Sport / Sportart)</li>
-<li>Am Tag nach dem Lauf hatte ich schrecklichen ___. (Muskelkater / Bewegungsmangel)</li>
-<li>Wir haben gegen ___ Tabellenführer gewonnen. (den / dem)</li>
-</ol>
-<p><strong>Say it in German:</strong></p>
-<ol start="10">
-<li>She set a new record.</li>
-<li>The game ended in a draw. (Das Spiel endete ...)</li>
-</ol>
-<h2>Answers</h2><details><summary>Show answers</summary>
-<ol>
-<li>Schweinehund</li>
-<li>Handtuch</li>
-<li>Ball</li>
-<li>Grenzen</li>
-<li>For example: Er ist zwar ehrgeizig, aber oft verletzt.</li>
-<li>For example: Sie hat zwar verloren, aber sie ist zufrieden.</li>
-<li>Sport</li>
-<li>Muskelkater</li>
-<li>den</li>
-<li>For example: Sie hat einen neuen Rekord aufgestellt.</li>
-<li>For example: Das Spiel endete unentschieden.</li>
-</ol>
-</details>14:["$","$L23",null,{"id":"l-223","guide":{"title":"Sport und Bewegung","kind":"lexicon","level":"C1","meta":"Lesson","html":"$24","materials":[{"label":"Video 1: Sport und Bewegung","url":"https://youtu.be/FYZQDDlfgCI?si=0OKVGrkWQI3CigPS"},{"label":"Video 2: Sport und Bewegung","url":"https://youtu.be/RY7zQRyp-P8?si=XYhzSOMWdgfVsVvt"},{"label":"Video 3: Sport und Bewegung","url":"https://youtu.be/Tm0f5iXMeso?si=Gh5iTLEGFUP8xETL"}]},"next":{"title":"At the café","href":"/guide/view/s-224"}}]
+14:["$","$L23",null,{"id":"l-223","guide":{"title":"Sport und Bewegung","kind":"lexicon","level":"C1","meta":"Interactive lesson","url":"https://stellasdeutsch-dev.github.io/stellas-guides/en/sport-and-movement/","materials":[{"label":"Study notes with exercises and answers","url":"https://stellasdeutsch-dev.github.io/stellas-guides/en/notes/l-223/"},{"label":"Video 1: Sport und Bewegung","url":"https://youtu.be/FYZQDDlfgCI?si=0OKVGrkWQI3CigPS"},{"label":"Video 2: Sport und Bewegung","url":"https://youtu.be/RY7zQRyp-P8?si=XYhzSOMWdgfVsVvt"},{"label":"Video 3: Sport und Bewegung","url":"https://youtu.be/Tm0f5iXMeso?si=Gh5iTLEGFUP8xETL"}]},"next":{"title":"At the café","href":"/guide/view/s-224"}}]
 1a:[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1, viewport-fit=cover"}]]
-25:I[5634,["$2","$3","$4","$5"],"IconMark"]
+24:I[5634,["$2","$3","$4","$5"],"IconMark"]
 17:null
-1d:[["$","title","0",{"children":"Sport und Bewegung, C1 · Stellas"}],["$","meta","1",{"name":"description","content":"Sport und Bewegung: a level C1 topic explained with examples and a quiz. German for English speakers."}],["$","meta","2",{"name":"robots","content":"noindex, nofollow"}],["$","link","3",{"rel":"canonical","href":"https://stellasdeutsch-dev.github.io/stellas-demo/en/guide/view/l-223/"}],["$","link","4",{"rel":"alternate","hrefLang":"ru","href":"https://stellasdeutsch-dev.github.io/stellas-demo/guide/view/l-223/"}],["$","link","5",{"rel":"alternate","hrefLang":"en","href":"https://stellasdeutsch-dev.github.io/stellas-demo/en/guide/view/l-223/"}],["$","meta","6",{"property":"og:title","content":"Sport und Bewegung, C1 · Stellas"}],["$","meta","7",{"property":"og:description","content":"Sport und Bewegung: a level C1 topic explained with examples and a quiz. German for English speakers."}],["$","meta","8",{"property":"og:url","content":"https://stellasdeutsch-dev.github.io/stellas-demo/en/guide/view/l-223/"}],["$","meta","9",{"property":"og:image","content":"https://stellasdeutsch-dev.github.io/stellas-demo/en/og.png"}],["$","meta","10",{"property":"og:image:width","content":"1200"}],["$","meta","11",{"property":"og:image:height","content":"630"}],["$","meta","12",{"property":"og:image:alt","content":"Stellas"}],["$","meta","13",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","14",{"name":"twitter:title","content":"Sport und Bewegung, C1 · Stellas"}],["$","meta","15",{"name":"twitter:description","content":"Sport und Bewegung: a level C1 topic explained with examples and a quiz. German for English speakers."}],["$","meta","16",{"name":"twitter:image","content":"https://stellasdeutsch-dev.github.io/stellas-demo/en/og.png"}],["$","meta","17",{"name":"twitter:image:alt","content":"Stellas"}],["$","meta","18",{"name":"twitter:image:width","content":"1200"}],["$","meta","19",{"name":"twitter:image:height","content":"630"}],["$","link","20",{"rel":"icon","href":"/stellas-demo/en/icon.svg"}],["$","link","21",{"rel":"apple-touch-icon","href":"/stellas-demo/en/apple-touch-icon.png"}],["$","$L25","22",{}]]
+1d:[["$","title","0",{"children":"Sport und Bewegung, C1 · Stellas"}],["$","meta","1",{"name":"description","content":"Sport und Bewegung: a level C1 topic explained with examples and a quiz. German for English speakers."}],["$","meta","2",{"name":"robots","content":"noindex, nofollow"}],["$","link","3",{"rel":"canonical","href":"https://stellasdeutsch-dev.github.io/stellas-demo/en/guide/view/l-223/"}],["$","link","4",{"rel":"alternate","hrefLang":"ru","href":"https://stellasdeutsch-dev.github.io/stellas-demo/guide/view/l-223/"}],["$","link","5",{"rel":"alternate","hrefLang":"en","href":"https://stellasdeutsch-dev.github.io/stellas-demo/en/guide/view/l-223/"}],["$","meta","6",{"property":"og:title","content":"Sport und Bewegung, C1 · Stellas"}],["$","meta","7",{"property":"og:description","content":"Sport und Bewegung: a level C1 topic explained with examples and a quiz. German for English speakers."}],["$","meta","8",{"property":"og:url","content":"https://stellasdeutsch-dev.github.io/stellas-demo/en/guide/view/l-223/"}],["$","meta","9",{"property":"og:image","content":"https://stellasdeutsch-dev.github.io/stellas-demo/en/og.png"}],["$","meta","10",{"property":"og:image:width","content":"1200"}],["$","meta","11",{"property":"og:image:height","content":"630"}],["$","meta","12",{"property":"og:image:alt","content":"Stellas"}],["$","meta","13",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","14",{"name":"twitter:title","content":"Sport und Bewegung, C1 · Stellas"}],["$","meta","15",{"name":"twitter:description","content":"Sport und Bewegung: a level C1 topic explained with examples and a quiz. German for English speakers."}],["$","meta","16",{"name":"twitter:image","content":"https://stellasdeutsch-dev.github.io/stellas-demo/en/og.png"}],["$","meta","17",{"name":"twitter:image:alt","content":"Stellas"}],["$","meta","18",{"name":"twitter:image:width","content":"1200"}],["$","meta","19",{"name":"twitter:image:height","content":"630"}],["$","link","20",{"rel":"icon","href":"/stellas-demo/en/icon.svg"}],["$","link","21",{"rel":"apple-touch-icon","href":"/stellas-demo/en/apple-touch-icon.png"}],["$","$L24","22",{}]]

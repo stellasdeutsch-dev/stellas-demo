@@ -1,8 +1,8 @@
 1:"$Sreact.fragment"
 2:"/stellas-demo/en/_next/static/chunks/092e1s40qh5wb.js"
-3:"/stellas-demo/en/_next/static/chunks/2yde96ua88x1g.js"
-4:"/stellas-demo/en/_next/static/chunks/0nt-bliao0qqa.js"
-5:"/stellas-demo/en/_next/static/chunks/42z1qy6sgwff-.js"
+3:"/stellas-demo/en/_next/static/chunks/0a5j132hnxftz.js"
+4:"/stellas-demo/en/_next/static/chunks/3h_e6s3_hsl6s.js"
+5:"/stellas-demo/en/_next/static/chunks/0nt-bliao0qqa.js"
 6:I[32818,["$2","$3","$4","$5"],"TimeTracker"]
 7:I[47168,["$2","$3","$4","$5"],"LiveProvider"]
 8:I[77511,["$2","$3","$4","$5"],"default"]
@@ -12,373 +12,46 @@ b:I[82787,["$2","$3","$4","$5"],"default"]
 c:I[68546,["$2","$3","$4","$5"],"LanguageSwitch"]
 d:I[64482,["$2","$3","$4","$5"],""]
 e:I[45844,["$2","$3","$4","$5"],"SiteSearch"]
-19:"/stellas-demo/en/_next/static/chunks/0ze9xb2t81h2h.js"
+19:"/stellas-demo/en/_next/static/chunks/1yw892uy757xi.js"
 1a:"/stellas-demo/en/_next/static/chunks/3umu__pzp3e0y.js"
 1b:"/stellas-demo/en/_next/static/chunks/2zx9it8hm3949.js"
 1c:I[343,["$2","$3","$4","$5","$19","$1a","$1b"],"GuideView"]
-23:"ViewportBoundary"
+1d:I[26441,["$2","$3","$4","$5"],"OutletBoundary"]
+1e:"$Sreact.suspense"
+21:"ViewportBoundary"
+22:I[26441,["$2","$3","$4","$5"],"$21"]
+23:"MetadataBoundary"
 24:I[26441,["$2","$3","$4","$5"],"$23"]
-25:"MetadataBoundary"
-26:I[26441,["$2","$3","$4","$5"],"$25"]
-27:"$Sreact.suspense"
 :HL["/stellas-demo/en/_next/static/chunks/1-g1bichyt2uf.css","style"]
-:HL["/stellas-demo/en/_next/static/chunks/1tr4hlksj7aod.css","style"]
+:HL["/stellas-demo/en/_next/static/chunks/1j37cin-qjvdc.css","style"]
 10:X
 13:X
 13:C
-1d:T2893,<p>You have handed in the forms. Now you sit across from one person who asks about your life: your training, your children, your plans. The advisor, <strong>die Beraterin</strong> or <strong>der Berater</strong>, will suggest things. Your job is to understand the suggestion, say what works for you, and explain why.</p>
-<h2>Words you need</h2>
-<h3>Your situation</h3>
-<div class="guide-table" tabindex="0" role="region" aria-label="Table"><table>
-<thead>
-<tr>
-<th>German</th>
-<th>English</th>
-</tr>
-</thead>
-<tbody><tr>
-<td lang="de">die Beratung, -en</td>
-<td>advice session</td>
-</tr>
-<tr>
-<td lang="de">der Berater, -</td>
-<td>advisor (male)</td>
-</tr>
-<tr>
-<td lang="de">die Beraterin, -nen</td>
-<td>advisor (female)</td>
-</tr>
-<tr>
-<td lang="de">der Schulabschluss, -abschlüsse</td>
-<td>school diploma</td>
-</tr>
-<tr>
-<td lang="de">die Berufserfahrung (sg.)</td>
-<td>work experience</td>
-</tr>
-<tr>
-<td lang="de">die Kinderbetreuung (sg.)</td>
-<td>childcare</td>
-</tr>
-<tr>
-<td lang="de">die Gesundheit (sg.)</td>
-<td>health</td>
-</tr>
-<tr>
-<td lang="de">der Wunsch, Wünsche</td>
-<td>wish</td>
-</tr>
-<tr>
-<td lang="de">das Ziel, -e</td>
-<td>goal</td>
-</tr>
-</tbody></table></div>
-<h3>Next steps</h3>
-<div class="guide-table" tabindex="0" role="region" aria-label="Table"><table>
-<thead>
-<tr>
-<th>German</th>
-<th>English</th>
-</tr>
-</thead>
-<tbody><tr>
-<td lang="de">der Vorschlag, Vorschläge</td>
-<td>suggestion</td>
-</tr>
-<tr>
-<td lang="de">der Sprachkurs, -e</td>
-<td>language course</td>
-</tr>
-<tr>
-<td lang="de">die Weiterbildung, -en</td>
-<td>further training</td>
-</tr>
-<tr>
-<td lang="de">die Umschulung, -en</td>
-<td>retraining for a new profession</td>
-</tr>
-<tr>
-<td lang="de">die Anerkennung, -en</td>
-<td>recognition (of a foreign degree)</td>
-</tr>
-<tr>
-<td lang="de">das Praktikum, Praktika</td>
-<td>internship</td>
-</tr>
-<tr>
-<td lang="de">die Fahrtkosten (pl.)</td>
-<td>travel costs</td>
-</tr>
-<tr>
-<td lang="de">der Plan, Pläne</td>
-<td>plan</td>
-</tr>
-<tr>
-<td lang="de">teilnehmen (hat teilgenommen)</td>
-<td>to take part</td>
-</tr>
-<tr>
-<td lang="de">übernehmen (hat übernommen)</td>
-<td>to cover (costs), to take over</td>
-</tr>
-<tr>
-<td lang="de">vereinbaren (hat vereinbart)</td>
-<td>to agree on, to arrange</td>
-</tr>
-<tr>
-<td lang="de">empfehlen (hat empfohlen)</td>
-<td>to recommend</td>
-</tr>
-</tbody></table></div>
-<h2>What you say</h2>
-<div class="guide-table" tabindex="0" role="region" aria-label="Table"><table>
-<thead>
-<tr>
-<th>German</th>
-<th>English</th>
-</tr>
-</thead>
-<tbody><tr>
-<td lang="de">Ich habe in meiner Heimat als Lehrerin gearbeitet.</td>
-<td>I worked as a teacher in my home country.</td>
-</tr>
-<tr>
-<td lang="de">Ich möchte gern wieder in meinem Beruf arbeiten.</td>
-<td>I&#39;d like to work in my profession again.</td>
-</tr>
-<tr>
-<td lang="de">Ich möchte zuerst besser Deutsch lernen.</td>
-<td>First I&#39;d like to improve my German.</td>
-</tr>
-<tr>
-<td lang="de">Ich kann nur bis 15 Uhr arbeiten, weil mein Sohn in die Kita geht.</td>
-<td>I can only work until 3 p.m. because my son goes to daycare.</td>
-</tr>
-<tr>
-<td lang="de">Ich glaube, dass ein Praktikum gut für mich ist.</td>
-<td>I think that an internship is good for me.</td>
-</tr>
-<tr>
-<td lang="de">Das passt leider nicht, weil ich nachts nicht arbeiten kann.</td>
-<td>I&#39;m afraid that doesn&#39;t work, because I can&#39;t work at night.</td>
-</tr>
-<tr>
-<td lang="de">Übernehmen Sie die Kosten für den Kurs?</td>
-<td>Do you cover the costs of the course?</td>
-</tr>
-<tr>
-<td lang="de">Können Sie mir das bitte aufschreiben?</td>
-<td>Could you write that down for me, please?</td>
-</tr>
-<tr>
-<td lang="de">Kann ich mir das bis Freitag überlegen?</td>
-<td>Can I think about it until Friday?</td>
-</tr>
-</tbody></table></div>
-<h2>What you hear</h2>
-<div class="guide-table" tabindex="0" role="region" aria-label="Table"><table>
-<thead>
-<tr>
-<th>German</th>
-<th>English</th>
-</tr>
-</thead>
-<tbody><tr>
-<td lang="de">Was haben Sie bisher gemacht?</td>
-<td>What have you done so far?</td>
-</tr>
-<tr>
-<td lang="de">Welche Ausbildung haben Sie?</td>
-<td>What training do you have?</td>
-</tr>
-<tr>
-<td lang="de">Was können Sie sich vorstellen?</td>
-<td>What can you imagine doing?</td>
-</tr>
-<tr>
-<td lang="de">Ich habe einen Vorschlag für Sie.</td>
-<td>I have a suggestion for you.</td>
-</tr>
-<tr>
-<td lang="de">Ich empfehle Ihnen einen Sprachkurs.</td>
-<td>I recommend a language course to you.</td>
-</tr>
-<tr>
-<td lang="de">Wer passt auf Ihre Kinder auf?</td>
-<td>Who looks after your children?</td>
-</tr>
-<tr>
-<td lang="de">Bitte bewerben Sie sich auf diese Stelle.</td>
-<td>Please apply for this position.</td>
-</tr>
-<tr>
-<td lang="de">Bringen Sie das nächste Mal Ihr Zeugnis mit.</td>
-<td>Bring your certificate next time.</td>
-</tr>
-</tbody></table></div>
-<h2>Dialogue</h2>
-<div class="guide-table" tabindex="0" role="region" aria-label="Table"><table>
-<thead>
-<tr>
-<th>German</th>
-<th>English</th>
-</tr>
-</thead>
-<tbody><tr>
-<td lang="de"><strong>Beraterin:</strong> Frau Osei, was haben Sie in Ghana gemacht?</td>
-<td>Ms. Osei, what did you do in Ghana?</td>
-</tr>
-<tr>
-<td lang="de"><strong>Frau Osei:</strong> Ich habe sechs Jahre als Krankenschwester gearbeitet.</td>
-<td>I worked as a nurse for six years.</td>
-</tr>
-<tr>
-<td lang="de"><strong>Beraterin:</strong> Möchten Sie wieder in diesem Beruf arbeiten?</td>
-<td>Would you like to work in this profession again?</td>
-</tr>
-<tr>
-<td lang="de"><strong>Frau Osei:</strong> Ja, unbedingt. Aber ich weiß nicht, ob mein Abschluss hier gilt.</td>
-<td>Yes, absolutely. But I don&#39;t know if my degree is valid here.</td>
-</tr>
-<tr>
-<td lang="de"><strong>Beraterin:</strong> Dafür brauchen Sie eine Anerkennung. Ist Ihr Zeugnis schon übersetzt?</td>
-<td>You need official recognition for that. Has your certificate been translated yet?</td>
-</tr>
-<tr>
-<td lang="de"><strong>Frau Osei:</strong> Noch nicht. Übernehmen Sie die Kosten?</td>
-<td>Not yet. Do you cover the costs?</td>
-</tr>
-<tr>
-<td lang="de"><strong>Beraterin:</strong> Das prüfe ich. Bitte bezahlen Sie noch nichts.</td>
-<td>I&#39;ll check that. Please don&#39;t pay for anything yet.</td>
-</tr>
-<tr>
-<td lang="de"><strong>Frau Osei:</strong> Gut. Und was mache ich in der Zwischenzeit?</td>
-<td>Good. And what do I do in the meantime?</td>
-</tr>
-<tr>
-<td lang="de"><strong>Beraterin:</strong> Ich empfehle Ihnen einen B2-Kurs. Er beginnt im September.</td>
-<td>I recommend a B2 course. It starts in September.</td>
-</tr>
-<tr>
-<td lang="de"><strong>Frau Osei:</strong> Ist der Kurs vormittags? Ich habe eine kleine Tochter.</td>
-<td>Is the course in the morning? I have a little daughter.</td>
-</tr>
-<tr>
-<td lang="de"><strong>Beraterin:</strong> Ja, von neun bis zwölf. Wer passt dann auf Ihre Tochter auf?</td>
-<td>Yes, from nine to twelve. Who looks after your daughter then?</td>
-</tr>
-<tr>
-<td lang="de"><strong>Frau Osei:</strong> Sie ist bis 14 Uhr in der Kita. Das passt also gut.</td>
-<td>She&#39;s at daycare until 2 p.m. So that works well.</td>
-</tr>
-<tr>
-<td lang="de"><strong>Beraterin:</strong> Schön. Dann schreibe ich das in unseren Plan.</td>
-<td>Great. Then I&#39;ll write that into our plan.</td>
-</tr>
-<tr>
-<td lang="de"><strong>Frau Osei:</strong> Kann ich bitte eine Kopie bekommen?</td>
-<td>Could I have a copy, please?</td>
-</tr>
-</tbody></table></div>
-<h2>Good to know</h2>
-<ul>
-<li><strong>Ask before you spend.</strong> Whether the office pays for a translation, a course or a train ticket is usually decided in advance. The useful question is “Übernehmen Sie die Kosten?”</li>
-<li><strong>You can say what you want.</strong> A calm “Das passt leider nicht, weil ...” with a real reason works better than silence. Put the reason right after it.</li>
-<li><strong>What you agree on gets written down.</strong> Read the plan before you go and ask about every word you don&#39;t know. Your duties depend on it.</li>
-<li><strong>Heimat</strong> is a warm word for the place you come from. In a formal letter you will also see <strong>Herkunftsland</strong>, country of origin.</li>
-</ul>
-<h2>Grammar: weil and dass send the verb to the end</h2>
-<p>An advisor wants reasons. After <strong>weil</strong> (because) and <strong>dass</strong> (that), the verb goes to the very end. With a modal verb, the modal is last.</p>
-<div class="guide-table" tabindex="0" role="region" aria-label="Table"><table>
-<thead>
-<tr>
-<th>Normal sentence</th>
-<th>After weil or dass</th>
-</tr>
-</thead>
-<tbody><tr>
-<td>Ich habe zwei Kinder.</td>
-<td>..., weil ich zwei Kinder <strong>habe</strong>.</td>
-</tr>
-<tr>
-<td>Ich kann nicht schwer heben.</td>
-<td>..., weil ich nicht schwer heben <strong>kann</strong>.</td>
-</tr>
-<tr>
-<td>Der Kurs ist gut.</td>
-<td>Ich glaube, dass der Kurs gut <strong>ist</strong>.</td>
-</tr>
-</tbody></table></div>
-<p>Always put a comma before weil and dass.</p>
-<h2>Practice</h2>
-<p><strong>Join the sentences with weil:</strong></p>
-<ol>
-<li>Ich möchte Teilzeit arbeiten. Ich habe ein Baby.</li>
-<li>Ich brauche einen Kurs. Mein Deutsch ist nicht gut.</li>
-<li>Ich suche eine neue Stelle. Ich kann nachts nicht arbeiten.</li>
-</ol>
-<p><strong>Join the sentences with dass:</strong></p>
-<ol start="4">
-<li>Ich glaube. Der Vorschlag ist gut.</li>
-<li>Ich weiß. Ich muss mich bewerben.</li>
-</ol>
-<p><strong>Which word fits?</strong> Anerkennung, Praktikum, Kinderbetreuung, Vorschlag</p>
-<ol start="6">
-<li>Meine Tochter ist erst zwei. Ich brauche eine ___.</li>
-<li>Mein Diplom ist aus Brasilien. Ich brauche eine ___.</li>
-<li>Ich möchte den Beruf erst kennenlernen. Ich mache ein ___.</li>
-<li>Ein B2-Kurs im Herbst? Das ist ein guter ___.</li>
-</ol>
-<p><strong>Say it in German:</strong></p>
-<ol start="10">
-<li>Could you write that down for me, please?</li>
-<li>Do you cover the costs of the course?</li>
-</ol>
-<h2>Answers</h2><details><summary>Show answers</summary>
-<ol>
-<li>Ich möchte Teilzeit arbeiten, weil ich ein Baby habe.</li>
-<li>Ich brauche einen Kurs, weil mein Deutsch nicht gut ist.</li>
-<li>Ich suche eine neue Stelle, weil ich nachts nicht arbeiten kann.</li>
-<li>Ich glaube, dass der Vorschlag gut ist.</li>
-<li>Ich weiß, dass ich mich bewerben muss.</li>
-<li>Kinderbetreuung</li>
-<li>Anerkennung</li>
-<li>Praktikum</li>
-<li>Vorschlag</li>
-<li>Können Sie mir das bitte aufschreiben?</li>
-<li>Übernehmen Sie die Kosten für den Kurs?</li>
-</ol>
-</details>18:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[["$","$L1c",null,{"id":"s-243","guide":{"title":"Talking to a JobCenter advisor","kind":"lexicon","level":"A2","meta":"Lesson","html":"$1d","materials":[]},"next":{"title":"On the street, asking for directions","href":"/guide/view/s-244"}}],["$L1e","$L1f","$L20"],"$L21"]}],"p":"$@22","v":null,"s":"$10"}}]]
+18:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[["$","$L1c",null,{"id":"s-243","guide":{"title":"Talking to a JobCenter advisor","kind":"lexicon","level":"A2","meta":"Interactive lesson","url":"https://stellasdeutsch-dev.github.io/stellas-guides/en/jobcenter-consultant-talk/","materials":[{"label":"Study notes with exercises and answers","url":"https://stellasdeutsch-dev.github.io/stellas-guides/en/notes/s-243/"}]},"next":{"title":"On the street, asking for directions","href":"/guide/view/s-244"}}],[["$","script","script-0",{"src":"/stellas-demo/en/_next/static/chunks/1yw892uy757xi.js","async":true}],["$","script","script-1",{"src":"/stellas-demo/en/_next/static/chunks/3umu__pzp3e0y.js","async":true}],["$","script","script-2",{"src":"/stellas-demo/en/_next/static/chunks/2zx9it8hm3949.js","async":true}]],["$","$L1d",null,{"children":["$","$1e",null,{"name":"Next.MetadataOutlet","children":"$@1f"}]}]]}],"p":"$@20","v":null,"s":"$10"}}]]
 16:[["children",{"s":{"n":"id","t":"d","k":"s-243","s":[]},"h":96,"d":{"r":["$","$1","c",{"children":[null,["$","$L8",null,{"parallelRouterKey":"children","template":["$","$Lb",null,{}]}]]}],"p":"$@17","v":"$13","s":"$10"},"c":"$Q18"}]]
 14:[["children",{"s":"view","h":96,"d":{"r":["$","$1","c",{"children":[null,["$","$L8",null,{"parallelRouterKey":"children","template":["$","$Lb",null,{}]}]]}],"p":"$@15","v":"$13","s":"$10"},"c":"$Q16"}]]
 11:[["children",{"s":"guide","h":96,"d":{"r":["$","$1","c",{"children":[null,["$","$L8",null,{"parallelRouterKey":"children","template":["$","$Lb",null,{}]}]]}],"p":"$@12","v":"$13","s":"$10"},"c":"$Q14"}]]
-0:{"t":{"t":{"s":"","h":80,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/stellas-demo/en/_next/static/chunks/1-g1bichyt2uf.css","precedence":"next"}],["$","link","1",{"rel":"stylesheet","href":"/stellas-demo/en/_next/static/chunks/1tr4hlksj7aod.css","precedence":"next"}],["$","script","script-0",{"src":"/stellas-demo/en/_next/static/chunks/092e1s40qh5wb.js","async":true}],["$","script","script-1",{"src":"/stellas-demo/en/_next/static/chunks/2yde96ua88x1g.js","async":true}],["$","script","script-2",{"src":"/stellas-demo/en/_next/static/chunks/0nt-bliao0qqa.js","async":true}],["$","script","script-3",{"src":"/stellas-demo/en/_next/static/chunks/42z1qy6sgwff-.js","async":true}]],["$","html",null,{"lang":"en","data-brand":"stellas","children":["$","body",null,{"children":[["$","$L6",null,{}],["$","$L7",null,{"children":["$","$L8",null,{"parallelRouterKey":"children","error":"$a","errorStyles":[],"errorScripts":[["$","script","script-0",{"src":"/stellas-demo/en/_next/static/chunks/3zs1iga1tih_5.js","async":true}]],"template":["$","$Lb",null,{}],"notFound":[["$","div",null,{"className":"relative flex min-h-dvh flex-col items-center justify-center gap-16 px-16 py-24","children":[["$","div",null,{"aria-hidden":true,"className":"fixed inset-0 -z-10 bg-(image:--gradient-app)"}],["$","main",null,{"className":"flex w-full max-w-(--grid-narrow) flex-col gap-16","children":[["$","div",null,{"className":"flex flex-wrap items-center justify-between gap-12","children":[["$","span",null,{"className":"flex items-center gap-12","children":[["$","span",null,{"aria-hidden":true,"className":"flex size-[30px] shrink-0 items-center justify-center rounded-sm bg-accent text-small-strong text-on-accent","children":"S"}],["$","span",null,{"className":"text-body-strong","children":"Stellas"}]]}],null,["$","$Lc",null,{}]]}],["$","section",null,{"className":"flex min-w-0 flex-col gap-12 rounded-lg p-20 md:p-24 bg-surface shadow-[inset_0_0_0_1px_var(--border-card)]","children":[["$","div",null,{"className":"flex flex-col gap-8","children":["$undefined",["$","h1",null,{"className":"text-h1","children":"This page doesn't exist"}],false,["$","p",null,{"className":"card-description text-body text-secondary","children":"The link may be out of date."}]]}],["$","$Ld",null,{"href":"/plan","className":"inline-flex h-[46px] items-center justify-center gap-8 rounded-button text-center text-body-strong transition-[color,background-color,scale] active:scale-[0.97] btn-primary bg-accent px-20 text-on-accent hover:bg-accent-hover w-full","children":["$undefined","Go to plan"]}]]}]]}]]}],[]]}]}],["$","$Le",null,{}]]}]}]]}],"p":"$@f","v":null,"s":"$10"},"c":"$Q11"},"h":{"r":["$","$1","h",{"children":[null,["$","$L24",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1, viewport-fit=cover"}]]}],["$","$L26",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$27",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Talking to a JobCenter advisor, A2 · Stellas"}],["$","meta","1",{"name":"description","content":"Talking to a JobCenter advisor: a level A2 topic explained with examples and a quiz. German for English speakers."}],["$","meta","2",{"name":"robots","content":"noindex, nofollow"}],["$","link","3",{"rel":"canonical","href":"https://stellasdeutsch-dev.github.io/stellas-demo/en/guide/view/s-243/"}],["$","link","4",{"rel":"alternate","hrefLang":"ru","href":"https://stellasdeutsch-dev.github.io/stellas-demo/guide/view/s-243/"}],["$","link","5",{"rel":"alternate","hrefLang":"en","href":"https://stellasdeutsch-dev.github.io/stellas-demo/en/guide/view/s-243/"}],["$","meta","6",{"property":"og:title","content":"Talking to a JobCenter advisor, A2 · Stellas"}],["$","meta","7",{"property":"og:description","content":"Talking to a JobCenter advisor: a level A2 topic explained with examples and a quiz. German for English speakers."}],["$","meta","8",{"property":"og:url","content":"https://stellasdeutsch-dev.github.io/stellas-demo/en/guide/view/s-243/"}],["$","meta","9",{"property":"og:image","content":"https://stellasdeutsch-dev.github.io/stellas-demo/en/og.png"}],["$","meta","10",{"property":"og:image:width","content":"1200"}],["$","meta","11",{"property":"og:image:height","content":"630"}],"$L28","$L29","$L2a","$L2b","$L2c","$L2d","$L2e","$L2f","$L30","$L31","$L32"]}]}],null]}],null]}],"p":"$@33","v":null,"s":"$10"}},"a":"$@34","u":"$@35","b":"cL4Fgd9qwJaHwD63WqEA8"}
-36:I[26441,["$2","$3","$4","$5"],"OutletBoundary"]
-38:I[5634,["$2","$3","$4","$5"],"IconMark"]
-1e:["$","script","script-0",{"src":"/stellas-demo/en/_next/static/chunks/0ze9xb2t81h2h.js","async":true}]
-1f:["$","script","script-1",{"src":"/stellas-demo/en/_next/static/chunks/3umu__pzp3e0y.js","async":true}]
-20:["$","script","script-2",{"src":"/stellas-demo/en/_next/static/chunks/2zx9it8hm3949.js","async":true}]
-21:["$","$L36",null,{"children":["$","$27",null,{"name":"Next.MetadataOutlet","children":"$@37"}]}]
-28:["$","meta","12",{"property":"og:image:alt","content":"Stellas"}]
-29:["$","meta","13",{"name":"twitter:card","content":"summary_large_image"}]
-2a:["$","meta","14",{"name":"twitter:title","content":"Talking to a JobCenter advisor, A2 · Stellas"}]
-2b:["$","meta","15",{"name":"twitter:description","content":"Talking to a JobCenter advisor: a level A2 topic explained with examples and a quiz. German for English speakers."}]
-2c:["$","meta","16",{"name":"twitter:image","content":"https://stellasdeutsch-dev.github.io/stellas-demo/en/og.png"}]
-2d:["$","meta","17",{"name":"twitter:image:alt","content":"Stellas"}]
-2e:["$","meta","18",{"name":"twitter:image:width","content":"1200"}]
-2f:["$","meta","19",{"name":"twitter:image:height","content":"630"}]
-30:["$","link","20",{"rel":"icon","href":"/stellas-demo/en/icon.svg"}]
-31:["$","link","21",{"rel":"apple-touch-icon","href":"/stellas-demo/en/apple-touch-icon.png"}]
-32:["$","$L38","22",{}]
+0:{"t":{"t":{"s":"","h":80,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/stellas-demo/en/_next/static/chunks/1-g1bichyt2uf.css","precedence":"next"}],["$","link","1",{"rel":"stylesheet","href":"/stellas-demo/en/_next/static/chunks/1j37cin-qjvdc.css","precedence":"next"}],["$","script","script-0",{"src":"/stellas-demo/en/_next/static/chunks/092e1s40qh5wb.js","async":true}],["$","script","script-1",{"src":"/stellas-demo/en/_next/static/chunks/0a5j132hnxftz.js","async":true}],["$","script","script-2",{"src":"/stellas-demo/en/_next/static/chunks/3h_e6s3_hsl6s.js","async":true}],["$","script","script-3",{"src":"/stellas-demo/en/_next/static/chunks/0nt-bliao0qqa.js","async":true}]],["$","html",null,{"lang":"en","data-brand":"stellas","children":["$","body",null,{"children":[["$","$L6",null,{}],["$","$L7",null,{"children":["$","$L8",null,{"parallelRouterKey":"children","error":"$a","errorStyles":[],"errorScripts":[["$","script","script-0",{"src":"/stellas-demo/en/_next/static/chunks/3zs1iga1tih_5.js","async":true}]],"template":["$","$Lb",null,{}],"notFound":[["$","div",null,{"className":"relative flex min-h-dvh flex-col items-center justify-center gap-16 px-16 py-24","children":[["$","div",null,{"aria-hidden":true,"className":"fixed inset-0 -z-10 bg-(image:--gradient-app)"}],["$","main",null,{"className":"flex w-full max-w-(--grid-narrow) flex-col gap-16","children":[["$","div",null,{"className":"flex flex-wrap items-center justify-between gap-12","children":[["$","span",null,{"className":"flex items-center gap-12","children":[["$","span",null,{"aria-hidden":true,"className":"flex size-[30px] shrink-0 items-center justify-center rounded-sm bg-accent text-small-strong text-on-accent","children":"S"}],["$","span",null,{"className":"text-body-strong","children":"Stellas"}]]}],null,["$","$Lc",null,{}]]}],["$","section",null,{"className":"flex min-w-0 flex-col gap-12 rounded-lg p-20 md:p-24 bg-surface shadow-[inset_0_0_0_1px_var(--border-card)]","children":[["$","div",null,{"className":"flex flex-col gap-8","children":["$undefined",["$","h1",null,{"className":"text-h1","children":"This page doesn't exist"}],false,["$","p",null,{"className":"card-description text-body text-secondary","children":"The link may be out of date."}]]}],["$","$Ld",null,{"href":"/plan","className":"inline-flex h-[46px] items-center justify-center gap-8 rounded-button text-center text-body-strong transition-[color,background-color,scale] active:scale-[0.97] btn-primary bg-accent px-20 text-on-accent hover:bg-accent-hover w-full","children":["$undefined","Go to plan"]}]]}]]}]]}],[]]}]}],["$","$Le",null,{}]]}]}]]}],"p":"$@f","v":null,"s":"$10"},"c":"$Q11"},"h":{"r":["$","$1","h",{"children":[null,["$","$L22",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1, viewport-fit=cover"}]]}],["$","$L24",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$1e",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Talking to a JobCenter advisor, A2 · Stellas"}],["$","meta","1",{"name":"description","content":"Talking to a JobCenter advisor: a level A2 topic explained with examples and a quiz. German for English speakers."}],["$","meta","2",{"name":"robots","content":"noindex, nofollow"}],["$","link","3",{"rel":"canonical","href":"https://stellasdeutsch-dev.github.io/stellas-demo/en/guide/view/s-243/"}],["$","link","4",{"rel":"alternate","hrefLang":"ru","href":"https://stellasdeutsch-dev.github.io/stellas-demo/guide/view/s-243/"}],["$","link","5",{"rel":"alternate","hrefLang":"en","href":"https://stellasdeutsch-dev.github.io/stellas-demo/en/guide/view/s-243/"}],["$","meta","6",{"property":"og:title","content":"Talking to a JobCenter advisor, A2 · Stellas"}],["$","meta","7",{"property":"og:description","content":"Talking to a JobCenter advisor: a level A2 topic explained with examples and a quiz. German for English speakers."}],["$","meta","8",{"property":"og:url","content":"https://stellasdeutsch-dev.github.io/stellas-demo/en/guide/view/s-243/"}],["$","meta","9",{"property":"og:image","content":"https://stellasdeutsch-dev.github.io/stellas-demo/en/og.png"}],["$","meta","10",{"property":"og:image:width","content":"1200"}],["$","meta","11",{"property":"og:image:height","content":"630"}],"$L25","$L26","$L27","$L28","$L29","$L2a","$L2b","$L2c","$L2d","$L2e","$L2f"]}]}],null]}],null]}],"p":"$@30","v":null,"s":"$10"}},"a":"$@31","u":"$@32","b":"0y-j3W1v5hYotFlhjOUVq"}
+33:I[5634,["$2","$3","$4","$5"],"IconMark"]
+1f:null
+25:["$","meta","12",{"property":"og:image:alt","content":"Stellas"}]
+26:["$","meta","13",{"name":"twitter:card","content":"summary_large_image"}]
+27:["$","meta","14",{"name":"twitter:title","content":"Talking to a JobCenter advisor, A2 · Stellas"}]
+28:["$","meta","15",{"name":"twitter:description","content":"Talking to a JobCenter advisor: a level A2 topic explained with examples and a quiz. German for English speakers."}]
+29:["$","meta","16",{"name":"twitter:image","content":"https://stellasdeutsch-dev.github.io/stellas-demo/en/og.png"}]
+2a:["$","meta","17",{"name":"twitter:image:alt","content":"Stellas"}]
+2b:["$","meta","18",{"name":"twitter:image:width","content":"1200"}]
+2c:["$","meta","19",{"name":"twitter:image:height","content":"630"}]
+2d:["$","link","20",{"rel":"icon","href":"/stellas-demo/en/icon.svg"}]
+2e:["$","link","21",{"rel":"apple-touch-icon","href":"/stellas-demo/en/apple-touch-icon.png"}]
+2f:["$","$L33","22",{}]
 10:300
-37:null
-35:true
+32:true
 10:C
-34:0
+31:0
 17:"$undefined"
 15:"$undefined"
 12:"$undefined"
 f:"$undefined"
-33:"$undefined"
-22:"$undefined"
+30:"$undefined"
+20:"$undefined"

@@ -1,8 +1,8 @@
 1:"$Sreact.fragment"
 2:"/stellas-demo/en/_next/static/chunks/092e1s40qh5wb.js"
-3:"/stellas-demo/en/_next/static/chunks/2yde96ua88x1g.js"
-4:"/stellas-demo/en/_next/static/chunks/0nt-bliao0qqa.js"
-5:"/stellas-demo/en/_next/static/chunks/42z1qy6sgwff-.js"
+3:"/stellas-demo/en/_next/static/chunks/0a5j132hnxftz.js"
+4:"/stellas-demo/en/_next/static/chunks/3h_e6s3_hsl6s.js"
+5:"/stellas-demo/en/_next/static/chunks/0nt-bliao0qqa.js"
 6:I[32818,["$2","$3","$4","$5"],"TimeTracker"]
 7:I[47168,["$2","$3","$4","$5"],"LiveProvider"]
 8:I[77511,["$2","$3","$4","$5"],"default"]
@@ -12,380 +12,44 @@ b:I[82787,["$2","$3","$4","$5"],"default"]
 c:I[68546,["$2","$3","$4","$5"],"LanguageSwitch"]
 d:I[64482,["$2","$3","$4","$5"],""]
 e:I[45844,["$2","$3","$4","$5"],"SiteSearch"]
-19:"/stellas-demo/en/_next/static/chunks/0ze9xb2t81h2h.js"
+19:"/stellas-demo/en/_next/static/chunks/1yw892uy757xi.js"
 1a:"/stellas-demo/en/_next/static/chunks/3umu__pzp3e0y.js"
 1b:"/stellas-demo/en/_next/static/chunks/2zx9it8hm3949.js"
 1c:I[343,["$2","$3","$4","$5","$19","$1a","$1b"],"GuideView"]
-23:"ViewportBoundary"
+1d:I[26441,["$2","$3","$4","$5"],"OutletBoundary"]
+1e:"$Sreact.suspense"
+21:"ViewportBoundary"
+22:I[26441,["$2","$3","$4","$5"],"$21"]
+23:"MetadataBoundary"
 24:I[26441,["$2","$3","$4","$5"],"$23"]
-25:"MetadataBoundary"
-26:I[26441,["$2","$3","$4","$5"],"$25"]
-27:"$Sreact.suspense"
 :HL["/stellas-demo/en/_next/static/chunks/1-g1bichyt2uf.css","style"]
-:HL["/stellas-demo/en/_next/static/chunks/1tr4hlksj7aod.css","style"]
+:HL["/stellas-demo/en/_next/static/chunks/1j37cin-qjvdc.css","style"]
 10:X
 13:X
 13:C
-1d:T223b,<p>You need a sweater, the store has two hundred of them, and a salesperson is walking toward you. This lesson is about clothes: sizes, colors, the fitting room, and the magic sentence that makes salespeople go away politely.</p>
-<h2>Words you need</h2>
-<h3>Clothes</h3>
-<div class="guide-table" tabindex="0" role="region" aria-label="Table"><table>
-<thead>
-<tr>
-<th>German</th>
-<th>English</th>
-</tr>
-</thead>
-<tbody><tr>
-<td lang="de">die Hose, -n</td>
-<td>pants</td>
-</tr>
-<tr>
-<td lang="de">das Hemd, -en</td>
-<td>shirt</td>
-</tr>
-<tr>
-<td lang="de">das T-Shirt, -s</td>
-<td>T-shirt</td>
-</tr>
-<tr>
-<td lang="de">der Pullover, -</td>
-<td>sweater</td>
-</tr>
-<tr>
-<td lang="de">das Kleid, -er</td>
-<td>dress</td>
-</tr>
-<tr>
-<td lang="de">der Rock, Röcke</td>
-<td>skirt</td>
-</tr>
-<tr>
-<td lang="de">die Jacke, -n</td>
-<td>jacket</td>
-</tr>
-<tr>
-<td lang="de">der Schuh, -e</td>
-<td>shoe</td>
-</tr>
-</tbody></table></div>
-<h3>In the store</h3>
-<div class="guide-table" tabindex="0" role="region" aria-label="Table"><table>
-<thead>
-<tr>
-<th>German</th>
-<th>English</th>
-</tr>
-</thead>
-<tbody><tr>
-<td lang="de">das Geschäft, -e</td>
-<td>store</td>
-</tr>
-<tr>
-<td lang="de">der Verkäufer, -</td>
-<td>salesman</td>
-</tr>
-<tr>
-<td lang="de">die Verkäuferin, -nen</td>
-<td>saleswoman</td>
-</tr>
-<tr>
-<td lang="de">die Größe, -n</td>
-<td>size</td>
-</tr>
-<tr>
-<td lang="de">die Farbe, -n</td>
-<td>color</td>
-</tr>
-<tr>
-<td lang="de">die Umkleidekabine, -n</td>
-<td>fitting room</td>
-</tr>
-<tr>
-<td lang="de">der Spiegel, -</td>
-<td>mirror</td>
-</tr>
-<tr>
-<td lang="de">das Angebot, -e</td>
-<td>special offer</td>
-</tr>
-<tr>
-<td lang="de">anprobieren</td>
-<td>to try on</td>
-</tr>
-<tr>
-<td lang="de">passen</td>
-<td>to fit</td>
-</tr>
-<tr>
-<td lang="de">suchen</td>
-<td>to look for</td>
-</tr>
-<tr>
-<td lang="de">eng</td>
-<td>tight</td>
-</tr>
-<tr>
-<td lang="de">weit</td>
-<td>loose</td>
-</tr>
-</tbody></table></div>
-<h2>What you say</h2>
-<div class="guide-table" tabindex="0" role="region" aria-label="Table"><table>
-<thead>
-<tr>
-<th>German</th>
-<th>English</th>
-</tr>
-</thead>
-<tbody><tr>
-<td lang="de">Ich möchte mich nur umsehen, danke.</td>
-<td>I&#39;m just looking, thank you.</td>
-</tr>
-<tr>
-<td lang="de">Ich suche eine Jacke.</td>
-<td>I&#39;m looking for a jacket.</td>
-</tr>
-<tr>
-<td lang="de">Haben Sie das auch in Blau?</td>
-<td>Do you have this in blue too?</td>
-</tr>
-<tr>
-<td lang="de">Haben Sie den Pullover in Größe M?</td>
-<td>Do you have the sweater in a medium?</td>
-</tr>
-<tr>
-<td lang="de">Kann ich das anprobieren?</td>
-<td>Can I try this on?</td>
-</tr>
-<tr>
-<td lang="de">Wo sind die Umkleidekabinen?</td>
-<td>Where are the fitting rooms?</td>
-</tr>
-<tr>
-<td lang="de">Die Hose ist zu eng.</td>
-<td>The pants are too tight.</td>
-</tr>
-<tr>
-<td lang="de">Das Hemd passt gut.</td>
-<td>The shirt fits well.</td>
-</tr>
-<tr>
-<td lang="de">Was kostet dieses Kleid?</td>
-<td>How much is this dress?</td>
-</tr>
-<tr>
-<td lang="de">Ich nehme die Jacke.</td>
-<td>I&#39;ll take the jacket.</td>
-</tr>
-</tbody></table></div>
-<h2>What you hear</h2>
-<div class="guide-table" tabindex="0" role="region" aria-label="Table"><table>
-<thead>
-<tr>
-<th>German</th>
-<th>English</th>
-</tr>
-</thead>
-<tbody><tr>
-<td lang="de">Kann ich Ihnen helfen?</td>
-<td>Can I help you?</td>
-</tr>
-<tr>
-<td lang="de">Suchen Sie etwas Bestimmtes?</td>
-<td>Are you looking for something in particular?</td>
-</tr>
-<tr>
-<td lang="de">Welche Größe haben Sie?</td>
-<td>What size are you?</td>
-</tr>
-<tr>
-<td lang="de">Welche Farbe möchten Sie?</td>
-<td>What color would you like?</td>
-</tr>
-<tr>
-<td lang="de">Die Kabinen sind da hinten rechts.</td>
-<td>The fitting rooms are back there on the right.</td>
-</tr>
-<tr>
-<td lang="de">Passt die Hose?</td>
-<td>Do the pants fit?</td>
-</tr>
-<tr>
-<td lang="de">Das steht Ihnen gut.</td>
-<td>That looks good on you.</td>
-</tr>
-<tr>
-<td lang="de">Das ist leider ausverkauft.</td>
-<td>Unfortunately, that&#39;s sold out.</td>
-</tr>
-</tbody></table></div>
-<h2>Dialogue</h2>
-<div class="guide-table" tabindex="0" role="region" aria-label="Table"><table>
-<thead>
-<tr>
-<th>German</th>
-<th>English</th>
-</tr>
-</thead>
-<tbody><tr>
-<td lang="de"><strong>Verkäuferin:</strong> Guten Tag! Kann ich Ihnen helfen?</td>
-<td>Hello! Can I help you?</td>
-</tr>
-<tr>
-<td lang="de"><strong>David:</strong> Ja, bitte. Ich suche eine Jacke.</td>
-<td>Yes, please. I&#39;m looking for a jacket.</td>
-</tr>
-<tr>
-<td lang="de"><strong>Verkäuferin:</strong> Welche Größe haben Sie?</td>
-<td>What size are you?</td>
-</tr>
-<tr>
-<td lang="de"><strong>David:</strong> Größe L, glaube ich.</td>
-<td>A large, I think.</td>
-</tr>
-<tr>
-<td lang="de"><strong>Verkäuferin:</strong> Und welche Farbe möchten Sie?</td>
-<td>And what color would you like?</td>
-</tr>
-<tr>
-<td lang="de"><strong>David:</strong> Grün oder Schwarz.</td>
-<td>Green or black.</td>
-</tr>
-<tr>
-<td lang="de"><strong>Verkäuferin:</strong> Diese Jacke hier ist neu.</td>
-<td>This jacket here is new.</td>
-</tr>
-<tr>
-<td lang="de"><strong>David:</strong> Sie ist schön. Kann ich sie anprobieren?</td>
-<td>That one&#39;s nice. Can I try it on?</td>
-</tr>
-<tr>
-<td lang="de"><strong>Verkäuferin:</strong> Natürlich. Der Spiegel ist da vorne. Und? Passt sie?</td>
-<td>Of course. The mirror is over there. Well? Does it fit?</td>
-</tr>
-<tr>
-<td lang="de"><strong>David:</strong> Nein, sie ist zu eng. Haben Sie die auch in XL?</td>
-<td>No, it&#39;s too tight. Do you have it in XL too?</td>
-</tr>
-<tr>
-<td lang="de"><strong>Verkäuferin:</strong> Ja, hier, bitte. Das steht Ihnen gut!</td>
-<td>Yes, here you are. That looks good on you!</td>
-</tr>
-<tr>
-<td lang="de"><strong>David:</strong> Danke. Was kostet sie?</td>
-<td>Thank you. How much is it?</td>
-</tr>
-<tr>
-<td lang="de"><strong>Verkäuferin:</strong> 79 Euro.</td>
-<td>79 euros.</td>
-</tr>
-<tr>
-<td lang="de"><strong>David:</strong> Gut, ich nehme sie.</td>
-<td>Good, I&#39;ll take it.</td>
-</tr>
-</tbody></table></div>
-<h2>Good to know</h2>
-<ul>
-<li><strong>Eine Hose is one pair of pants.</strong> German uses the singular: Die Hose <strong>ist</strong> zu eng. Two pairs are zwei Hosen.</li>
-<li><strong>Sizes are European.</strong> A shoe size like 42 is normal. The S, M, L, XL letters work too. In German, XL sounds like iks-ell.</li>
-<li><strong>Most stores close on Sundays.</strong> Train stations and airports are the usual exceptions, along with a few special shopping Sundays.</li>
-<li><strong>Passen or stehen?</strong> Das passt means the size is right. Das steht dir or Das steht Ihnen means it looks good on you. A sweater can do one without the other.</li>
-<li><strong>Say hello.</strong> In a small store, a short Guten Tag at the door and a Tschüss on the way out are simply good manners.</li>
-</ul>
-<h2>Grammar: dieser, diese, dieses</h2>
-<p><strong>This</strong> changes with the noun. The ending copies the article: der, die, das. In the Akkusativ, again, only the masculine moves.</p>
-<div class="guide-table" tabindex="0" role="region" aria-label="Table"><table>
-<thead>
-<tr>
-<th>Noun</th>
-<th>Nominativ</th>
-<th>Akkusativ: Ich nehme …</th>
-</tr>
-</thead>
-<tbody><tr>
-<td>der Rock</td>
-<td>dies<strong>er</strong> Rock</td>
-<td>dies<strong>en</strong> Rock</td>
-</tr>
-<tr>
-<td>die Hose</td>
-<td>dies<strong>e</strong> Hose</td>
-<td>dies<strong>e</strong> Hose</td>
-</tr>
-<tr>
-<td>das Kleid</td>
-<td>dies<strong>es</strong> Kleid</td>
-<td>dies<strong>es</strong> Kleid</td>
-</tr>
-<tr>
-<td>die Schuhe (pl.)</td>
-<td>dies<strong>e</strong> Schuhe</td>
-<td>dies<strong>e</strong> Schuhe</td>
-</tr>
-</tbody></table></div>
-<p>In conversation people often drop the noun and use a simple der, die or das: <strong>Die</strong> ist schön. Ich nehme <strong>den</strong>.</p>
-<h2>Practice</h2>
-<p><strong>Fill in dieser, diese, dieses or diesen:</strong></p>
-<ol>
-<li>___ Hemd ist zu weit.</li>
-<li>Ich nehme ___ Pullover. Er passt gut.</li>
-<li>___ Jacke kostet 50 Euro.</li>
-<li>___ Rock ist sehr schön.</li>
-</ol>
-<p><strong>What fits, passt or steht?</strong></p>
-<ol start="5">
-<li>The size is right: Die Hose ___.</li>
-<li>It looks good on you: Das Kleid ___ Ihnen gut.</li>
-</ol>
-<p><strong>What do you say? Answer in German:</strong></p>
-<ol start="7">
-<li>You want to look around in peace.</li>
-<li>You like the T-shirt, but you want it in black.</li>
-<li>You want to try the shoes on.</li>
-<li>The shoes are too tight.</li>
-</ol>
-<h2>Answers</h2><details><summary>Show answers</summary>
-<ol>
-<li>Dieses</li>
-<li>diesen</li>
-<li>Diese</li>
-<li>Dieser</li>
-<li>passt</li>
-<li>steht</li>
-<li>For example: Ich möchte mich nur umsehen, danke.</li>
-<li>For example: Haben Sie das T-Shirt auch in Schwarz?</li>
-<li>For example: Kann ich die Schuhe anprobieren?</li>
-<li>Die Schuhe sind zu eng.</li>
-</ol>
-</details>18:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[["$","$L1c",null,{"id":"s-232","guide":{"title":"At the store","kind":"lexicon","level":"A1","meta":"Lesson","html":"$1d","materials":[]},"next":{"title":"Returning an item","href":"/guide/view/s-233"}}],["$L1e","$L1f","$L20"],"$L21"]}],"p":"$@22","v":null,"s":"$10"}}]]
+18:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[["$","$L1c",null,{"id":"s-232","guide":{"title":"At the store","kind":"lexicon","level":"A1","meta":"Interactive lesson","url":"https://stellasdeutsch-dev.github.io/stellas-guides/en/in-the-shop/","materials":[{"label":"Study notes with exercises and answers","url":"https://stellasdeutsch-dev.github.io/stellas-guides/en/notes/s-232/"}]},"next":{"title":"Returning an item","href":"/guide/view/s-233"}}],[["$","script","script-0",{"src":"/stellas-demo/en/_next/static/chunks/1yw892uy757xi.js","async":true}],["$","script","script-1",{"src":"/stellas-demo/en/_next/static/chunks/3umu__pzp3e0y.js","async":true}],["$","script","script-2",{"src":"/stellas-demo/en/_next/static/chunks/2zx9it8hm3949.js","async":true}]],["$","$L1d",null,{"children":["$","$1e",null,{"name":"Next.MetadataOutlet","children":"$@1f"}]}]]}],"p":"$@20","v":null,"s":"$10"}}]]
 16:[["children",{"s":{"n":"id","t":"d","k":"s-232","s":[]},"h":96,"d":{"r":["$","$1","c",{"children":[null,["$","$L8",null,{"parallelRouterKey":"children","template":["$","$Lb",null,{}]}]]}],"p":"$@17","v":"$13","s":"$10"},"c":"$Q18"}]]
 14:[["children",{"s":"view","h":96,"d":{"r":["$","$1","c",{"children":[null,["$","$L8",null,{"parallelRouterKey":"children","template":["$","$Lb",null,{}]}]]}],"p":"$@15","v":"$13","s":"$10"},"c":"$Q16"}]]
 11:[["children",{"s":"guide","h":96,"d":{"r":["$","$1","c",{"children":[null,["$","$L8",null,{"parallelRouterKey":"children","template":["$","$Lb",null,{}]}]]}],"p":"$@12","v":"$13","s":"$10"},"c":"$Q14"}]]
-0:{"t":{"t":{"s":"","h":80,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/stellas-demo/en/_next/static/chunks/1-g1bichyt2uf.css","precedence":"next"}],["$","link","1",{"rel":"stylesheet","href":"/stellas-demo/en/_next/static/chunks/1tr4hlksj7aod.css","precedence":"next"}],["$","script","script-0",{"src":"/stellas-demo/en/_next/static/chunks/092e1s40qh5wb.js","async":true}],["$","script","script-1",{"src":"/stellas-demo/en/_next/static/chunks/2yde96ua88x1g.js","async":true}],["$","script","script-2",{"src":"/stellas-demo/en/_next/static/chunks/0nt-bliao0qqa.js","async":true}],["$","script","script-3",{"src":"/stellas-demo/en/_next/static/chunks/42z1qy6sgwff-.js","async":true}]],["$","html",null,{"lang":"en","data-brand":"stellas","children":["$","body",null,{"children":[["$","$L6",null,{}],["$","$L7",null,{"children":["$","$L8",null,{"parallelRouterKey":"children","error":"$a","errorStyles":[],"errorScripts":[["$","script","script-0",{"src":"/stellas-demo/en/_next/static/chunks/3zs1iga1tih_5.js","async":true}]],"template":["$","$Lb",null,{}],"notFound":[["$","div",null,{"className":"relative flex min-h-dvh flex-col items-center justify-center gap-16 px-16 py-24","children":[["$","div",null,{"aria-hidden":true,"className":"fixed inset-0 -z-10 bg-(image:--gradient-app)"}],["$","main",null,{"className":"flex w-full max-w-(--grid-narrow) flex-col gap-16","children":[["$","div",null,{"className":"flex flex-wrap items-center justify-between gap-12","children":[["$","span",null,{"className":"flex items-center gap-12","children":[["$","span",null,{"aria-hidden":true,"className":"flex size-[30px] shrink-0 items-center justify-center rounded-sm bg-accent text-small-strong text-on-accent","children":"S"}],["$","span",null,{"className":"text-body-strong","children":"Stellas"}]]}],null,["$","$Lc",null,{}]]}],["$","section",null,{"className":"flex min-w-0 flex-col gap-12 rounded-lg p-20 md:p-24 bg-surface shadow-[inset_0_0_0_1px_var(--border-card)]","children":[["$","div",null,{"className":"flex flex-col gap-8","children":["$undefined",["$","h1",null,{"className":"text-h1","children":"This page doesn't exist"}],false,["$","p",null,{"className":"card-description text-body text-secondary","children":"The link may be out of date."}]]}],["$","$Ld",null,{"href":"/plan","className":"inline-flex h-[46px] items-center justify-center gap-8 rounded-button text-center text-body-strong transition-[color,background-color,scale] active:scale-[0.97] btn-primary bg-accent px-20 text-on-accent hover:bg-accent-hover w-full","children":["$undefined","Go to plan"]}]]}]]}]]}],[]]}]}],["$","$Le",null,{}]]}]}]]}],"p":"$@f","v":null,"s":"$10"},"c":"$Q11"},"h":{"r":["$","$1","h",{"children":[null,["$","$L24",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1, viewport-fit=cover"}]]}],["$","$L26",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$27",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"At the store, A1 · Stellas"}],["$","meta","1",{"name":"description","content":"At the store: a level A1 topic explained with examples and a quiz. German for English speakers."}],["$","meta","2",{"name":"robots","content":"noindex, nofollow"}],["$","link","3",{"rel":"canonical","href":"https://stellasdeutsch-dev.github.io/stellas-demo/en/guide/view/s-232/"}],["$","link","4",{"rel":"alternate","hrefLang":"ru","href":"https://stellasdeutsch-dev.github.io/stellas-demo/guide/view/s-232/"}],["$","link","5",{"rel":"alternate","hrefLang":"en","href":"https://stellasdeutsch-dev.github.io/stellas-demo/en/guide/view/s-232/"}],["$","meta","6",{"property":"og:title","content":"At the store, A1 · Stellas"}],["$","meta","7",{"property":"og:description","content":"At the store: a level A1 topic explained with examples and a quiz. German for English speakers."}],["$","meta","8",{"property":"og:url","content":"https://stellasdeutsch-dev.github.io/stellas-demo/en/guide/view/s-232/"}],["$","meta","9",{"property":"og:image","content":"https://stellasdeutsch-dev.github.io/stellas-demo/en/og.png"}],["$","meta","10",{"property":"og:image:width","content":"1200"}],["$","meta","11",{"property":"og:image:height","content":"630"}],["$","meta","12",{"property":"og:image:alt","content":"Stellas"}],["$","meta","13",{"name":"twitter:card","content":"summary_large_image"}],"$L28","$L29","$L2a","$L2b","$L2c","$L2d","$L2e","$L2f","$L30"]}]}],null]}],null]}],"p":"$@31","v":null,"s":"$10"}},"a":"$@32","u":"$@33","b":"cL4Fgd9qwJaHwD63WqEA8"}
-34:I[26441,["$2","$3","$4","$5"],"OutletBoundary"]
-36:I[5634,["$2","$3","$4","$5"],"IconMark"]
-1e:["$","script","script-0",{"src":"/stellas-demo/en/_next/static/chunks/0ze9xb2t81h2h.js","async":true}]
-1f:["$","script","script-1",{"src":"/stellas-demo/en/_next/static/chunks/3umu__pzp3e0y.js","async":true}]
-20:["$","script","script-2",{"src":"/stellas-demo/en/_next/static/chunks/2zx9it8hm3949.js","async":true}]
-21:["$","$L34",null,{"children":["$","$27",null,{"name":"Next.MetadataOutlet","children":"$@35"}]}]
-28:["$","meta","14",{"name":"twitter:title","content":"At the store, A1 · Stellas"}]
-29:["$","meta","15",{"name":"twitter:description","content":"At the store: a level A1 topic explained with examples and a quiz. German for English speakers."}]
-2a:["$","meta","16",{"name":"twitter:image","content":"https://stellasdeutsch-dev.github.io/stellas-demo/en/og.png"}]
-2b:["$","meta","17",{"name":"twitter:image:alt","content":"Stellas"}]
-2c:["$","meta","18",{"name":"twitter:image:width","content":"1200"}]
-2d:["$","meta","19",{"name":"twitter:image:height","content":"630"}]
-2e:["$","link","20",{"rel":"icon","href":"/stellas-demo/en/icon.svg"}]
-2f:["$","link","21",{"rel":"apple-touch-icon","href":"/stellas-demo/en/apple-touch-icon.png"}]
-30:["$","$L36","22",{}]
+0:{"t":{"t":{"s":"","h":80,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/stellas-demo/en/_next/static/chunks/1-g1bichyt2uf.css","precedence":"next"}],["$","link","1",{"rel":"stylesheet","href":"/stellas-demo/en/_next/static/chunks/1j37cin-qjvdc.css","precedence":"next"}],["$","script","script-0",{"src":"/stellas-demo/en/_next/static/chunks/092e1s40qh5wb.js","async":true}],["$","script","script-1",{"src":"/stellas-demo/en/_next/static/chunks/0a5j132hnxftz.js","async":true}],["$","script","script-2",{"src":"/stellas-demo/en/_next/static/chunks/3h_e6s3_hsl6s.js","async":true}],["$","script","script-3",{"src":"/stellas-demo/en/_next/static/chunks/0nt-bliao0qqa.js","async":true}]],["$","html",null,{"lang":"en","data-brand":"stellas","children":["$","body",null,{"children":[["$","$L6",null,{}],["$","$L7",null,{"children":["$","$L8",null,{"parallelRouterKey":"children","error":"$a","errorStyles":[],"errorScripts":[["$","script","script-0",{"src":"/stellas-demo/en/_next/static/chunks/3zs1iga1tih_5.js","async":true}]],"template":["$","$Lb",null,{}],"notFound":[["$","div",null,{"className":"relative flex min-h-dvh flex-col items-center justify-center gap-16 px-16 py-24","children":[["$","div",null,{"aria-hidden":true,"className":"fixed inset-0 -z-10 bg-(image:--gradient-app)"}],["$","main",null,{"className":"flex w-full max-w-(--grid-narrow) flex-col gap-16","children":[["$","div",null,{"className":"flex flex-wrap items-center justify-between gap-12","children":[["$","span",null,{"className":"flex items-center gap-12","children":[["$","span",null,{"aria-hidden":true,"className":"flex size-[30px] shrink-0 items-center justify-center rounded-sm bg-accent text-small-strong text-on-accent","children":"S"}],["$","span",null,{"className":"text-body-strong","children":"Stellas"}]]}],null,["$","$Lc",null,{}]]}],["$","section",null,{"className":"flex min-w-0 flex-col gap-12 rounded-lg p-20 md:p-24 bg-surface shadow-[inset_0_0_0_1px_var(--border-card)]","children":[["$","div",null,{"className":"flex flex-col gap-8","children":["$undefined",["$","h1",null,{"className":"text-h1","children":"This page doesn't exist"}],false,["$","p",null,{"className":"card-description text-body text-secondary","children":"The link may be out of date."}]]}],["$","$Ld",null,{"href":"/plan","className":"inline-flex h-[46px] items-center justify-center gap-8 rounded-button text-center text-body-strong transition-[color,background-color,scale] active:scale-[0.97] btn-primary bg-accent px-20 text-on-accent hover:bg-accent-hover w-full","children":["$undefined","Go to plan"]}]]}]]}]]}],[]]}]}],["$","$Le",null,{}]]}]}]]}],"p":"$@f","v":null,"s":"$10"},"c":"$Q11"},"h":{"r":["$","$1","h",{"children":[null,["$","$L22",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1, viewport-fit=cover"}]]}],["$","$L24",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$1e",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"At the store, A1 · Stellas"}],["$","meta","1",{"name":"description","content":"At the store: a level A1 topic explained with examples and a quiz. German for English speakers."}],["$","meta","2",{"name":"robots","content":"noindex, nofollow"}],["$","link","3",{"rel":"canonical","href":"https://stellasdeutsch-dev.github.io/stellas-demo/en/guide/view/s-232/"}],["$","link","4",{"rel":"alternate","hrefLang":"ru","href":"https://stellasdeutsch-dev.github.io/stellas-demo/guide/view/s-232/"}],["$","link","5",{"rel":"alternate","hrefLang":"en","href":"https://stellasdeutsch-dev.github.io/stellas-demo/en/guide/view/s-232/"}],["$","meta","6",{"property":"og:title","content":"At the store, A1 · Stellas"}],["$","meta","7",{"property":"og:description","content":"At the store: a level A1 topic explained with examples and a quiz. German for English speakers."}],["$","meta","8",{"property":"og:url","content":"https://stellasdeutsch-dev.github.io/stellas-demo/en/guide/view/s-232/"}],["$","meta","9",{"property":"og:image","content":"https://stellasdeutsch-dev.github.io/stellas-demo/en/og.png"}],["$","meta","10",{"property":"og:image:width","content":"1200"}],["$","meta","11",{"property":"og:image:height","content":"630"}],["$","meta","12",{"property":"og:image:alt","content":"Stellas"}],["$","meta","13",{"name":"twitter:card","content":"summary_large_image"}],"$L25","$L26","$L27","$L28","$L29","$L2a","$L2b","$L2c","$L2d"]}]}],null]}],null]}],"p":"$@2e","v":null,"s":"$10"}},"a":"$@2f","u":"$@30","b":"0y-j3W1v5hYotFlhjOUVq"}
+31:I[5634,["$2","$3","$4","$5"],"IconMark"]
+1f:null
+25:["$","meta","14",{"name":"twitter:title","content":"At the store, A1 · Stellas"}]
+26:["$","meta","15",{"name":"twitter:description","content":"At the store: a level A1 topic explained with examples and a quiz. German for English speakers."}]
+27:["$","meta","16",{"name":"twitter:image","content":"https://stellasdeutsch-dev.github.io/stellas-demo/en/og.png"}]
+28:["$","meta","17",{"name":"twitter:image:alt","content":"Stellas"}]
+29:["$","meta","18",{"name":"twitter:image:width","content":"1200"}]
+2a:["$","meta","19",{"name":"twitter:image:height","content":"630"}]
+2b:["$","link","20",{"rel":"icon","href":"/stellas-demo/en/icon.svg"}]
+2c:["$","link","21",{"rel":"apple-touch-icon","href":"/stellas-demo/en/apple-touch-icon.png"}]
+2d:["$","$L31","22",{}]
 10:300
-35:null
-33:true
+30:true
 10:C
-32:0
+2f:0
 17:"$undefined"
 15:"$undefined"
 12:"$undefined"
 f:"$undefined"
-31:"$undefined"
-22:"$undefined"
+2e:"$undefined"
+20:"$undefined"

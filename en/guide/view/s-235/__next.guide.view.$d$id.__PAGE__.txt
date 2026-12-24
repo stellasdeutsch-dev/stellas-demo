@@ -1,8 +1,8 @@
 1:"$Sreact.fragment"
 2:"/stellas-demo/en/_next/static/chunks/092e1s40qh5wb.js"
-3:"/stellas-demo/en/_next/static/chunks/2yde96ua88x1g.js"
-4:"/stellas-demo/en/_next/static/chunks/0nt-bliao0qqa.js"
-5:"/stellas-demo/en/_next/static/chunks/42z1qy6sgwff-.js"
+3:"/stellas-demo/en/_next/static/chunks/0a5j132hnxftz.js"
+4:"/stellas-demo/en/_next/static/chunks/3h_e6s3_hsl6s.js"
+5:"/stellas-demo/en/_next/static/chunks/0nt-bliao0qqa.js"
 6:I[32818,["$2","$3","$4","$5"],"TimeTracker"]
 7:I[47168,["$2","$3","$4","$5"],"LiveProvider"]
 8:I[77511,["$2","$3","$4","$5"],"default"]
@@ -12,399 +12,47 @@ b:I[82787,["$2","$3","$4","$5"],"default"]
 c:I[68546,["$2","$3","$4","$5"],"LanguageSwitch"]
 d:I[64482,["$2","$3","$4","$5"],""]
 e:I[45844,["$2","$3","$4","$5"],"SiteSearch"]
-19:"/stellas-demo/en/_next/static/chunks/0ze9xb2t81h2h.js"
+19:"/stellas-demo/en/_next/static/chunks/1yw892uy757xi.js"
 1a:"/stellas-demo/en/_next/static/chunks/3umu__pzp3e0y.js"
 1b:"/stellas-demo/en/_next/static/chunks/2zx9it8hm3949.js"
 1c:I[343,["$2","$3","$4","$5","$19","$1a","$1b"],"GuideView"]
-23:"ViewportBoundary"
+1d:I[26441,["$2","$3","$4","$5"],"OutletBoundary"]
+1e:"$Sreact.suspense"
+21:"ViewportBoundary"
+22:I[26441,["$2","$3","$4","$5"],"$21"]
+23:"MetadataBoundary"
 24:I[26441,["$2","$3","$4","$5"],"$23"]
-25:"MetadataBoundary"
-26:I[26441,["$2","$3","$4","$5"],"$25"]
-27:"$Sreact.suspense"
 :HL["/stellas-demo/en/_next/static/chunks/1-g1bichyt2uf.css","style"]
-:HL["/stellas-demo/en/_next/static/chunks/1tr4hlksj7aod.css","style"]
+:HL["/stellas-demo/en/_next/static/chunks/1j37cin-qjvdc.css","style"]
 10:X
 13:X
 13:C
-1d:T2409,<p>You are looking for oat milk. You have walked past the pasta three times, and the pasta is starting to recognize you. Time to ask somebody. This lesson gives you questions about products: where they are, what is in them, and how much of them you want.</p>
-<h2>Words you need</h2>
-<h3>Food</h3>
-<div class="guide-table" tabindex="0" role="region" aria-label="Table"><table>
-<thead>
-<tr>
-<th>German</th>
-<th>English</th>
-</tr>
-</thead>
-<tbody><tr>
-<td lang="de">die Milch (sg.)</td>
-<td>milk</td>
-</tr>
-<tr>
-<td lang="de">das Brot, -e</td>
-<td>bread</td>
-</tr>
-<tr>
-<td lang="de">der Käse (sg.)</td>
-<td>cheese</td>
-</tr>
-<tr>
-<td lang="de">das Ei, -er</td>
-<td>egg</td>
-</tr>
-<tr>
-<td lang="de">das Fleisch (sg.)</td>
-<td>meat</td>
-</tr>
-<tr>
-<td lang="de">der Schinken, -</td>
-<td>ham</td>
-</tr>
-<tr>
-<td lang="de">der Apfel, Äpfel</td>
-<td>apple</td>
-</tr>
-<tr>
-<td lang="de">die Nuss, Nüsse</td>
-<td>nut</td>
-</tr>
-<tr>
-<td lang="de">das Mehl (sg.)</td>
-<td>flour</td>
-</tr>
-<tr>
-<td lang="de">der Reis (sg.)</td>
-<td>rice</td>
-</tr>
-</tbody></table></div>
-<h3>In the supermarket</h3>
-<div class="guide-table" tabindex="0" role="region" aria-label="Table"><table>
-<thead>
-<tr>
-<th>German</th>
-<th>English</th>
-</tr>
-</thead>
-<tbody><tr>
-<td lang="de">der Supermarkt, -märkte</td>
-<td>supermarket</td>
-</tr>
-<tr>
-<td lang="de">das Regal, -e</td>
-<td>shelf</td>
-</tr>
-<tr>
-<td lang="de">der Gang, Gänge</td>
-<td>aisle</td>
-</tr>
-<tr>
-<td lang="de">die Kühltheke, -n</td>
-<td>refrigerated section</td>
-</tr>
-<tr>
-<td lang="de">die Zutat, -en</td>
-<td>ingredient</td>
-</tr>
-<tr>
-<td lang="de">die Flasche, -n</td>
-<td>bottle</td>
-</tr>
-<tr>
-<td lang="de">die Packung, -en</td>
-<td>pack</td>
-</tr>
-<tr>
-<td lang="de">die Dose, -n</td>
-<td>can</td>
-</tr>
-<tr>
-<td lang="de">frisch</td>
-<td>fresh</td>
-</tr>
-<tr>
-<td lang="de">haltbar</td>
-<td>long-lasting</td>
-</tr>
-<tr>
-<td lang="de">vegan</td>
-<td>vegan</td>
-</tr>
-<tr>
-<td lang="de">ohne</td>
-<td>without</td>
-</tr>
-</tbody></table></div>
-<h2>What you say</h2>
-<div class="guide-table" tabindex="0" role="region" aria-label="Table"><table>
-<thead>
-<tr>
-<th>German</th>
-<th>English</th>
-</tr>
-</thead>
-<tbody><tr>
-<td lang="de">Entschuldigung, wo finde ich Hafermilch?</td>
-<td>Excuse me, where can I find oat milk?</td>
-</tr>
-<tr>
-<td lang="de">Haben Sie auch Reis ohne Plastik?</td>
-<td>Do you also have rice without plastic?</td>
-</tr>
-<tr>
-<td lang="de">Ist das vegan?</td>
-<td>Is this vegan?</td>
-</tr>
-<tr>
-<td lang="de">Sind da Nüsse drin?</td>
-<td>Are there nuts in it?</td>
-</tr>
-<tr>
-<td lang="de">Ich darf keine Milch trinken.</td>
-<td>I&#39;m not allowed to drink milk.</td>
-</tr>
-<tr>
-<td lang="de">Ist das Brot von heute?</td>
-<td>Is the bread from today?</td>
-</tr>
-<tr>
-<td lang="de">Was ist das?</td>
-<td>What is this?</td>
-</tr>
-<tr>
-<td lang="de">Ich möchte 200 Gramm Käse, bitte.</td>
-<td>I&#39;d like 200 grams of cheese, please.</td>
-</tr>
-<tr>
-<td lang="de">Ein bisschen mehr, bitte.</td>
-<td>A little more, please.</td>
-</tr>
-<tr>
-<td lang="de">Das ist alles, danke.</td>
-<td>That&#39;s all, thank you.</td>
-</tr>
-</tbody></table></div>
-<h2>What you hear</h2>
-<div class="guide-table" tabindex="0" role="region" aria-label="Table"><table>
-<thead>
-<tr>
-<th>German</th>
-<th>English</th>
-</tr>
-</thead>
-<tbody><tr>
-<td lang="de">Was suchen Sie?</td>
-<td>What are you looking for?</td>
-</tr>
-<tr>
-<td lang="de">In Gang vier, links.</td>
-<td>In aisle four, on the left.</td>
-</tr>
-<tr>
-<td lang="de">Ganz hinten, neben dem Käse.</td>
-<td>All the way back, next to the cheese.</td>
-</tr>
-<tr>
-<td lang="de">Kommen Sie mit, ich zeige es Ihnen.</td>
-<td>Come with me, I&#39;ll show you.</td>
-</tr>
-<tr>
-<td lang="de">Das haben wir leider nicht.</td>
-<td>Unfortunately, we don&#39;t have that.</td>
-</tr>
-<tr>
-<td lang="de">Morgen kommt neue Ware.</td>
-<td>New stock is coming tomorrow.</td>
-</tr>
-<tr>
-<td lang="de">Am Stück oder geschnitten?</td>
-<td>In one piece or sliced?</td>
-</tr>
-<tr>
-<td lang="de">Darf es ein bisschen mehr sein?</td>
-<td>Is a little more all right?</td>
-</tr>
-<tr>
-<td lang="de">Sonst noch etwas?</td>
-<td>Anything else?</td>
-</tr>
-</tbody></table></div>
-<h2>Dialogue</h2>
-<p>First the aisle, then the cheese counter.</p>
-<div class="guide-table" tabindex="0" role="region" aria-label="Table"><table>
-<thead>
-<tr>
-<th>German</th>
-<th>English</th>
-</tr>
-</thead>
-<tbody><tr>
-<td lang="de"><strong>Amy:</strong> Entschuldigung, wo finde ich Hafermilch?</td>
-<td>Excuse me, where can I find oat milk?</td>
-</tr>
-<tr>
-<td lang="de"><strong>Mitarbeiter:</strong> In Gang zwei, rechts neben dem Kaffee.</td>
-<td>In aisle two, on the right next to the coffee.</td>
-</tr>
-<tr>
-<td lang="de"><strong>Amy:</strong> Danke. Und haben Sie Kekse ohne Nüsse?</td>
-<td>Thanks. And do you have cookies without nuts?</td>
-</tr>
-<tr>
-<td lang="de"><strong>Mitarbeiter:</strong> Ja, diese hier. Aber lesen Sie bitte die Zutaten.</td>
-<td>Yes, these here. But please read the ingredients.</td>
-</tr>
-<tr>
-<td lang="de"><strong>Amy:</strong> Mache ich. Vielen Dank!</td>
-<td>I will. Thank you very much!</td>
-</tr>
-<tr>
-<td lang="de"><strong>Verkäuferin:</strong> Guten Tag, was darf es sein?</td>
-<td>Hello, what can I get you?</td>
-</tr>
-<tr>
-<td lang="de"><strong>Amy:</strong> Ich möchte 200 Gramm Gouda, bitte.</td>
-<td>I&#39;d like 200 grams of Gouda, please.</td>
-</tr>
-<tr>
-<td lang="de"><strong>Verkäuferin:</strong> Am Stück oder geschnitten?</td>
-<td>In one piece or sliced?</td>
-</tr>
-<tr>
-<td lang="de"><strong>Amy:</strong> Geschnitten, bitte.</td>
-<td>Sliced, please.</td>
-</tr>
-<tr>
-<td lang="de"><strong>Verkäuferin:</strong> Das sind 220 Gramm. Ist das okay?</td>
-<td>That&#39;s 220 grams. Is that okay?</td>
-</tr>
-<tr>
-<td lang="de"><strong>Amy:</strong> Ja, kein Problem.</td>
-<td>Yes, no problem.</td>
-</tr>
-<tr>
-<td lang="de"><strong>Verkäuferin:</strong> Sonst noch etwas?</td>
-<td>Anything else?</td>
-</tr>
-<tr>
-<td lang="de"><strong>Amy:</strong> Ja, vier Scheiben Schinken.</td>
-<td>Yes, four slices of ham.</td>
-</tr>
-<tr>
-<td lang="de"><strong>Verkäuferin:</strong> Gern. Möchten Sie ein Stück Käse probieren?</td>
-<td>Sure. Would you like to try a piece of cheese?</td>
-</tr>
-<tr>
-<td lang="de"><strong>Amy:</strong> Da sage ich nicht Nein!</td>
-<td>I won&#39;t say no to that!</td>
-</tr>
-</tbody></table></div>
-<h2>Good to know</h2>
-<ul>
-<li><strong>Milk and eggs may not be in the fridge.</strong> Long-life milk, <strong>H-Milch</strong>, stands on a normal shelf. The fresh kind is called <strong>Frischmilch</strong>, and that one is refrigerated.</li>
-<li><strong>Weigh your fruit if there is a scale.</strong> In some stores you do it yourself and print a sticker. In others the cashier does it. Look around before you join the line.</li>
-<li><strong>Allergens stand out in the ingredient list</strong>, often in bold. <strong>Kann Spuren von Nüssen enthalten</strong> means it may contain traces of nuts.</li>
-<li><strong>Bio</strong> on a package means organic.</li>
-<li><strong>Quark is a dairy product</strong>, smooth, white and everywhere. Physics has nothing to do with it.</li>
-</ul>
-<h2>Grammar: a bottle of water, without of</h2>
-<p>English says a bottle <strong>of</strong> water. German puts the two words side by side and saves a word.</p>
-<div class="guide-table" tabindex="0" role="region" aria-label="Table"><table>
-<thead>
-<tr>
-<th>German</th>
-<th>English</th>
-</tr>
-</thead>
-<tbody><tr>
-<td lang="de">eine Flasche Wasser</td>
-<td>a bottle of water</td>
-</tr>
-<tr>
-<td lang="de">eine Packung Reis</td>
-<td>a pack of rice</td>
-</tr>
-<tr>
-<td lang="de">eine Dose Tomaten</td>
-<td>a can of tomatoes</td>
-</tr>
-<tr>
-<td lang="de">ein Stück Käse</td>
-<td>a piece of cheese</td>
-</tr>
-<tr>
-<td lang="de">ein Kilo Äpfel</td>
-<td>a kilo of apples</td>
-</tr>
-<tr>
-<td lang="de">100 Gramm Schinken</td>
-<td>100 grams of ham</td>
-</tr>
-</tbody></table></div>
-<p>Kilo, Gramm and Liter do not change in the plural: <strong>zwei Kilo</strong>, <strong>drei Liter</strong>. Words like Flasche and Packung do: <strong>zwei Flaschen</strong>, <strong>drei Packungen</strong>.</p>
-<h2>Practice</h2>
-<p><strong>Which word does not belong?</strong></p>
-<ol>
-<li>Käse, Milch, Quark, Reis</li>
-<li>Flasche, Zutat, Dose, Packung</li>
-<li>Schinken, Apfel, Fleisch</li>
-</ol>
-<p><strong>Write the amount in German:</strong></p>
-<ol start="4">
-<li>two bottles of milk</li>
-<li>a kilo of flour</li>
-<li>300 grams of cheese</li>
-<li>three packs of rice</li>
-</ol>
-<p><strong>You are the customer. What do you ask or say?</strong></p>
-<ol start="8">
-<li>You can&#39;t find the eggs.</li>
-<li>You want to know if there is milk in the bread.</li>
-<li>The person at the counter asks: Sonst noch etwas? You don&#39;t need anything else.</li>
-</ol>
-<h2>Answers</h2><details><summary>Show answers</summary>
-<ol>
-<li>Reis (the others are dairy products)</li>
-<li>Zutat (the others are containers)</li>
-<li>Apfel (the others are meat)</li>
-<li>zwei Flaschen Milch</li>
-<li>ein Kilo Mehl</li>
-<li>300 Gramm Käse</li>
-<li>drei Packungen Reis</li>
-<li>For example: Entschuldigung, wo finde ich Eier?</li>
-<li>For example: Ist da Milch drin?</li>
-<li>For example: Nein, das ist alles, danke.</li>
-</ol>
-</details>18:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[["$","$L1c",null,{"id":"s-235","guide":{"title":"At the supermarket, questions about products","kind":"lexicon","level":"A1","meta":"Lesson","html":"$1d","materials":[]},"next":{"title":"Booking a beauty appointment","href":"/guide/view/s-236"}}],["$L1e","$L1f","$L20"],"$L21"]}],"p":"$@22","v":null,"s":"$10"}}]]
+18:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[["$","$L1c",null,{"id":"s-235","guide":{"title":"At the supermarket, questions about products","kind":"lexicon","level":"A1","meta":"Interactive lesson","url":"https://stellasdeutsch-dev.github.io/stellas-guides/en/supermarket-product-questions/","materials":[{"label":"Study notes with exercises and answers","url":"https://stellasdeutsch-dev.github.io/stellas-guides/en/notes/s-235/"}]},"next":{"title":"Booking a beauty appointment","href":"/guide/view/s-236"}}],[["$","script","script-0",{"src":"/stellas-demo/en/_next/static/chunks/1yw892uy757xi.js","async":true}],["$","script","script-1",{"src":"/stellas-demo/en/_next/static/chunks/3umu__pzp3e0y.js","async":true}],["$","script","script-2",{"src":"/stellas-demo/en/_next/static/chunks/2zx9it8hm3949.js","async":true}]],["$","$L1d",null,{"children":["$","$1e",null,{"name":"Next.MetadataOutlet","children":"$@1f"}]}]]}],"p":"$@20","v":null,"s":"$10"}}]]
 16:[["children",{"s":{"n":"id","t":"d","k":"s-235","s":[]},"h":96,"d":{"r":["$","$1","c",{"children":[null,["$","$L8",null,{"parallelRouterKey":"children","template":["$","$Lb",null,{}]}]]}],"p":"$@17","v":"$13","s":"$10"},"c":"$Q18"}]]
 14:[["children",{"s":"view","h":96,"d":{"r":["$","$1","c",{"children":[null,["$","$L8",null,{"parallelRouterKey":"children","template":["$","$Lb",null,{}]}]]}],"p":"$@15","v":"$13","s":"$10"},"c":"$Q16"}]]
 11:[["children",{"s":"guide","h":96,"d":{"r":["$","$1","c",{"children":[null,["$","$L8",null,{"parallelRouterKey":"children","template":["$","$Lb",null,{}]}]]}],"p":"$@12","v":"$13","s":"$10"},"c":"$Q14"}]]
-0:{"t":{"t":{"s":"","h":80,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/stellas-demo/en/_next/static/chunks/1-g1bichyt2uf.css","precedence":"next"}],["$","link","1",{"rel":"stylesheet","href":"/stellas-demo/en/_next/static/chunks/1tr4hlksj7aod.css","precedence":"next"}],["$","script","script-0",{"src":"/stellas-demo/en/_next/static/chunks/092e1s40qh5wb.js","async":true}],["$","script","script-1",{"src":"/stellas-demo/en/_next/static/chunks/2yde96ua88x1g.js","async":true}],["$","script","script-2",{"src":"/stellas-demo/en/_next/static/chunks/0nt-bliao0qqa.js","async":true}],["$","script","script-3",{"src":"/stellas-demo/en/_next/static/chunks/42z1qy6sgwff-.js","async":true}]],["$","html",null,{"lang":"en","data-brand":"stellas","children":["$","body",null,{"children":[["$","$L6",null,{}],["$","$L7",null,{"children":["$","$L8",null,{"parallelRouterKey":"children","error":"$a","errorStyles":[],"errorScripts":[["$","script","script-0",{"src":"/stellas-demo/en/_next/static/chunks/3zs1iga1tih_5.js","async":true}]],"template":["$","$Lb",null,{}],"notFound":[["$","div",null,{"className":"relative flex min-h-dvh flex-col items-center justify-center gap-16 px-16 py-24","children":[["$","div",null,{"aria-hidden":true,"className":"fixed inset-0 -z-10 bg-(image:--gradient-app)"}],["$","main",null,{"className":"flex w-full max-w-(--grid-narrow) flex-col gap-16","children":[["$","div",null,{"className":"flex flex-wrap items-center justify-between gap-12","children":[["$","span",null,{"className":"flex items-center gap-12","children":[["$","span",null,{"aria-hidden":true,"className":"flex size-[30px] shrink-0 items-center justify-center rounded-sm bg-accent text-small-strong text-on-accent","children":"S"}],["$","span",null,{"className":"text-body-strong","children":"Stellas"}]]}],null,["$","$Lc",null,{}]]}],["$","section",null,{"className":"flex min-w-0 flex-col gap-12 rounded-lg p-20 md:p-24 bg-surface shadow-[inset_0_0_0_1px_var(--border-card)]","children":[["$","div",null,{"className":"flex flex-col gap-8","children":["$undefined",["$","h1",null,{"className":"text-h1","children":"This page doesn't exist"}],false,["$","p",null,{"className":"card-description text-body text-secondary","children":"The link may be out of date."}]]}],["$","$Ld",null,{"href":"/plan","className":"inline-flex h-[46px] items-center justify-center gap-8 rounded-button text-center text-body-strong transition-[color,background-color,scale] active:scale-[0.97] btn-primary bg-accent px-20 text-on-accent hover:bg-accent-hover w-full","children":["$undefined","Go to plan"]}]]}]]}]]}],[]]}]}],["$","$Le",null,{}]]}]}]]}],"p":"$@f","v":null,"s":"$10"},"c":"$Q11"},"h":{"r":["$","$1","h",{"children":[null,["$","$L24",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1, viewport-fit=cover"}]]}],["$","$L26",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$27",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"At the supermarket, questions about products, A1 · Stellas"}],["$","meta","1",{"name":"description","content":"At the supermarket, questions about products: a level A1 topic explained with examples and a quiz. German for English speakers."}],["$","meta","2",{"name":"robots","content":"noindex, nofollow"}],["$","link","3",{"rel":"canonical","href":"https://stellasdeutsch-dev.github.io/stellas-demo/en/guide/view/s-235/"}],["$","link","4",{"rel":"alternate","hrefLang":"ru","href":"https://stellasdeutsch-dev.github.io/stellas-demo/guide/view/s-235/"}],["$","link","5",{"rel":"alternate","hrefLang":"en","href":"https://stellasdeutsch-dev.github.io/stellas-demo/en/guide/view/s-235/"}],["$","meta","6",{"property":"og:title","content":"At the supermarket, questions about products, A1 · Stellas"}],["$","meta","7",{"property":"og:description","content":"At the supermarket, questions about products: a level A1 topic explained with examples and a quiz. German for English speakers."}],["$","meta","8",{"property":"og:url","content":"https://stellasdeutsch-dev.github.io/stellas-demo/en/guide/view/s-235/"}],["$","meta","9",{"property":"og:image","content":"https://stellasdeutsch-dev.github.io/stellas-demo/en/og.png"}],["$","meta","10",{"property":"og:image:width","content":"1200"}],"$L28","$L29","$L2a","$L2b","$L2c","$L2d","$L2e","$L2f","$L30","$L31","$L32","$L33"]}]}],null]}],null]}],"p":"$@34","v":null,"s":"$10"}},"a":"$@35","u":"$@36","b":"cL4Fgd9qwJaHwD63WqEA8"}
-37:I[26441,["$2","$3","$4","$5"],"OutletBoundary"]
-39:I[5634,["$2","$3","$4","$5"],"IconMark"]
-1e:["$","script","script-0",{"src":"/stellas-demo/en/_next/static/chunks/0ze9xb2t81h2h.js","async":true}]
-1f:["$","script","script-1",{"src":"/stellas-demo/en/_next/static/chunks/3umu__pzp3e0y.js","async":true}]
-20:["$","script","script-2",{"src":"/stellas-demo/en/_next/static/chunks/2zx9it8hm3949.js","async":true}]
-21:["$","$L37",null,{"children":["$","$27",null,{"name":"Next.MetadataOutlet","children":"$@38"}]}]
-28:["$","meta","11",{"property":"og:image:height","content":"630"}]
-29:["$","meta","12",{"property":"og:image:alt","content":"Stellas"}]
-2a:["$","meta","13",{"name":"twitter:card","content":"summary_large_image"}]
-2b:["$","meta","14",{"name":"twitter:title","content":"At the supermarket, questions about products, A1 · Stellas"}]
-2c:["$","meta","15",{"name":"twitter:description","content":"At the supermarket, questions about products: a level A1 topic explained with examples and a quiz. German for English speakers."}]
-2d:["$","meta","16",{"name":"twitter:image","content":"https://stellasdeutsch-dev.github.io/stellas-demo/en/og.png"}]
-2e:["$","meta","17",{"name":"twitter:image:alt","content":"Stellas"}]
-2f:["$","meta","18",{"name":"twitter:image:width","content":"1200"}]
-30:["$","meta","19",{"name":"twitter:image:height","content":"630"}]
-31:["$","link","20",{"rel":"icon","href":"/stellas-demo/en/icon.svg"}]
-32:["$","link","21",{"rel":"apple-touch-icon","href":"/stellas-demo/en/apple-touch-icon.png"}]
-33:["$","$L39","22",{}]
+0:{"t":{"t":{"s":"","h":80,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/stellas-demo/en/_next/static/chunks/1-g1bichyt2uf.css","precedence":"next"}],["$","link","1",{"rel":"stylesheet","href":"/stellas-demo/en/_next/static/chunks/1j37cin-qjvdc.css","precedence":"next"}],["$","script","script-0",{"src":"/stellas-demo/en/_next/static/chunks/092e1s40qh5wb.js","async":true}],["$","script","script-1",{"src":"/stellas-demo/en/_next/static/chunks/0a5j132hnxftz.js","async":true}],["$","script","script-2",{"src":"/stellas-demo/en/_next/static/chunks/3h_e6s3_hsl6s.js","async":true}],["$","script","script-3",{"src":"/stellas-demo/en/_next/static/chunks/0nt-bliao0qqa.js","async":true}]],["$","html",null,{"lang":"en","data-brand":"stellas","children":["$","body",null,{"children":[["$","$L6",null,{}],["$","$L7",null,{"children":["$","$L8",null,{"parallelRouterKey":"children","error":"$a","errorStyles":[],"errorScripts":[["$","script","script-0",{"src":"/stellas-demo/en/_next/static/chunks/3zs1iga1tih_5.js","async":true}]],"template":["$","$Lb",null,{}],"notFound":[["$","div",null,{"className":"relative flex min-h-dvh flex-col items-center justify-center gap-16 px-16 py-24","children":[["$","div",null,{"aria-hidden":true,"className":"fixed inset-0 -z-10 bg-(image:--gradient-app)"}],["$","main",null,{"className":"flex w-full max-w-(--grid-narrow) flex-col gap-16","children":[["$","div",null,{"className":"flex flex-wrap items-center justify-between gap-12","children":[["$","span",null,{"className":"flex items-center gap-12","children":[["$","span",null,{"aria-hidden":true,"className":"flex size-[30px] shrink-0 items-center justify-center rounded-sm bg-accent text-small-strong text-on-accent","children":"S"}],["$","span",null,{"className":"text-body-strong","children":"Stellas"}]]}],null,["$","$Lc",null,{}]]}],["$","section",null,{"className":"flex min-w-0 flex-col gap-12 rounded-lg p-20 md:p-24 bg-surface shadow-[inset_0_0_0_1px_var(--border-card)]","children":[["$","div",null,{"className":"flex flex-col gap-8","children":["$undefined",["$","h1",null,{"className":"text-h1","children":"This page doesn't exist"}],false,["$","p",null,{"className":"card-description text-body text-secondary","children":"The link may be out of date."}]]}],["$","$Ld",null,{"href":"/plan","className":"inline-flex h-[46px] items-center justify-center gap-8 rounded-button text-center text-body-strong transition-[color,background-color,scale] active:scale-[0.97] btn-primary bg-accent px-20 text-on-accent hover:bg-accent-hover w-full","children":["$undefined","Go to plan"]}]]}]]}]]}],[]]}]}],["$","$Le",null,{}]]}]}]]}],"p":"$@f","v":null,"s":"$10"},"c":"$Q11"},"h":{"r":["$","$1","h",{"children":[null,["$","$L22",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1, viewport-fit=cover"}]]}],["$","$L24",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$1e",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"At the supermarket, questions about products, A1 · Stellas"}],["$","meta","1",{"name":"description","content":"At the supermarket, questions about products: a level A1 topic explained with examples and a quiz. German for English speakers."}],["$","meta","2",{"name":"robots","content":"noindex, nofollow"}],["$","link","3",{"rel":"canonical","href":"https://stellasdeutsch-dev.github.io/stellas-demo/en/guide/view/s-235/"}],["$","link","4",{"rel":"alternate","hrefLang":"ru","href":"https://stellasdeutsch-dev.github.io/stellas-demo/guide/view/s-235/"}],["$","link","5",{"rel":"alternate","hrefLang":"en","href":"https://stellasdeutsch-dev.github.io/stellas-demo/en/guide/view/s-235/"}],["$","meta","6",{"property":"og:title","content":"At the supermarket, questions about products, A1 · Stellas"}],["$","meta","7",{"property":"og:description","content":"At the supermarket, questions about products: a level A1 topic explained with examples and a quiz. German for English speakers."}],["$","meta","8",{"property":"og:url","content":"https://stellasdeutsch-dev.github.io/stellas-demo/en/guide/view/s-235/"}],["$","meta","9",{"property":"og:image","content":"https://stellasdeutsch-dev.github.io/stellas-demo/en/og.png"}],["$","meta","10",{"property":"og:image:width","content":"1200"}],"$L25","$L26","$L27","$L28","$L29","$L2a","$L2b","$L2c","$L2d","$L2e","$L2f","$L30"]}]}],null]}],null]}],"p":"$@31","v":null,"s":"$10"}},"a":"$@32","u":"$@33","b":"0y-j3W1v5hYotFlhjOUVq"}
+34:I[5634,["$2","$3","$4","$5"],"IconMark"]
+1f:null
+25:["$","meta","11",{"property":"og:image:height","content":"630"}]
+26:["$","meta","12",{"property":"og:image:alt","content":"Stellas"}]
+27:["$","meta","13",{"name":"twitter:card","content":"summary_large_image"}]
+28:["$","meta","14",{"name":"twitter:title","content":"At the supermarket, questions about products, A1 · Stellas"}]
+29:["$","meta","15",{"name":"twitter:description","content":"At the supermarket, questions about products: a level A1 topic explained with examples and a quiz. German for English speakers."}]
+2a:["$","meta","16",{"name":"twitter:image","content":"https://stellasdeutsch-dev.github.io/stellas-demo/en/og.png"}]
+2b:["$","meta","17",{"name":"twitter:image:alt","content":"Stellas"}]
+2c:["$","meta","18",{"name":"twitter:image:width","content":"1200"}]
+2d:["$","meta","19",{"name":"twitter:image:height","content":"630"}]
+2e:["$","link","20",{"rel":"icon","href":"/stellas-demo/en/icon.svg"}]
+2f:["$","link","21",{"rel":"apple-touch-icon","href":"/stellas-demo/en/apple-touch-icon.png"}]
+30:["$","$L34","22",{}]
 10:300
-38:null
-36:true
+33:true
 10:C
-35:0
+32:0
 17:"$undefined"
 15:"$undefined"
 12:"$undefined"
 f:"$undefined"
-34:"$undefined"
-22:"$undefined"
+31:"$undefined"
+20:"$undefined"
