@@ -1,6 +1,6 @@
 1:"$Sreact.fragment"
 2:"/stellas-demo/en/_next/static/chunks/092e1s40qh5wb.js"
-3:"/stellas-demo/en/_next/static/chunks/0qyrt3k3lc37q.js"
+3:"/stellas-demo/en/_next/static/chunks/2yde96ua88x1g.js"
 4:"/stellas-demo/en/_next/static/chunks/0nt-bliao0qqa.js"
 5:"/stellas-demo/en/_next/static/chunks/42z1qy6sgwff-.js"
 6:I[32818,["$2","$3","$4","$5"],"TimeTracker"]
@@ -21,21 +21,354 @@ e:I[45844,["$2","$3","$4","$5"],"SiteSearch"]
 1e:"/stellas-demo/en/_next/static/chunks/2jng3-8iq9ftp.js"
 1f:I[63491,["$2","$3","$4","$5","$1e"],"default"]
 :HL["/stellas-demo/en/_next/static/chunks/1-g1bichyt2uf.css","style"]
-:HL["/stellas-demo/en/_next/static/chunks/03acn5kbx3blz.css","style"]
+:HL["/stellas-demo/en/_next/static/chunks/1tr4hlksj7aod.css","style"]
 :HC["/",""]
 10:X
 13:[["children",{"s":"__PAGE__","h":512,"d":{"r":["$","$1","c",{"children":["$L14",[["$","script","script-0",{"src":"/stellas-demo/en/_next/static/chunks/0ze9xb2t81h2h.js","async":true,"nonce":"$undefined"}],["$","script","script-1",{"src":"/stellas-demo/en/_next/static/chunks/3umu__pzp3e0y.js","async":true,"nonce":"$undefined"}],["$","script","script-2",{"src":"/stellas-demo/en/_next/static/chunks/2zx9it8hm3949.js","async":true,"nonce":"$undefined"}]],["$","$L15",null,{"children":["$","$16",null,{"name":"Next.MetadataOutlet","children":"$@17"}]}]]}],"p":false,"v":null}}]]
 12:[["children",{"s":{"n":"id","t":"d","k":"s-230","s":[]},"h":512,"d":{"r":["$","$1","c",{"children":[null,["$","$L8",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$Lb",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":"$10"},"c":"$Q13"}]]
 11:[["children",{"s":"view","h":512,"d":{"r":["$","$1","c",{"children":[null,["$","$L8",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$Lb",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":"$10"},"c":"$Q12"}]]
 f:[["children",{"s":"guide","h":512,"d":{"r":["$","$1","c",{"children":[null,["$","$L8",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$Lb",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":"$10"},"c":"$Q11"}]]
-0:{"P":null,"c":["","guide","view","s-230",""],"q":"","i":false,"t":{"t":{"s":"","h":528,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/stellas-demo/en/_next/static/chunks/1-g1bichyt2uf.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","link","1",{"rel":"stylesheet","href":"/stellas-demo/en/_next/static/chunks/03acn5kbx3blz.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","script","script-0",{"src":"/stellas-demo/en/_next/static/chunks/092e1s40qh5wb.js","async":true,"nonce":"$undefined"}],["$","script","script-1",{"src":"/stellas-demo/en/_next/static/chunks/0qyrt3k3lc37q.js","async":true,"nonce":"$undefined"}],["$","script","script-2",{"src":"/stellas-demo/en/_next/static/chunks/0nt-bliao0qqa.js","async":true,"nonce":"$undefined"}],["$","script","script-3",{"src":"/stellas-demo/en/_next/static/chunks/42z1qy6sgwff-.js","async":true,"nonce":"$undefined"}]],["$","html",null,{"lang":"en","data-brand":"stellas","children":["$","body",null,{"children":[["$","$L6",null,{}],["$","$L7",null,{"children":["$","$L8",null,{"parallelRouterKey":"children","error":"$a","errorStyles":[],"errorScripts":[["$","script","script-0",{"src":"/stellas-demo/en/_next/static/chunks/3zs1iga1tih_5.js","async":true,"nonce":"$undefined"}]],"template":["$","$Lb",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[["$","div",null,{"className":"relative flex min-h-dvh flex-col items-center justify-center gap-16 px-16 py-24","children":[["$","div",null,{"aria-hidden":true,"className":"fixed inset-0 -z-10 bg-(image:--gradient-app)"}],["$","main",null,{"className":"flex w-full max-w-(--grid-narrow) flex-col gap-16","children":[["$","div",null,{"className":"flex flex-wrap items-center justify-between gap-12","children":[["$","span",null,{"className":"flex items-center gap-12","children":[["$","span",null,{"aria-hidden":true,"className":"flex size-[30px] shrink-0 items-center justify-center rounded-sm bg-accent text-small-strong text-on-accent","children":"S"}],["$","span",null,{"className":"text-body-strong","children":"Stellas"}]]}],null,["$","$Lc",null,{}]]}],["$","section",null,{"className":"flex min-w-0 flex-col gap-12 rounded-lg p-20 md:p-24 bg-surface shadow-[inset_0_0_0_1px_var(--border-card)]","children":[["$","div",null,{"className":"flex flex-col gap-8","children":["$undefined",["$","h1",null,{"className":"text-h1","children":"This page doesn't exist"}],false,["$","p",null,{"className":"card-description text-body text-secondary","children":"The link may be out of date."}]]}],["$","$Ld",null,{"href":"/plan","className":"inline-flex h-[46px] items-center justify-center gap-8 rounded-button text-center text-body-strong transition-[color,background-color,scale] active:scale-[0.97] btn-primary bg-accent px-20 text-on-accent hover:bg-accent-hover w-full","children":["$undefined","Go to plan"]}]]}]]}]]}],[]],"forbidden":"$undefined","unauthorized":"$undefined"}]}],["$","$Le",null,{}]]}]}]]}],"p":false,"v":null},"c":"$Qf"},"h":{"r":["$","$1","h",{"children":[null,["$","$L19",null,{"children":"$L1a"}],["$","$L1c",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$16",null,{"name":"Next.Metadata","children":"$L1d"}]}],null]}],null]}],"p":false,"v":null}},"m":"$undefined","G":["$1f",[["$","link","0",{"rel":"stylesheet","href":"/stellas-demo/en/_next/static/chunks/1-g1bichyt2uf.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","link","1",{"rel":"stylesheet","href":"/stellas-demo/en/_next/static/chunks/03acn5kbx3blz.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]]],"S":true,"r":"$undefined","s":"$undefined","a":"$undefined","l":"$undefined","p":"$undefined","d":"$undefined","b":"wVJhSi5Di4kosqU4i5sw4"}
+0:{"P":null,"c":["","guide","view","s-230",""],"q":"","i":false,"t":{"t":{"s":"","h":528,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/stellas-demo/en/_next/static/chunks/1-g1bichyt2uf.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","link","1",{"rel":"stylesheet","href":"/stellas-demo/en/_next/static/chunks/1tr4hlksj7aod.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","script","script-0",{"src":"/stellas-demo/en/_next/static/chunks/092e1s40qh5wb.js","async":true,"nonce":"$undefined"}],["$","script","script-1",{"src":"/stellas-demo/en/_next/static/chunks/2yde96ua88x1g.js","async":true,"nonce":"$undefined"}],["$","script","script-2",{"src":"/stellas-demo/en/_next/static/chunks/0nt-bliao0qqa.js","async":true,"nonce":"$undefined"}],["$","script","script-3",{"src":"/stellas-demo/en/_next/static/chunks/42z1qy6sgwff-.js","async":true,"nonce":"$undefined"}]],["$","html",null,{"lang":"en","data-brand":"stellas","children":["$","body",null,{"children":[["$","$L6",null,{}],["$","$L7",null,{"children":["$","$L8",null,{"parallelRouterKey":"children","error":"$a","errorStyles":[],"errorScripts":[["$","script","script-0",{"src":"/stellas-demo/en/_next/static/chunks/3zs1iga1tih_5.js","async":true,"nonce":"$undefined"}]],"template":["$","$Lb",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[["$","div",null,{"className":"relative flex min-h-dvh flex-col items-center justify-center gap-16 px-16 py-24","children":[["$","div",null,{"aria-hidden":true,"className":"fixed inset-0 -z-10 bg-(image:--gradient-app)"}],["$","main",null,{"className":"flex w-full max-w-(--grid-narrow) flex-col gap-16","children":[["$","div",null,{"className":"flex flex-wrap items-center justify-between gap-12","children":[["$","span",null,{"className":"flex items-center gap-12","children":[["$","span",null,{"aria-hidden":true,"className":"flex size-[30px] shrink-0 items-center justify-center rounded-sm bg-accent text-small-strong text-on-accent","children":"S"}],["$","span",null,{"className":"text-body-strong","children":"Stellas"}]]}],null,["$","$Lc",null,{}]]}],["$","section",null,{"className":"flex min-w-0 flex-col gap-12 rounded-lg p-20 md:p-24 bg-surface shadow-[inset_0_0_0_1px_var(--border-card)]","children":[["$","div",null,{"className":"flex flex-col gap-8","children":["$undefined",["$","h1",null,{"className":"text-h1","children":"This page doesn't exist"}],false,["$","p",null,{"className":"card-description text-body text-secondary","children":"The link may be out of date."}]]}],["$","$Ld",null,{"href":"/plan","className":"inline-flex h-[46px] items-center justify-center gap-8 rounded-button text-center text-body-strong transition-[color,background-color,scale] active:scale-[0.97] btn-primary bg-accent px-20 text-on-accent hover:bg-accent-hover w-full","children":["$undefined","Go to plan"]}]]}]]}]]}],[]],"forbidden":"$undefined","unauthorized":"$undefined"}]}],["$","$Le",null,{}]]}]}]]}],"p":false,"v":null},"c":"$Qf"},"h":{"r":["$","$1","h",{"children":[null,["$","$L19",null,{"children":"$L1a"}],["$","$L1c",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$16",null,{"name":"Next.Metadata","children":"$L1d"}]}],null]}],null]}],"p":false,"v":null}},"m":"$undefined","G":["$1f",[["$","link","0",{"rel":"stylesheet","href":"/stellas-demo/en/_next/static/chunks/1-g1bichyt2uf.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","link","1",{"rel":"stylesheet","href":"/stellas-demo/en/_next/static/chunks/1tr4hlksj7aod.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]]],"S":true,"r":"$undefined","s":"$undefined","a":"$undefined","l":"$undefined","p":"$undefined","d":"$undefined","b":"cL4Fgd9qwJaHwD63WqEA8"}
 20:"/stellas-demo/en/_next/static/chunks/0ze9xb2t81h2h.js"
 21:"/stellas-demo/en/_next/static/chunks/3umu__pzp3e0y.js"
 22:"/stellas-demo/en/_next/static/chunks/2zx9it8hm3949.js"
 23:I[343,["$2","$3","$4","$5","$20","$21","$22"],"GuideView"]
 10:C
-14:["$","$L23",null,{"id":"s-230","guide":{"title":"Taking care of your health","kind":"lexicon","level":"A2","meta":"Situation, practice in a Gemini chat","materials":[{"label":"Open the situation in a Gemini chat (in Russian)","url":"https://gemini.google.com/share/e8be0d68881a"}]},"next":"$undefined"}]
+24:T238c,<p>Germans love talking about health, and they start with the small things: fresh air, sleep, the right tea. In this lesson you learn to describe your habits, give a friend some gentle advice, and explain why you did not go to the gym. Again.</p>
+<h2>Words you need</h2>
+<h3>Good habits</h3>
+<div class="guide-table" tabindex="0" role="region" aria-label="Table"><table>
+<thead>
+<tr>
+<th>German</th>
+<th>English</th>
+</tr>
+</thead>
+<tbody><tr>
+<td lang="de">die Gesundheit (sg.)</td>
+<td>health</td>
+</tr>
+<tr>
+<td lang="de">die Gewohnheit, -en</td>
+<td>habit</td>
+</tr>
+<tr>
+<td lang="de">die Bewegung (sg.)</td>
+<td>exercise, movement</td>
+</tr>
+<tr>
+<td lang="de">die Ernährung (sg.)</td>
+<td>diet, nutrition</td>
+</tr>
+<tr>
+<td lang="de">das Gemüse (sg.)</td>
+<td>vegetables</td>
+</tr>
+<tr>
+<td lang="de">der Spaziergang, -gänge</td>
+<td>walk</td>
+</tr>
+<tr>
+<td lang="de">der Schlaf (sg.)</td>
+<td>sleep</td>
+</tr>
+<tr>
+<td lang="de">sich bewegen (hat sich bewegt)</td>
+<td>to move, to exercise</td>
+</tr>
+<tr>
+<td lang="de">sich ausruhen (hat sich ausgeruht)</td>
+<td>to rest</td>
+</tr>
+<tr>
+<td lang="de">sich entspannen (hat sich entspannt)</td>
+<td>to relax</td>
+</tr>
+<tr>
+<td lang="de">abnehmen (hat abgenommen)</td>
+<td>to lose weight</td>
+</tr>
+<tr>
+<td lang="de">gesund</td>
+<td>healthy</td>
+</tr>
+</tbody></table></div>
+<h3>Bad habits</h3>
+<div class="guide-table" tabindex="0" role="region" aria-label="Table"><table>
+<thead>
+<tr>
+<th>German</th>
+<th>English</th>
+</tr>
+</thead>
+<tbody><tr>
+<td lang="de">der Stress (sg.)</td>
+<td>stress</td>
+</tr>
+<tr>
+<td lang="de">die Süßigkeit, -en</td>
+<td>candy, sweets</td>
+</tr>
+<tr>
+<td lang="de">der Zucker (sg.)</td>
+<td>sugar</td>
+</tr>
+<tr>
+<td lang="de">der Rücken, -</td>
+<td>back</td>
+</tr>
+<tr>
+<td lang="de">rauchen (hat geraucht)</td>
+<td>to smoke</td>
+</tr>
+<tr>
+<td lang="de">aufhören (hat aufgehört)</td>
+<td>to stop, to quit</td>
+</tr>
+<tr>
+<td lang="de">zunehmen (hat zugenommen)</td>
+<td>to gain weight</td>
+</tr>
+<tr>
+<td lang="de">sich erkälten (hat sich erkältet)</td>
+<td>to catch a cold</td>
+</tr>
+<tr>
+<td lang="de">müde</td>
+<td>tired</td>
+</tr>
+<tr>
+<td lang="de">ungesund</td>
+<td>unhealthy</td>
+</tr>
+</tbody></table></div>
+<h2>What you say</h2>
+<div class="guide-table" tabindex="0" role="region" aria-label="Table"><table>
+<thead>
+<tr>
+<th>German</th>
+<th>English</th>
+</tr>
+</thead>
+<tbody><tr>
+<td lang="de">Ich bewege mich zu wenig.</td>
+<td>I don&#39;t move enough.</td>
+</tr>
+<tr>
+<td lang="de">Ich gehe jeden Tag zu Fuß zur Arbeit.</td>
+<td>I walk to work every day.</td>
+</tr>
+<tr>
+<td lang="de">Ich schlafe nur sechs Stunden.</td>
+<td>I only sleep six hours.</td>
+</tr>
+<tr>
+<td lang="de">Ich versuche, weniger Zucker zu essen.</td>
+<td>I&#39;m trying to eat less sugar.</td>
+</tr>
+<tr>
+<td lang="de">Ich habe mit dem Rauchen aufgehört.</td>
+<td>I&#39;ve quit smoking.</td>
+</tr>
+<tr>
+<td lang="de">Ich mache zweimal pro Woche Sport.</td>
+<td>I work out twice a week.</td>
+</tr>
+<tr>
+<td lang="de">Du solltest dich mehr ausruhen.</td>
+<td>You should rest more.</td>
+</tr>
+<tr>
+<td lang="de">Trink doch einen Tee!</td>
+<td>Why don&#39;t you have some tea?</td>
+</tr>
+<tr>
+<td lang="de">Das tut mir gut.</td>
+<td>That does me good.</td>
+</tr>
+</tbody></table></div>
+<h2>What you hear</h2>
+<div class="guide-table" tabindex="0" role="region" aria-label="Table"><table>
+<thead>
+<tr>
+<th>German</th>
+<th>English</th>
+</tr>
+</thead>
+<tbody><tr>
+<td lang="de">Du siehst müde aus.</td>
+<td>You look tired.</td>
+</tr>
+<tr>
+<td lang="de">Schläfst du genug?</td>
+<td>Are you getting enough sleep?</td>
+</tr>
+<tr>
+<td lang="de">Achtest du auf deine Ernährung?</td>
+<td>Do you watch what you eat?</td>
+</tr>
+<tr>
+<td lang="de">Treibst du Sport?</td>
+<td>Do you do any sports?</td>
+</tr>
+<tr>
+<td lang="de">Zieh dich warm an, sonst erkältest du dich!</td>
+<td>Dress warmly or you&#39;ll catch a cold!</td>
+</tr>
+<tr>
+<td lang="de">Komm doch mit zum Yoga!</td>
+<td>Come along to yoga!</td>
+</tr>
+<tr>
+<td lang="de">Pass auf dich auf!</td>
+<td>Take care of yourself!</td>
+</tr>
+</tbody></table></div>
+<h2>Dialogue</h2>
+<p>Two colleagues in the office kitchen, coffee number three.</p>
+<div class="guide-table" tabindex="0" role="region" aria-label="Table"><table>
+<thead>
+<tr>
+<th>German</th>
+<th>English</th>
+</tr>
+</thead>
+<tbody><tr>
+<td lang="de"><strong>Nadine:</strong> Du siehst müde aus. Ist alles okay?</td>
+<td>You look tired. Is everything okay?</td>
+</tr>
+<tr>
+<td lang="de"><strong>Chris:</strong> Ich habe schlecht geschlafen. Und mein Rücken tut weh.</td>
+<td>I slept badly. And my back hurts.</td>
+</tr>
+<tr>
+<td lang="de"><strong>Nadine:</strong> Du sitzt zu viel. Wann hast du dich zuletzt bewegt?</td>
+<td>You sit too much. When did you last get some exercise?</td>
+</tr>
+<tr>
+<td lang="de"><strong>Chris:</strong> Gestern. Ich bin zum Kühlschrank gegangen.</td>
+<td>Yesterday. I walked to the fridge.</td>
+</tr>
+<tr>
+<td lang="de"><strong>Nadine:</strong> Sehr sportlich. Du solltest mal mit mir schwimmen gehen.</td>
+<td>Very athletic. You should come swimming with me.</td>
+</tr>
+<tr>
+<td lang="de"><strong>Chris:</strong> Wie oft gehst du?</td>
+<td>How often do you go?</td>
+</tr>
+<tr>
+<td lang="de"><strong>Nadine:</strong> Jeden Mittwoch nach der Arbeit. Danach schlafe ich wie ein Stein.</td>
+<td>Every Wednesday after work. I sleep like a log afterward.</td>
+</tr>
+<tr>
+<td lang="de"><strong>Chris:</strong> Ich habe aber keine Zeit.</td>
+<td>But I don&#39;t have time.</td>
+</tr>
+<tr>
+<td lang="de"><strong>Nadine:</strong> Du hast doch zwei Stunden pro Tag für dein Handy.</td>
+<td>You have two hours a day for your phone, though.</td>
+</tr>
+<tr>
+<td lang="de"><strong>Chris:</strong> Woher weißt du das?</td>
+<td>How do you know that?</td>
+</tr>
+<tr>
+<td lang="de"><strong>Nadine:</strong> Das hast du mir selbst erzählt.</td>
+<td>You told me yourself.</td>
+</tr>
+<tr>
+<td lang="de"><strong>Chris:</strong> Na gut. Ich komme am Mittwoch mit.</td>
+<td>All right. I&#39;ll come along on Wednesday.</td>
+</tr>
+<tr>
+<td lang="de"><strong>Nadine:</strong> Super! Und trink heute mal keinen Kaffee mehr.</td>
+<td>Great! And no more coffee today.</td>
+</tr>
+<tr>
+<td lang="de"><strong>Chris:</strong> Eins nach dem anderen.</td>
+<td>One thing at a time.</td>
+</tr>
+</tbody></table></div>
+<h2>Good to know</h2>
+<ul>
+<li><strong>Lüften is a national habit.</strong> Germans open the windows wide for a few minutes, in January too, and feel better at once. You may freeze. That is part of it.</li>
+<li><strong>Many sports happen in a Verein</strong>, a local club. You pay a membership fee, meet your neighbors and end up helping with the cake stand.</li>
+<li><strong>Krankenkassen often support prevention courses</strong>, for example for your back or against stress. Ask yours what it offers.</li>
+<li><strong>Gesundheit!</strong> is what you say when somebody sneezes. The answer is <strong>Danke!</strong></li>
+<li><strong>Sport is singular and general.</strong> Ich mache Sport can mean yoga, running or carrying a very heavy bag with good intentions.</li>
+</ul>
+<h2>Grammar: verbs with sich</h2>
+<p>Many verbs about your body and your mood need a reflexive pronoun. In English you relax. In German you relax yourself.</p>
+<div class="guide-table" tabindex="0" role="region" aria-label="Table"><table>
+<thead>
+<tr>
+<th>Person</th>
+<th>sich ausruhen</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>ich</td>
+<td>ich ruhe <strong>mich</strong> aus</td>
+</tr>
+<tr>
+<td>du</td>
+<td>du ruhst <strong>dich</strong> aus</td>
+</tr>
+<tr>
+<td>er, sie, es</td>
+<td>er ruht <strong>sich</strong> aus</td>
+</tr>
+<tr>
+<td>wir</td>
+<td>wir ruhen <strong>uns</strong> aus</td>
+</tr>
+<tr>
+<td>ihr</td>
+<td>ihr ruht <strong>euch</strong> aus</td>
+</tr>
+<tr>
+<td>sie, Sie</td>
+<td>sie ruhen <strong>sich</strong> aus</td>
+</tr>
+</tbody></table></div>
+<p>In the Perfekt these verbs always take haben: Ich <strong>habe</strong> mich erkältet.</p>
+<p>For friendly advice use <strong>du solltest</strong> plus the infinitive at the end: Du solltest <strong>dich</strong> mehr <strong>bewegen</strong>.</p>
+<h2>Practice</h2>
+<p><strong>Fill in the reflexive pronoun:</strong></p>
+<ol>
+<li>Ich entspanne ___ in der Badewanne.</li>
+<li>Hast du ___ erkältet?</li>
+<li>Wir bewegen ___ zu wenig.</li>
+<li>Meine Chefin ruht ___ nie aus.</li>
+</ol>
+<p><strong>Give your friend advice with Du solltest:</strong></p>
+<ol start="5">
+<li>Ich bin immer müde. (mehr schlafen)</li>
+<li>Mein Rücken tut weh. (dich mehr bewegen)</li>
+<li>Ich huste jeden Morgen. (mit dem Rauchen aufhören)</li>
+</ol>
+<p><strong>True for the dialogue? Write richtig or falsch:</strong></p>
+<ol start="8">
+<li>Chris hat gut geschlafen.</li>
+<li>Nadine schwimmt jeden Mittwoch.</li>
+<li>Chris will am Mittwoch mitkommen.</li>
+</ol>
+<h2>Answers</h2><details><summary>Show answers</summary>
+<ol>
+<li>mich</li>
+<li>dich</li>
+<li>uns</li>
+<li>sich</li>
+<li>Du solltest mehr schlafen.</li>
+<li>Du solltest dich mehr bewegen.</li>
+<li>Du solltest mit dem Rauchen aufhören.</li>
+<li>falsch</li>
+<li>richtig</li>
+<li>richtig</li>
+</ol>
+</details>14:["$","$L23",null,{"id":"s-230","guide":{"title":"Taking care of your health","kind":"lexicon","level":"A2","meta":"Lesson","html":"$24","materials":[]},"next":{"title":"Calling your insurance company","href":"/guide/view/s-231"}}]
 1a:[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1, viewport-fit=cover"}]]
-24:I[5634,["$2","$3","$4","$5"],"IconMark"]
+25:I[5634,["$2","$3","$4","$5"],"IconMark"]
 17:null
-1d:[["$","title","0",{"children":"Taking care of your health, A2 · Stellas"}],["$","meta","1",{"name":"description","content":"Taking care of your health: a level A2 topic explained with examples and a quiz. German for English speakers."}],["$","meta","2",{"name":"robots","content":"noindex, nofollow"}],["$","link","3",{"rel":"canonical","href":"https://stellasdeutsch-dev.github.io/stellas-demo/en/guide/view/s-230/"}],["$","link","4",{"rel":"alternate","hrefLang":"ru","href":"https://stellasdeutsch-dev.github.io/stellas-demo/guide/view/s-230/"}],["$","link","5",{"rel":"alternate","hrefLang":"en","href":"https://stellasdeutsch-dev.github.io/stellas-demo/en/guide/view/s-230/"}],["$","meta","6",{"property":"og:title","content":"Taking care of your health, A2 · Stellas"}],["$","meta","7",{"property":"og:description","content":"Taking care of your health: a level A2 topic explained with examples and a quiz. German for English speakers."}],["$","meta","8",{"property":"og:url","content":"https://stellasdeutsch-dev.github.io/stellas-demo/en/guide/view/s-230/"}],["$","meta","9",{"property":"og:image","content":"https://stellasdeutsch-dev.github.io/stellas-demo/en/og.png"}],["$","meta","10",{"property":"og:image:width","content":"1200"}],["$","meta","11",{"property":"og:image:height","content":"630"}],["$","meta","12",{"property":"og:image:alt","content":"Stellas"}],["$","meta","13",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","14",{"name":"twitter:title","content":"Taking care of your health, A2 · Stellas"}],["$","meta","15",{"name":"twitter:description","content":"Taking care of your health: a level A2 topic explained with examples and a quiz. German for English speakers."}],["$","meta","16",{"name":"twitter:image","content":"https://stellasdeutsch-dev.github.io/stellas-demo/en/og.png"}],["$","meta","17",{"name":"twitter:image:alt","content":"Stellas"}],["$","meta","18",{"name":"twitter:image:width","content":"1200"}],["$","meta","19",{"name":"twitter:image:height","content":"630"}],["$","link","20",{"rel":"icon","href":"/stellas-demo/en/icon.svg"}],["$","link","21",{"rel":"apple-touch-icon","href":"/stellas-demo/en/apple-touch-icon.png"}],["$","$L24","22",{}]]
+1d:[["$","title","0",{"children":"Taking care of your health, A2 · Stellas"}],["$","meta","1",{"name":"description","content":"Taking care of your health: a level A2 topic explained with examples and a quiz. German for English speakers."}],["$","meta","2",{"name":"robots","content":"noindex, nofollow"}],["$","link","3",{"rel":"canonical","href":"https://stellasdeutsch-dev.github.io/stellas-demo/en/guide/view/s-230/"}],["$","link","4",{"rel":"alternate","hrefLang":"ru","href":"https://stellasdeutsch-dev.github.io/stellas-demo/guide/view/s-230/"}],["$","link","5",{"rel":"alternate","hrefLang":"en","href":"https://stellasdeutsch-dev.github.io/stellas-demo/en/guide/view/s-230/"}],["$","meta","6",{"property":"og:title","content":"Taking care of your health, A2 · Stellas"}],["$","meta","7",{"property":"og:description","content":"Taking care of your health: a level A2 topic explained with examples and a quiz. German for English speakers."}],["$","meta","8",{"property":"og:url","content":"https://stellasdeutsch-dev.github.io/stellas-demo/en/guide/view/s-230/"}],["$","meta","9",{"property":"og:image","content":"https://stellasdeutsch-dev.github.io/stellas-demo/en/og.png"}],["$","meta","10",{"property":"og:image:width","content":"1200"}],["$","meta","11",{"property":"og:image:height","content":"630"}],["$","meta","12",{"property":"og:image:alt","content":"Stellas"}],["$","meta","13",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","14",{"name":"twitter:title","content":"Taking care of your health, A2 · Stellas"}],["$","meta","15",{"name":"twitter:description","content":"Taking care of your health: a level A2 topic explained with examples and a quiz. German for English speakers."}],["$","meta","16",{"name":"twitter:image","content":"https://stellasdeutsch-dev.github.io/stellas-demo/en/og.png"}],["$","meta","17",{"name":"twitter:image:alt","content":"Stellas"}],["$","meta","18",{"name":"twitter:image:width","content":"1200"}],["$","meta","19",{"name":"twitter:image:height","content":"630"}],["$","link","20",{"rel":"icon","href":"/stellas-demo/en/icon.svg"}],["$","link","21",{"rel":"apple-touch-icon","href":"/stellas-demo/en/apple-touch-icon.png"}],["$","$L25","22",{}]]

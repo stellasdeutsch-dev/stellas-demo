@@ -1,6 +1,6 @@
 1:"$Sreact.fragment"
 2:"/stellas-demo/en/_next/static/chunks/092e1s40qh5wb.js"
-3:"/stellas-demo/en/_next/static/chunks/0qyrt3k3lc37q.js"
+3:"/stellas-demo/en/_next/static/chunks/2yde96ua88x1g.js"
 4:"/stellas-demo/en/_next/static/chunks/0nt-bliao0qqa.js"
 5:"/stellas-demo/en/_next/static/chunks/42z1qy6sgwff-.js"
 6:I[32818,["$2","$3","$4","$5"],"TimeTracker"]
@@ -16,41 +16,382 @@ e:I[45844,["$2","$3","$4","$5"],"SiteSearch"]
 1a:"/stellas-demo/en/_next/static/chunks/3umu__pzp3e0y.js"
 1b:"/stellas-demo/en/_next/static/chunks/2zx9it8hm3949.js"
 1c:I[343,["$2","$3","$4","$5","$19","$1a","$1b"],"GuideView"]
-1d:I[26441,["$2","$3","$4","$5"],"OutletBoundary"]
-1e:"$Sreact.suspense"
-21:"ViewportBoundary"
-22:I[26441,["$2","$3","$4","$5"],"$21"]
-23:"MetadataBoundary"
+23:"ViewportBoundary"
 24:I[26441,["$2","$3","$4","$5"],"$23"]
+25:"MetadataBoundary"
+26:I[26441,["$2","$3","$4","$5"],"$25"]
+27:"$Sreact.suspense"
 :HL["/stellas-demo/en/_next/static/chunks/1-g1bichyt2uf.css","style"]
-:HL["/stellas-demo/en/_next/static/chunks/03acn5kbx3blz.css","style"]
+:HL["/stellas-demo/en/_next/static/chunks/1tr4hlksj7aod.css","style"]
 10:X
 13:X
 13:C
-18:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[["$","$L1c",null,{"id":"s-234","guide":{"title":"At the checkout","kind":"lexicon","level":"A1","meta":"Situation, practice in a Gemini chat","materials":[{"label":"Open the situation in a Gemini chat (in Russian)","url":"https://gemini.google.com/share/5fb495f29e68"}]}}],[["$","script","script-0",{"src":"/stellas-demo/en/_next/static/chunks/0ze9xb2t81h2h.js","async":true}],["$","script","script-1",{"src":"/stellas-demo/en/_next/static/chunks/3umu__pzp3e0y.js","async":true}],["$","script","script-2",{"src":"/stellas-demo/en/_next/static/chunks/2zx9it8hm3949.js","async":true}]],["$","$L1d",null,{"children":["$","$1e",null,{"name":"Next.MetadataOutlet","children":"$@1f"}]}]]}],"p":"$@20","v":null,"s":"$10"}}]]
+1d:T21e1,<p>The German checkout is a sport. The cashier is fast, the belt is short, and nobody will pack your bag for you. The conversation is short too, only four or five questions. Know them, and you have both hands free for the tomatoes.</p>
+<h2>Words you need</h2>
+<h3>At the register</h3>
+<div class="guide-table" tabindex="0" role="region" aria-label="Table"><table>
+<thead>
+<tr>
+<th>German</th>
+<th>English</th>
+</tr>
+</thead>
+<tbody><tr>
+<td lang="de">die Kasse, -n</td>
+<td>checkout, register</td>
+</tr>
+<tr>
+<td lang="de">der Kassierer, -</td>
+<td>cashier (man)</td>
+</tr>
+<tr>
+<td lang="de">die Kassiererin, -nen</td>
+<td>cashier (woman)</td>
+</tr>
+<tr>
+<td lang="de">die Schlange, -n</td>
+<td>line (also: snake)</td>
+</tr>
+<tr>
+<td lang="de">das Band, Bänder</td>
+<td>conveyor belt</td>
+</tr>
+<tr>
+<td lang="de">die Tüte, -n</td>
+<td>bag</td>
+</tr>
+<tr>
+<td lang="de">der Bon, -s</td>
+<td>receipt</td>
+</tr>
+<tr>
+<td lang="de">der Pfandbon, -s</td>
+<td>deposit slip</td>
+</tr>
+</tbody></table></div>
+<h3>Money</h3>
+<div class="guide-table" tabindex="0" role="region" aria-label="Table"><table>
+<thead>
+<tr>
+<th>German</th>
+<th>English</th>
+</tr>
+</thead>
+<tbody><tr>
+<td lang="de">der Preis, -e</td>
+<td>price</td>
+</tr>
+<tr>
+<td lang="de">das Bargeld (sg.)</td>
+<td>cash</td>
+</tr>
+<tr>
+<td lang="de">die Karte, -n</td>
+<td>card</td>
+</tr>
+<tr>
+<td lang="de">die PIN, -s</td>
+<td>PIN</td>
+</tr>
+<tr>
+<td lang="de">der Schein, -e</td>
+<td>bill (banknote)</td>
+</tr>
+<tr>
+<td lang="de">die Münze, -n</td>
+<td>coin</td>
+</tr>
+<tr>
+<td lang="de">das Kleingeld (sg.)</td>
+<td>small change</td>
+</tr>
+<tr>
+<td lang="de">das Rückgeld (sg.)</td>
+<td>change you get back</td>
+</tr>
+<tr>
+<td lang="de">bezahlen</td>
+<td>to pay</td>
+</tr>
+<tr>
+<td lang="de">einpacken</td>
+<td>to pack</td>
+</tr>
+<tr>
+<td lang="de">stimmen</td>
+<td>to be correct</td>
+</tr>
+<tr>
+<td lang="de">zusammen</td>
+<td>together</td>
+</tr>
+</tbody></table></div>
+<h2>What you say</h2>
+<div class="guide-table" tabindex="0" role="region" aria-label="Table"><table>
+<thead>
+<tr>
+<th>German</th>
+<th>English</th>
+</tr>
+</thead>
+<tbody><tr>
+<td lang="de">Ich zahle mit Karte.</td>
+<td>I&#39;m paying by card.</td>
+</tr>
+<tr>
+<td lang="de">Ich zahle bar.</td>
+<td>I&#39;m paying cash.</td>
+</tr>
+<tr>
+<td lang="de">Kann ich hier mit Karte zahlen?</td>
+<td>Can I pay by card here?</td>
+</tr>
+<tr>
+<td lang="de">Eine Tüte, bitte.</td>
+<td>A bag, please.</td>
+</tr>
+<tr>
+<td lang="de">Ich habe hier noch einen Pfandbon.</td>
+<td>I also have a deposit slip here.</td>
+</tr>
+<tr>
+<td lang="de">Ich habe es leider nicht kleiner.</td>
+<td>I&#39;m afraid I don&#39;t have anything smaller.</td>
+</tr>
+<tr>
+<td lang="de">Der Bon stimmt nicht.</td>
+<td>The receipt isn&#39;t right.</td>
+</tr>
+<tr>
+<td lang="de">Sind Sie auch in der Schlange?</td>
+<td>Are you in line too?</td>
+</tr>
+<tr>
+<td lang="de">Sie können gern vorgehen.</td>
+<td>Please go ahead of me.</td>
+</tr>
+</tbody></table></div>
+<h2>What you hear</h2>
+<div class="guide-table" tabindex="0" role="region" aria-label="Table"><table>
+<thead>
+<tr>
+<th>German</th>
+<th>English</th>
+</tr>
+</thead>
+<tbody><tr>
+<td lang="de">Der Nächste, bitte!</td>
+<td>Next, please!</td>
+</tr>
+<tr>
+<td lang="de">Das macht 18,40 Euro.</td>
+<td>That&#39;s 18.40 euros.</td>
+</tr>
+<tr>
+<td lang="de">Zahlen Sie bar oder mit Karte?</td>
+<td>Are you paying cash or by card?</td>
+</tr>
+<tr>
+<td lang="de">Haben Sie eine Kundenkarte?</td>
+<td>Do you have a loyalty card?</td>
+</tr>
+<tr>
+<td lang="de">Haben Sie vielleicht 40 Cent?</td>
+<td>Do you have 40 cents, by any chance?</td>
+</tr>
+<tr>
+<td lang="de">Karte bitte hier auflegen.</td>
+<td>Please tap your card here.</td>
+</tr>
+<tr>
+<td lang="de">Und 1,60 Euro zurück.</td>
+<td>And 1.60 euros back.</td>
+</tr>
+<tr>
+<td lang="de">Brauchen Sie den Bon?</td>
+<td>Do you need the receipt?</td>
+</tr>
+<tr>
+<td lang="de">Wir öffnen Kasse drei für Sie.</td>
+<td>We are opening register three for you.</td>
+</tr>
+</tbody></table></div>
+<h2>Dialogue</h2>
+<div class="guide-table" tabindex="0" role="region" aria-label="Table"><table>
+<thead>
+<tr>
+<th>German</th>
+<th>English</th>
+</tr>
+</thead>
+<tbody><tr>
+<td lang="de"><strong>Kassierer:</strong> Hallo!</td>
+<td>Hi!</td>
+</tr>
+<tr>
+<td lang="de"><strong>Nora:</strong> Hallo! Ich habe hier noch einen Pfandbon.</td>
+<td>Hi! I also have a deposit slip here.</td>
+</tr>
+<tr>
+<td lang="de"><strong>Kassierer:</strong> Danke. Haben Sie eine Kundenkarte?</td>
+<td>Thanks. Do you have a loyalty card?</td>
+</tr>
+<tr>
+<td lang="de"><strong>Nora:</strong> Nein.</td>
+<td>No.</td>
+</tr>
+<tr>
+<td lang="de"><strong>Kassierer:</strong> Brauchen Sie eine Tüte?</td>
+<td>Do you need a bag?</td>
+</tr>
+<tr>
+<td lang="de"><strong>Nora:</strong> Nein, danke, ich habe einen Rucksack.</td>
+<td>No, thanks, I have a backpack.</td>
+</tr>
+<tr>
+<td lang="de"><strong>Kassierer:</strong> Das macht dann 23,70 Euro. Bar oder mit Karte?</td>
+<td>That&#39;s 23.70 euros, then. Cash or card?</td>
+</tr>
+<tr>
+<td lang="de"><strong>Nora:</strong> Bar. Hier sind 50 Euro.</td>
+<td>Cash. Here&#39;s 50 euros.</td>
+</tr>
+<tr>
+<td lang="de"><strong>Kassierer:</strong> Haben Sie vielleicht 70 Cent?</td>
+<td>Do you have 70 cents, by any chance?</td>
+</tr>
+<tr>
+<td lang="de"><strong>Nora:</strong> Einen Moment. Ja, 50, 60, 70.</td>
+<td>One moment. Yes, 50, 60, 70.</td>
+</tr>
+<tr>
+<td lang="de"><strong>Kassierer:</strong> Perfekt. Und 27 Euro zurück. Brauchen Sie den Bon?</td>
+<td>Perfect. And 27 euros back. Do you need the receipt?</td>
+</tr>
+<tr>
+<td lang="de"><strong>Nora:</strong> Ja, bitte.</td>
+<td>Yes, please.</td>
+</tr>
+<tr>
+<td lang="de"><strong>Kassierer:</strong> Schönen Tag noch!</td>
+<td>Have a nice day!</td>
+</tr>
+<tr>
+<td lang="de"><strong>Nora:</strong> Danke, Ihnen auch!</td>
+<td>Thanks, you too!</td>
+</tr>
+</tbody></table></div>
+<h2>Good to know</h2>
+<ul>
+<li><strong>You pack your own groceries.</strong> Do it fast, or put everything back into the cart and pack in peace at the shelf by the window.</li>
+<li><strong>Pfand is a deposit</strong> on many bottles and cans. Put the empties into the machine, take the slip, and give it to the cashier.</li>
+<li><strong>Carry some cash.</strong> Cards work in most supermarkets, but a small bakery or a market stall may want coins.</li>
+<li><strong>Put the divider on the belt</strong> after your things. The person behind you will respect you forever. It is called <strong>der Warentrenner</strong>, and hardly anybody knows it.</li>
+<li><strong>Zahlen and bezahlen</strong> mean the same here. Die Zahlen, with a capital Z, are the numbers.</li>
+</ul>
+<h2>Grammar: how to hear a price</h2>
+<p>Germans write a comma where you write a point, and they say the word <strong>Euro</strong> in the middle. From 21 on, the small number comes first: 23 is three and twenty.</p>
+<div class="guide-table" tabindex="0" role="region" aria-label="Table"><table>
+<thead>
+<tr>
+<th>You see</th>
+<th>You hear</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>0,99 Euro</td>
+<td>neunundneunzig Cent</td>
+</tr>
+<tr>
+<td>1,20 Euro</td>
+<td>ein Euro zwanzig</td>
+</tr>
+<tr>
+<td>6,05 Euro</td>
+<td>sechs Euro fünf</td>
+</tr>
+<tr>
+<td>18,40 Euro</td>
+<td>achtzehn Euro vierzig</td>
+</tr>
+<tr>
+<td>23,70 Euro</td>
+<td>dreiundzwanzig Euro siebzig</td>
+</tr>
+<tr>
+<td>32,00 Euro</td>
+<td>zweiunddreißig Euro</td>
+</tr>
+</tbody></table></div>
+<p>Euro and Cent stay singular after a number: zehn Euro, fünfzig Cent. When you hear a price like <strong>siebenundvierzig</strong>, wait for the second half before you write anything down. The screen on the register is also allowed.</p>
+<h2>Practice</h2>
+<p><strong>Write the price in numbers:</strong></p>
+<ol>
+<li>vier Euro fünfzig</li>
+<li>einundzwanzig Euro dreißig</li>
+<li>siebenundvierzig Euro</li>
+<li>sechzehn Euro neunzig</li>
+</ol>
+<p><strong>Match the question to the reply (a to d):</strong></p>
+<ol start="5">
+<li>Zahlen Sie bar oder mit Karte?</li>
+<li>Brauchen Sie eine Tüte?</li>
+<li>Haben Sie vielleicht 20 Cent?</li>
+<li>Sind Sie auch in der Schlange?</li>
+</ol>
+<ul>
+<li>a) Nein, Sie können gern vorgehen.</li>
+<li>b) Nein, ich habe leider kein Kleingeld.</li>
+<li>c) Mit Karte, bitte.</li>
+<li>d) Nein, danke, ich habe einen Rucksack.</li>
+</ul>
+<p><strong>How much do you get back? Write it in words:</strong></p>
+<ol start="9">
+<li>Das macht 8 Euro. You give a ten-euro bill.</li>
+<li>Das macht 14,50 Euro. You give a twenty-euro bill.</li>
+</ol>
+<h2>Answers</h2><details><summary>Show answers</summary>
+<ol>
+<li>4,50 Euro</li>
+<li>21,30 Euro</li>
+<li>47,00 Euro</li>
+<li>16,90 Euro</li>
+<li>c</li>
+<li>d</li>
+<li>b</li>
+<li>a</li>
+<li>zwei Euro</li>
+<li>fünf Euro fünfzig</li>
+</ol>
+</details>18:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[["$","$L1c",null,{"id":"s-234","guide":{"title":"At the checkout","kind":"lexicon","level":"A1","meta":"Lesson","html":"$1d","materials":[]},"next":{"title":"At the supermarket, questions about products","href":"/guide/view/s-235"}}],["$L1e","$L1f","$L20"],"$L21"]}],"p":"$@22","v":null,"s":"$10"}}]]
 16:[["children",{"s":{"n":"id","t":"d","k":"s-234","s":[]},"h":96,"d":{"r":["$","$1","c",{"children":[null,["$","$L8",null,{"parallelRouterKey":"children","template":["$","$Lb",null,{}]}]]}],"p":"$@17","v":"$13","s":"$10"},"c":"$Q18"}]]
 14:[["children",{"s":"view","h":96,"d":{"r":["$","$1","c",{"children":[null,["$","$L8",null,{"parallelRouterKey":"children","template":["$","$Lb",null,{}]}]]}],"p":"$@15","v":"$13","s":"$10"},"c":"$Q16"}]]
 11:[["children",{"s":"guide","h":96,"d":{"r":["$","$1","c",{"children":[null,["$","$L8",null,{"parallelRouterKey":"children","template":["$","$Lb",null,{}]}]]}],"p":"$@12","v":"$13","s":"$10"},"c":"$Q14"}]]
-0:{"t":{"t":{"s":"","h":80,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/stellas-demo/en/_next/static/chunks/1-g1bichyt2uf.css","precedence":"next"}],["$","link","1",{"rel":"stylesheet","href":"/stellas-demo/en/_next/static/chunks/03acn5kbx3blz.css","precedence":"next"}],["$","script","script-0",{"src":"/stellas-demo/en/_next/static/chunks/092e1s40qh5wb.js","async":true}],["$","script","script-1",{"src":"/stellas-demo/en/_next/static/chunks/0qyrt3k3lc37q.js","async":true}],["$","script","script-2",{"src":"/stellas-demo/en/_next/static/chunks/0nt-bliao0qqa.js","async":true}],["$","script","script-3",{"src":"/stellas-demo/en/_next/static/chunks/42z1qy6sgwff-.js","async":true}]],["$","html",null,{"lang":"en","data-brand":"stellas","children":["$","body",null,{"children":[["$","$L6",null,{}],["$","$L7",null,{"children":["$","$L8",null,{"parallelRouterKey":"children","error":"$a","errorStyles":[],"errorScripts":[["$","script","script-0",{"src":"/stellas-demo/en/_next/static/chunks/3zs1iga1tih_5.js","async":true}]],"template":["$","$Lb",null,{}],"notFound":[["$","div",null,{"className":"relative flex min-h-dvh flex-col items-center justify-center gap-16 px-16 py-24","children":[["$","div",null,{"aria-hidden":true,"className":"fixed inset-0 -z-10 bg-(image:--gradient-app)"}],["$","main",null,{"className":"flex w-full max-w-(--grid-narrow) flex-col gap-16","children":[["$","div",null,{"className":"flex flex-wrap items-center justify-between gap-12","children":[["$","span",null,{"className":"flex items-center gap-12","children":[["$","span",null,{"aria-hidden":true,"className":"flex size-[30px] shrink-0 items-center justify-center rounded-sm bg-accent text-small-strong text-on-accent","children":"S"}],["$","span",null,{"className":"text-body-strong","children":"Stellas"}]]}],null,["$","$Lc",null,{}]]}],["$","section",null,{"className":"flex min-w-0 flex-col gap-12 rounded-lg p-20 md:p-24 bg-surface shadow-[inset_0_0_0_1px_var(--border-card)]","children":[["$","div",null,{"className":"flex flex-col gap-8","children":["$undefined",["$","h1",null,{"className":"text-h1","children":"This page doesn't exist"}],false,["$","p",null,{"className":"card-description text-body text-secondary","children":"The link may be out of date."}]]}],["$","$Ld",null,{"href":"/plan","className":"inline-flex h-[46px] items-center justify-center gap-8 rounded-button text-center text-body-strong transition-[color,background-color,scale] active:scale-[0.97] btn-primary bg-accent px-20 text-on-accent hover:bg-accent-hover w-full","children":["$undefined","Go to plan"]}]]}]]}]]}],[]]}]}],["$","$Le",null,{}]]}]}]]}],"p":"$@f","v":null,"s":"$10"},"c":"$Q11"},"h":{"r":["$","$1","h",{"children":[null,["$","$L22",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1, viewport-fit=cover"}]]}],["$","$L24",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$1e",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"At the checkout, A1 · Stellas"}],["$","meta","1",{"name":"description","content":"At the checkout: a level A1 topic explained with examples and a quiz. German for English speakers."}],["$","meta","2",{"name":"robots","content":"noindex, nofollow"}],["$","link","3",{"rel":"canonical","href":"https://stellasdeutsch-dev.github.io/stellas-demo/en/guide/view/s-234/"}],["$","link","4",{"rel":"alternate","hrefLang":"ru","href":"https://stellasdeutsch-dev.github.io/stellas-demo/guide/view/s-234/"}],["$","link","5",{"rel":"alternate","hrefLang":"en","href":"https://stellasdeutsch-dev.github.io/stellas-demo/en/guide/view/s-234/"}],["$","meta","6",{"property":"og:title","content":"At the checkout, A1 · Stellas"}],["$","meta","7",{"property":"og:description","content":"At the checkout: a level A1 topic explained with examples and a quiz. German for English speakers."}],["$","meta","8",{"property":"og:url","content":"https://stellasdeutsch-dev.github.io/stellas-demo/en/guide/view/s-234/"}],["$","meta","9",{"property":"og:image","content":"https://stellasdeutsch-dev.github.io/stellas-demo/en/og.png"}],["$","meta","10",{"property":"og:image:width","content":"1200"}],["$","meta","11",{"property":"og:image:height","content":"630"}],["$","meta","12",{"property":"og:image:alt","content":"Stellas"}],"$L25","$L26","$L27","$L28","$L29","$L2a","$L2b","$L2c","$L2d","$L2e"]}]}],null]}],null]}],"p":"$@2f","v":null,"s":"$10"}},"a":"$@30","u":"$@31","b":"wVJhSi5Di4kosqU4i5sw4"}
-32:I[5634,["$2","$3","$4","$5"],"IconMark"]
-1f:null
-25:["$","meta","13",{"name":"twitter:card","content":"summary_large_image"}]
-26:["$","meta","14",{"name":"twitter:title","content":"At the checkout, A1 · Stellas"}]
-27:["$","meta","15",{"name":"twitter:description","content":"At the checkout: a level A1 topic explained with examples and a quiz. German for English speakers."}]
-28:["$","meta","16",{"name":"twitter:image","content":"https://stellasdeutsch-dev.github.io/stellas-demo/en/og.png"}]
-29:["$","meta","17",{"name":"twitter:image:alt","content":"Stellas"}]
-2a:["$","meta","18",{"name":"twitter:image:width","content":"1200"}]
-2b:["$","meta","19",{"name":"twitter:image:height","content":"630"}]
-2c:["$","link","20",{"rel":"icon","href":"/stellas-demo/en/icon.svg"}]
-2d:["$","link","21",{"rel":"apple-touch-icon","href":"/stellas-demo/en/apple-touch-icon.png"}]
-2e:["$","$L32","22",{}]
+0:{"t":{"t":{"s":"","h":80,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/stellas-demo/en/_next/static/chunks/1-g1bichyt2uf.css","precedence":"next"}],["$","link","1",{"rel":"stylesheet","href":"/stellas-demo/en/_next/static/chunks/1tr4hlksj7aod.css","precedence":"next"}],["$","script","script-0",{"src":"/stellas-demo/en/_next/static/chunks/092e1s40qh5wb.js","async":true}],["$","script","script-1",{"src":"/stellas-demo/en/_next/static/chunks/2yde96ua88x1g.js","async":true}],["$","script","script-2",{"src":"/stellas-demo/en/_next/static/chunks/0nt-bliao0qqa.js","async":true}],["$","script","script-3",{"src":"/stellas-demo/en/_next/static/chunks/42z1qy6sgwff-.js","async":true}]],["$","html",null,{"lang":"en","data-brand":"stellas","children":["$","body",null,{"children":[["$","$L6",null,{}],["$","$L7",null,{"children":["$","$L8",null,{"parallelRouterKey":"children","error":"$a","errorStyles":[],"errorScripts":[["$","script","script-0",{"src":"/stellas-demo/en/_next/static/chunks/3zs1iga1tih_5.js","async":true}]],"template":["$","$Lb",null,{}],"notFound":[["$","div",null,{"className":"relative flex min-h-dvh flex-col items-center justify-center gap-16 px-16 py-24","children":[["$","div",null,{"aria-hidden":true,"className":"fixed inset-0 -z-10 bg-(image:--gradient-app)"}],["$","main",null,{"className":"flex w-full max-w-(--grid-narrow) flex-col gap-16","children":[["$","div",null,{"className":"flex flex-wrap items-center justify-between gap-12","children":[["$","span",null,{"className":"flex items-center gap-12","children":[["$","span",null,{"aria-hidden":true,"className":"flex size-[30px] shrink-0 items-center justify-center rounded-sm bg-accent text-small-strong text-on-accent","children":"S"}],["$","span",null,{"className":"text-body-strong","children":"Stellas"}]]}],null,["$","$Lc",null,{}]]}],["$","section",null,{"className":"flex min-w-0 flex-col gap-12 rounded-lg p-20 md:p-24 bg-surface shadow-[inset_0_0_0_1px_var(--border-card)]","children":[["$","div",null,{"className":"flex flex-col gap-8","children":["$undefined",["$","h1",null,{"className":"text-h1","children":"This page doesn't exist"}],false,["$","p",null,{"className":"card-description text-body text-secondary","children":"The link may be out of date."}]]}],["$","$Ld",null,{"href":"/plan","className":"inline-flex h-[46px] items-center justify-center gap-8 rounded-button text-center text-body-strong transition-[color,background-color,scale] active:scale-[0.97] btn-primary bg-accent px-20 text-on-accent hover:bg-accent-hover w-full","children":["$undefined","Go to plan"]}]]}]]}]]}],[]]}]}],["$","$Le",null,{}]]}]}]]}],"p":"$@f","v":null,"s":"$10"},"c":"$Q11"},"h":{"r":["$","$1","h",{"children":[null,["$","$L24",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1, viewport-fit=cover"}]]}],["$","$L26",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$27",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"At the checkout, A1 · Stellas"}],["$","meta","1",{"name":"description","content":"At the checkout: a level A1 topic explained with examples and a quiz. German for English speakers."}],["$","meta","2",{"name":"robots","content":"noindex, nofollow"}],["$","link","3",{"rel":"canonical","href":"https://stellasdeutsch-dev.github.io/stellas-demo/en/guide/view/s-234/"}],["$","link","4",{"rel":"alternate","hrefLang":"ru","href":"https://stellasdeutsch-dev.github.io/stellas-demo/guide/view/s-234/"}],["$","link","5",{"rel":"alternate","hrefLang":"en","href":"https://stellasdeutsch-dev.github.io/stellas-demo/en/guide/view/s-234/"}],["$","meta","6",{"property":"og:title","content":"At the checkout, A1 · Stellas"}],["$","meta","7",{"property":"og:description","content":"At the checkout: a level A1 topic explained with examples and a quiz. German for English speakers."}],["$","meta","8",{"property":"og:url","content":"https://stellasdeutsch-dev.github.io/stellas-demo/en/guide/view/s-234/"}],["$","meta","9",{"property":"og:image","content":"https://stellasdeutsch-dev.github.io/stellas-demo/en/og.png"}],["$","meta","10",{"property":"og:image:width","content":"1200"}],["$","meta","11",{"property":"og:image:height","content":"630"}],["$","meta","12",{"property":"og:image:alt","content":"Stellas"}],"$L28","$L29","$L2a","$L2b","$L2c","$L2d","$L2e","$L2f","$L30","$L31"]}]}],null]}],null]}],"p":"$@32","v":null,"s":"$10"}},"a":"$@33","u":"$@34","b":"cL4Fgd9qwJaHwD63WqEA8"}
+35:I[26441,["$2","$3","$4","$5"],"OutletBoundary"]
+37:I[5634,["$2","$3","$4","$5"],"IconMark"]
+1e:["$","script","script-0",{"src":"/stellas-demo/en/_next/static/chunks/0ze9xb2t81h2h.js","async":true}]
+1f:["$","script","script-1",{"src":"/stellas-demo/en/_next/static/chunks/3umu__pzp3e0y.js","async":true}]
+20:["$","script","script-2",{"src":"/stellas-demo/en/_next/static/chunks/2zx9it8hm3949.js","async":true}]
+21:["$","$L35",null,{"children":["$","$27",null,{"name":"Next.MetadataOutlet","children":"$@36"}]}]
+28:["$","meta","13",{"name":"twitter:card","content":"summary_large_image"}]
+29:["$","meta","14",{"name":"twitter:title","content":"At the checkout, A1 · Stellas"}]
+2a:["$","meta","15",{"name":"twitter:description","content":"At the checkout: a level A1 topic explained with examples and a quiz. German for English speakers."}]
+2b:["$","meta","16",{"name":"twitter:image","content":"https://stellasdeutsch-dev.github.io/stellas-demo/en/og.png"}]
+2c:["$","meta","17",{"name":"twitter:image:alt","content":"Stellas"}]
+2d:["$","meta","18",{"name":"twitter:image:width","content":"1200"}]
+2e:["$","meta","19",{"name":"twitter:image:height","content":"630"}]
+2f:["$","link","20",{"rel":"icon","href":"/stellas-demo/en/icon.svg"}]
+30:["$","link","21",{"rel":"apple-touch-icon","href":"/stellas-demo/en/apple-touch-icon.png"}]
+31:["$","$L37","22",{}]
 10:300
-31:true
+36:null
+34:true
 10:C
-30:0
+33:0
 17:"$undefined"
 15:"$undefined"
 12:"$undefined"
 f:"$undefined"
-2f:"$undefined"
-20:"$undefined"
+32:"$undefined"
+22:"$undefined"

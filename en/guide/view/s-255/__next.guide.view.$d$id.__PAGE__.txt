@@ -1,6 +1,6 @@
 1:"$Sreact.fragment"
 2:"/stellas-demo/en/_next/static/chunks/092e1s40qh5wb.js"
-3:"/stellas-demo/en/_next/static/chunks/0qyrt3k3lc37q.js"
+3:"/stellas-demo/en/_next/static/chunks/2yde96ua88x1g.js"
 4:"/stellas-demo/en/_next/static/chunks/0nt-bliao0qqa.js"
 5:"/stellas-demo/en/_next/static/chunks/42z1qy6sgwff-.js"
 6:I[32818,["$2","$3","$4","$5"],"TimeTracker"]
@@ -16,40 +16,368 @@ e:I[45844,["$2","$3","$4","$5"],"SiteSearch"]
 1a:"/stellas-demo/en/_next/static/chunks/3umu__pzp3e0y.js"
 1b:"/stellas-demo/en/_next/static/chunks/2zx9it8hm3949.js"
 1c:I[343,["$2","$3","$4","$5","$19","$1a","$1b"],"GuideView"]
-1d:I[26441,["$2","$3","$4","$5"],"OutletBoundary"]
-1e:"$Sreact.suspense"
-21:"ViewportBoundary"
-22:I[26441,["$2","$3","$4","$5"],"$21"]
-23:"MetadataBoundary"
+23:"ViewportBoundary"
 24:I[26441,["$2","$3","$4","$5"],"$23"]
+25:"MetadataBoundary"
+26:I[26441,["$2","$3","$4","$5"],"$25"]
+27:"$Sreact.suspense"
 :HL["/stellas-demo/en/_next/static/chunks/1-g1bichyt2uf.css","style"]
-:HL["/stellas-demo/en/_next/static/chunks/03acn5kbx3blz.css","style"]
+:HL["/stellas-demo/en/_next/static/chunks/1tr4hlksj7aod.css","style"]
 10:X
 13:X
 13:C
-18:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[["$","$L1c",null,{"id":"s-255","guide":{"title":"At the bank","kind":"lexicon","level":"A2","meta":"Situation, practice in a Gemini chat","materials":[{"label":"Open the situation in a Gemini chat (in Russian)","url":"https://gemini.google.com/share/c1192ad744b8"}]}}],[["$","script","script-0",{"src":"/stellas-demo/en/_next/static/chunks/0ze9xb2t81h2h.js","async":true}],["$","script","script-1",{"src":"/stellas-demo/en/_next/static/chunks/3umu__pzp3e0y.js","async":true}],["$","script","script-2",{"src":"/stellas-demo/en/_next/static/chunks/2zx9it8hm3949.js","async":true}]],["$","$L1d",null,{"children":["$","$1e",null,{"name":"Next.MetadataOutlet","children":"$@1f"}]}]]}],"p":"$@20","v":null,"s":"$10"}}]]
+1d:T26ce,<p>You already have an account. Now life happens: the machine swallows your card, a transfer goes to the wrong person, or a payment shows up that you don&#39;t recognize. This lesson is for the bank counter and the bank&#39;s phone line, on the days when something needs fixing.</p>
+<h2>Words you need</h2>
+<h3>Account and money</h3>
+<div class="guide-table" tabindex="0" role="region" aria-label="Table"><table>
+<thead>
+<tr>
+<th>German</th>
+<th>English</th>
+</tr>
+</thead>
+<tbody><tr>
+<td lang="de">das Konto, Konten</td>
+<td>account</td>
+</tr>
+<tr>
+<td lang="de">der Kontostand, -stände</td>
+<td>balance</td>
+</tr>
+<tr>
+<td lang="de">die Überweisung, -en</td>
+<td>transfer</td>
+</tr>
+<tr>
+<td lang="de">der Dauerauftrag, -aufträge</td>
+<td>standing order</td>
+</tr>
+<tr>
+<td lang="de">die Lastschrift, -en</td>
+<td>direct debit</td>
+</tr>
+<tr>
+<td lang="de">der Betrag, Beträge</td>
+<td>amount</td>
+</tr>
+<tr>
+<td lang="de">die Gebühr, -en</td>
+<td>fee</td>
+</tr>
+<tr>
+<td lang="de">das Bargeld (sg.)</td>
+<td>cash</td>
+</tr>
+<tr>
+<td lang="de">abheben (hat abgehoben)</td>
+<td>to withdraw</td>
+</tr>
+<tr>
+<td lang="de">einzahlen (hat eingezahlt)</td>
+<td>to deposit</td>
+</tr>
+<tr>
+<td lang="de">überweisen (hat überwiesen)</td>
+<td>to transfer</td>
+</tr>
+</tbody></table></div>
+<h3>Card and machine</h3>
+<div class="guide-table" tabindex="0" role="region" aria-label="Table"><table>
+<thead>
+<tr>
+<th>German</th>
+<th>English</th>
+</tr>
+</thead>
+<tbody><tr>
+<td lang="de">die Bank, -en</td>
+<td>bank</td>
+</tr>
+<tr>
+<td lang="de">die Filiale, -n</td>
+<td>branch</td>
+</tr>
+<tr>
+<td lang="de">der Geldautomat, -en</td>
+<td>ATM</td>
+</tr>
+<tr>
+<td lang="de">die Bankkarte, -n</td>
+<td>bank card</td>
+</tr>
+<tr>
+<td lang="de">die Geheimzahl, -en</td>
+<td>PIN</td>
+</tr>
+<tr>
+<td lang="de">der Kundenberater, -</td>
+<td>customer advisor (male)</td>
+</tr>
+<tr>
+<td lang="de">die Kundenberaterin, -nen</td>
+<td>customer advisor (female)</td>
+</tr>
+<tr>
+<td lang="de">sperren (hat gesperrt)</td>
+<td>to block</td>
+</tr>
+<tr>
+<td lang="de">einziehen (hat eingezogen)</td>
+<td>to keep, to swallow (a card)</td>
+</tr>
+<tr>
+<td lang="de">verlieren (hat verloren)</td>
+<td>to lose</td>
+</tr>
+<tr>
+<td lang="de">abbuchen (hat abgebucht)</td>
+<td>to debit</td>
+</tr>
+</tbody></table></div>
+<h2>What you say</h2>
+<div class="guide-table" tabindex="0" role="region" aria-label="Table"><table>
+<thead>
+<tr>
+<th>German</th>
+<th>English</th>
+</tr>
+</thead>
+<tbody><tr>
+<td lang="de">Der Automat hat meine Karte eingezogen.</td>
+<td>The machine has swallowed my card.</td>
+</tr>
+<tr>
+<td lang="de">Ich habe meine Karte verloren. Bitte sperren Sie sie.</td>
+<td>I&#39;ve lost my card. Please block it.</td>
+</tr>
+<tr>
+<td lang="de">Ich habe meine Geheimzahl vergessen.</td>
+<td>I&#39;ve forgotten my PIN.</td>
+</tr>
+<tr>
+<td lang="de">Ich möchte 200 Euro abheben.</td>
+<td>I&#39;d like to withdraw 200 euros.</td>
+</tr>
+<tr>
+<td lang="de">Ich habe Geld an die falsche Person überwiesen.</td>
+<td>I transferred money to the wrong person.</td>
+</tr>
+<tr>
+<td lang="de">Diese Abbuchung kenne ich nicht.</td>
+<td>I don&#39;t recognize this debit.</td>
+</tr>
+<tr>
+<td lang="de">Können Sie mir sagen, wie hoch die Gebühr ist?</td>
+<td>Can you tell me how high the fee is?</td>
+</tr>
+<tr>
+<td lang="de">Ich möchte einen Dauerauftrag für die Miete einrichten.</td>
+<td>I&#39;d like to set up a standing order for the rent.</td>
+</tr>
+<tr>
+<td lang="de">Wann kommt die neue Karte?</td>
+<td>When will the new card arrive?</td>
+</tr>
+</tbody></table></div>
+<h2>What you hear</h2>
+<div class="guide-table" tabindex="0" role="region" aria-label="Table"><table>
+<thead>
+<tr>
+<th>German</th>
+<th>English</th>
+</tr>
+</thead>
+<tbody><tr>
+<td lang="de">Haben Sie Ihren Ausweis dabei?</td>
+<td>Do you have your ID with you?</td>
+</tr>
+<tr>
+<td lang="de">Wie lautet Ihre IBAN?</td>
+<td>What is your IBAN?</td>
+</tr>
+<tr>
+<td lang="de">Wann haben Sie die Karte zuletzt benutzt?</td>
+<td>When did you last use the card?</td>
+</tr>
+<tr>
+<td lang="de">Ich sperre die Karte sofort.</td>
+<td>I&#39;ll block the card right away.</td>
+</tr>
+<tr>
+<td lang="de">Die neue Karte kommt in etwa einer Woche mit der Post.</td>
+<td>The new card will come by mail in about a week.</td>
+</tr>
+<tr>
+<td lang="de">Die Geheimzahl bekommen Sie in einem extra Brief.</td>
+<td>You&#39;ll get the PIN in a separate letter.</td>
+</tr>
+<tr>
+<td lang="de">Bitte unterschreiben Sie hier.</td>
+<td>Please sign here.</td>
+</tr>
+<tr>
+<td lang="de">Das können Sie auch online machen.</td>
+<td>You can do that online too.</td>
+</tr>
+</tbody></table></div>
+<h2>Dialogue</h2>
+<div class="guide-table" tabindex="0" role="region" aria-label="Table"><table>
+<thead>
+<tr>
+<th>German</th>
+<th>English</th>
+</tr>
+</thead>
+<tbody><tr>
+<td lang="de"><strong>Beraterin:</strong> Guten Tag, wie kann ich Ihnen helfen?</td>
+<td>Hello, how can I help you?</td>
+</tr>
+<tr>
+<td lang="de"><strong>Daniel:</strong> Guten Tag. Der Geldautomat hat meine Karte eingezogen.</td>
+<td>Hello. The ATM has swallowed my card.</td>
+</tr>
+<tr>
+<td lang="de"><strong>Beraterin:</strong> War das bei uns in der Filiale?</td>
+<td>Was that here in our branch?</td>
+</tr>
+<tr>
+<td lang="de"><strong>Daniel:</strong> Ja, vor zehn Minuten.</td>
+<td>Yes, ten minutes ago.</td>
+</tr>
+<tr>
+<td lang="de"><strong>Beraterin:</strong> Haben Sie die Geheimzahl falsch eingegeben?</td>
+<td>Did you enter the PIN incorrectly?</td>
+</tr>
+<tr>
+<td lang="de"><strong>Daniel:</strong> Ja, leider dreimal. Ich habe eine neue Zahl bekommen und sie vergessen.</td>
+<td>Yes, three times, I&#39;m afraid. I got a new number and forgot it.</td>
+</tr>
+<tr>
+<td lang="de"><strong>Beraterin:</strong> Das passiert oft. Kann ich bitte Ihren Ausweis sehen?</td>
+<td>That happens a lot. May I see your ID, please?</td>
+</tr>
+<tr>
+<td lang="de"><strong>Daniel:</strong> Natürlich, hier. Bekomme ich die Karte zurück?</td>
+<td>Of course, here. Will I get the card back?</td>
+</tr>
+<tr>
+<td lang="de"><strong>Beraterin:</strong> Nein, die Karte ist jetzt gesperrt. Ich bestelle Ihnen eine neue.</td>
+<td>No, the card is blocked now. I&#39;ll order you a new one.</td>
+</tr>
+<tr>
+<td lang="de"><strong>Daniel:</strong> Können Sie mir sagen, wie lange das dauert?</td>
+<td>Can you tell me how long that takes?</td>
+</tr>
+<tr>
+<td lang="de"><strong>Beraterin:</strong> Ungefähr eine Woche. Die Geheimzahl kommt in einem extra Brief.</td>
+<td>About a week. The PIN comes in a separate letter.</td>
+</tr>
+<tr>
+<td lang="de"><strong>Daniel:</strong> Ich brauche heute aber noch Bargeld.</td>
+<td>But I still need cash today.</td>
+</tr>
+<tr>
+<td lang="de"><strong>Beraterin:</strong> Kein Problem. Mit Ihrem Ausweis können Sie an der Kasse Geld abheben.</td>
+<td>No problem. With your ID you can withdraw money at the counter.</td>
+</tr>
+<tr>
+<td lang="de"><strong>Daniel:</strong> Sehr gut. Dann bitte 100 Euro.</td>
+<td>Very good. Then 100 euros, please.</td>
+</tr>
+</tbody></table></div>
+<h2>Good to know</h2>
+<ul>
+<li><strong>Lost card: act first, search later.</strong> In Germany the emergency number for blocking cards is <strong>116 116</strong>. Not every bank takes part, so save your own bank&#39;s number as well.</li>
+<li><strong>Nobody needs your PIN.</strong> A real bank does not ask for it by phone, email or text. If someone does, hang up and call the number on your card or on the bank&#39;s website.</li>
+<li><strong>IBAN</strong> is said as a word in German: “I-ban”, with the i of machine. A German one starts with DE and has 22 characters. Read it out in groups of four.</li>
+<li><strong>Many branches have a counter without cash,</strong> and some close at lunchtime. Check before you go.</li>
+<li><strong>Bank has a twin:</strong> die Bank, Bänke is a bench. Die Bank, Banken is the one with the money.</li>
+</ul>
+<h2>Grammar: polite questions inside a question</h2>
+<p>“Wie lange dauert das?” is fine. <strong>Können Sie mir sagen, ...</strong> is softer. After the comma the verb moves to the end. If the question has no question word, use <strong>ob</strong> (if, whether).</p>
+<div class="guide-table" tabindex="0" role="region" aria-label="Table"><table>
+<thead>
+<tr>
+<th>Direct</th>
+<th>Polite</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Wo <strong>ist</strong> der Geldautomat?</td>
+<td>Können Sie mir sagen, wo der Geldautomat <strong>ist</strong>?</td>
+</tr>
+<tr>
+<td>Wann <strong>kommt</strong> die Karte?</td>
+<td>Können Sie mir sagen, wann die Karte <strong>kommt</strong>?</td>
+</tr>
+<tr>
+<td><strong>Kostet</strong> das etwas?</td>
+<td>Können Sie mir sagen, <strong>ob</strong> das etwas <strong>kostet</strong>?</td>
+</tr>
+</tbody></table></div>
+<h2>Practice</h2>
+<p><strong>Make it polite.</strong> Start with Können Sie mir sagen, ...</p>
+<ol>
+<li>Wie hoch ist die Gebühr?</li>
+<li>Wo ist die nächste Filiale?</li>
+<li>Ist die Karte gesperrt?</li>
+<li>Wann kommt der Brief?</li>
+</ol>
+<p><strong>Which verb fits?</strong> Use the Perfekt participle: überweisen, abheben, einziehen, verlieren, vergessen</p>
+<ol start="5">
+<li>Meine Karte ist weg. Ich habe sie ___.</li>
+<li>Ich habe am Automaten 50 Euro ___.</li>
+<li>Ich habe die Miete an den Vermieter ___.</li>
+<li>Der Automat hat die Karte ___.</li>
+<li>Ich weiß meine Geheimzahl nicht mehr. Ich habe sie ___.</li>
+</ol>
+<p><strong>Say it in German:</strong></p>
+<ol start="10">
+<li>I don&#39;t recognize this debit.</li>
+<li>When will the new card arrive?</li>
+</ol>
+<h2>Answers</h2><details><summary>Show answers</summary>
+<ol>
+<li>Können Sie mir sagen, wie hoch die Gebühr ist?</li>
+<li>Können Sie mir sagen, wo die nächste Filiale ist?</li>
+<li>Können Sie mir sagen, ob die Karte gesperrt ist?</li>
+<li>Können Sie mir sagen, wann der Brief kommt?</li>
+<li>verloren</li>
+<li>abgehoben</li>
+<li>überwiesen</li>
+<li>eingezogen</li>
+<li>vergessen</li>
+<li>Diese Abbuchung kenne ich nicht.</li>
+<li>Wann kommt die neue Karte?</li>
+</ol>
+</details>18:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[["$","$L1c",null,{"id":"s-255","guide":{"title":"At the bank","kind":"lexicon","level":"A2","meta":"Lesson","html":"$1d","materials":[]},"next":{"title":"Renting an apartment","href":"/guide/view/s-256"}}],["$L1e","$L1f","$L20"],"$L21"]}],"p":"$@22","v":null,"s":"$10"}}]]
 16:[["children",{"s":{"n":"id","t":"d","k":"s-255","s":[]},"h":96,"d":{"r":["$","$1","c",{"children":[null,["$","$L8",null,{"parallelRouterKey":"children","template":["$","$Lb",null,{}]}]]}],"p":"$@17","v":"$13","s":"$10"},"c":"$Q18"}]]
 14:[["children",{"s":"view","h":96,"d":{"r":["$","$1","c",{"children":[null,["$","$L8",null,{"parallelRouterKey":"children","template":["$","$Lb",null,{}]}]]}],"p":"$@15","v":"$13","s":"$10"},"c":"$Q16"}]]
 11:[["children",{"s":"guide","h":96,"d":{"r":["$","$1","c",{"children":[null,["$","$L8",null,{"parallelRouterKey":"children","template":["$","$Lb",null,{}]}]]}],"p":"$@12","v":"$13","s":"$10"},"c":"$Q14"}]]
-0:{"t":{"t":{"s":"","h":80,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/stellas-demo/en/_next/static/chunks/1-g1bichyt2uf.css","precedence":"next"}],["$","link","1",{"rel":"stylesheet","href":"/stellas-demo/en/_next/static/chunks/03acn5kbx3blz.css","precedence":"next"}],["$","script","script-0",{"src":"/stellas-demo/en/_next/static/chunks/092e1s40qh5wb.js","async":true}],["$","script","script-1",{"src":"/stellas-demo/en/_next/static/chunks/0qyrt3k3lc37q.js","async":true}],["$","script","script-2",{"src":"/stellas-demo/en/_next/static/chunks/0nt-bliao0qqa.js","async":true}],["$","script","script-3",{"src":"/stellas-demo/en/_next/static/chunks/42z1qy6sgwff-.js","async":true}]],["$","html",null,{"lang":"en","data-brand":"stellas","children":["$","body",null,{"children":[["$","$L6",null,{}],["$","$L7",null,{"children":["$","$L8",null,{"parallelRouterKey":"children","error":"$a","errorStyles":[],"errorScripts":[["$","script","script-0",{"src":"/stellas-demo/en/_next/static/chunks/3zs1iga1tih_5.js","async":true}]],"template":["$","$Lb",null,{}],"notFound":[["$","div",null,{"className":"relative flex min-h-dvh flex-col items-center justify-center gap-16 px-16 py-24","children":[["$","div",null,{"aria-hidden":true,"className":"fixed inset-0 -z-10 bg-(image:--gradient-app)"}],["$","main",null,{"className":"flex w-full max-w-(--grid-narrow) flex-col gap-16","children":[["$","div",null,{"className":"flex flex-wrap items-center justify-between gap-12","children":[["$","span",null,{"className":"flex items-center gap-12","children":[["$","span",null,{"aria-hidden":true,"className":"flex size-[30px] shrink-0 items-center justify-center rounded-sm bg-accent text-small-strong text-on-accent","children":"S"}],["$","span",null,{"className":"text-body-strong","children":"Stellas"}]]}],null,["$","$Lc",null,{}]]}],["$","section",null,{"className":"flex min-w-0 flex-col gap-12 rounded-lg p-20 md:p-24 bg-surface shadow-[inset_0_0_0_1px_var(--border-card)]","children":[["$","div",null,{"className":"flex flex-col gap-8","children":["$undefined",["$","h1",null,{"className":"text-h1","children":"This page doesn't exist"}],false,["$","p",null,{"className":"card-description text-body text-secondary","children":"The link may be out of date."}]]}],["$","$Ld",null,{"href":"/plan","className":"inline-flex h-[46px] items-center justify-center gap-8 rounded-button text-center text-body-strong transition-[color,background-color,scale] active:scale-[0.97] btn-primary bg-accent px-20 text-on-accent hover:bg-accent-hover w-full","children":["$undefined","Go to plan"]}]]}]]}]]}],[]]}]}],["$","$Le",null,{}]]}]}]]}],"p":"$@f","v":null,"s":"$10"},"c":"$Q11"},"h":{"r":["$","$1","h",{"children":[null,["$","$L22",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1, viewport-fit=cover"}]]}],["$","$L24",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$1e",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"At the bank, A2 · Stellas"}],["$","meta","1",{"name":"description","content":"At the bank: a level A2 topic explained with examples and a quiz. German for English speakers."}],["$","meta","2",{"name":"robots","content":"noindex, nofollow"}],["$","link","3",{"rel":"canonical","href":"https://stellasdeutsch-dev.github.io/stellas-demo/en/guide/view/s-255/"}],["$","link","4",{"rel":"alternate","hrefLang":"ru","href":"https://stellasdeutsch-dev.github.io/stellas-demo/guide/view/s-255/"}],["$","link","5",{"rel":"alternate","hrefLang":"en","href":"https://stellasdeutsch-dev.github.io/stellas-demo/en/guide/view/s-255/"}],["$","meta","6",{"property":"og:title","content":"At the bank, A2 · Stellas"}],["$","meta","7",{"property":"og:description","content":"At the bank: a level A2 topic explained with examples and a quiz. German for English speakers."}],["$","meta","8",{"property":"og:url","content":"https://stellasdeutsch-dev.github.io/stellas-demo/en/guide/view/s-255/"}],["$","meta","9",{"property":"og:image","content":"https://stellasdeutsch-dev.github.io/stellas-demo/en/og.png"}],["$","meta","10",{"property":"og:image:width","content":"1200"}],["$","meta","11",{"property":"og:image:height","content":"630"}],["$","meta","12",{"property":"og:image:alt","content":"Stellas"}],["$","meta","13",{"name":"twitter:card","content":"summary_large_image"}],"$L25","$L26","$L27","$L28","$L29","$L2a","$L2b","$L2c","$L2d"]}]}],null]}],null]}],"p":"$@2e","v":null,"s":"$10"}},"a":"$@2f","u":"$@30","b":"wVJhSi5Di4kosqU4i5sw4"}
-31:I[5634,["$2","$3","$4","$5"],"IconMark"]
-1f:null
-25:["$","meta","14",{"name":"twitter:title","content":"At the bank, A2 · Stellas"}]
-26:["$","meta","15",{"name":"twitter:description","content":"At the bank: a level A2 topic explained with examples and a quiz. German for English speakers."}]
-27:["$","meta","16",{"name":"twitter:image","content":"https://stellasdeutsch-dev.github.io/stellas-demo/en/og.png"}]
-28:["$","meta","17",{"name":"twitter:image:alt","content":"Stellas"}]
-29:["$","meta","18",{"name":"twitter:image:width","content":"1200"}]
-2a:["$","meta","19",{"name":"twitter:image:height","content":"630"}]
-2b:["$","link","20",{"rel":"icon","href":"/stellas-demo/en/icon.svg"}]
-2c:["$","link","21",{"rel":"apple-touch-icon","href":"/stellas-demo/en/apple-touch-icon.png"}]
-2d:["$","$L31","22",{}]
+0:{"t":{"t":{"s":"","h":80,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/stellas-demo/en/_next/static/chunks/1-g1bichyt2uf.css","precedence":"next"}],["$","link","1",{"rel":"stylesheet","href":"/stellas-demo/en/_next/static/chunks/1tr4hlksj7aod.css","precedence":"next"}],["$","script","script-0",{"src":"/stellas-demo/en/_next/static/chunks/092e1s40qh5wb.js","async":true}],["$","script","script-1",{"src":"/stellas-demo/en/_next/static/chunks/2yde96ua88x1g.js","async":true}],["$","script","script-2",{"src":"/stellas-demo/en/_next/static/chunks/0nt-bliao0qqa.js","async":true}],["$","script","script-3",{"src":"/stellas-demo/en/_next/static/chunks/42z1qy6sgwff-.js","async":true}]],["$","html",null,{"lang":"en","data-brand":"stellas","children":["$","body",null,{"children":[["$","$L6",null,{}],["$","$L7",null,{"children":["$","$L8",null,{"parallelRouterKey":"children","error":"$a","errorStyles":[],"errorScripts":[["$","script","script-0",{"src":"/stellas-demo/en/_next/static/chunks/3zs1iga1tih_5.js","async":true}]],"template":["$","$Lb",null,{}],"notFound":[["$","div",null,{"className":"relative flex min-h-dvh flex-col items-center justify-center gap-16 px-16 py-24","children":[["$","div",null,{"aria-hidden":true,"className":"fixed inset-0 -z-10 bg-(image:--gradient-app)"}],["$","main",null,{"className":"flex w-full max-w-(--grid-narrow) flex-col gap-16","children":[["$","div",null,{"className":"flex flex-wrap items-center justify-between gap-12","children":[["$","span",null,{"className":"flex items-center gap-12","children":[["$","span",null,{"aria-hidden":true,"className":"flex size-[30px] shrink-0 items-center justify-center rounded-sm bg-accent text-small-strong text-on-accent","children":"S"}],["$","span",null,{"className":"text-body-strong","children":"Stellas"}]]}],null,["$","$Lc",null,{}]]}],["$","section",null,{"className":"flex min-w-0 flex-col gap-12 rounded-lg p-20 md:p-24 bg-surface shadow-[inset_0_0_0_1px_var(--border-card)]","children":[["$","div",null,{"className":"flex flex-col gap-8","children":["$undefined",["$","h1",null,{"className":"text-h1","children":"This page doesn't exist"}],false,["$","p",null,{"className":"card-description text-body text-secondary","children":"The link may be out of date."}]]}],["$","$Ld",null,{"href":"/plan","className":"inline-flex h-[46px] items-center justify-center gap-8 rounded-button text-center text-body-strong transition-[color,background-color,scale] active:scale-[0.97] btn-primary bg-accent px-20 text-on-accent hover:bg-accent-hover w-full","children":["$undefined","Go to plan"]}]]}]]}]]}],[]]}]}],["$","$Le",null,{}]]}]}]]}],"p":"$@f","v":null,"s":"$10"},"c":"$Q11"},"h":{"r":["$","$1","h",{"children":[null,["$","$L24",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1, viewport-fit=cover"}]]}],["$","$L26",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$27",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"At the bank, A2 · Stellas"}],["$","meta","1",{"name":"description","content":"At the bank: a level A2 topic explained with examples and a quiz. German for English speakers."}],["$","meta","2",{"name":"robots","content":"noindex, nofollow"}],["$","link","3",{"rel":"canonical","href":"https://stellasdeutsch-dev.github.io/stellas-demo/en/guide/view/s-255/"}],["$","link","4",{"rel":"alternate","hrefLang":"ru","href":"https://stellasdeutsch-dev.github.io/stellas-demo/guide/view/s-255/"}],["$","link","5",{"rel":"alternate","hrefLang":"en","href":"https://stellasdeutsch-dev.github.io/stellas-demo/en/guide/view/s-255/"}],["$","meta","6",{"property":"og:title","content":"At the bank, A2 · Stellas"}],["$","meta","7",{"property":"og:description","content":"At the bank: a level A2 topic explained with examples and a quiz. German for English speakers."}],["$","meta","8",{"property":"og:url","content":"https://stellasdeutsch-dev.github.io/stellas-demo/en/guide/view/s-255/"}],["$","meta","9",{"property":"og:image","content":"https://stellasdeutsch-dev.github.io/stellas-demo/en/og.png"}],["$","meta","10",{"property":"og:image:width","content":"1200"}],["$","meta","11",{"property":"og:image:height","content":"630"}],["$","meta","12",{"property":"og:image:alt","content":"Stellas"}],["$","meta","13",{"name":"twitter:card","content":"summary_large_image"}],"$L28","$L29","$L2a","$L2b","$L2c","$L2d","$L2e","$L2f","$L30"]}]}],null]}],null]}],"p":"$@31","v":null,"s":"$10"}},"a":"$@32","u":"$@33","b":"cL4Fgd9qwJaHwD63WqEA8"}
+34:I[26441,["$2","$3","$4","$5"],"OutletBoundary"]
+36:I[5634,["$2","$3","$4","$5"],"IconMark"]
+1e:["$","script","script-0",{"src":"/stellas-demo/en/_next/static/chunks/0ze9xb2t81h2h.js","async":true}]
+1f:["$","script","script-1",{"src":"/stellas-demo/en/_next/static/chunks/3umu__pzp3e0y.js","async":true}]
+20:["$","script","script-2",{"src":"/stellas-demo/en/_next/static/chunks/2zx9it8hm3949.js","async":true}]
+21:["$","$L34",null,{"children":["$","$27",null,{"name":"Next.MetadataOutlet","children":"$@35"}]}]
+28:["$","meta","14",{"name":"twitter:title","content":"At the bank, A2 · Stellas"}]
+29:["$","meta","15",{"name":"twitter:description","content":"At the bank: a level A2 topic explained with examples and a quiz. German for English speakers."}]
+2a:["$","meta","16",{"name":"twitter:image","content":"https://stellasdeutsch-dev.github.io/stellas-demo/en/og.png"}]
+2b:["$","meta","17",{"name":"twitter:image:alt","content":"Stellas"}]
+2c:["$","meta","18",{"name":"twitter:image:width","content":"1200"}]
+2d:["$","meta","19",{"name":"twitter:image:height","content":"630"}]
+2e:["$","link","20",{"rel":"icon","href":"/stellas-demo/en/icon.svg"}]
+2f:["$","link","21",{"rel":"apple-touch-icon","href":"/stellas-demo/en/apple-touch-icon.png"}]
+30:["$","$L36","22",{}]
 10:300
-30:true
+35:null
+33:true
 10:C
-2f:0
+32:0
 17:"$undefined"
 15:"$undefined"
 12:"$undefined"
 f:"$undefined"
-2e:"$undefined"
-20:"$undefined"
+31:"$undefined"
+22:"$undefined"

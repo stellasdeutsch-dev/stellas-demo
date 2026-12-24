@@ -1,6 +1,6 @@
 1:"$Sreact.fragment"
 2:"/stellas-demo/en/_next/static/chunks/092e1s40qh5wb.js"
-3:"/stellas-demo/en/_next/static/chunks/0qyrt3k3lc37q.js"
+3:"/stellas-demo/en/_next/static/chunks/2yde96ua88x1g.js"
 4:"/stellas-demo/en/_next/static/chunks/0nt-bliao0qqa.js"
 5:"/stellas-demo/en/_next/static/chunks/42z1qy6sgwff-.js"
 6:I[32818,["$2","$3","$4","$5"],"TimeTracker"]
@@ -21,21 +21,330 @@ e:I[45844,["$2","$3","$4","$5"],"SiteSearch"]
 1e:"/stellas-demo/en/_next/static/chunks/2jng3-8iq9ftp.js"
 1f:I[63491,["$2","$3","$4","$5","$1e"],"default"]
 :HL["/stellas-demo/en/_next/static/chunks/1-g1bichyt2uf.css","style"]
-:HL["/stellas-demo/en/_next/static/chunks/03acn5kbx3blz.css","style"]
+:HL["/stellas-demo/en/_next/static/chunks/1tr4hlksj7aod.css","style"]
 :HC["/",""]
 10:X
 13:[["children",{"s":"__PAGE__","h":512,"d":{"r":["$","$1","c",{"children":["$L14",[["$","script","script-0",{"src":"/stellas-demo/en/_next/static/chunks/0ze9xb2t81h2h.js","async":true,"nonce":"$undefined"}],["$","script","script-1",{"src":"/stellas-demo/en/_next/static/chunks/3umu__pzp3e0y.js","async":true,"nonce":"$undefined"}],["$","script","script-2",{"src":"/stellas-demo/en/_next/static/chunks/2zx9it8hm3949.js","async":true,"nonce":"$undefined"}]],["$","$L15",null,{"children":["$","$16",null,{"name":"Next.MetadataOutlet","children":"$@17"}]}]]}],"p":false,"v":null}}]]
 12:[["children",{"s":{"n":"id","t":"d","k":"s-264","s":[]},"h":512,"d":{"r":["$","$1","c",{"children":[null,["$","$L8",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$Lb",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":"$10"},"c":"$Q13"}]]
 11:[["children",{"s":"view","h":512,"d":{"r":["$","$1","c",{"children":[null,["$","$L8",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$Lb",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":"$10"},"c":"$Q12"}]]
 f:[["children",{"s":"guide","h":512,"d":{"r":["$","$1","c",{"children":[null,["$","$L8",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$Lb",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":"$10"},"c":"$Q11"}]]
-0:{"P":null,"c":["","guide","view","s-264",""],"q":"","i":false,"t":{"t":{"s":"","h":528,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/stellas-demo/en/_next/static/chunks/1-g1bichyt2uf.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","link","1",{"rel":"stylesheet","href":"/stellas-demo/en/_next/static/chunks/03acn5kbx3blz.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","script","script-0",{"src":"/stellas-demo/en/_next/static/chunks/092e1s40qh5wb.js","async":true,"nonce":"$undefined"}],["$","script","script-1",{"src":"/stellas-demo/en/_next/static/chunks/0qyrt3k3lc37q.js","async":true,"nonce":"$undefined"}],["$","script","script-2",{"src":"/stellas-demo/en/_next/static/chunks/0nt-bliao0qqa.js","async":true,"nonce":"$undefined"}],["$","script","script-3",{"src":"/stellas-demo/en/_next/static/chunks/42z1qy6sgwff-.js","async":true,"nonce":"$undefined"}]],["$","html",null,{"lang":"en","data-brand":"stellas","children":["$","body",null,{"children":[["$","$L6",null,{}],["$","$L7",null,{"children":["$","$L8",null,{"parallelRouterKey":"children","error":"$a","errorStyles":[],"errorScripts":[["$","script","script-0",{"src":"/stellas-demo/en/_next/static/chunks/3zs1iga1tih_5.js","async":true,"nonce":"$undefined"}]],"template":["$","$Lb",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[["$","div",null,{"className":"relative flex min-h-dvh flex-col items-center justify-center gap-16 px-16 py-24","children":[["$","div",null,{"aria-hidden":true,"className":"fixed inset-0 -z-10 bg-(image:--gradient-app)"}],["$","main",null,{"className":"flex w-full max-w-(--grid-narrow) flex-col gap-16","children":[["$","div",null,{"className":"flex flex-wrap items-center justify-between gap-12","children":[["$","span",null,{"className":"flex items-center gap-12","children":[["$","span",null,{"aria-hidden":true,"className":"flex size-[30px] shrink-0 items-center justify-center rounded-sm bg-accent text-small-strong text-on-accent","children":"S"}],["$","span",null,{"className":"text-body-strong","children":"Stellas"}]]}],null,["$","$Lc",null,{}]]}],["$","section",null,{"className":"flex min-w-0 flex-col gap-12 rounded-lg p-20 md:p-24 bg-surface shadow-[inset_0_0_0_1px_var(--border-card)]","children":[["$","div",null,{"className":"flex flex-col gap-8","children":["$undefined",["$","h1",null,{"className":"text-h1","children":"This page doesn't exist"}],false,["$","p",null,{"className":"card-description text-body text-secondary","children":"The link may be out of date."}]]}],["$","$Ld",null,{"href":"/plan","className":"inline-flex h-[46px] items-center justify-center gap-8 rounded-button text-center text-body-strong transition-[color,background-color,scale] active:scale-[0.97] btn-primary bg-accent px-20 text-on-accent hover:bg-accent-hover w-full","children":["$undefined","Go to plan"]}]]}]]}]]}],[]],"forbidden":"$undefined","unauthorized":"$undefined"}]}],["$","$Le",null,{}]]}]}]]}],"p":false,"v":null},"c":"$Qf"},"h":{"r":["$","$1","h",{"children":[null,["$","$L19",null,{"children":"$L1a"}],["$","$L1c",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$16",null,{"name":"Next.Metadata","children":"$L1d"}]}],null]}],null]}],"p":false,"v":null}},"m":"$undefined","G":["$1f",[["$","link","0",{"rel":"stylesheet","href":"/stellas-demo/en/_next/static/chunks/1-g1bichyt2uf.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","link","1",{"rel":"stylesheet","href":"/stellas-demo/en/_next/static/chunks/03acn5kbx3blz.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]]],"S":true,"r":"$undefined","s":"$undefined","a":"$undefined","l":"$undefined","p":"$undefined","d":"$undefined","b":"wVJhSi5Di4kosqU4i5sw4"}
+0:{"P":null,"c":["","guide","view","s-264",""],"q":"","i":false,"t":{"t":{"s":"","h":528,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/stellas-demo/en/_next/static/chunks/1-g1bichyt2uf.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","link","1",{"rel":"stylesheet","href":"/stellas-demo/en/_next/static/chunks/1tr4hlksj7aod.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","script","script-0",{"src":"/stellas-demo/en/_next/static/chunks/092e1s40qh5wb.js","async":true,"nonce":"$undefined"}],["$","script","script-1",{"src":"/stellas-demo/en/_next/static/chunks/2yde96ua88x1g.js","async":true,"nonce":"$undefined"}],["$","script","script-2",{"src":"/stellas-demo/en/_next/static/chunks/0nt-bliao0qqa.js","async":true,"nonce":"$undefined"}],["$","script","script-3",{"src":"/stellas-demo/en/_next/static/chunks/42z1qy6sgwff-.js","async":true,"nonce":"$undefined"}]],["$","html",null,{"lang":"en","data-brand":"stellas","children":["$","body",null,{"children":[["$","$L6",null,{}],["$","$L7",null,{"children":["$","$L8",null,{"parallelRouterKey":"children","error":"$a","errorStyles":[],"errorScripts":[["$","script","script-0",{"src":"/stellas-demo/en/_next/static/chunks/3zs1iga1tih_5.js","async":true,"nonce":"$undefined"}]],"template":["$","$Lb",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[["$","div",null,{"className":"relative flex min-h-dvh flex-col items-center justify-center gap-16 px-16 py-24","children":[["$","div",null,{"aria-hidden":true,"className":"fixed inset-0 -z-10 bg-(image:--gradient-app)"}],["$","main",null,{"className":"flex w-full max-w-(--grid-narrow) flex-col gap-16","children":[["$","div",null,{"className":"flex flex-wrap items-center justify-between gap-12","children":[["$","span",null,{"className":"flex items-center gap-12","children":[["$","span",null,{"aria-hidden":true,"className":"flex size-[30px] shrink-0 items-center justify-center rounded-sm bg-accent text-small-strong text-on-accent","children":"S"}],["$","span",null,{"className":"text-body-strong","children":"Stellas"}]]}],null,["$","$Lc",null,{}]]}],["$","section",null,{"className":"flex min-w-0 flex-col gap-12 rounded-lg p-20 md:p-24 bg-surface shadow-[inset_0_0_0_1px_var(--border-card)]","children":[["$","div",null,{"className":"flex flex-col gap-8","children":["$undefined",["$","h1",null,{"className":"text-h1","children":"This page doesn't exist"}],false,["$","p",null,{"className":"card-description text-body text-secondary","children":"The link may be out of date."}]]}],["$","$Ld",null,{"href":"/plan","className":"inline-flex h-[46px] items-center justify-center gap-8 rounded-button text-center text-body-strong transition-[color,background-color,scale] active:scale-[0.97] btn-primary bg-accent px-20 text-on-accent hover:bg-accent-hover w-full","children":["$undefined","Go to plan"]}]]}]]}]]}],[]],"forbidden":"$undefined","unauthorized":"$undefined"}]}],["$","$Le",null,{}]]}]}]]}],"p":false,"v":null},"c":"$Qf"},"h":{"r":["$","$1","h",{"children":[null,["$","$L19",null,{"children":"$L1a"}],["$","$L1c",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$16",null,{"name":"Next.Metadata","children":"$L1d"}]}],null]}],null]}],"p":false,"v":null}},"m":"$undefined","G":["$1f",[["$","link","0",{"rel":"stylesheet","href":"/stellas-demo/en/_next/static/chunks/1-g1bichyt2uf.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","link","1",{"rel":"stylesheet","href":"/stellas-demo/en/_next/static/chunks/1tr4hlksj7aod.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]]],"S":true,"r":"$undefined","s":"$undefined","a":"$undefined","l":"$undefined","p":"$undefined","d":"$undefined","b":"cL4Fgd9qwJaHwD63WqEA8"}
 20:"/stellas-demo/en/_next/static/chunks/0ze9xb2t81h2h.js"
 21:"/stellas-demo/en/_next/static/chunks/3umu__pzp3e0y.js"
 22:"/stellas-demo/en/_next/static/chunks/2zx9it8hm3949.js"
 23:I[343,["$2","$3","$4","$5","$20","$21","$22"],"GuideView"]
 10:C
-14:["$","$L23",null,{"id":"s-264","guide":{"title":"A mistake in your documents","kind":"lexicon","level":"A2","meta":"Situation, practice in a Gemini chat","materials":[{"label":"Open the situation in a Gemini chat (in Russian)","url":"https://gemini.google.com/share/3cba31c52c0c"}]},"next":"$undefined"}]
+24:T25c8,<p>Your name is Katherine. Your new residence permit says Katharina. It looks charming, but it is somebody else. Small typos in official papers grow into big problems later, so check every document at the counter and speak up at once. Here is how to say it politely and exactly.</p>
+<h2>Words you need</h2>
+<h3>What can be wrong</h3>
+<div class="guide-table" tabindex="0" role="region" aria-label="Table"><table>
+<thead>
+<tr>
+<th>German</th>
+<th>English</th>
+</tr>
+</thead>
+<tbody><tr>
+<td lang="de">der Fehler, -</td>
+<td>mistake</td>
+</tr>
+<tr>
+<td lang="de">der Tippfehler, -</td>
+<td>typo</td>
+</tr>
+<tr>
+<td lang="de">der Vorname, -n</td>
+<td>first name</td>
+</tr>
+<tr>
+<td lang="de">der Nachname, -n</td>
+<td>last name</td>
+</tr>
+<tr>
+<td lang="de">der Geburtsname, -n</td>
+<td>name at birth</td>
+</tr>
+<tr>
+<td lang="de">das Geburtsdatum, -daten</td>
+<td>date of birth</td>
+</tr>
+<tr>
+<td lang="de">der Geburtsort, -e</td>
+<td>place of birth</td>
+</tr>
+<tr>
+<td lang="de">die Staatsangehörigkeit, -en</td>
+<td>nationality</td>
+</tr>
+<tr>
+<td lang="de">die Schreibweise, -n</td>
+<td>spelling</td>
+</tr>
+<tr>
+<td lang="de">der Buchstabe, -n</td>
+<td>letter (of the alphabet)</td>
+</tr>
+</tbody></table></div>
+<h3>Putting it right</h3>
+<div class="guide-table" tabindex="0" role="region" aria-label="Table"><table>
+<thead>
+<tr>
+<th>German</th>
+<th>English</th>
+</tr>
+</thead>
+<tbody><tr>
+<td lang="de">die Geburtsurkunde, -n</td>
+<td>birth certificate</td>
+</tr>
+<tr>
+<td lang="de">die Heiratsurkunde, -n</td>
+<td>marriage certificate</td>
+</tr>
+<tr>
+<td lang="de">die Übersetzung, -en</td>
+<td>translation</td>
+</tr>
+<tr>
+<td lang="de">das Original, -e</td>
+<td>original</td>
+</tr>
+<tr>
+<td lang="de">die Korrektur, -en</td>
+<td>correction</td>
+</tr>
+<tr>
+<td lang="de">der Nachweis, -e</td>
+<td>proof</td>
+</tr>
+<tr>
+<td lang="de">korrigieren</td>
+<td>to correct</td>
+</tr>
+<tr>
+<td lang="de">ändern</td>
+<td>to change</td>
+</tr>
+<tr>
+<td lang="de">ausstellen</td>
+<td>to issue (a document)</td>
+</tr>
+<tr>
+<td lang="de">prüfen</td>
+<td>to check</td>
+</tr>
+<tr>
+<td lang="de">vergleichen (hat verglichen)</td>
+<td>to compare</td>
+</tr>
+</tbody></table></div>
+<h2>What you say</h2>
+<div class="guide-table" tabindex="0" role="region" aria-label="Table"><table>
+<thead>
+<tr>
+<th>German</th>
+<th>English</th>
+</tr>
+</thead>
+<tbody><tr>
+<td lang="de">In meinem Dokument ist ein Fehler.</td>
+<td>There is a mistake in my document.</td>
+</tr>
+<tr>
+<td lang="de">Mein Name ist falsch geschrieben.</td>
+<td>My name is misspelled.</td>
+</tr>
+<tr>
+<td lang="de">Ich schreibe mich mit K, nicht mit C.</td>
+<td>My name is spelled with a K, not with a C.</td>
+</tr>
+<tr>
+<td lang="de">Hier fehlt ein Buchstabe.</td>
+<td>There is a letter missing here.</td>
+</tr>
+<tr>
+<td lang="de">Das Geburtsdatum stimmt nicht.</td>
+<td>The date of birth is not right.</td>
+</tr>
+<tr>
+<td lang="de">Der Tag und der Monat sind vertauscht.</td>
+<td>The day and the month are switched.</td>
+</tr>
+<tr>
+<td lang="de">Können Sie das bitte korrigieren?</td>
+<td>Can you correct that, please?</td>
+</tr>
+<tr>
+<td lang="de">Bekomme ich ein neues Dokument?</td>
+<td>Will I get a new document?</td>
+</tr>
+<tr>
+<td lang="de">Ist das Dokument bis dahin gültig?</td>
+<td>Is the document valid until then?</td>
+</tr>
+</tbody></table></div>
+<h2>What you hear</h2>
+<div class="guide-table" tabindex="0" role="region" aria-label="Table"><table>
+<thead>
+<tr>
+<th>German</th>
+<th>English</th>
+</tr>
+</thead>
+<tbody><tr>
+<td lang="de">Was stimmt denn nicht?</td>
+<td>What&#39;s not right?</td>
+</tr>
+<tr>
+<td lang="de">Wie schreibt man das richtig?</td>
+<td>How do you spell it correctly?</td>
+</tr>
+<tr>
+<td lang="de">Können Sie das bitte buchstabieren?</td>
+<td>Can you spell that, please?</td>
+</tr>
+<tr>
+<td lang="de">Haben Sie einen Nachweis?</td>
+<td>Do you have proof?</td>
+</tr>
+<tr>
+<td lang="de">Das müssen wir neu ausstellen.</td>
+<td>We have to issue that again.</td>
+</tr>
+<tr>
+<td lang="de">Prüfen Sie bitte noch einmal alle Daten.</td>
+<td>Please check all the details once more.</td>
+</tr>
+<tr>
+<td lang="de">Entschuldigen Sie, das war unser Fehler.</td>
+<td>I&#39;m sorry, that was our mistake.</td>
+</tr>
+</tbody></table></div>
+<h2>Dialogue</h2>
+<div class="guide-table" tabindex="0" role="region" aria-label="Table"><table>
+<thead>
+<tr>
+<th>German</th>
+<th>English</th>
+</tr>
+</thead>
+<tbody><tr>
+<td lang="de"><strong>Herr Lang:</strong> So, hier ist Ihre Bescheinigung.</td>
+<td>Right, here is your certificate.</td>
+</tr>
+<tr>
+<td lang="de"><strong>Katherine:</strong> Danke. Einen Moment bitte, ich möchte sie kurz prüfen.</td>
+<td>Thank you. One moment please, I&#39;d like to check it quickly.</td>
+</tr>
+<tr>
+<td lang="de"><strong>Herr Lang:</strong> Natürlich, lassen Sie sich Zeit.</td>
+<td>Of course, take your time.</td>
+</tr>
+<tr>
+<td lang="de"><strong>Katherine:</strong> Hier ist leider ein Fehler. Mein Vorname ist nicht Katharina, sondern Katherine.</td>
+<td>Unfortunately there&#39;s a mistake here. My first name isn&#39;t Katharina but Katherine.</td>
+</tr>
+<tr>
+<td lang="de"><strong>Herr Lang:</strong> Oh. Können Sie das bitte buchstabieren?</td>
+<td>Oh. Can you spell that, please?</td>
+</tr>
+<tr>
+<td lang="de"><strong>Katherine:</strong> K, A, T, H, E, R, I, N, E.</td>
+<td>K, A, T, H, E, R, I, N, E.</td>
+</tr>
+<tr>
+<td lang="de"><strong>Herr Lang:</strong> Danke. Stimmt der Rest?</td>
+<td>Thank you. Is the rest right?</td>
+</tr>
+<tr>
+<td lang="de"><strong>Katherine:</strong> Nein, das Geburtsdatum ist auch falsch. Ich bin am 4. Juli geboren, nicht am 7. April.</td>
+<td>No, the date of birth is wrong too. I was born on July 4, not on April 7.</td>
+</tr>
+<tr>
+<td lang="de"><strong>Herr Lang:</strong> Dann sind der Tag und der Monat vertauscht. Haben Sie Ihren Pass dabei?</td>
+<td>Then the day and the month are switched. Do you have your passport with you?</td>
+</tr>
+<tr>
+<td lang="de"><strong>Katherine:</strong> Ja, hier. Vergleichen Sie bitte.</td>
+<td>Yes, here. Please compare.</td>
+</tr>
+<tr>
+<td lang="de"><strong>Herr Lang:</strong> Sie haben recht. Entschuldigen Sie bitte. Ich drucke das Dokument neu aus.</td>
+<td>You&#39;re right. I&#39;m sorry. I&#39;ll print the document again.</td>
+</tr>
+<tr>
+<td lang="de"><strong>Katherine:</strong> Vielen Dank. Muss ich noch etwas bezahlen?</td>
+<td>Thank you very much. Do I have to pay anything else?</td>
+</tr>
+<tr>
+<td lang="de"><strong>Herr Lang:</strong> Nein, das war unser Fehler.</td>
+<td>No, that was our mistake.</td>
+</tr>
+</tbody></table></div>
+<h2>Good to know</h2>
+<ul>
+<li><strong>Dates run day, month, year.</strong> 04.07. is the fourth of July in Germany. An American eye reads April 7, and this is how many mistakes are born. For a clear case say the month as a word.</li>
+<li><strong>Umlauts change shape.</strong> In a passport&#39;s machine-readable line ä becomes ae, ö becomes oe, ü becomes ue and ß becomes ss. Müller and MUELLER can be the same person.</li>
+<li><strong>Middle names confuse forms.</strong> German forms usually have one field for all first names: <strong>Vornamen</strong>. Write everything exactly as in your passport.</li>
+<li><strong>The office may ask for a certified translation,</strong> a <strong>beglaubigte Übersetzung</strong>. Ask which languages they accept before you pay for one.</li>
+</ul>
+<h2>Grammar: nicht ..., sondern ...</h2>
+<p>To correct a mistake, name the wrong thing with <strong>nicht</strong> or <strong>kein</strong> and the right thing with <strong>sondern</strong>. A comma stands before sondern. After a negative, German uses sondern here, and <strong>aber</strong> would be wrong.</p>
+<div class="guide-table" tabindex="0" role="region" aria-label="Table"><table>
+<thead>
+<tr>
+<th>German</th>
+<th>English</th>
+</tr>
+</thead>
+<tbody><tr>
+<td lang="de">Ich heiße <strong>nicht</strong> Meier, <strong>sondern</strong> Mayer.</td>
+<td>My name isn&#39;t Meier but Mayer.</td>
+</tr>
+<tr>
+<td lang="de">Ich bin <strong>nicht</strong> 1989, <strong>sondern</strong> 1998 geboren.</td>
+<td>I wasn&#39;t born in 1989 but in 1998.</td>
+</tr>
+<tr>
+<td lang="de">Das ist <strong>kein</strong> Original, <strong>sondern</strong> eine Kopie.</td>
+<td>That&#39;s not an original but a copy.</td>
+</tr>
+</tbody></table></div>
+<h2>Practice</h2>
+<p><strong>Correct the mistake with sondern. Example: Name: Braun, right: Brown. Ich heiße nicht Braun, sondern Brown.</strong></p>
+<ol>
+<li>Name: Schmidt, right: Smith. Ich heiße ...</li>
+<li>Geburtsort: Wien, right: Berlin. Ich bin ... geboren. (Start with nicht in)</li>
+<li>Original, right: Kopie. Das ist ...</li>
+<li>Geburtsdatum: 3. Mai, right: 5. März. Ich bin ... geboren. (Start with nicht am)</li>
+</ol>
+<p><strong>Choose the right word:</strong></p>
+<ol start="5">
+<li>Mein Name ist falsch (geschrieben / geprüft).</li>
+<li>Hier fehlt ein (Buchstabe / Geburtsort). Ich schreibe mich mit zwei L.</li>
+<li>Das Dokument ist auf Englisch. Wir brauchen eine (Korrektur / Übersetzung).</li>
+<li>Das Amt muss die Karte neu (ausstellen / vergleichen).</li>
+</ol>
+<p><strong>Say it in German:</strong></p>
+<ol start="9">
+<li>The date of birth is not right.</li>
+<li>Can you correct that, please?</li>
+</ol>
+<h2>Answers</h2><details><summary>Show answers</summary>
+<ol>
+<li>Ich heiße nicht Schmidt, sondern Smith.</li>
+<li>Ich bin nicht in Wien, sondern in Berlin geboren.</li>
+<li>Das ist kein Original, sondern eine Kopie.</li>
+<li>Ich bin nicht am 3. Mai, sondern am 5. März geboren.</li>
+<li>geschrieben</li>
+<li>Buchstabe</li>
+<li>Übersetzung</li>
+<li>ausstellen</li>
+<li>Das Geburtsdatum stimmt nicht.</li>
+<li>Können Sie das bitte korrigieren?</li>
+</ol>
+</details>14:["$","$L23",null,{"id":"s-264","guide":{"title":"A mistake in your documents","kind":"lexicon","level":"A2","meta":"Lesson","html":"$24","materials":[]},"next":{"title":"At school","href":"/guide/view/s-265"}}]
 1a:[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1, viewport-fit=cover"}]]
-24:I[5634,["$2","$3","$4","$5"],"IconMark"]
+25:I[5634,["$2","$3","$4","$5"],"IconMark"]
 17:null
-1d:[["$","title","0",{"children":"A mistake in your documents, A2 · Stellas"}],["$","meta","1",{"name":"description","content":"A mistake in your documents: a level A2 topic explained with examples and a quiz. German for English speakers."}],["$","meta","2",{"name":"robots","content":"noindex, nofollow"}],["$","link","3",{"rel":"canonical","href":"https://stellasdeutsch-dev.github.io/stellas-demo/en/guide/view/s-264/"}],["$","link","4",{"rel":"alternate","hrefLang":"ru","href":"https://stellasdeutsch-dev.github.io/stellas-demo/guide/view/s-264/"}],["$","link","5",{"rel":"alternate","hrefLang":"en","href":"https://stellasdeutsch-dev.github.io/stellas-demo/en/guide/view/s-264/"}],["$","meta","6",{"property":"og:title","content":"A mistake in your documents, A2 · Stellas"}],["$","meta","7",{"property":"og:description","content":"A mistake in your documents: a level A2 topic explained with examples and a quiz. German for English speakers."}],["$","meta","8",{"property":"og:url","content":"https://stellasdeutsch-dev.github.io/stellas-demo/en/guide/view/s-264/"}],["$","meta","9",{"property":"og:image","content":"https://stellasdeutsch-dev.github.io/stellas-demo/en/og.png"}],["$","meta","10",{"property":"og:image:width","content":"1200"}],["$","meta","11",{"property":"og:image:height","content":"630"}],["$","meta","12",{"property":"og:image:alt","content":"Stellas"}],["$","meta","13",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","14",{"name":"twitter:title","content":"A mistake in your documents, A2 · Stellas"}],["$","meta","15",{"name":"twitter:description","content":"A mistake in your documents: a level A2 topic explained with examples and a quiz. German for English speakers."}],["$","meta","16",{"name":"twitter:image","content":"https://stellasdeutsch-dev.github.io/stellas-demo/en/og.png"}],["$","meta","17",{"name":"twitter:image:alt","content":"Stellas"}],["$","meta","18",{"name":"twitter:image:width","content":"1200"}],["$","meta","19",{"name":"twitter:image:height","content":"630"}],["$","link","20",{"rel":"icon","href":"/stellas-demo/en/icon.svg"}],["$","link","21",{"rel":"apple-touch-icon","href":"/stellas-demo/en/apple-touch-icon.png"}],["$","$L24","22",{}]]
+1d:[["$","title","0",{"children":"A mistake in your documents, A2 · Stellas"}],["$","meta","1",{"name":"description","content":"A mistake in your documents: a level A2 topic explained with examples and a quiz. German for English speakers."}],["$","meta","2",{"name":"robots","content":"noindex, nofollow"}],["$","link","3",{"rel":"canonical","href":"https://stellasdeutsch-dev.github.io/stellas-demo/en/guide/view/s-264/"}],["$","link","4",{"rel":"alternate","hrefLang":"ru","href":"https://stellasdeutsch-dev.github.io/stellas-demo/guide/view/s-264/"}],["$","link","5",{"rel":"alternate","hrefLang":"en","href":"https://stellasdeutsch-dev.github.io/stellas-demo/en/guide/view/s-264/"}],["$","meta","6",{"property":"og:title","content":"A mistake in your documents, A2 · Stellas"}],["$","meta","7",{"property":"og:description","content":"A mistake in your documents: a level A2 topic explained with examples and a quiz. German for English speakers."}],["$","meta","8",{"property":"og:url","content":"https://stellasdeutsch-dev.github.io/stellas-demo/en/guide/view/s-264/"}],["$","meta","9",{"property":"og:image","content":"https://stellasdeutsch-dev.github.io/stellas-demo/en/og.png"}],["$","meta","10",{"property":"og:image:width","content":"1200"}],["$","meta","11",{"property":"og:image:height","content":"630"}],["$","meta","12",{"property":"og:image:alt","content":"Stellas"}],["$","meta","13",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","14",{"name":"twitter:title","content":"A mistake in your documents, A2 · Stellas"}],["$","meta","15",{"name":"twitter:description","content":"A mistake in your documents: a level A2 topic explained with examples and a quiz. German for English speakers."}],["$","meta","16",{"name":"twitter:image","content":"https://stellasdeutsch-dev.github.io/stellas-demo/en/og.png"}],["$","meta","17",{"name":"twitter:image:alt","content":"Stellas"}],["$","meta","18",{"name":"twitter:image:width","content":"1200"}],["$","meta","19",{"name":"twitter:image:height","content":"630"}],["$","link","20",{"rel":"icon","href":"/stellas-demo/en/icon.svg"}],["$","link","21",{"rel":"apple-touch-icon","href":"/stellas-demo/en/apple-touch-icon.png"}],["$","$L25","22",{}]]

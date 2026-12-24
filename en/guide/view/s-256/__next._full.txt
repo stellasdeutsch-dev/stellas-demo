@@ -1,6 +1,6 @@
 1:"$Sreact.fragment"
 2:"/stellas-demo/en/_next/static/chunks/092e1s40qh5wb.js"
-3:"/stellas-demo/en/_next/static/chunks/0qyrt3k3lc37q.js"
+3:"/stellas-demo/en/_next/static/chunks/2yde96ua88x1g.js"
 4:"/stellas-demo/en/_next/static/chunks/0nt-bliao0qqa.js"
 5:"/stellas-demo/en/_next/static/chunks/42z1qy6sgwff-.js"
 6:I[32818,["$2","$3","$4","$5"],"TimeTracker"]
@@ -21,21 +21,365 @@ e:I[45844,["$2","$3","$4","$5"],"SiteSearch"]
 1e:"/stellas-demo/en/_next/static/chunks/2jng3-8iq9ftp.js"
 1f:I[63491,["$2","$3","$4","$5","$1e"],"default"]
 :HL["/stellas-demo/en/_next/static/chunks/1-g1bichyt2uf.css","style"]
-:HL["/stellas-demo/en/_next/static/chunks/03acn5kbx3blz.css","style"]
+:HL["/stellas-demo/en/_next/static/chunks/1tr4hlksj7aod.css","style"]
 :HC["/",""]
 10:X
 13:[["children",{"s":"__PAGE__","h":512,"d":{"r":["$","$1","c",{"children":["$L14",[["$","script","script-0",{"src":"/stellas-demo/en/_next/static/chunks/0ze9xb2t81h2h.js","async":true,"nonce":"$undefined"}],["$","script","script-1",{"src":"/stellas-demo/en/_next/static/chunks/3umu__pzp3e0y.js","async":true,"nonce":"$undefined"}],["$","script","script-2",{"src":"/stellas-demo/en/_next/static/chunks/2zx9it8hm3949.js","async":true,"nonce":"$undefined"}]],["$","$L15",null,{"children":["$","$16",null,{"name":"Next.MetadataOutlet","children":"$@17"}]}]]}],"p":false,"v":null}}]]
 12:[["children",{"s":{"n":"id","t":"d","k":"s-256","s":[]},"h":512,"d":{"r":["$","$1","c",{"children":[null,["$","$L8",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$Lb",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":"$10"},"c":"$Q13"}]]
 11:[["children",{"s":"view","h":512,"d":{"r":["$","$1","c",{"children":[null,["$","$L8",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$Lb",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":"$10"},"c":"$Q12"}]]
 f:[["children",{"s":"guide","h":512,"d":{"r":["$","$1","c",{"children":[null,["$","$L8",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$Lb",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":"$10"},"c":"$Q11"}]]
-0:{"P":null,"c":["","guide","view","s-256",""],"q":"","i":false,"t":{"t":{"s":"","h":528,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/stellas-demo/en/_next/static/chunks/1-g1bichyt2uf.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","link","1",{"rel":"stylesheet","href":"/stellas-demo/en/_next/static/chunks/03acn5kbx3blz.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","script","script-0",{"src":"/stellas-demo/en/_next/static/chunks/092e1s40qh5wb.js","async":true,"nonce":"$undefined"}],["$","script","script-1",{"src":"/stellas-demo/en/_next/static/chunks/0qyrt3k3lc37q.js","async":true,"nonce":"$undefined"}],["$","script","script-2",{"src":"/stellas-demo/en/_next/static/chunks/0nt-bliao0qqa.js","async":true,"nonce":"$undefined"}],["$","script","script-3",{"src":"/stellas-demo/en/_next/static/chunks/42z1qy6sgwff-.js","async":true,"nonce":"$undefined"}]],["$","html",null,{"lang":"en","data-brand":"stellas","children":["$","body",null,{"children":[["$","$L6",null,{}],["$","$L7",null,{"children":["$","$L8",null,{"parallelRouterKey":"children","error":"$a","errorStyles":[],"errorScripts":[["$","script","script-0",{"src":"/stellas-demo/en/_next/static/chunks/3zs1iga1tih_5.js","async":true,"nonce":"$undefined"}]],"template":["$","$Lb",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[["$","div",null,{"className":"relative flex min-h-dvh flex-col items-center justify-center gap-16 px-16 py-24","children":[["$","div",null,{"aria-hidden":true,"className":"fixed inset-0 -z-10 bg-(image:--gradient-app)"}],["$","main",null,{"className":"flex w-full max-w-(--grid-narrow) flex-col gap-16","children":[["$","div",null,{"className":"flex flex-wrap items-center justify-between gap-12","children":[["$","span",null,{"className":"flex items-center gap-12","children":[["$","span",null,{"aria-hidden":true,"className":"flex size-[30px] shrink-0 items-center justify-center rounded-sm bg-accent text-small-strong text-on-accent","children":"S"}],["$","span",null,{"className":"text-body-strong","children":"Stellas"}]]}],null,["$","$Lc",null,{}]]}],["$","section",null,{"className":"flex min-w-0 flex-col gap-12 rounded-lg p-20 md:p-24 bg-surface shadow-[inset_0_0_0_1px_var(--border-card)]","children":[["$","div",null,{"className":"flex flex-col gap-8","children":["$undefined",["$","h1",null,{"className":"text-h1","children":"This page doesn't exist"}],false,["$","p",null,{"className":"card-description text-body text-secondary","children":"The link may be out of date."}]]}],["$","$Ld",null,{"href":"/plan","className":"inline-flex h-[46px] items-center justify-center gap-8 rounded-button text-center text-body-strong transition-[color,background-color,scale] active:scale-[0.97] btn-primary bg-accent px-20 text-on-accent hover:bg-accent-hover w-full","children":["$undefined","Go to plan"]}]]}]]}]]}],[]],"forbidden":"$undefined","unauthorized":"$undefined"}]}],["$","$Le",null,{}]]}]}]]}],"p":false,"v":null},"c":"$Qf"},"h":{"r":["$","$1","h",{"children":[null,["$","$L19",null,{"children":"$L1a"}],["$","$L1c",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$16",null,{"name":"Next.Metadata","children":"$L1d"}]}],null]}],null]}],"p":false,"v":null}},"m":"$undefined","G":["$1f",[["$","link","0",{"rel":"stylesheet","href":"/stellas-demo/en/_next/static/chunks/1-g1bichyt2uf.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","link","1",{"rel":"stylesheet","href":"/stellas-demo/en/_next/static/chunks/03acn5kbx3blz.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]]],"S":true,"r":"$undefined","s":"$undefined","a":"$undefined","l":"$undefined","p":"$undefined","d":"$undefined","b":"wVJhSi5Di4kosqU4i5sw4"}
+0:{"P":null,"c":["","guide","view","s-256",""],"q":"","i":false,"t":{"t":{"s":"","h":528,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/stellas-demo/en/_next/static/chunks/1-g1bichyt2uf.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","link","1",{"rel":"stylesheet","href":"/stellas-demo/en/_next/static/chunks/1tr4hlksj7aod.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","script","script-0",{"src":"/stellas-demo/en/_next/static/chunks/092e1s40qh5wb.js","async":true,"nonce":"$undefined"}],["$","script","script-1",{"src":"/stellas-demo/en/_next/static/chunks/2yde96ua88x1g.js","async":true,"nonce":"$undefined"}],["$","script","script-2",{"src":"/stellas-demo/en/_next/static/chunks/0nt-bliao0qqa.js","async":true,"nonce":"$undefined"}],["$","script","script-3",{"src":"/stellas-demo/en/_next/static/chunks/42z1qy6sgwff-.js","async":true,"nonce":"$undefined"}]],["$","html",null,{"lang":"en","data-brand":"stellas","children":["$","body",null,{"children":[["$","$L6",null,{}],["$","$L7",null,{"children":["$","$L8",null,{"parallelRouterKey":"children","error":"$a","errorStyles":[],"errorScripts":[["$","script","script-0",{"src":"/stellas-demo/en/_next/static/chunks/3zs1iga1tih_5.js","async":true,"nonce":"$undefined"}]],"template":["$","$Lb",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[["$","div",null,{"className":"relative flex min-h-dvh flex-col items-center justify-center gap-16 px-16 py-24","children":[["$","div",null,{"aria-hidden":true,"className":"fixed inset-0 -z-10 bg-(image:--gradient-app)"}],["$","main",null,{"className":"flex w-full max-w-(--grid-narrow) flex-col gap-16","children":[["$","div",null,{"className":"flex flex-wrap items-center justify-between gap-12","children":[["$","span",null,{"className":"flex items-center gap-12","children":[["$","span",null,{"aria-hidden":true,"className":"flex size-[30px] shrink-0 items-center justify-center rounded-sm bg-accent text-small-strong text-on-accent","children":"S"}],["$","span",null,{"className":"text-body-strong","children":"Stellas"}]]}],null,["$","$Lc",null,{}]]}],["$","section",null,{"className":"flex min-w-0 flex-col gap-12 rounded-lg p-20 md:p-24 bg-surface shadow-[inset_0_0_0_1px_var(--border-card)]","children":[["$","div",null,{"className":"flex flex-col gap-8","children":["$undefined",["$","h1",null,{"className":"text-h1","children":"This page doesn't exist"}],false,["$","p",null,{"className":"card-description text-body text-secondary","children":"The link may be out of date."}]]}],["$","$Ld",null,{"href":"/plan","className":"inline-flex h-[46px] items-center justify-center gap-8 rounded-button text-center text-body-strong transition-[color,background-color,scale] active:scale-[0.97] btn-primary bg-accent px-20 text-on-accent hover:bg-accent-hover w-full","children":["$undefined","Go to plan"]}]]}]]}]]}],[]],"forbidden":"$undefined","unauthorized":"$undefined"}]}],["$","$Le",null,{}]]}]}]]}],"p":false,"v":null},"c":"$Qf"},"h":{"r":["$","$1","h",{"children":[null,["$","$L19",null,{"children":"$L1a"}],["$","$L1c",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$16",null,{"name":"Next.Metadata","children":"$L1d"}]}],null]}],null]}],"p":false,"v":null}},"m":"$undefined","G":["$1f",[["$","link","0",{"rel":"stylesheet","href":"/stellas-demo/en/_next/static/chunks/1-g1bichyt2uf.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","link","1",{"rel":"stylesheet","href":"/stellas-demo/en/_next/static/chunks/1tr4hlksj7aod.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]]],"S":true,"r":"$undefined","s":"$undefined","a":"$undefined","l":"$undefined","p":"$undefined","d":"$undefined","b":"cL4Fgd9qwJaHwD63WqEA8"}
 20:"/stellas-demo/en/_next/static/chunks/0ze9xb2t81h2h.js"
 21:"/stellas-demo/en/_next/static/chunks/3umu__pzp3e0y.js"
 22:"/stellas-demo/en/_next/static/chunks/2zx9it8hm3949.js"
 23:I[343,["$2","$3","$4","$5","$20","$21","$22"],"GuideView"]
 10:C
-14:["$","$L23",null,{"id":"s-256","guide":{"title":"Renting an apartment","kind":"lexicon","level":"A2","meta":"Situation, practice in a Gemini chat","materials":[{"label":"Open the situation in a Gemini chat (in Russian)","url":"https://gemini.google.com/share/b9da27ceca36"}]},"next":"$undefined"}]
+24:T27ce,<p>In a German city, finding an apartment is a sport with many players. If you get invited to a viewing, you have maybe fifteen minutes to look at the rooms, ask the right questions and leave a good impression. Prepare the questions now, and use the visit to check the water pressure.</p>
+<h2>Words you need</h2>
+<h3>The apartment</h3>
+<div class="guide-table" tabindex="0" role="region" aria-label="Table"><table>
+<thead>
+<tr>
+<th>German</th>
+<th>English</th>
+</tr>
+</thead>
+<tbody><tr>
+<td lang="de">die Wohnung, -en</td>
+<td>apartment</td>
+</tr>
+<tr>
+<td lang="de">das Zimmer, -</td>
+<td>room</td>
+</tr>
+<tr>
+<td lang="de">die Küche, -n</td>
+<td>kitchen</td>
+</tr>
+<tr>
+<td lang="de">das Bad, Bäder</td>
+<td>bathroom</td>
+</tr>
+<tr>
+<td lang="de">der Balkon, -e</td>
+<td>balcony</td>
+</tr>
+<tr>
+<td lang="de">der Keller, -</td>
+<td>basement, storage room</td>
+</tr>
+<tr>
+<td lang="de">der Quadratmeter, -</td>
+<td>square meter</td>
+</tr>
+<tr>
+<td lang="de">die Lage, -n</td>
+<td>location</td>
+</tr>
+<tr>
+<td lang="de">die Heizung, -en</td>
+<td>heating</td>
+</tr>
+<tr>
+<td lang="de">hell</td>
+<td>bright</td>
+</tr>
+<tr>
+<td lang="de">ruhig</td>
+<td>quiet</td>
+</tr>
+</tbody></table></div>
+<h3>Renting</h3>
+<div class="guide-table" tabindex="0" role="region" aria-label="Table"><table>
+<thead>
+<tr>
+<th>German</th>
+<th>English</th>
+</tr>
+</thead>
+<tbody><tr>
+<td lang="de">die Miete, -n</td>
+<td>rent</td>
+</tr>
+<tr>
+<td lang="de">die Nebenkosten (pl.)</td>
+<td>additional costs (water, trash and so on)</td>
+</tr>
+<tr>
+<td lang="de">die Kaution, -en</td>
+<td>security deposit</td>
+</tr>
+<tr>
+<td lang="de">der Vermieter, -</td>
+<td>landlord</td>
+</tr>
+<tr>
+<td lang="de">die Vermieterin, -nen</td>
+<td>landlady</td>
+</tr>
+<tr>
+<td lang="de">der Mieter, -</td>
+<td>tenant</td>
+</tr>
+<tr>
+<td lang="de">die Besichtigung, -en</td>
+<td>viewing</td>
+</tr>
+<tr>
+<td lang="de">das Haustier, -e</td>
+<td>pet</td>
+</tr>
+<tr>
+<td lang="de">mieten (hat gemietet)</td>
+<td>to rent (as a tenant)</td>
+</tr>
+<tr>
+<td lang="de">vermieten (hat vermietet)</td>
+<td>to rent out</td>
+</tr>
+<tr>
+<td lang="de">einziehen (ist eingezogen)</td>
+<td>to move in</td>
+</tr>
+<tr>
+<td lang="de">ausziehen (ist ausgezogen)</td>
+<td>to move out</td>
+</tr>
+</tbody></table></div>
+<h2>What you say</h2>
+<div class="guide-table" tabindex="0" role="region" aria-label="Table"><table>
+<thead>
+<tr>
+<th>German</th>
+<th>English</th>
+</tr>
+</thead>
+<tbody><tr>
+<td lang="de">Ich interessiere mich für die Wohnung in der Parkstraße.</td>
+<td>I&#39;m interested in the apartment on Parkstraße.</td>
+</tr>
+<tr>
+<td lang="de">Wann kann ich die Wohnung besichtigen?</td>
+<td>When can I view the apartment?</td>
+</tr>
+<tr>
+<td lang="de">Wie hoch sind die Nebenkosten?</td>
+<td>How high are the additional costs?</td>
+</tr>
+<tr>
+<td lang="de">Ist das die Kaltmiete oder die Warmmiete?</td>
+<td>Is that the rent without or with the extras?</td>
+</tr>
+<tr>
+<td lang="de">Ist die Küche dabei?</td>
+<td>Is the kitchen included?</td>
+</tr>
+<tr>
+<td lang="de">Sind Haustiere erlaubt?</td>
+<td>Are pets allowed?</td>
+</tr>
+<tr>
+<td lang="de">Ab wann ist die Wohnung frei?</td>
+<td>From when is the apartment available?</td>
+</tr>
+<tr>
+<td lang="de">Warum ziehen die Mieter aus?</td>
+<td>Why are the tenants moving out?</td>
+</tr>
+<tr>
+<td lang="de">Die Wohnung gefällt mir sehr gut.</td>
+<td>I like the apartment very much.</td>
+</tr>
+<tr>
+<td lang="de">Welche Unterlagen brauchen Sie?</td>
+<td>Which documents do you need?</td>
+</tr>
+</tbody></table></div>
+<h2>What you hear</h2>
+<div class="guide-table" tabindex="0" role="region" aria-label="Table"><table>
+<thead>
+<tr>
+<th>German</th>
+<th>English</th>
+</tr>
+</thead>
+<tbody><tr>
+<td lang="de">Wie viele Personen ziehen ein?</td>
+<td>How many people are moving in?</td>
+</tr>
+<tr>
+<td lang="de">Was machen Sie beruflich?</td>
+<td>What do you do for a living?</td>
+</tr>
+<tr>
+<td lang="de">Haben Sie Haustiere?</td>
+<td>Do you have pets?</td>
+</tr>
+<tr>
+<td lang="de">Rauchen Sie?</td>
+<td>Do you smoke?</td>
+</tr>
+<tr>
+<td lang="de">Die Kaution beträgt zwei Monatsmieten.</td>
+<td>The deposit is two months&#39; rent.</td>
+</tr>
+<tr>
+<td lang="de">Bitte schicken Sie mir Ihre Gehaltsnachweise.</td>
+<td>Please send me your proof of income.</td>
+</tr>
+<tr>
+<td lang="de">Es gibt noch andere Interessenten.</td>
+<td>There are other people interested.</td>
+</tr>
+<tr>
+<td lang="de">Ich melde mich bis Ende der Woche.</td>
+<td>I&#39;ll get back to you by the end of the week.</td>
+</tr>
+</tbody></table></div>
+<h2>Dialogue</h2>
+<div class="guide-table" tabindex="0" role="region" aria-label="Table"><table>
+<thead>
+<tr>
+<th>German</th>
+<th>English</th>
+</tr>
+</thead>
+<tbody><tr>
+<td lang="de"><strong>Frau Wolf:</strong> Guten Tag! Sie sind Frau Reyes, richtig?</td>
+<td>Hello! You&#39;re Ms. Reyes, right?</td>
+</tr>
+<tr>
+<td lang="de"><strong>Frau Reyes:</strong> Ja, guten Tag. Danke für die Einladung.</td>
+<td>Yes, hello. Thank you for inviting me.</td>
+</tr>
+<tr>
+<td lang="de"><strong>Frau Wolf:</strong> Kommen Sie rein. Hier ist das Wohnzimmer.</td>
+<td>Come in. Here&#39;s the living room.</td>
+</tr>
+<tr>
+<td lang="de"><strong>Frau Reyes:</strong> Oh, das ist schön hell! Wie groß ist die Wohnung?</td>
+<td>Oh, it&#39;s nice and bright! How big is the apartment?</td>
+</tr>
+<tr>
+<td lang="de"><strong>Frau Wolf:</strong> 58 Quadratmeter, zwei Zimmer, Küche und Bad.</td>
+<td>58 square meters, two rooms, kitchen and bathroom.</td>
+</tr>
+<tr>
+<td lang="de"><strong>Frau Reyes:</strong> Ist die Küche dabei?</td>
+<td>Is the kitchen included?</td>
+</tr>
+<tr>
+<td lang="de"><strong>Frau Wolf:</strong> Nein, die gehört dem Mieter. Sie können sie vielleicht kaufen.</td>
+<td>No, it belongs to the tenant. You may be able to buy it.</td>
+</tr>
+<tr>
+<td lang="de"><strong>Frau Reyes:</strong> Gut, ich frage ihn. Ist die Straße abends laut?</td>
+<td>OK, I&#39;ll ask him. Is the street noisy in the evening?</td>
+</tr>
+<tr>
+<td lang="de"><strong>Frau Wolf:</strong> Das Schlafzimmer ist ruhiger als das Wohnzimmer. Es geht zum Hof.</td>
+<td>The bedroom is quieter than the living room. It faces the courtyard.</td>
+</tr>
+<tr>
+<td lang="de"><strong>Frau Reyes:</strong> Sehr gut. Und wie hoch sind die Nebenkosten?</td>
+<td>Very good. And how high are the additional costs?</td>
+</tr>
+<tr>
+<td lang="de"><strong>Frau Wolf:</strong> Die stehen hier auf dem Blatt. Die Heizung ist dabei, der Strom nicht.</td>
+<td>They&#39;re here on this sheet. Heating is included, electricity isn&#39;t.</td>
+</tr>
+<tr>
+<td lang="de"><strong>Frau Reyes:</strong> Danke. Die Wohnung gefällt mir sehr gut.</td>
+<td>Thank you. I like the apartment very much.</td>
+</tr>
+<tr>
+<td lang="de"><strong>Frau Wolf:</strong> Was machen Sie beruflich?</td>
+<td>What do you do for a living?</td>
+</tr>
+<tr>
+<td lang="de"><strong>Frau Reyes:</strong> Ich arbeite als Technikerin und habe einen festen Vertrag.</td>
+<td>I work as a technician and I have a permanent contract.</td>
+</tr>
+<tr>
+<td lang="de"><strong>Frau Wolf:</strong> Schön. Schicken Sie mir bitte Ihre Unterlagen, dann melde ich mich.</td>
+<td>Good. Please send me your documents and I&#39;ll get back to you.</td>
+</tr>
+</tbody></table></div>
+<h2>Good to know</h2>
+<ul>
+<li><strong>Kalt and warm are about money.</strong> <strong>Kaltmiete</strong> is the bare rent. <strong>Warmmiete</strong> includes the extras and usually heating. Electricity and internet are often still on top.</li>
+<li><strong>Counting rooms:</strong> a <strong>Zweizimmerwohnung</strong> has a living room and a bedroom. Kitchen and bathroom don&#39;t count.</li>
+<li><strong>The kitchen may be missing.</strong> Many apartments come without one, sometimes without a sink. Ask before you plan dinner.</li>
+<li><strong>Papers win.</strong> Landlords often want to see ID, proof of income and a credit report, the <strong>Schufa-Auskunft</strong>. Have copies ready on the day.</li>
+<li><strong>Never pay before you have seen the apartment.</strong> A landlord who is abroad and wants a deposit first is a classic scam.</li>
+</ul>
+<h2>Grammar: comparing apartments</h2>
+<p>Add <strong>-er</strong> and use <strong>als</strong> for than. Many short adjectives with a, o or u also get an umlaut. If two things are the same, use <strong>so ... wie</strong>.</p>
+<div class="guide-table" tabindex="0" role="region" aria-label="Table"><table>
+<thead>
+<tr>
+<th>Adjective</th>
+<th>Comparative</th>
+<th>Example</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>hell</td>
+<td>heller</td>
+<td>Das Bad ist <strong>heller als</strong> die Küche.</td>
+</tr>
+<tr>
+<td>groß</td>
+<td>größer</td>
+<td>Dieses Zimmer ist <strong>größer als</strong> das andere.</td>
+</tr>
+<tr>
+<td>teuer</td>
+<td>teurer</td>
+<td>Die Wohnung ist <strong>teurer als</strong> meine alte.</td>
+</tr>
+<tr>
+<td>gut</td>
+<td>besser</td>
+<td>Der neue Balkon ist <strong>besser als</strong> der alte.</td>
+</tr>
+</tbody></table></div>
+<p>Same size: Das Bad ist <strong>so</strong> groß <strong>wie</strong> die Küche.</p>
+<h2>Practice</h2>
+<p><strong>Compare.</strong> Write the missing form with als.</p>
+<ol>
+<li>Die neue Wohnung ist ___ die alte. (groß)</li>
+<li>Das Schlafzimmer ist ___ das Wohnzimmer. (ruhig)</li>
+<li>Eine Wohnung in München ist ___ eine Wohnung in Leipzig. (teuer)</li>
+<li>Diese Lage ist ___ die andere. (gut)</li>
+</ol>
+<p><strong>True or false?</strong> Use the lesson.</p>
+<ol start="5">
+<li>In der Warmmiete sind Nebenkosten dabei.</li>
+<li>Eine Zweizimmerwohnung hat zwei Schlafzimmer und ein Wohnzimmer.</li>
+<li>Der Vermieter mietet die Wohnung.</li>
+</ol>
+<p><strong>Say it in German:</strong></p>
+<ol start="8">
+<li>Are pets allowed?</li>
+<li>From when is the apartment available?</li>
+<li>When can I view the apartment?</li>
+</ol>
+<h2>Answers</h2><details><summary>Show answers</summary>
+<ol>
+<li>größer als</li>
+<li>ruhiger als</li>
+<li>teurer als</li>
+<li>besser als</li>
+<li>True</li>
+<li>False. It has two rooms: usually a living room and a bedroom.</li>
+<li>False. Der Vermieter vermietet die Wohnung, der Mieter mietet sie.</li>
+<li>Sind Haustiere erlaubt?</li>
+<li>Ab wann ist die Wohnung frei?</li>
+<li>Wann kann ich die Wohnung besichtigen?</li>
+</ol>
+</details>14:["$","$L23",null,{"id":"s-256","guide":{"title":"Renting an apartment","kind":"lexicon","level":"A2","meta":"Lesson","html":"$24","materials":[]},"next":{"title":"At the post office","href":"/guide/view/s-257"}}]
 1a:[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1, viewport-fit=cover"}]]
-24:I[5634,["$2","$3","$4","$5"],"IconMark"]
+25:I[5634,["$2","$3","$4","$5"],"IconMark"]
 17:null
-1d:[["$","title","0",{"children":"Renting an apartment, A2 · Stellas"}],["$","meta","1",{"name":"description","content":"Renting an apartment: a level A2 topic explained with examples and a quiz. German for English speakers."}],["$","meta","2",{"name":"robots","content":"noindex, nofollow"}],["$","link","3",{"rel":"canonical","href":"https://stellasdeutsch-dev.github.io/stellas-demo/en/guide/view/s-256/"}],["$","link","4",{"rel":"alternate","hrefLang":"ru","href":"https://stellasdeutsch-dev.github.io/stellas-demo/guide/view/s-256/"}],["$","link","5",{"rel":"alternate","hrefLang":"en","href":"https://stellasdeutsch-dev.github.io/stellas-demo/en/guide/view/s-256/"}],["$","meta","6",{"property":"og:title","content":"Renting an apartment, A2 · Stellas"}],["$","meta","7",{"property":"og:description","content":"Renting an apartment: a level A2 topic explained with examples and a quiz. German for English speakers."}],["$","meta","8",{"property":"og:url","content":"https://stellasdeutsch-dev.github.io/stellas-demo/en/guide/view/s-256/"}],["$","meta","9",{"property":"og:image","content":"https://stellasdeutsch-dev.github.io/stellas-demo/en/og.png"}],["$","meta","10",{"property":"og:image:width","content":"1200"}],["$","meta","11",{"property":"og:image:height","content":"630"}],["$","meta","12",{"property":"og:image:alt","content":"Stellas"}],["$","meta","13",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","14",{"name":"twitter:title","content":"Renting an apartment, A2 · Stellas"}],["$","meta","15",{"name":"twitter:description","content":"Renting an apartment: a level A2 topic explained with examples and a quiz. German for English speakers."}],["$","meta","16",{"name":"twitter:image","content":"https://stellasdeutsch-dev.github.io/stellas-demo/en/og.png"}],["$","meta","17",{"name":"twitter:image:alt","content":"Stellas"}],["$","meta","18",{"name":"twitter:image:width","content":"1200"}],["$","meta","19",{"name":"twitter:image:height","content":"630"}],["$","link","20",{"rel":"icon","href":"/stellas-demo/en/icon.svg"}],["$","link","21",{"rel":"apple-touch-icon","href":"/stellas-demo/en/apple-touch-icon.png"}],["$","$L24","22",{}]]
+1d:[["$","title","0",{"children":"Renting an apartment, A2 · Stellas"}],["$","meta","1",{"name":"description","content":"Renting an apartment: a level A2 topic explained with examples and a quiz. German for English speakers."}],["$","meta","2",{"name":"robots","content":"noindex, nofollow"}],["$","link","3",{"rel":"canonical","href":"https://stellasdeutsch-dev.github.io/stellas-demo/en/guide/view/s-256/"}],["$","link","4",{"rel":"alternate","hrefLang":"ru","href":"https://stellasdeutsch-dev.github.io/stellas-demo/guide/view/s-256/"}],["$","link","5",{"rel":"alternate","hrefLang":"en","href":"https://stellasdeutsch-dev.github.io/stellas-demo/en/guide/view/s-256/"}],["$","meta","6",{"property":"og:title","content":"Renting an apartment, A2 · Stellas"}],["$","meta","7",{"property":"og:description","content":"Renting an apartment: a level A2 topic explained with examples and a quiz. German for English speakers."}],["$","meta","8",{"property":"og:url","content":"https://stellasdeutsch-dev.github.io/stellas-demo/en/guide/view/s-256/"}],["$","meta","9",{"property":"og:image","content":"https://stellasdeutsch-dev.github.io/stellas-demo/en/og.png"}],["$","meta","10",{"property":"og:image:width","content":"1200"}],["$","meta","11",{"property":"og:image:height","content":"630"}],["$","meta","12",{"property":"og:image:alt","content":"Stellas"}],["$","meta","13",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","14",{"name":"twitter:title","content":"Renting an apartment, A2 · Stellas"}],["$","meta","15",{"name":"twitter:description","content":"Renting an apartment: a level A2 topic explained with examples and a quiz. German for English speakers."}],["$","meta","16",{"name":"twitter:image","content":"https://stellasdeutsch-dev.github.io/stellas-demo/en/og.png"}],["$","meta","17",{"name":"twitter:image:alt","content":"Stellas"}],["$","meta","18",{"name":"twitter:image:width","content":"1200"}],["$","meta","19",{"name":"twitter:image:height","content":"630"}],["$","link","20",{"rel":"icon","href":"/stellas-demo/en/icon.svg"}],["$","link","21",{"rel":"apple-touch-icon","href":"/stellas-demo/en/apple-touch-icon.png"}],["$","$L25","22",{}]]

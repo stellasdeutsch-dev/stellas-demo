@@ -1,6 +1,6 @@
 1:"$Sreact.fragment"
 2:"/stellas-demo/en/_next/static/chunks/092e1s40qh5wb.js"
-3:"/stellas-demo/en/_next/static/chunks/0qyrt3k3lc37q.js"
+3:"/stellas-demo/en/_next/static/chunks/2yde96ua88x1g.js"
 4:"/stellas-demo/en/_next/static/chunks/0nt-bliao0qqa.js"
 5:"/stellas-demo/en/_next/static/chunks/42z1qy6sgwff-.js"
 6:I[32818,["$2","$3","$4","$5"],"TimeTracker"]
@@ -21,21 +21,340 @@ e:I[45844,["$2","$3","$4","$5"],"SiteSearch"]
 1e:"/stellas-demo/en/_next/static/chunks/2jng3-8iq9ftp.js"
 1f:I[63491,["$2","$3","$4","$5","$1e"],"default"]
 :HL["/stellas-demo/en/_next/static/chunks/1-g1bichyt2uf.css","style"]
-:HL["/stellas-demo/en/_next/static/chunks/03acn5kbx3blz.css","style"]
+:HL["/stellas-demo/en/_next/static/chunks/1tr4hlksj7aod.css","style"]
 :HC["/",""]
 10:X
 13:[["children",{"s":"__PAGE__","h":512,"d":{"r":["$","$1","c",{"children":["$L14",[["$","script","script-0",{"src":"/stellas-demo/en/_next/static/chunks/0ze9xb2t81h2h.js","async":true,"nonce":"$undefined"}],["$","script","script-1",{"src":"/stellas-demo/en/_next/static/chunks/3umu__pzp3e0y.js","async":true,"nonce":"$undefined"}],["$","script","script-2",{"src":"/stellas-demo/en/_next/static/chunks/2zx9it8hm3949.js","async":true,"nonce":"$undefined"}]],["$","$L15",null,{"children":["$","$16",null,{"name":"Next.MetadataOutlet","children":"$@17"}]}]]}],"p":false,"v":null}}]]
 12:[["children",{"s":{"n":"id","t":"d","k":"s-259","s":[]},"h":512,"d":{"r":["$","$1","c",{"children":[null,["$","$L8",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$Lb",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":"$10"},"c":"$Q13"}]]
 11:[["children",{"s":"view","h":512,"d":{"r":["$","$1","c",{"children":[null,["$","$L8",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$Lb",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":"$10"},"c":"$Q12"}]]
 f:[["children",{"s":"guide","h":512,"d":{"r":["$","$1","c",{"children":[null,["$","$L8",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$Lb",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":"$10"},"c":"$Q11"}]]
-0:{"P":null,"c":["","guide","view","s-259",""],"q":"","i":false,"t":{"t":{"s":"","h":528,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/stellas-demo/en/_next/static/chunks/1-g1bichyt2uf.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","link","1",{"rel":"stylesheet","href":"/stellas-demo/en/_next/static/chunks/03acn5kbx3blz.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","script","script-0",{"src":"/stellas-demo/en/_next/static/chunks/092e1s40qh5wb.js","async":true,"nonce":"$undefined"}],["$","script","script-1",{"src":"/stellas-demo/en/_next/static/chunks/0qyrt3k3lc37q.js","async":true,"nonce":"$undefined"}],["$","script","script-2",{"src":"/stellas-demo/en/_next/static/chunks/0nt-bliao0qqa.js","async":true,"nonce":"$undefined"}],["$","script","script-3",{"src":"/stellas-demo/en/_next/static/chunks/42z1qy6sgwff-.js","async":true,"nonce":"$undefined"}]],["$","html",null,{"lang":"en","data-brand":"stellas","children":["$","body",null,{"children":[["$","$L6",null,{}],["$","$L7",null,{"children":["$","$L8",null,{"parallelRouterKey":"children","error":"$a","errorStyles":[],"errorScripts":[["$","script","script-0",{"src":"/stellas-demo/en/_next/static/chunks/3zs1iga1tih_5.js","async":true,"nonce":"$undefined"}]],"template":["$","$Lb",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[["$","div",null,{"className":"relative flex min-h-dvh flex-col items-center justify-center gap-16 px-16 py-24","children":[["$","div",null,{"aria-hidden":true,"className":"fixed inset-0 -z-10 bg-(image:--gradient-app)"}],["$","main",null,{"className":"flex w-full max-w-(--grid-narrow) flex-col gap-16","children":[["$","div",null,{"className":"flex flex-wrap items-center justify-between gap-12","children":[["$","span",null,{"className":"flex items-center gap-12","children":[["$","span",null,{"aria-hidden":true,"className":"flex size-[30px] shrink-0 items-center justify-center rounded-sm bg-accent text-small-strong text-on-accent","children":"S"}],["$","span",null,{"className":"text-body-strong","children":"Stellas"}]]}],null,["$","$Lc",null,{}]]}],["$","section",null,{"className":"flex min-w-0 flex-col gap-12 rounded-lg p-20 md:p-24 bg-surface shadow-[inset_0_0_0_1px_var(--border-card)]","children":[["$","div",null,{"className":"flex flex-col gap-8","children":["$undefined",["$","h1",null,{"className":"text-h1","children":"This page doesn't exist"}],false,["$","p",null,{"className":"card-description text-body text-secondary","children":"The link may be out of date."}]]}],["$","$Ld",null,{"href":"/plan","className":"inline-flex h-[46px] items-center justify-center gap-8 rounded-button text-center text-body-strong transition-[color,background-color,scale] active:scale-[0.97] btn-primary bg-accent px-20 text-on-accent hover:bg-accent-hover w-full","children":["$undefined","Go to plan"]}]]}]]}]]}],[]],"forbidden":"$undefined","unauthorized":"$undefined"}]}],["$","$Le",null,{}]]}]}]]}],"p":false,"v":null},"c":"$Qf"},"h":{"r":["$","$1","h",{"children":[null,["$","$L19",null,{"children":"$L1a"}],["$","$L1c",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$16",null,{"name":"Next.Metadata","children":"$L1d"}]}],null]}],null]}],"p":false,"v":null}},"m":"$undefined","G":["$1f",[["$","link","0",{"rel":"stylesheet","href":"/stellas-demo/en/_next/static/chunks/1-g1bichyt2uf.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","link","1",{"rel":"stylesheet","href":"/stellas-demo/en/_next/static/chunks/03acn5kbx3blz.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]]],"S":true,"r":"$undefined","s":"$undefined","a":"$undefined","l":"$undefined","p":"$undefined","d":"$undefined","b":"wVJhSi5Di4kosqU4i5sw4"}
+0:{"P":null,"c":["","guide","view","s-259",""],"q":"","i":false,"t":{"t":{"s":"","h":528,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/stellas-demo/en/_next/static/chunks/1-g1bichyt2uf.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","link","1",{"rel":"stylesheet","href":"/stellas-demo/en/_next/static/chunks/1tr4hlksj7aod.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","script","script-0",{"src":"/stellas-demo/en/_next/static/chunks/092e1s40qh5wb.js","async":true,"nonce":"$undefined"}],["$","script","script-1",{"src":"/stellas-demo/en/_next/static/chunks/2yde96ua88x1g.js","async":true,"nonce":"$undefined"}],["$","script","script-2",{"src":"/stellas-demo/en/_next/static/chunks/0nt-bliao0qqa.js","async":true,"nonce":"$undefined"}],["$","script","script-3",{"src":"/stellas-demo/en/_next/static/chunks/42z1qy6sgwff-.js","async":true,"nonce":"$undefined"}]],["$","html",null,{"lang":"en","data-brand":"stellas","children":["$","body",null,{"children":[["$","$L6",null,{}],["$","$L7",null,{"children":["$","$L8",null,{"parallelRouterKey":"children","error":"$a","errorStyles":[],"errorScripts":[["$","script","script-0",{"src":"/stellas-demo/en/_next/static/chunks/3zs1iga1tih_5.js","async":true,"nonce":"$undefined"}]],"template":["$","$Lb",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[["$","div",null,{"className":"relative flex min-h-dvh flex-col items-center justify-center gap-16 px-16 py-24","children":[["$","div",null,{"aria-hidden":true,"className":"fixed inset-0 -z-10 bg-(image:--gradient-app)"}],["$","main",null,{"className":"flex w-full max-w-(--grid-narrow) flex-col gap-16","children":[["$","div",null,{"className":"flex flex-wrap items-center justify-between gap-12","children":[["$","span",null,{"className":"flex items-center gap-12","children":[["$","span",null,{"aria-hidden":true,"className":"flex size-[30px] shrink-0 items-center justify-center rounded-sm bg-accent text-small-strong text-on-accent","children":"S"}],["$","span",null,{"className":"text-body-strong","children":"Stellas"}]]}],null,["$","$Lc",null,{}]]}],["$","section",null,{"className":"flex min-w-0 flex-col gap-12 rounded-lg p-20 md:p-24 bg-surface shadow-[inset_0_0_0_1px_var(--border-card)]","children":[["$","div",null,{"className":"flex flex-col gap-8","children":["$undefined",["$","h1",null,{"className":"text-h1","children":"This page doesn't exist"}],false,["$","p",null,{"className":"card-description text-body text-secondary","children":"The link may be out of date."}]]}],["$","$Ld",null,{"href":"/plan","className":"inline-flex h-[46px] items-center justify-center gap-8 rounded-button text-center text-body-strong transition-[color,background-color,scale] active:scale-[0.97] btn-primary bg-accent px-20 text-on-accent hover:bg-accent-hover w-full","children":["$undefined","Go to plan"]}]]}]]}]]}],[]],"forbidden":"$undefined","unauthorized":"$undefined"}]}],["$","$Le",null,{}]]}]}]]}],"p":false,"v":null},"c":"$Qf"},"h":{"r":["$","$1","h",{"children":[null,["$","$L19",null,{"children":"$L1a"}],["$","$L1c",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$16",null,{"name":"Next.Metadata","children":"$L1d"}]}],null]}],null]}],"p":false,"v":null}},"m":"$undefined","G":["$1f",[["$","link","0",{"rel":"stylesheet","href":"/stellas-demo/en/_next/static/chunks/1-g1bichyt2uf.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","link","1",{"rel":"stylesheet","href":"/stellas-demo/en/_next/static/chunks/1tr4hlksj7aod.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]]],"S":true,"r":"$undefined","s":"$undefined","a":"$undefined","l":"$undefined","p":"$undefined","d":"$undefined","b":"cL4Fgd9qwJaHwD63WqEA8"}
 20:"/stellas-demo/en/_next/static/chunks/0ze9xb2t81h2h.js"
 21:"/stellas-demo/en/_next/static/chunks/3umu__pzp3e0y.js"
 22:"/stellas-demo/en/_next/static/chunks/2zx9it8hm3949.js"
 23:I[343,["$2","$3","$4","$5","$20","$21","$22"],"GuideView"]
 10:C
-14:["$","$L23",null,{"id":"s-259","guide":{"title":"Opening an account","kind":"lexicon","level":"A2","meta":"Situation, practice in a Gemini chat","materials":[{"label":"Open the situation in a Gemini chat (in Russian)","url":"https://gemini.google.com/share/9a11ea8039a8"}]},"next":"$undefined"}]
+24:T24ba,<p>Your employer wants to pay you, your landlord wants to be paid, and both ask for the same thing: an <strong>IBAN</strong>. For that you need a <strong>Girokonto</strong>, an everyday checking account. Here is the conversation at the bank, from the first hello to the last signature.</p>
+<h2>Words you need</h2>
+<h3>The account</h3>
+<div class="guide-table" tabindex="0" role="region" aria-label="Table"><table>
+<thead>
+<tr>
+<th>German</th>
+<th>English</th>
+</tr>
+</thead>
+<tbody><tr>
+<td lang="de">die Bank, -en</td>
+<td>bank</td>
+</tr>
+<tr>
+<td lang="de">das Girokonto, -konten</td>
+<td>checking account</td>
+</tr>
+<tr>
+<td lang="de">das Sparkonto, -konten</td>
+<td>savings account</td>
+</tr>
+<tr>
+<td lang="de">die Filiale, -n</td>
+<td>branch</td>
+</tr>
+<tr>
+<td lang="de">die Kontonummer, -n</td>
+<td>account number</td>
+</tr>
+<tr>
+<td lang="de">die Kontoführungsgebühr, -en</td>
+<td>account fee</td>
+</tr>
+<tr>
+<td lang="de">der Kontoauszug, -auszüge</td>
+<td>bank statement</td>
+</tr>
+<tr>
+<td lang="de">das Gehalt, Gehälter</td>
+<td>salary</td>
+</tr>
+<tr>
+<td lang="de">kostenlos</td>
+<td>free of charge</td>
+</tr>
+<tr>
+<td lang="de">eröffnen</td>
+<td>to open (an account)</td>
+</tr>
+</tbody></table></div>
+<h3>Cards and access</h3>
+<div class="guide-table" tabindex="0" role="region" aria-label="Table"><table>
+<thead>
+<tr>
+<th>German</th>
+<th>English</th>
+</tr>
+</thead>
+<tbody><tr>
+<td lang="de">die Girokarte, -n</td>
+<td>German debit card</td>
+</tr>
+<tr>
+<td lang="de">die Kreditkarte, -n</td>
+<td>credit card</td>
+</tr>
+<tr>
+<td lang="de">die Geheimzahl, -en</td>
+<td>PIN</td>
+</tr>
+<tr>
+<td lang="de">der Geldautomat, -en</td>
+<td>ATM</td>
+</tr>
+<tr>
+<td lang="de">das Onlinebanking (sg.)</td>
+<td>online banking</td>
+</tr>
+<tr>
+<td lang="de">der Reisepass, -pässe</td>
+<td>passport</td>
+</tr>
+<tr>
+<td lang="de">die Meldebescheinigung, -en</td>
+<td>proof of registered address</td>
+</tr>
+<tr>
+<td lang="de">die Unterschrift, -en</td>
+<td>signature</td>
+</tr>
+<tr>
+<td lang="de">abheben (hat abgehoben)</td>
+<td>to withdraw</td>
+</tr>
+<tr>
+<td lang="de">einzahlen</td>
+<td>to deposit</td>
+</tr>
+<tr>
+<td lang="de">unterschreiben (hat unterschrieben)</td>
+<td>to sign</td>
+</tr>
+</tbody></table></div>
+<h2>What you say</h2>
+<div class="guide-table" tabindex="0" role="region" aria-label="Table"><table>
+<thead>
+<tr>
+<th>German</th>
+<th>English</th>
+</tr>
+</thead>
+<tbody><tr>
+<td lang="de">Ich möchte ein Girokonto eröffnen.</td>
+<td>I&#39;d like to open a checking account.</td>
+</tr>
+<tr>
+<td lang="de">Brauche ich einen Termin?</td>
+<td>Do I need an appointment?</td>
+</tr>
+<tr>
+<td lang="de">Welche Unterlagen brauchen Sie?</td>
+<td>Which documents do you need?</td>
+</tr>
+<tr>
+<td lang="de">Was kostet das Konto im Monat?</td>
+<td>What does the account cost per month?</td>
+</tr>
+<tr>
+<td lang="de">Ist die Karte kostenlos?</td>
+<td>Is the card free?</td>
+</tr>
+<tr>
+<td lang="de">Wo kann ich Geld abheben?</td>
+<td>Where can I withdraw money?</td>
+</tr>
+<tr>
+<td lang="de">Kann ich das Konto auch online eröffnen?</td>
+<td>Can I open the account online too?</td>
+</tr>
+<tr>
+<td lang="de">Wann bekomme ich die Karte?</td>
+<td>When will I get the card?</td>
+</tr>
+<tr>
+<td lang="de">Können Sie das bitte langsam erklären?</td>
+<td>Can you explain that slowly, please?</td>
+</tr>
+</tbody></table></div>
+<h2>What you hear</h2>
+<div class="guide-table" tabindex="0" role="region" aria-label="Table"><table>
+<thead>
+<tr>
+<th>German</th>
+<th>English</th>
+</tr>
+</thead>
+<tbody><tr>
+<td lang="de">Haben Sie schon ein Konto bei uns?</td>
+<td>Do you already have an account with us?</td>
+</tr>
+<tr>
+<td lang="de">Kann ich bitte Ihren Ausweis sehen?</td>
+<td>May I see your ID, please?</td>
+</tr>
+<tr>
+<td lang="de">Sind Sie in Deutschland gemeldet?</td>
+<td>Are you registered in Germany?</td>
+</tr>
+<tr>
+<td lang="de">Was sind Sie von Beruf?</td>
+<td>What do you do for a living?</td>
+</tr>
+<tr>
+<td lang="de">Möchten Sie auch eine Kreditkarte?</td>
+<td>Would you like a credit card too?</td>
+</tr>
+<tr>
+<td lang="de">Lesen Sie bitte alles in Ruhe durch.</td>
+<td>Please read everything through, take your time.</td>
+</tr>
+<tr>
+<td lang="de">Unterschreiben Sie bitte hier unten.</td>
+<td>Please sign down here.</td>
+</tr>
+<tr>
+<td lang="de">Karte und Geheimzahl kommen getrennt mit der Post.</td>
+<td>Card and PIN come separately by mail.</td>
+</tr>
+</tbody></table></div>
+<h2>Dialogue</h2>
+<div class="guide-table" tabindex="0" role="region" aria-label="Table"><table>
+<thead>
+<tr>
+<th>German</th>
+<th>English</th>
+</tr>
+</thead>
+<tbody><tr>
+<td lang="de"><strong>Berater:</strong> Guten Tag, nehmen Sie bitte Platz. Wie kann ich Ihnen helfen?</td>
+<td>Hello, please have a seat. How can I help you?</td>
+</tr>
+<tr>
+<td lang="de"><strong>Priya:</strong> Guten Tag. Ich möchte ein Girokonto eröffnen.</td>
+<td>Hello. I&#39;d like to open a checking account.</td>
+</tr>
+<tr>
+<td lang="de"><strong>Berater:</strong> Sehr gern. Arbeiten Sie hier in Köln?</td>
+<td>With pleasure. Do you work here in Cologne?</td>
+</tr>
+<tr>
+<td lang="de"><strong>Priya:</strong> Ja, ich habe gerade eine neue Stelle. Ich brauche das Konto für mein Gehalt.</td>
+<td>Yes, I&#39;ve just started a new job. I need the account for my salary.</td>
+</tr>
+<tr>
+<td lang="de"><strong>Berater:</strong> Haben Sie Ihren Reisepass dabei?</td>
+<td>Do you have your passport with you?</td>
+</tr>
+<tr>
+<td lang="de"><strong>Priya:</strong> Ja, und hier ist auch meine Meldebescheinigung.</td>
+<td>Yes, and here is my proof of address too.</td>
+</tr>
+<tr>
+<td lang="de"><strong>Berater:</strong> Perfekt. Möchten Sie auch Onlinebanking?</td>
+<td>Perfect. Would you like online banking too?</td>
+</tr>
+<tr>
+<td lang="de"><strong>Priya:</strong> Ja, bitte. Was kostet das Konto im Monat?</td>
+<td>Yes, please. What does the account cost per month?</td>
+</tr>
+<tr>
+<td lang="de"><strong>Berater:</strong> Hier ist unsere Preisliste. Dieses Konto ist mit einem Gehalt kostenlos.</td>
+<td>Here is our price list. This account is free with a salary.</td>
+</tr>
+<tr>
+<td lang="de"><strong>Priya:</strong> Und die Kreditkarte?</td>
+<td>And the credit card?</td>
+</tr>
+<tr>
+<td lang="de"><strong>Berater:</strong> Die kostet extra. Sie müssen sie nicht nehmen.</td>
+<td>That costs extra. You don&#39;t have to take it.</td>
+</tr>
+<tr>
+<td lang="de"><strong>Priya:</strong> Dann nehme ich nur die Girokarte.</td>
+<td>Then I&#39;ll just take the debit card.</td>
+</tr>
+<tr>
+<td lang="de"><strong>Berater:</strong> Gut. Lesen Sie den Vertrag in Ruhe und unterschreiben Sie bitte hier.</td>
+<td>Good. Read the contract, take your time, and please sign here.</td>
+</tr>
+</tbody></table></div>
+<h2>Good to know</h2>
+<ul>
+<li><strong>The name on the mailbox matters.</strong> The card and the PIN come in two letters. If your name is not on the <strong>Briefkasten</strong>, the letters go back.</li>
+<li><strong>The fees differ.</strong> Banks publish a price list, the <strong>Preisverzeichnis</strong>. Ask about the monthly fee, the card and cash withdrawals before you sign.</li>
+<li><strong>Das Basiskonto</strong> is a simple account that banks in Germany have to offer to people who live here legally. It is a useful word if a bank says no.</li>
+<li><strong>Never share the PIN.</strong> A real bank does not ask for it by phone or email.</li>
+</ul>
+<h2>Grammar: möchte and the verb at the end</h2>
+<p>With <strong>möchte</strong>, <strong>kann</strong> and <strong>muss</strong> the second verb goes to the very end in the infinitive. Everything else stands in between, however long it gets.</p>
+<div class="guide-table" tabindex="0" role="region" aria-label="Table"><table>
+<thead>
+<tr>
+<th>Position 2</th>
+<th>In between</th>
+<th>End</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Ich <strong>möchte</strong></td>
+<td>ein Girokonto</td>
+<td><strong>eröffnen</strong>.</td>
+</tr>
+<tr>
+<td>Sie <strong>können</strong></td>
+<td>am Automaten Geld</td>
+<td><strong>abheben</strong>.</td>
+</tr>
+<tr>
+<td>Ich <strong>muss</strong></td>
+<td>den Vertrag noch</td>
+<td><strong>unterschreiben</strong>.</td>
+</tr>
+</tbody></table></div>
+<h2>Practice</h2>
+<p><strong>Fill in the word:</strong> Geheimzahl, Gehalt, Filiale, Kontoauszug, abheben, Unterschrift</p>
+<ol>
+<li>Meine Firma zahlt mein ___ auf dieses Konto.</li>
+<li>Am Geldautomaten kann ich Geld ___.</li>
+<li>Ohne ___ ist der Vertrag nicht gültig.</li>
+<li>Die ___ für die Karte sage ich niemandem.</li>
+<li>Auf dem ___ sehe ich alle Zahlungen vom letzten Monat.</li>
+<li>Die Bank hat eine ___ am Marktplatz.</li>
+</ol>
+<p><strong>Put the words in order:</strong></p>
+<ol start="7">
+<li>möchte / ein Sparkonto / ich / eröffnen (start with Ich)</li>
+<li>den Vertrag / muss / heute / ich / unterschreiben (start with Ich)</li>
+<li>kann / wo / Geld / ich / einzahlen / ?</li>
+</ol>
+<p><strong>Say it in German:</strong></p>
+<ol start="10">
+<li>Is the card free?</li>
+<li>Which documents do you need?</li>
+</ol>
+<h2>Answers</h2><details><summary>Show answers</summary>
+<ol>
+<li>Gehalt</li>
+<li>abheben</li>
+<li>Unterschrift</li>
+<li>Geheimzahl</li>
+<li>Kontoauszug</li>
+<li>Filiale</li>
+<li>Ich möchte ein Sparkonto eröffnen.</li>
+<li>Ich muss heute den Vertrag unterschreiben. Also correct: Ich muss den Vertrag heute unterschreiben.</li>
+<li>Wo kann ich Geld einzahlen?</li>
+<li>Ist die Karte kostenlos?</li>
+<li>Welche Unterlagen brauchen Sie?</li>
+</ol>
+</details>14:["$","$L23",null,{"id":"s-259","guide":{"title":"Opening an account","kind":"lexicon","level":"A2","meta":"Lesson","html":"$24","materials":[]},"next":{"title":"Banks and government services","href":"/guide/view/s-260"}}]
 1a:[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1, viewport-fit=cover"}]]
-24:I[5634,["$2","$3","$4","$5"],"IconMark"]
+25:I[5634,["$2","$3","$4","$5"],"IconMark"]
 17:null
-1d:[["$","title","0",{"children":"Opening an account, A2 · Stellas"}],["$","meta","1",{"name":"description","content":"Opening an account: a level A2 topic explained with examples and a quiz. German for English speakers."}],["$","meta","2",{"name":"robots","content":"noindex, nofollow"}],["$","link","3",{"rel":"canonical","href":"https://stellasdeutsch-dev.github.io/stellas-demo/en/guide/view/s-259/"}],["$","link","4",{"rel":"alternate","hrefLang":"ru","href":"https://stellasdeutsch-dev.github.io/stellas-demo/guide/view/s-259/"}],["$","link","5",{"rel":"alternate","hrefLang":"en","href":"https://stellasdeutsch-dev.github.io/stellas-demo/en/guide/view/s-259/"}],["$","meta","6",{"property":"og:title","content":"Opening an account, A2 · Stellas"}],["$","meta","7",{"property":"og:description","content":"Opening an account: a level A2 topic explained with examples and a quiz. German for English speakers."}],["$","meta","8",{"property":"og:url","content":"https://stellasdeutsch-dev.github.io/stellas-demo/en/guide/view/s-259/"}],["$","meta","9",{"property":"og:image","content":"https://stellasdeutsch-dev.github.io/stellas-demo/en/og.png"}],["$","meta","10",{"property":"og:image:width","content":"1200"}],["$","meta","11",{"property":"og:image:height","content":"630"}],["$","meta","12",{"property":"og:image:alt","content":"Stellas"}],["$","meta","13",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","14",{"name":"twitter:title","content":"Opening an account, A2 · Stellas"}],["$","meta","15",{"name":"twitter:description","content":"Opening an account: a level A2 topic explained with examples and a quiz. German for English speakers."}],["$","meta","16",{"name":"twitter:image","content":"https://stellasdeutsch-dev.github.io/stellas-demo/en/og.png"}],["$","meta","17",{"name":"twitter:image:alt","content":"Stellas"}],["$","meta","18",{"name":"twitter:image:width","content":"1200"}],["$","meta","19",{"name":"twitter:image:height","content":"630"}],["$","link","20",{"rel":"icon","href":"/stellas-demo/en/icon.svg"}],["$","link","21",{"rel":"apple-touch-icon","href":"/stellas-demo/en/apple-touch-icon.png"}],["$","$L24","22",{}]]
+1d:[["$","title","0",{"children":"Opening an account, A2 · Stellas"}],["$","meta","1",{"name":"description","content":"Opening an account: a level A2 topic explained with examples and a quiz. German for English speakers."}],["$","meta","2",{"name":"robots","content":"noindex, nofollow"}],["$","link","3",{"rel":"canonical","href":"https://stellasdeutsch-dev.github.io/stellas-demo/en/guide/view/s-259/"}],["$","link","4",{"rel":"alternate","hrefLang":"ru","href":"https://stellasdeutsch-dev.github.io/stellas-demo/guide/view/s-259/"}],["$","link","5",{"rel":"alternate","hrefLang":"en","href":"https://stellasdeutsch-dev.github.io/stellas-demo/en/guide/view/s-259/"}],["$","meta","6",{"property":"og:title","content":"Opening an account, A2 · Stellas"}],["$","meta","7",{"property":"og:description","content":"Opening an account: a level A2 topic explained with examples and a quiz. German for English speakers."}],["$","meta","8",{"property":"og:url","content":"https://stellasdeutsch-dev.github.io/stellas-demo/en/guide/view/s-259/"}],["$","meta","9",{"property":"og:image","content":"https://stellasdeutsch-dev.github.io/stellas-demo/en/og.png"}],["$","meta","10",{"property":"og:image:width","content":"1200"}],["$","meta","11",{"property":"og:image:height","content":"630"}],["$","meta","12",{"property":"og:image:alt","content":"Stellas"}],["$","meta","13",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","14",{"name":"twitter:title","content":"Opening an account, A2 · Stellas"}],["$","meta","15",{"name":"twitter:description","content":"Opening an account: a level A2 topic explained with examples and a quiz. German for English speakers."}],["$","meta","16",{"name":"twitter:image","content":"https://stellasdeutsch-dev.github.io/stellas-demo/en/og.png"}],["$","meta","17",{"name":"twitter:image:alt","content":"Stellas"}],["$","meta","18",{"name":"twitter:image:width","content":"1200"}],["$","meta","19",{"name":"twitter:image:height","content":"630"}],["$","link","20",{"rel":"icon","href":"/stellas-demo/en/icon.svg"}],["$","link","21",{"rel":"apple-touch-icon","href":"/stellas-demo/en/apple-touch-icon.png"}],["$","$L25","22",{}]]

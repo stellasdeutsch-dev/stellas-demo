@@ -1,6 +1,6 @@
 1:"$Sreact.fragment"
 2:"/stellas-demo/en/_next/static/chunks/092e1s40qh5wb.js"
-3:"/stellas-demo/en/_next/static/chunks/0qyrt3k3lc37q.js"
+3:"/stellas-demo/en/_next/static/chunks/2yde96ua88x1g.js"
 4:"/stellas-demo/en/_next/static/chunks/0nt-bliao0qqa.js"
 5:"/stellas-demo/en/_next/static/chunks/42z1qy6sgwff-.js"
 6:I[32818,["$2","$3","$4","$5"],"TimeTracker"]
@@ -21,21 +21,341 @@ e:I[45844,["$2","$3","$4","$5"],"SiteSearch"]
 1e:"/stellas-demo/en/_next/static/chunks/2jng3-8iq9ftp.js"
 1f:I[63491,["$2","$3","$4","$5","$1e"],"default"]
 :HL["/stellas-demo/en/_next/static/chunks/1-g1bichyt2uf.css","style"]
-:HL["/stellas-demo/en/_next/static/chunks/03acn5kbx3blz.css","style"]
+:HL["/stellas-demo/en/_next/static/chunks/1tr4hlksj7aod.css","style"]
 :HC["/",""]
 10:X
 13:[["children",{"s":"__PAGE__","h":512,"d":{"r":["$","$1","c",{"children":["$L14",[["$","script","script-0",{"src":"/stellas-demo/en/_next/static/chunks/0ze9xb2t81h2h.js","async":true,"nonce":"$undefined"}],["$","script","script-1",{"src":"/stellas-demo/en/_next/static/chunks/3umu__pzp3e0y.js","async":true,"nonce":"$undefined"}],["$","script","script-2",{"src":"/stellas-demo/en/_next/static/chunks/2zx9it8hm3949.js","async":true,"nonce":"$undefined"}]],["$","$L15",null,{"children":["$","$16",null,{"name":"Next.MetadataOutlet","children":"$@17"}]}]]}],"p":false,"v":null}}]]
 12:[["children",{"s":{"n":"id","t":"d","k":"s-262","s":[]},"h":512,"d":{"r":["$","$1","c",{"children":[null,["$","$L8",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$Lb",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":"$10"},"c":"$Q13"}]]
 11:[["children",{"s":"view","h":512,"d":{"r":["$","$1","c",{"children":[null,["$","$L8",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$Lb",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":"$10"},"c":"$Q12"}]]
 f:[["children",{"s":"guide","h":512,"d":{"r":["$","$1","c",{"children":[null,["$","$L8",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$Lb",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":"$10"},"c":"$Q11"}]]
-0:{"P":null,"c":["","guide","view","s-262",""],"q":"","i":false,"t":{"t":{"s":"","h":528,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/stellas-demo/en/_next/static/chunks/1-g1bichyt2uf.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","link","1",{"rel":"stylesheet","href":"/stellas-demo/en/_next/static/chunks/03acn5kbx3blz.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","script","script-0",{"src":"/stellas-demo/en/_next/static/chunks/092e1s40qh5wb.js","async":true,"nonce":"$undefined"}],["$","script","script-1",{"src":"/stellas-demo/en/_next/static/chunks/0qyrt3k3lc37q.js","async":true,"nonce":"$undefined"}],["$","script","script-2",{"src":"/stellas-demo/en/_next/static/chunks/0nt-bliao0qqa.js","async":true,"nonce":"$undefined"}],["$","script","script-3",{"src":"/stellas-demo/en/_next/static/chunks/42z1qy6sgwff-.js","async":true,"nonce":"$undefined"}]],["$","html",null,{"lang":"en","data-brand":"stellas","children":["$","body",null,{"children":[["$","$L6",null,{}],["$","$L7",null,{"children":["$","$L8",null,{"parallelRouterKey":"children","error":"$a","errorStyles":[],"errorScripts":[["$","script","script-0",{"src":"/stellas-demo/en/_next/static/chunks/3zs1iga1tih_5.js","async":true,"nonce":"$undefined"}]],"template":["$","$Lb",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[["$","div",null,{"className":"relative flex min-h-dvh flex-col items-center justify-center gap-16 px-16 py-24","children":[["$","div",null,{"aria-hidden":true,"className":"fixed inset-0 -z-10 bg-(image:--gradient-app)"}],["$","main",null,{"className":"flex w-full max-w-(--grid-narrow) flex-col gap-16","children":[["$","div",null,{"className":"flex flex-wrap items-center justify-between gap-12","children":[["$","span",null,{"className":"flex items-center gap-12","children":[["$","span",null,{"aria-hidden":true,"className":"flex size-[30px] shrink-0 items-center justify-center rounded-sm bg-accent text-small-strong text-on-accent","children":"S"}],["$","span",null,{"className":"text-body-strong","children":"Stellas"}]]}],null,["$","$Lc",null,{}]]}],["$","section",null,{"className":"flex min-w-0 flex-col gap-12 rounded-lg p-20 md:p-24 bg-surface shadow-[inset_0_0_0_1px_var(--border-card)]","children":[["$","div",null,{"className":"flex flex-col gap-8","children":["$undefined",["$","h1",null,{"className":"text-h1","children":"This page doesn't exist"}],false,["$","p",null,{"className":"card-description text-body text-secondary","children":"The link may be out of date."}]]}],["$","$Ld",null,{"href":"/plan","className":"inline-flex h-[46px] items-center justify-center gap-8 rounded-button text-center text-body-strong transition-[color,background-color,scale] active:scale-[0.97] btn-primary bg-accent px-20 text-on-accent hover:bg-accent-hover w-full","children":["$undefined","Go to plan"]}]]}]]}]]}],[]],"forbidden":"$undefined","unauthorized":"$undefined"}]}],["$","$Le",null,{}]]}]}]]}],"p":false,"v":null},"c":"$Qf"},"h":{"r":["$","$1","h",{"children":[null,["$","$L19",null,{"children":"$L1a"}],["$","$L1c",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$16",null,{"name":"Next.Metadata","children":"$L1d"}]}],null]}],null]}],"p":false,"v":null}},"m":"$undefined","G":["$1f",[["$","link","0",{"rel":"stylesheet","href":"/stellas-demo/en/_next/static/chunks/1-g1bichyt2uf.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","link","1",{"rel":"stylesheet","href":"/stellas-demo/en/_next/static/chunks/03acn5kbx3blz.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]]],"S":true,"r":"$undefined","s":"$undefined","a":"$undefined","l":"$undefined","p":"$undefined","d":"$undefined","b":"wVJhSi5Di4kosqU4i5sw4"}
+0:{"P":null,"c":["","guide","view","s-262",""],"q":"","i":false,"t":{"t":{"s":"","h":528,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/stellas-demo/en/_next/static/chunks/1-g1bichyt2uf.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","link","1",{"rel":"stylesheet","href":"/stellas-demo/en/_next/static/chunks/1tr4hlksj7aod.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","script","script-0",{"src":"/stellas-demo/en/_next/static/chunks/092e1s40qh5wb.js","async":true,"nonce":"$undefined"}],["$","script","script-1",{"src":"/stellas-demo/en/_next/static/chunks/2yde96ua88x1g.js","async":true,"nonce":"$undefined"}],["$","script","script-2",{"src":"/stellas-demo/en/_next/static/chunks/0nt-bliao0qqa.js","async":true,"nonce":"$undefined"}],["$","script","script-3",{"src":"/stellas-demo/en/_next/static/chunks/42z1qy6sgwff-.js","async":true,"nonce":"$undefined"}]],["$","html",null,{"lang":"en","data-brand":"stellas","children":["$","body",null,{"children":[["$","$L6",null,{}],["$","$L7",null,{"children":["$","$L8",null,{"parallelRouterKey":"children","error":"$a","errorStyles":[],"errorScripts":[["$","script","script-0",{"src":"/stellas-demo/en/_next/static/chunks/3zs1iga1tih_5.js","async":true,"nonce":"$undefined"}]],"template":["$","$Lb",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[["$","div",null,{"className":"relative flex min-h-dvh flex-col items-center justify-center gap-16 px-16 py-24","children":[["$","div",null,{"aria-hidden":true,"className":"fixed inset-0 -z-10 bg-(image:--gradient-app)"}],["$","main",null,{"className":"flex w-full max-w-(--grid-narrow) flex-col gap-16","children":[["$","div",null,{"className":"flex flex-wrap items-center justify-between gap-12","children":[["$","span",null,{"className":"flex items-center gap-12","children":[["$","span",null,{"aria-hidden":true,"className":"flex size-[30px] shrink-0 items-center justify-center rounded-sm bg-accent text-small-strong text-on-accent","children":"S"}],["$","span",null,{"className":"text-body-strong","children":"Stellas"}]]}],null,["$","$Lc",null,{}]]}],["$","section",null,{"className":"flex min-w-0 flex-col gap-12 rounded-lg p-20 md:p-24 bg-surface shadow-[inset_0_0_0_1px_var(--border-card)]","children":[["$","div",null,{"className":"flex flex-col gap-8","children":["$undefined",["$","h1",null,{"className":"text-h1","children":"This page doesn't exist"}],false,["$","p",null,{"className":"card-description text-body text-secondary","children":"The link may be out of date."}]]}],["$","$Ld",null,{"href":"/plan","className":"inline-flex h-[46px] items-center justify-center gap-8 rounded-button text-center text-body-strong transition-[color,background-color,scale] active:scale-[0.97] btn-primary bg-accent px-20 text-on-accent hover:bg-accent-hover w-full","children":["$undefined","Go to plan"]}]]}]]}]]}],[]],"forbidden":"$undefined","unauthorized":"$undefined"}]}],["$","$Le",null,{}]]}]}]]}],"p":false,"v":null},"c":"$Qf"},"h":{"r":["$","$1","h",{"children":[null,["$","$L19",null,{"children":"$L1a"}],["$","$L1c",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$16",null,{"name":"Next.Metadata","children":"$L1d"}]}],null]}],null]}],"p":false,"v":null}},"m":"$undefined","G":["$1f",[["$","link","0",{"rel":"stylesheet","href":"/stellas-demo/en/_next/static/chunks/1-g1bichyt2uf.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","link","1",{"rel":"stylesheet","href":"/stellas-demo/en/_next/static/chunks/1tr4hlksj7aod.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]]],"S":true,"r":"$undefined","s":"$undefined","a":"$undefined","l":"$undefined","p":"$undefined","d":"$undefined","b":"cL4Fgd9qwJaHwD63WqEA8"}
 20:"/stellas-demo/en/_next/static/chunks/0ze9xb2t81h2h.js"
 21:"/stellas-demo/en/_next/static/chunks/3umu__pzp3e0y.js"
 22:"/stellas-demo/en/_next/static/chunks/2zx9it8hm3949.js"
 23:I[343,["$2","$3","$4","$5","$20","$21","$22"],"GuideView"]
 10:C
-14:["$","$L23",null,{"id":"s-262","guide":{"title":"Losing your documents","kind":"lexicon","level":"A2","meta":"Situation, practice in a Gemini chat","materials":[{"label":"Open the situation in a Gemini chat (in Russian)","url":"https://gemini.google.com/share/242a4bb0afc1"}]},"next":"$undefined"}]
+24:T22c6,<p>You pat your left pocket, then your right pocket, then the left one again, in case it changed its mind. The wallet is gone. Nobody stole it, as far as you know. You need three things: a call to block the cards, the lost and found office, and a new ID.</p>
+<h2>Words you need</h2>
+<h3>What was in the wallet</h3>
+<div class="guide-table" tabindex="0" role="region" aria-label="Table"><table>
+<thead>
+<tr>
+<th>German</th>
+<th>English</th>
+</tr>
+</thead>
+<tbody><tr>
+<td lang="de">der Geldbeutel, -</td>
+<td>wallet</td>
+</tr>
+<tr>
+<td lang="de">die Handtasche, -n</td>
+<td>handbag</td>
+</tr>
+<tr>
+<td lang="de">der Personalausweis, -e</td>
+<td>ID card</td>
+</tr>
+<tr>
+<td lang="de">der Führerschein, -e</td>
+<td>driver&#39;s license</td>
+</tr>
+<tr>
+<td lang="de">der Aufenthaltstitel, -</td>
+<td>residence permit</td>
+</tr>
+<tr>
+<td lang="de">die Gesundheitskarte, -n</td>
+<td>health insurance card</td>
+</tr>
+<tr>
+<td lang="de">die Bankkarte, -n</td>
+<td>bank card</td>
+</tr>
+<tr>
+<td lang="de">das Bargeld (sg.)</td>
+<td>cash</td>
+</tr>
+<tr>
+<td lang="de">der Schlüssel, -</td>
+<td>key</td>
+</tr>
+</tbody></table></div>
+<h3>Searching and replacing</h3>
+<div class="guide-table" tabindex="0" role="region" aria-label="Table"><table>
+<thead>
+<tr>
+<th>German</th>
+<th>English</th>
+</tr>
+</thead>
+<tbody><tr>
+<td lang="de">das Fundbüro, -s</td>
+<td>lost and found office</td>
+</tr>
+<tr>
+<td lang="de">der Finder, -</td>
+<td>finder</td>
+</tr>
+<tr>
+<td lang="de">die Botschaft, -en</td>
+<td>embassy</td>
+</tr>
+<tr>
+<td lang="de">das Konsulat, -e</td>
+<td>consulate</td>
+</tr>
+<tr>
+<td lang="de">der Verlust, -e</td>
+<td>loss</td>
+</tr>
+<tr>
+<td lang="de">der Ersatz (sg.)</td>
+<td>replacement</td>
+</tr>
+<tr>
+<td lang="de">das Passfoto, -s</td>
+<td>passport photo</td>
+</tr>
+<tr>
+<td lang="de">verlieren (hat verloren)</td>
+<td>to lose</td>
+</tr>
+<tr>
+<td lang="de">finden (hat gefunden)</td>
+<td>to find</td>
+</tr>
+<tr>
+<td lang="de">suchen</td>
+<td>to look for</td>
+</tr>
+<tr>
+<td lang="de">liegen lassen (hat liegen lassen)</td>
+<td>to leave behind</td>
+</tr>
+<tr>
+<td lang="de">abgeben (hat abgegeben)</td>
+<td>to hand in</td>
+</tr>
+<tr>
+<td lang="de">gültig</td>
+<td>valid</td>
+</tr>
+</tbody></table></div>
+<h2>What you say</h2>
+<div class="guide-table" tabindex="0" role="region" aria-label="Table"><table>
+<thead>
+<tr>
+<th>German</th>
+<th>English</th>
+</tr>
+</thead>
+<tbody><tr>
+<td lang="de">Ich habe meinen Geldbeutel verloren.</td>
+<td>I&#39;ve lost my wallet.</td>
+</tr>
+<tr>
+<td lang="de">Hat jemand einen Ausweis abgegeben?</td>
+<td>Has anyone handed in an ID?</td>
+</tr>
+<tr>
+<td lang="de">Ich habe meine Tasche in der U-Bahn liegen lassen.</td>
+<td>I left my bag on the subway.</td>
+</tr>
+<tr>
+<td lang="de">Bitte sperren Sie meine Karte.</td>
+<td>Please block my card.</td>
+</tr>
+<tr>
+<td lang="de">Der Geldbeutel ist aus Leder und ziemlich alt.</td>
+<td>The wallet is leather and rather old.</td>
+</tr>
+<tr>
+<td lang="de">Mein Name steht auf dem Führerschein.</td>
+<td>My name is on the driver&#39;s license.</td>
+</tr>
+<tr>
+<td lang="de">Wie bekomme ich einen neuen Pass?</td>
+<td>How do I get a new passport?</td>
+</tr>
+<tr>
+<td lang="de">Wie lange dauert das?</td>
+<td>How long does that take?</td>
+</tr>
+<tr>
+<td lang="de">Rufen Sie mich bitte an, wenn Sie etwas finden.</td>
+<td>Please call me if you find anything.</td>
+</tr>
+</tbody></table></div>
+<h2>What you hear</h2>
+<div class="guide-table" tabindex="0" role="region" aria-label="Table"><table>
+<thead>
+<tr>
+<th>German</th>
+<th>English</th>
+</tr>
+</thead>
+<tbody><tr>
+<td lang="de">Was genau haben Sie verloren?</td>
+<td>What exactly have you lost?</td>
+</tr>
+<tr>
+<td lang="de">Wie sieht der Geldbeutel aus?</td>
+<td>What does the wallet look like?</td>
+</tr>
+<tr>
+<td lang="de">Was war alles drin?</td>
+<td>What was in it?</td>
+</tr>
+<tr>
+<td lang="de">Moment, ich schaue mal nach.</td>
+<td>One moment, I&#39;ll have a look.</td>
+</tr>
+<tr>
+<td lang="de">Leider haben wir nichts gefunden.</td>
+<td>Unfortunately we haven&#39;t found anything.</td>
+</tr>
+<tr>
+<td lang="de">Versuchen Sie es in ein paar Tagen noch einmal.</td>
+<td>Try again in a few days.</td>
+</tr>
+<tr>
+<td lang="de">Bringen Sie bitte ein neues Passfoto mit.</td>
+<td>Please bring a new passport photo.</td>
+</tr>
+</tbody></table></div>
+<h2>Dialogue</h2>
+<div class="guide-table" tabindex="0" role="region" aria-label="Table"><table>
+<thead>
+<tr>
+<th>German</th>
+<th>English</th>
+</tr>
+</thead>
+<tbody><tr>
+<td lang="de"><strong>Mitarbeiter:</strong> Fundbüro, guten Tag.</td>
+<td>Lost and found, hello.</td>
+</tr>
+<tr>
+<td lang="de"><strong>Olivia:</strong> Guten Tag. Ich habe gestern meinen Geldbeutel verloren.</td>
+<td>Hello. I lost my wallet yesterday.</td>
+</tr>
+<tr>
+<td lang="de"><strong>Mitarbeiter:</strong> Wo war das ungefähr?</td>
+<td>Roughly where was that?</td>
+</tr>
+<tr>
+<td lang="de"><strong>Olivia:</strong> Wahrscheinlich im Bus, in der Linie 7.</td>
+<td>Probably on the bus, on line 7.</td>
+</tr>
+<tr>
+<td lang="de"><strong>Mitarbeiter:</strong> Und wie sieht er aus?</td>
+<td>And what does it look like?</td>
+</tr>
+<tr>
+<td lang="de"><strong>Olivia:</strong> Er ist klein und rot. Auf der Seite ist ein weißer Stern.</td>
+<td>It&#39;s small and red. There&#39;s a white star on the side.</td>
+</tr>
+<tr>
+<td lang="de"><strong>Mitarbeiter:</strong> Was war alles drin?</td>
+<td>What was in it?</td>
+</tr>
+<tr>
+<td lang="de"><strong>Olivia:</strong> Mein Führerschein, meine Gesundheitskarte und etwa dreißig Euro.</td>
+<td>My driver&#39;s license, my health insurance card and about thirty euros.</td>
+</tr>
+<tr>
+<td lang="de"><strong>Mitarbeiter:</strong> Moment, ich schaue nach. Wie ist Ihr Name?</td>
+<td>One moment, I&#39;ll have a look. What&#39;s your name?</td>
+</tr>
+<tr>
+<td lang="de"><strong>Olivia:</strong> Olivia Reed.</td>
+<td>Olivia Reed.</td>
+</tr>
+<tr>
+<td lang="de"><strong>Mitarbeiter:</strong> Sie haben Glück, Frau Reed. Der Busfahrer hat ihn heute Morgen abgegeben.</td>
+<td>You&#39;re lucky, Ms. Reed. The bus driver handed it in this morning.</td>
+</tr>
+<tr>
+<td lang="de"><strong>Olivia:</strong> Wirklich? Das ist ja toll! Ist das Geld auch noch da?</td>
+<td>Really? That&#39;s great! Is the money still there too?</td>
+</tr>
+<tr>
+<td lang="de"><strong>Mitarbeiter:</strong> Ja, dreißig Euro und ein Kaugummi.</td>
+<td>Yes, thirty euros and one piece of gum.</td>
+</tr>
+</tbody></table></div>
+<h2>Good to know</h2>
+<ul>
+<li><strong>116 116</strong> is the central number in Germany for blocking cards and other access, and it works day and night. Not every bank takes part, so keep your own bank&#39;s number somewhere outside the wallet.</li>
+<li><strong>Buses and trains often have their own Fundbüro.</strong> Ask the city office and the transport company.</li>
+<li><strong>A lost foreign passport</strong> is a case for your embassy or consulate. The residence permit is a case for the local immigration office. Lost both, visit both.</li>
+<li><strong>Der Finderlohn</strong> is a reward for the finder. A thank-you and a small sum are good style, and finders can have a right to it.</li>
+</ul>
+<h2>Grammar: mein in the Akkusativ</h2>
+<p>What you lose is in the Akkusativ. Only the masculine form changes: <strong>mein</strong> becomes <strong>meinen</strong>.</p>
+<div class="guide-table" tabindex="0" role="region" aria-label="Table"><table>
+<thead>
+<tr>
+<th>Nominativ</th>
+<th>Ich habe ... verloren</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>mein Ausweis (der)</td>
+<td>meinen Ausweis</td>
+</tr>
+<tr>
+<td>meine Karte (die)</td>
+<td>meine Karte</td>
+</tr>
+<tr>
+<td>mein Handy (das)</td>
+<td>mein Handy</td>
+</tr>
+<tr>
+<td>meine Schlüssel (pl.)</td>
+<td>meine Schlüssel</td>
+</tr>
+</tbody></table></div>
+<p>The same goes for <strong>dein, sein, ihr, unser</strong> and for <strong>ein</strong> and <strong>kein</strong>.</p>
+<h2>Practice</h2>
+<p><strong>Fill in mein, meine or meinen:</strong></p>
+<ol>
+<li>Ich suche ___ Führerschein.</li>
+<li>Haben Sie ___ Tasche gefunden?</li>
+<li>Ich habe ___ Handy im Taxi liegen lassen.</li>
+<li>Wo ist ___ Geldbeutel?</li>
+<li>Ich finde ___ Schlüssel nicht. Es sind drei.</li>
+</ol>
+<p><strong>Which word is it? Write it with the article:</strong></p>
+<ol start="6">
+<li>Here you ask for things that other people found.</li>
+<li>It lets you drive a car.</li>
+<li>It represents your country, and you go there for a new passport.</li>
+<li>Coins and bills, no card.</li>
+</ol>
+<p><strong>Say it in German:</strong></p>
+<ol start="10">
+<li>Please block my card.</li>
+<li>What does the wallet look like?</li>
+</ol>
+<h2>Answers</h2><details><summary>Show answers</summary>
+<ol>
+<li>meinen</li>
+<li>meine</li>
+<li>mein</li>
+<li>mein</li>
+<li>meine</li>
+<li>das Fundbüro</li>
+<li>der Führerschein</li>
+<li>die Botschaft (or das Konsulat)</li>
+<li>das Bargeld</li>
+<li>Bitte sperren Sie meine Karte.</li>
+<li>Wie sieht der Geldbeutel aus?</li>
+</ol>
+</details>14:["$","$L23",null,{"id":"s-262","guide":{"title":"Losing your documents","kind":"lexicon","level":"A2","meta":"Lesson","html":"$24","materials":[]},"next":{"title":"Getting a fine","href":"/guide/view/s-263"}}]
 1a:[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1, viewport-fit=cover"}]]
-24:I[5634,["$2","$3","$4","$5"],"IconMark"]
+25:I[5634,["$2","$3","$4","$5"],"IconMark"]
 17:null
-1d:[["$","title","0",{"children":"Losing your documents, A2 · Stellas"}],["$","meta","1",{"name":"description","content":"Losing your documents: a level A2 topic explained with examples and a quiz. German for English speakers."}],["$","meta","2",{"name":"robots","content":"noindex, nofollow"}],["$","link","3",{"rel":"canonical","href":"https://stellasdeutsch-dev.github.io/stellas-demo/en/guide/view/s-262/"}],["$","link","4",{"rel":"alternate","hrefLang":"ru","href":"https://stellasdeutsch-dev.github.io/stellas-demo/guide/view/s-262/"}],["$","link","5",{"rel":"alternate","hrefLang":"en","href":"https://stellasdeutsch-dev.github.io/stellas-demo/en/guide/view/s-262/"}],["$","meta","6",{"property":"og:title","content":"Losing your documents, A2 · Stellas"}],["$","meta","7",{"property":"og:description","content":"Losing your documents: a level A2 topic explained with examples and a quiz. German for English speakers."}],["$","meta","8",{"property":"og:url","content":"https://stellasdeutsch-dev.github.io/stellas-demo/en/guide/view/s-262/"}],["$","meta","9",{"property":"og:image","content":"https://stellasdeutsch-dev.github.io/stellas-demo/en/og.png"}],["$","meta","10",{"property":"og:image:width","content":"1200"}],["$","meta","11",{"property":"og:image:height","content":"630"}],["$","meta","12",{"property":"og:image:alt","content":"Stellas"}],["$","meta","13",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","14",{"name":"twitter:title","content":"Losing your documents, A2 · Stellas"}],["$","meta","15",{"name":"twitter:description","content":"Losing your documents: a level A2 topic explained with examples and a quiz. German for English speakers."}],["$","meta","16",{"name":"twitter:image","content":"https://stellasdeutsch-dev.github.io/stellas-demo/en/og.png"}],["$","meta","17",{"name":"twitter:image:alt","content":"Stellas"}],["$","meta","18",{"name":"twitter:image:width","content":"1200"}],["$","meta","19",{"name":"twitter:image:height","content":"630"}],["$","link","20",{"rel":"icon","href":"/stellas-demo/en/icon.svg"}],["$","link","21",{"rel":"apple-touch-icon","href":"/stellas-demo/en/apple-touch-icon.png"}],["$","$L24","22",{}]]
+1d:[["$","title","0",{"children":"Losing your documents, A2 · Stellas"}],["$","meta","1",{"name":"description","content":"Losing your documents: a level A2 topic explained with examples and a quiz. German for English speakers."}],["$","meta","2",{"name":"robots","content":"noindex, nofollow"}],["$","link","3",{"rel":"canonical","href":"https://stellasdeutsch-dev.github.io/stellas-demo/en/guide/view/s-262/"}],["$","link","4",{"rel":"alternate","hrefLang":"ru","href":"https://stellasdeutsch-dev.github.io/stellas-demo/guide/view/s-262/"}],["$","link","5",{"rel":"alternate","hrefLang":"en","href":"https://stellasdeutsch-dev.github.io/stellas-demo/en/guide/view/s-262/"}],["$","meta","6",{"property":"og:title","content":"Losing your documents, A2 · Stellas"}],["$","meta","7",{"property":"og:description","content":"Losing your documents: a level A2 topic explained with examples and a quiz. German for English speakers."}],["$","meta","8",{"property":"og:url","content":"https://stellasdeutsch-dev.github.io/stellas-demo/en/guide/view/s-262/"}],["$","meta","9",{"property":"og:image","content":"https://stellasdeutsch-dev.github.io/stellas-demo/en/og.png"}],["$","meta","10",{"property":"og:image:width","content":"1200"}],["$","meta","11",{"property":"og:image:height","content":"630"}],["$","meta","12",{"property":"og:image:alt","content":"Stellas"}],["$","meta","13",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","14",{"name":"twitter:title","content":"Losing your documents, A2 · Stellas"}],["$","meta","15",{"name":"twitter:description","content":"Losing your documents: a level A2 topic explained with examples and a quiz. German for English speakers."}],["$","meta","16",{"name":"twitter:image","content":"https://stellasdeutsch-dev.github.io/stellas-demo/en/og.png"}],["$","meta","17",{"name":"twitter:image:alt","content":"Stellas"}],["$","meta","18",{"name":"twitter:image:width","content":"1200"}],["$","meta","19",{"name":"twitter:image:height","content":"630"}],["$","link","20",{"rel":"icon","href":"/stellas-demo/en/icon.svg"}],["$","link","21",{"rel":"apple-touch-icon","href":"/stellas-demo/en/apple-touch-icon.png"}],["$","$L25","22",{}]]

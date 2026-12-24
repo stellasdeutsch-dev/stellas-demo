@@ -1,6 +1,6 @@
 1:"$Sreact.fragment"
 2:"/stellas-demo/en/_next/static/chunks/092e1s40qh5wb.js"
-3:"/stellas-demo/en/_next/static/chunks/0qyrt3k3lc37q.js"
+3:"/stellas-demo/en/_next/static/chunks/2yde96ua88x1g.js"
 4:"/stellas-demo/en/_next/static/chunks/0nt-bliao0qqa.js"
 5:"/stellas-demo/en/_next/static/chunks/42z1qy6sgwff-.js"
 6:I[32818,["$2","$3","$4","$5"],"TimeTracker"]
@@ -16,41 +16,886 @@ e:I[45844,["$2","$3","$4","$5"],"SiteSearch"]
 1a:"/stellas-demo/en/_next/static/chunks/3umu__pzp3e0y.js"
 1b:"/stellas-demo/en/_next/static/chunks/2zx9it8hm3949.js"
 1c:I[343,["$2","$3","$4","$5","$19","$1a","$1b"],"GuideView"]
-1d:I[26441,["$2","$3","$4","$5"],"OutletBoundary"]
-1e:"$Sreact.suspense"
-21:"ViewportBoundary"
-22:I[26441,["$2","$3","$4","$5"],"$21"]
-23:"MetadataBoundary"
+23:"ViewportBoundary"
 24:I[26441,["$2","$3","$4","$5"],"$23"]
+25:"MetadataBoundary"
+26:I[26441,["$2","$3","$4","$5"],"$25"]
+27:"$Sreact.suspense"
 :HL["/stellas-demo/en/_next/static/chunks/1-g1bichyt2uf.css","style"]
-:HL["/stellas-demo/en/_next/static/chunks/03acn5kbx3blz.css","style"]
+:HL["/stellas-demo/en/_next/static/chunks/1tr4hlksj7aod.css","style"]
 10:X
 13:X
 13:C
-18:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[["$","$L1c",null,{"id":"g-044","guide":{"title":"100 irregular verbs","kind":"grammar","level":"A2","meta":"Weeks 13–15","materials":[]}}],[["$","script","script-0",{"src":"/stellas-demo/en/_next/static/chunks/0ze9xb2t81h2h.js","async":true}],["$","script","script-1",{"src":"/stellas-demo/en/_next/static/chunks/3umu__pzp3e0y.js","async":true}],["$","script","script-2",{"src":"/stellas-demo/en/_next/static/chunks/2zx9it8hm3949.js","async":true}]],["$","$L1d",null,{"children":["$","$1e",null,{"name":"Next.MetadataOutlet","children":"$@1f"}]}]]}],"p":"$@20","v":null,"s":"$10"}}]]
+1d:T4a22,<p>Irregular verbs are the most popular verbs in German, which is exactly why they got away with being irregular. Here are 100 of them, sorted by the way their vowels change. You will find that most of the chaos follows about ten tunes.</p>
+<h2>How to learn them</h2>
+<ul>
+<li><strong>Learn three forms as one line:</strong> trinken, trank, hat getrunken. Say it aloud. Your ear remembers better than your eye.</li>
+<li><strong>Take one group a day.</strong> Verbs in a group rhyme, so each one helps the next.</li>
+<li><strong>Learn haben or sein with the verb.</strong> Most verbs take haben. Verbs of going somewhere (gehen, fahren, fliegen) and of changing state (sterben, wachsen, werden) take sein. So do bleiben and sein itself.</li>
+<li><strong>Start with the Perfekt.</strong> In conversation, Germans mostly use the Perfekt. The Präteritum lives in books, news and stories. The exceptions are sein, haben and the modal verbs: war, hatte and konnte are normal in speech too.</li>
+<li><strong>Prefixes change nothing in the pattern.</strong> If you know kommen, kam, ist gekommen, you also know ankommen: kam an, ist angekommen. And with verstehen: verstand, hat verstanden, without ge-. Only haben or sein can switch: ist gekommen, but hat bekommen.</li>
+</ul>
+<p>Two technical terms: <strong>strong</strong> verbs change the vowel and end in -en in the Perfekt (getrunken). <strong>Mixed</strong> verbs change the vowel but end in -t like regular verbs (gebracht).</p>
+<h2>The 100 verbs</h2>
+<p>The Präteritum and the Perfekt are given in the er/sie/es form.</p>
+<h3>The special ones</h3>
+<div class="guide-table" tabindex="0" role="region" aria-label="Table"><table>
+<thead>
+<tr>
+<th>Infinitive</th>
+<th>Präteritum</th>
+<th>Perfekt</th>
+<th>English</th>
+</tr>
+</thead>
+<tbody><tr>
+<td lang="de">sein</td>
+<td lang="de">war</td>
+<td lang="de">ist gewesen</td>
+<td>to be</td>
+</tr>
+<tr>
+<td lang="de">haben</td>
+<td lang="de">hatte</td>
+<td lang="de">hat gehabt</td>
+<td>to have</td>
+</tr>
+<tr>
+<td lang="de">werden</td>
+<td lang="de">wurde</td>
+<td lang="de">ist geworden</td>
+<td>to become</td>
+</tr>
+<tr>
+<td lang="de">gehen</td>
+<td lang="de">ging</td>
+<td lang="de">ist gegangen</td>
+<td>to go</td>
+</tr>
+<tr>
+<td lang="de">stehen</td>
+<td lang="de">stand</td>
+<td lang="de">hat gestanden</td>
+<td>to stand</td>
+</tr>
+<tr>
+<td lang="de">kommen</td>
+<td lang="de">kam</td>
+<td lang="de">ist gekommen</td>
+<td>to come</td>
+</tr>
+<tr>
+<td lang="de">tun</td>
+<td lang="de">tat</td>
+<td lang="de">hat getan</td>
+<td>to do</td>
+</tr>
+<tr>
+<td lang="de">heben</td>
+<td lang="de">hob</td>
+<td lang="de">hat gehoben</td>
+<td>to lift</td>
+</tr>
+</tbody></table></div>
+<h3>Modal verbs</h3>
+<div class="guide-table" tabindex="0" role="region" aria-label="Table"><table>
+<thead>
+<tr>
+<th>Infinitive (ö, ü)</th>
+<th>Präteritum (o, u)</th>
+<th>Perfekt (o, u)</th>
+<th>English</th>
+</tr>
+</thead>
+<tbody><tr>
+<td lang="de">können</td>
+<td lang="de">konnte</td>
+<td lang="de">hat gekonnt</td>
+<td>can, to be able to</td>
+</tr>
+<tr>
+<td lang="de">müssen</td>
+<td lang="de">musste</td>
+<td lang="de">hat gemusst</td>
+<td>must, to have to</td>
+</tr>
+<tr>
+<td lang="de">dürfen</td>
+<td lang="de">durfte</td>
+<td lang="de">hat gedurft</td>
+<td>may, to be allowed to</td>
+</tr>
+<tr>
+<td lang="de">mögen</td>
+<td lang="de">mochte</td>
+<td lang="de">hat gemocht</td>
+<td>to like</td>
+</tr>
+</tbody></table></div>
+<h3>ei, ie, ie</h3>
+<div class="guide-table" tabindex="0" role="region" aria-label="Table"><table>
+<thead>
+<tr>
+<th>Infinitive (ei)</th>
+<th>Präteritum (ie)</th>
+<th>Perfekt (ie)</th>
+<th>English</th>
+</tr>
+</thead>
+<tbody><tr>
+<td lang="de">bleiben</td>
+<td lang="de">blieb</td>
+<td lang="de">ist geblieben</td>
+<td>to stay</td>
+</tr>
+<tr>
+<td lang="de">schreiben</td>
+<td lang="de">schrieb</td>
+<td lang="de">hat geschrieben</td>
+<td>to write</td>
+</tr>
+<tr>
+<td lang="de">steigen</td>
+<td lang="de">stieg</td>
+<td lang="de">ist gestiegen</td>
+<td>to climb, to rise</td>
+</tr>
+<tr>
+<td lang="de">scheinen</td>
+<td lang="de">schien</td>
+<td lang="de">hat geschienen</td>
+<td>to shine, to seem</td>
+</tr>
+<tr>
+<td lang="de">leihen</td>
+<td lang="de">lieh</td>
+<td lang="de">hat geliehen</td>
+<td>to lend, to borrow</td>
+</tr>
+<tr>
+<td lang="de">schweigen</td>
+<td lang="de">schwieg</td>
+<td lang="de">hat geschwiegen</td>
+<td>to be silent</td>
+</tr>
+<tr>
+<td lang="de">entscheiden</td>
+<td lang="de">entschied</td>
+<td lang="de">hat entschieden</td>
+<td>to decide</td>
+</tr>
+<tr>
+<td lang="de">beweisen</td>
+<td lang="de">bewies</td>
+<td lang="de">hat bewiesen</td>
+<td>to prove</td>
+</tr>
+<tr>
+<td lang="de">schreien</td>
+<td lang="de">schrie</td>
+<td lang="de">hat geschrien</td>
+<td>to scream</td>
+</tr>
+<tr>
+<td lang="de">verzeihen</td>
+<td lang="de">verzieh</td>
+<td lang="de">hat verziehen</td>
+<td>to forgive</td>
+</tr>
+<tr>
+<td lang="de">vermeiden</td>
+<td lang="de">vermied</td>
+<td lang="de">hat vermieden</td>
+<td>to avoid</td>
+</tr>
+</tbody></table></div>
+<h3>ei, i, i</h3>
+<div class="guide-table" tabindex="0" role="region" aria-label="Table"><table>
+<thead>
+<tr>
+<th>Infinitive (ei)</th>
+<th>Präteritum (i)</th>
+<th>Perfekt (i)</th>
+<th>English</th>
+</tr>
+</thead>
+<tbody><tr>
+<td lang="de">schneiden</td>
+<td lang="de">schnitt</td>
+<td lang="de">hat geschnitten</td>
+<td>to cut</td>
+</tr>
+<tr>
+<td lang="de">reiten</td>
+<td lang="de">ritt</td>
+<td lang="de">ist geritten</td>
+<td>to ride (a horse)</td>
+</tr>
+<tr>
+<td lang="de">streiten</td>
+<td lang="de">stritt</td>
+<td lang="de">hat gestritten</td>
+<td>to argue</td>
+</tr>
+<tr>
+<td lang="de">leiden</td>
+<td lang="de">litt</td>
+<td lang="de">hat gelitten</td>
+<td>to suffer</td>
+</tr>
+<tr>
+<td lang="de">greifen</td>
+<td lang="de">griff</td>
+<td lang="de">hat gegriffen</td>
+<td>to grab</td>
+</tr>
+<tr>
+<td lang="de">beißen</td>
+<td lang="de">biss</td>
+<td lang="de">hat gebissen</td>
+<td>to bite</td>
+</tr>
+<tr>
+<td lang="de">reißen</td>
+<td lang="de">riss</td>
+<td lang="de">hat gerissen</td>
+<td>to tear</td>
+</tr>
+<tr>
+<td lang="de">vergleichen</td>
+<td lang="de">verglich</td>
+<td lang="de">hat verglichen</td>
+<td>to compare</td>
+</tr>
+</tbody></table></div>
+<h3>ie (or ü), o, o</h3>
+<div class="guide-table" tabindex="0" role="region" aria-label="Table"><table>
+<thead>
+<tr>
+<th>Infinitive (ie, ü)</th>
+<th>Präteritum (o)</th>
+<th>Perfekt (o)</th>
+<th>English</th>
+</tr>
+</thead>
+<tbody><tr>
+<td lang="de">fliegen</td>
+<td lang="de">flog</td>
+<td lang="de">ist geflogen</td>
+<td>to fly</td>
+</tr>
+<tr>
+<td lang="de">verlieren</td>
+<td lang="de">verlor</td>
+<td lang="de">hat verloren</td>
+<td>to lose</td>
+</tr>
+<tr>
+<td lang="de">ziehen</td>
+<td lang="de">zog</td>
+<td lang="de">hat gezogen</td>
+<td>to pull</td>
+</tr>
+<tr>
+<td lang="de">schließen</td>
+<td lang="de">schloss</td>
+<td lang="de">hat geschlossen</td>
+<td>to close</td>
+</tr>
+<tr>
+<td lang="de">bieten</td>
+<td lang="de">bot</td>
+<td lang="de">hat geboten</td>
+<td>to offer</td>
+</tr>
+<tr>
+<td lang="de">frieren</td>
+<td lang="de">fror</td>
+<td lang="de">hat gefroren</td>
+<td>to be cold, to freeze</td>
+</tr>
+<tr>
+<td lang="de">fließen</td>
+<td lang="de">floss</td>
+<td lang="de">ist geflossen</td>
+<td>to flow</td>
+</tr>
+<tr>
+<td lang="de">genießen</td>
+<td lang="de">genoss</td>
+<td lang="de">hat genossen</td>
+<td>to enjoy</td>
+</tr>
+<tr>
+<td lang="de">wiegen</td>
+<td lang="de">wog</td>
+<td lang="de">hat gewogen</td>
+<td>to weigh</td>
+</tr>
+<tr>
+<td lang="de">lügen</td>
+<td lang="de">log</td>
+<td lang="de">hat gelogen</td>
+<td>to lie, to tell a lie</td>
+</tr>
+</tbody></table></div>
+<h3>i, a, u</h3>
+<div class="guide-table" tabindex="0" role="region" aria-label="Table"><table>
+<thead>
+<tr>
+<th>Infinitive (i)</th>
+<th>Präteritum (a)</th>
+<th>Perfekt (u)</th>
+<th>English</th>
+</tr>
+</thead>
+<tbody><tr>
+<td lang="de">finden</td>
+<td lang="de">fand</td>
+<td lang="de">hat gefunden</td>
+<td>to find</td>
+</tr>
+<tr>
+<td lang="de">trinken</td>
+<td lang="de">trank</td>
+<td lang="de">hat getrunken</td>
+<td>to drink</td>
+</tr>
+<tr>
+<td lang="de">singen</td>
+<td lang="de">sang</td>
+<td lang="de">hat gesungen</td>
+<td>to sing</td>
+</tr>
+<tr>
+<td lang="de">springen</td>
+<td lang="de">sprang</td>
+<td lang="de">ist gesprungen</td>
+<td>to jump</td>
+</tr>
+<tr>
+<td lang="de">sinken</td>
+<td lang="de">sank</td>
+<td lang="de">ist gesunken</td>
+<td>to sink</td>
+</tr>
+<tr>
+<td lang="de">klingen</td>
+<td lang="de">klang</td>
+<td lang="de">hat geklungen</td>
+<td>to sound</td>
+</tr>
+<tr>
+<td lang="de">binden</td>
+<td lang="de">band</td>
+<td lang="de">hat gebunden</td>
+<td>to tie</td>
+</tr>
+<tr>
+<td lang="de">zwingen</td>
+<td lang="de">zwang</td>
+<td lang="de">hat gezwungen</td>
+<td>to force</td>
+</tr>
+<tr>
+<td lang="de">verschwinden</td>
+<td lang="de">verschwand</td>
+<td lang="de">ist verschwunden</td>
+<td>to disappear</td>
+</tr>
+<tr>
+<td lang="de">gelingen</td>
+<td lang="de">gelang</td>
+<td lang="de">ist gelungen</td>
+<td>to succeed, to work out</td>
+</tr>
+</tbody></table></div>
+<h3>i, a, o</h3>
+<div class="guide-table" tabindex="0" role="region" aria-label="Table"><table>
+<thead>
+<tr>
+<th>Infinitive (i)</th>
+<th>Präteritum (a)</th>
+<th>Perfekt (o)</th>
+<th>English</th>
+</tr>
+</thead>
+<tbody><tr>
+<td lang="de">beginnen</td>
+<td lang="de">begann</td>
+<td lang="de">hat begonnen</td>
+<td>to begin</td>
+</tr>
+<tr>
+<td lang="de">gewinnen</td>
+<td lang="de">gewann</td>
+<td lang="de">hat gewonnen</td>
+<td>to win</td>
+</tr>
+<tr>
+<td lang="de">schwimmen</td>
+<td lang="de">schwamm</td>
+<td lang="de">ist geschwommen</td>
+<td>to swim</td>
+</tr>
+</tbody></table></div>
+<h3>e, a, o</h3>
+<div class="guide-table" tabindex="0" role="region" aria-label="Table"><table>
+<thead>
+<tr>
+<th>Infinitive (e)</th>
+<th>Präteritum (a)</th>
+<th>Perfekt (o)</th>
+<th>English</th>
+</tr>
+</thead>
+<tbody><tr>
+<td lang="de">sprechen</td>
+<td lang="de">sprach</td>
+<td lang="de">hat gesprochen</td>
+<td>to speak</td>
+</tr>
+<tr>
+<td lang="de">helfen</td>
+<td lang="de">half</td>
+<td lang="de">hat geholfen</td>
+<td>to help</td>
+</tr>
+<tr>
+<td lang="de">treffen</td>
+<td lang="de">traf</td>
+<td lang="de">hat getroffen</td>
+<td>to meet</td>
+</tr>
+<tr>
+<td lang="de">nehmen</td>
+<td lang="de">nahm</td>
+<td lang="de">hat genommen</td>
+<td>to take</td>
+</tr>
+<tr>
+<td lang="de">sterben</td>
+<td lang="de">starb</td>
+<td lang="de">ist gestorben</td>
+<td>to die</td>
+</tr>
+<tr>
+<td lang="de">werfen</td>
+<td lang="de">warf</td>
+<td lang="de">hat geworfen</td>
+<td>to throw</td>
+</tr>
+<tr>
+<td lang="de">brechen</td>
+<td lang="de">brach</td>
+<td lang="de">hat gebrochen</td>
+<td>to break</td>
+</tr>
+<tr>
+<td lang="de">stehlen</td>
+<td lang="de">stahl</td>
+<td lang="de">hat gestohlen</td>
+<td>to steal</td>
+</tr>
+<tr>
+<td lang="de">empfehlen</td>
+<td lang="de">empfahl</td>
+<td lang="de">hat empfohlen</td>
+<td>to recommend</td>
+</tr>
+<tr>
+<td lang="de">sich bewerben</td>
+<td lang="de">bewarb sich</td>
+<td lang="de">hat sich beworben</td>
+<td>to apply (for a job)</td>
+</tr>
+</tbody></table></div>
+<h3>e, a, e</h3>
+<div class="guide-table" tabindex="0" role="region" aria-label="Table"><table>
+<thead>
+<tr>
+<th>Infinitive (e)</th>
+<th>Präteritum (a)</th>
+<th>Perfekt (e)</th>
+<th>English</th>
+</tr>
+</thead>
+<tbody><tr>
+<td lang="de">essen</td>
+<td lang="de">aß</td>
+<td lang="de">hat gegessen</td>
+<td>to eat</td>
+</tr>
+<tr>
+<td lang="de">geben</td>
+<td lang="de">gab</td>
+<td lang="de">hat gegeben</td>
+<td>to give</td>
+</tr>
+<tr>
+<td lang="de">lesen</td>
+<td lang="de">las</td>
+<td lang="de">hat gelesen</td>
+<td>to read</td>
+</tr>
+<tr>
+<td lang="de">sehen</td>
+<td lang="de">sah</td>
+<td lang="de">hat gesehen</td>
+<td>to see</td>
+</tr>
+<tr>
+<td lang="de">vergessen</td>
+<td lang="de">vergaß</td>
+<td lang="de">hat vergessen</td>
+<td>to forget</td>
+</tr>
+<tr>
+<td lang="de">messen</td>
+<td lang="de">maß</td>
+<td lang="de">hat gemessen</td>
+<td>to measure</td>
+</tr>
+<tr>
+<td lang="de">treten</td>
+<td lang="de">trat</td>
+<td lang="de">hat getreten</td>
+<td>to kick</td>
+</tr>
+<tr>
+<td lang="de">geschehen</td>
+<td lang="de">geschah</td>
+<td lang="de">ist geschehen</td>
+<td>to happen</td>
+</tr>
+</tbody></table></div>
+<h3>i or ie, a, e</h3>
+<div class="guide-table" tabindex="0" role="region" aria-label="Table"><table>
+<thead>
+<tr>
+<th>Infinitive (i, ie)</th>
+<th>Präteritum (a)</th>
+<th>Perfekt (e)</th>
+<th>English</th>
+</tr>
+</thead>
+<tbody><tr>
+<td lang="de">bitten</td>
+<td lang="de">bat</td>
+<td lang="de">hat gebeten</td>
+<td>to ask, to request</td>
+</tr>
+<tr>
+<td lang="de">liegen</td>
+<td lang="de">lag</td>
+<td lang="de">hat gelegen</td>
+<td>to lie, to be lying down</td>
+</tr>
+<tr>
+<td lang="de">sitzen</td>
+<td lang="de">saß</td>
+<td lang="de">hat gesessen</td>
+<td>to sit</td>
+</tr>
+</tbody></table></div>
+<h3>ie or i in the Präteritum</h3>
+<div class="guide-table" tabindex="0" role="region" aria-label="Table"><table>
+<thead>
+<tr>
+<th>Infinitive</th>
+<th>Präteritum (ie, i)</th>
+<th>Perfekt</th>
+<th>English</th>
+</tr>
+</thead>
+<tbody><tr>
+<td lang="de">schlafen</td>
+<td lang="de">schlief</td>
+<td lang="de">hat geschlafen</td>
+<td>to sleep</td>
+</tr>
+<tr>
+<td lang="de">fallen</td>
+<td lang="de">fiel</td>
+<td lang="de">ist gefallen</td>
+<td>to fall</td>
+</tr>
+<tr>
+<td lang="de">lassen</td>
+<td lang="de">ließ</td>
+<td lang="de">hat gelassen</td>
+<td>to let, to leave</td>
+</tr>
+<tr>
+<td lang="de">halten</td>
+<td lang="de">hielt</td>
+<td lang="de">hat gehalten</td>
+<td>to hold, to stop</td>
+</tr>
+<tr>
+<td lang="de">raten</td>
+<td lang="de">riet</td>
+<td lang="de">hat geraten</td>
+<td>to advise, to guess</td>
+</tr>
+<tr>
+<td lang="de">braten</td>
+<td lang="de">briet</td>
+<td lang="de">hat gebraten</td>
+<td>to fry</td>
+</tr>
+<tr>
+<td lang="de">laufen</td>
+<td lang="de">lief</td>
+<td lang="de">ist gelaufen</td>
+<td>to run, to walk</td>
+</tr>
+<tr>
+<td lang="de">rufen</td>
+<td lang="de">rief</td>
+<td lang="de">hat gerufen</td>
+<td>to call, to shout</td>
+</tr>
+<tr>
+<td lang="de">heißen</td>
+<td lang="de">hieß</td>
+<td lang="de">hat geheißen</td>
+<td>to be called</td>
+</tr>
+<tr>
+<td lang="de">fangen</td>
+<td lang="de">fing</td>
+<td lang="de">hat gefangen</td>
+<td>to catch</td>
+</tr>
+<tr>
+<td lang="de">hängen</td>
+<td lang="de">hing</td>
+<td lang="de">hat gehangen</td>
+<td>to hang, to be hanging</td>
+</tr>
+</tbody></table></div>
+<h3>a, u, a</h3>
+<div class="guide-table" tabindex="0" role="region" aria-label="Table"><table>
+<thead>
+<tr>
+<th>Infinitive (a)</th>
+<th>Präteritum (u)</th>
+<th>Perfekt (a)</th>
+<th>English</th>
+</tr>
+</thead>
+<tbody><tr>
+<td lang="de">fahren</td>
+<td lang="de">fuhr</td>
+<td lang="de">ist gefahren</td>
+<td>to drive, to go (by vehicle)</td>
+</tr>
+<tr>
+<td lang="de">tragen</td>
+<td lang="de">trug</td>
+<td lang="de">hat getragen</td>
+<td>to carry, to wear</td>
+</tr>
+<tr>
+<td lang="de">waschen</td>
+<td lang="de">wusch</td>
+<td lang="de">hat gewaschen</td>
+<td>to wash</td>
+</tr>
+<tr>
+<td lang="de">schlagen</td>
+<td lang="de">schlug</td>
+<td lang="de">hat geschlagen</td>
+<td>to hit, to beat</td>
+</tr>
+<tr>
+<td lang="de">wachsen</td>
+<td lang="de">wuchs</td>
+<td lang="de">ist gewachsen</td>
+<td>to grow</td>
+</tr>
+<tr>
+<td lang="de">einladen</td>
+<td lang="de">lud ein</td>
+<td lang="de">hat eingeladen</td>
+<td>to invite</td>
+</tr>
+<tr>
+<td lang="de">schaffen</td>
+<td lang="de">schuf</td>
+<td lang="de">hat geschaffen</td>
+<td>to create</td>
+</tr>
+</tbody></table></div>
+<h3>Mixed verbs: new vowel, ending -t</h3>
+<div class="guide-table" tabindex="0" role="region" aria-label="Table"><table>
+<thead>
+<tr>
+<th>Infinitive</th>
+<th>Präteritum (-te)</th>
+<th>Perfekt (-t)</th>
+<th>English</th>
+</tr>
+</thead>
+<tbody><tr>
+<td lang="de">denken</td>
+<td lang="de">dachte</td>
+<td lang="de">hat gedacht</td>
+<td>to think</td>
+</tr>
+<tr>
+<td lang="de">bringen</td>
+<td lang="de">brachte</td>
+<td lang="de">hat gebracht</td>
+<td>to bring</td>
+</tr>
+<tr>
+<td lang="de">wissen</td>
+<td lang="de">wusste</td>
+<td lang="de">hat gewusst</td>
+<td>to know (a fact)</td>
+</tr>
+<tr>
+<td lang="de">kennen</td>
+<td lang="de">kannte</td>
+<td lang="de">hat gekannt</td>
+<td>to know (a person, a place)</td>
+</tr>
+<tr>
+<td lang="de">nennen</td>
+<td lang="de">nannte</td>
+<td lang="de">hat genannt</td>
+<td>to name</td>
+</tr>
+<tr>
+<td lang="de">rennen</td>
+<td lang="de">rannte</td>
+<td lang="de">ist gerannt</td>
+<td>to run</td>
+</tr>
+<tr>
+<td lang="de">brennen</td>
+<td lang="de">brannte</td>
+<td lang="de">hat gebrannt</td>
+<td>to burn</td>
+</tr>
+</tbody></table></div>
+<h2>Three small traps</h2>
+<ul>
+<li><strong>fahren and fliegen with an object take haben:</strong> Ich bin nach Köln gefahren, but Ich habe das Auto gefahren.</li>
+<li><strong>schaffen has a regular twin.</strong> Schaffen, schaffte, hat geschafft means to manage: Ich habe es geschafft!</li>
+<li><strong>Modal verbs with a second verb</strong> use two infinitives in the Perfekt: Ich habe nicht kommen können. Most people simply say Ich konnte nicht kommen.</li>
+</ul>
+<h2>The present tense changes too</h2>
+<p>Many strong verbs with e or a also change the vowel in the present, but only with du and er/sie/es. With ich, wir, ihr and sie the vowel stays.</p>
+<div class="guide-table" tabindex="0" role="region" aria-label="Table"><table>
+<thead>
+<tr>
+<th>Change</th>
+<th>Infinitive</th>
+<th>du</th>
+<th>er/sie/es</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>e to i</td>
+<td lang="de">sprechen</td>
+<td>sprichst</td>
+<td>spricht</td>
+</tr>
+<tr>
+<td>e to i</td>
+<td lang="de">nehmen</td>
+<td>nimmst</td>
+<td>nimmt</td>
+</tr>
+<tr>
+<td>e to ie</td>
+<td lang="de">lesen</td>
+<td>liest</td>
+<td>liest</td>
+</tr>
+<tr>
+<td>a to ä</td>
+<td lang="de">fahren</td>
+<td>fährst</td>
+<td>fährt</td>
+</tr>
+<tr>
+<td>au to äu</td>
+<td lang="de">laufen</td>
+<td>läufst</td>
+<td>läuft</td>
+</tr>
+</tbody></table></div>
+<p>The same happens with helfen (hilft), geben (gibt), essen (isst), sehen (sieht), schlafen (schläft) and tragen (trägt). Gehen, stehen and kommen stay calm: er geht, er steht, er kommt.</p>
+<h2>Practice</h2>
+<p><strong>Write the verb in the Perfekt, with haben or sein:</strong></p>
+<ol>
+<li>Wir ___ gestern einen Film ___. (sehen)</li>
+<li>Anna ___ nach Wien ___. (fliegen)</li>
+<li>___ du meine Nachricht ___? (lesen)</li>
+<li>Er ___ zu Hause ___. (bleiben)</li>
+<li>Ich ___ meinen Schlüssel ___. (verlieren)</li>
+</ol>
+<p><strong>Give the infinitive:</strong></p>
+<ol start="6">
+<li>wusste</li>
+<li>half</li>
+<li>ging</li>
+<li>schnitt</li>
+</ol>
+<p><strong>Find the mistake and correct it:</strong></p>
+<ol start="10">
+<li>Ich habe nach Berlin gefahren.</li>
+<li>Er sprecht gut Deutsch.</li>
+<li>Wir haben Tee getrinkt.</li>
+</ol>
+<h2>Answers</h2><details><summary>Show answers</summary>
+<ol>
+<li>Wir haben gestern einen Film gesehen.</li>
+<li>Anna ist nach Wien geflogen.</li>
+<li>Hast du meine Nachricht gelesen?</li>
+<li>Er ist zu Hause geblieben.</li>
+<li>Ich habe meinen Schlüssel verloren.</li>
+<li>wissen</li>
+<li>helfen</li>
+<li>gehen</li>
+<li>schneiden</li>
+<li>Ich bin nach Berlin gefahren.</li>
+<li>Er spricht gut Deutsch.</li>
+<li>Wir haben Tee getrunken.</li>
+</ol>
+</details>18:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[["$","$L1c",null,{"id":"g-044","guide":{"title":"100 irregular verbs","kind":"grammar","level":"A2","meta":"Weeks 13–15","html":"$1d","materials":[]},"next":{"title":"Futur I","href":"/guide/view/g-045"}}],["$L1e","$L1f","$L20"],"$L21"]}],"p":"$@22","v":null,"s":"$10"}}]]
 16:[["children",{"s":{"n":"id","t":"d","k":"g-044","s":[]},"h":96,"d":{"r":["$","$1","c",{"children":[null,["$","$L8",null,{"parallelRouterKey":"children","template":["$","$Lb",null,{}]}]]}],"p":"$@17","v":"$13","s":"$10"},"c":"$Q18"}]]
 14:[["children",{"s":"view","h":96,"d":{"r":["$","$1","c",{"children":[null,["$","$L8",null,{"parallelRouterKey":"children","template":["$","$Lb",null,{}]}]]}],"p":"$@15","v":"$13","s":"$10"},"c":"$Q16"}]]
 11:[["children",{"s":"guide","h":96,"d":{"r":["$","$1","c",{"children":[null,["$","$L8",null,{"parallelRouterKey":"children","template":["$","$Lb",null,{}]}]]}],"p":"$@12","v":"$13","s":"$10"},"c":"$Q14"}]]
-0:{"t":{"t":{"s":"","h":80,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/stellas-demo/en/_next/static/chunks/1-g1bichyt2uf.css","precedence":"next"}],["$","link","1",{"rel":"stylesheet","href":"/stellas-demo/en/_next/static/chunks/03acn5kbx3blz.css","precedence":"next"}],["$","script","script-0",{"src":"/stellas-demo/en/_next/static/chunks/092e1s40qh5wb.js","async":true}],["$","script","script-1",{"src":"/stellas-demo/en/_next/static/chunks/0qyrt3k3lc37q.js","async":true}],["$","script","script-2",{"src":"/stellas-demo/en/_next/static/chunks/0nt-bliao0qqa.js","async":true}],["$","script","script-3",{"src":"/stellas-demo/en/_next/static/chunks/42z1qy6sgwff-.js","async":true}]],["$","html",null,{"lang":"en","data-brand":"stellas","children":["$","body",null,{"children":[["$","$L6",null,{}],["$","$L7",null,{"children":["$","$L8",null,{"parallelRouterKey":"children","error":"$a","errorStyles":[],"errorScripts":[["$","script","script-0",{"src":"/stellas-demo/en/_next/static/chunks/3zs1iga1tih_5.js","async":true}]],"template":["$","$Lb",null,{}],"notFound":[["$","div",null,{"className":"relative flex min-h-dvh flex-col items-center justify-center gap-16 px-16 py-24","children":[["$","div",null,{"aria-hidden":true,"className":"fixed inset-0 -z-10 bg-(image:--gradient-app)"}],["$","main",null,{"className":"flex w-full max-w-(--grid-narrow) flex-col gap-16","children":[["$","div",null,{"className":"flex flex-wrap items-center justify-between gap-12","children":[["$","span",null,{"className":"flex items-center gap-12","children":[["$","span",null,{"aria-hidden":true,"className":"flex size-[30px] shrink-0 items-center justify-center rounded-sm bg-accent text-small-strong text-on-accent","children":"S"}],["$","span",null,{"className":"text-body-strong","children":"Stellas"}]]}],null,["$","$Lc",null,{}]]}],["$","section",null,{"className":"flex min-w-0 flex-col gap-12 rounded-lg p-20 md:p-24 bg-surface shadow-[inset_0_0_0_1px_var(--border-card)]","children":[["$","div",null,{"className":"flex flex-col gap-8","children":["$undefined",["$","h1",null,{"className":"text-h1","children":"This page doesn't exist"}],false,["$","p",null,{"className":"card-description text-body text-secondary","children":"The link may be out of date."}]]}],["$","$Ld",null,{"href":"/plan","className":"inline-flex h-[46px] items-center justify-center gap-8 rounded-button text-center text-body-strong transition-[color,background-color,scale] active:scale-[0.97] btn-primary bg-accent px-20 text-on-accent hover:bg-accent-hover w-full","children":["$undefined","Go to plan"]}]]}]]}]]}],[]]}]}],["$","$Le",null,{}]]}]}]]}],"p":"$@f","v":null,"s":"$10"},"c":"$Q11"},"h":{"r":["$","$1","h",{"children":[null,["$","$L22",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1, viewport-fit=cover"}]]}],["$","$L24",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$1e",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"100 irregular verbs, A2 · Stellas"}],["$","meta","1",{"name":"description","content":"100 irregular verbs: a level A2 topic explained with examples and a quiz. German for English speakers."}],["$","meta","2",{"name":"robots","content":"noindex, nofollow"}],["$","link","3",{"rel":"canonical","href":"https://stellasdeutsch-dev.github.io/stellas-demo/en/guide/view/g-044/"}],["$","link","4",{"rel":"alternate","hrefLang":"ru","href":"https://stellasdeutsch-dev.github.io/stellas-demo/guide/view/g-044/"}],["$","link","5",{"rel":"alternate","hrefLang":"en","href":"https://stellasdeutsch-dev.github.io/stellas-demo/en/guide/view/g-044/"}],["$","meta","6",{"property":"og:title","content":"100 irregular verbs, A2 · Stellas"}],["$","meta","7",{"property":"og:description","content":"100 irregular verbs: a level A2 topic explained with examples and a quiz. German for English speakers."}],["$","meta","8",{"property":"og:url","content":"https://stellasdeutsch-dev.github.io/stellas-demo/en/guide/view/g-044/"}],["$","meta","9",{"property":"og:image","content":"https://stellasdeutsch-dev.github.io/stellas-demo/en/og.png"}],["$","meta","10",{"property":"og:image:width","content":"1200"}],["$","meta","11",{"property":"og:image:height","content":"630"}],["$","meta","12",{"property":"og:image:alt","content":"Stellas"}],"$L25","$L26","$L27","$L28","$L29","$L2a","$L2b","$L2c","$L2d","$L2e"]}]}],null]}],null]}],"p":"$@2f","v":null,"s":"$10"}},"a":"$@30","u":"$@31","b":"wVJhSi5Di4kosqU4i5sw4"}
-32:I[5634,["$2","$3","$4","$5"],"IconMark"]
-1f:null
-25:["$","meta","13",{"name":"twitter:card","content":"summary_large_image"}]
-26:["$","meta","14",{"name":"twitter:title","content":"100 irregular verbs, A2 · Stellas"}]
-27:["$","meta","15",{"name":"twitter:description","content":"100 irregular verbs: a level A2 topic explained with examples and a quiz. German for English speakers."}]
-28:["$","meta","16",{"name":"twitter:image","content":"https://stellasdeutsch-dev.github.io/stellas-demo/en/og.png"}]
-29:["$","meta","17",{"name":"twitter:image:alt","content":"Stellas"}]
-2a:["$","meta","18",{"name":"twitter:image:width","content":"1200"}]
-2b:["$","meta","19",{"name":"twitter:image:height","content":"630"}]
-2c:["$","link","20",{"rel":"icon","href":"/stellas-demo/en/icon.svg"}]
-2d:["$","link","21",{"rel":"apple-touch-icon","href":"/stellas-demo/en/apple-touch-icon.png"}]
-2e:["$","$L32","22",{}]
+0:{"t":{"t":{"s":"","h":80,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/stellas-demo/en/_next/static/chunks/1-g1bichyt2uf.css","precedence":"next"}],["$","link","1",{"rel":"stylesheet","href":"/stellas-demo/en/_next/static/chunks/1tr4hlksj7aod.css","precedence":"next"}],["$","script","script-0",{"src":"/stellas-demo/en/_next/static/chunks/092e1s40qh5wb.js","async":true}],["$","script","script-1",{"src":"/stellas-demo/en/_next/static/chunks/2yde96ua88x1g.js","async":true}],["$","script","script-2",{"src":"/stellas-demo/en/_next/static/chunks/0nt-bliao0qqa.js","async":true}],["$","script","script-3",{"src":"/stellas-demo/en/_next/static/chunks/42z1qy6sgwff-.js","async":true}]],["$","html",null,{"lang":"en","data-brand":"stellas","children":["$","body",null,{"children":[["$","$L6",null,{}],["$","$L7",null,{"children":["$","$L8",null,{"parallelRouterKey":"children","error":"$a","errorStyles":[],"errorScripts":[["$","script","script-0",{"src":"/stellas-demo/en/_next/static/chunks/3zs1iga1tih_5.js","async":true}]],"template":["$","$Lb",null,{}],"notFound":[["$","div",null,{"className":"relative flex min-h-dvh flex-col items-center justify-center gap-16 px-16 py-24","children":[["$","div",null,{"aria-hidden":true,"className":"fixed inset-0 -z-10 bg-(image:--gradient-app)"}],["$","main",null,{"className":"flex w-full max-w-(--grid-narrow) flex-col gap-16","children":[["$","div",null,{"className":"flex flex-wrap items-center justify-between gap-12","children":[["$","span",null,{"className":"flex items-center gap-12","children":[["$","span",null,{"aria-hidden":true,"className":"flex size-[30px] shrink-0 items-center justify-center rounded-sm bg-accent text-small-strong text-on-accent","children":"S"}],["$","span",null,{"className":"text-body-strong","children":"Stellas"}]]}],null,["$","$Lc",null,{}]]}],["$","section",null,{"className":"flex min-w-0 flex-col gap-12 rounded-lg p-20 md:p-24 bg-surface shadow-[inset_0_0_0_1px_var(--border-card)]","children":[["$","div",null,{"className":"flex flex-col gap-8","children":["$undefined",["$","h1",null,{"className":"text-h1","children":"This page doesn't exist"}],false,["$","p",null,{"className":"card-description text-body text-secondary","children":"The link may be out of date."}]]}],["$","$Ld",null,{"href":"/plan","className":"inline-flex h-[46px] items-center justify-center gap-8 rounded-button text-center text-body-strong transition-[color,background-color,scale] active:scale-[0.97] btn-primary bg-accent px-20 text-on-accent hover:bg-accent-hover w-full","children":["$undefined","Go to plan"]}]]}]]}]]}],[]]}]}],["$","$Le",null,{}]]}]}]]}],"p":"$@f","v":null,"s":"$10"},"c":"$Q11"},"h":{"r":["$","$1","h",{"children":[null,["$","$L24",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1, viewport-fit=cover"}]]}],["$","$L26",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$27",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"100 irregular verbs, A2 · Stellas"}],["$","meta","1",{"name":"description","content":"100 irregular verbs: a level A2 topic explained with examples and a quiz. German for English speakers."}],["$","meta","2",{"name":"robots","content":"noindex, nofollow"}],["$","link","3",{"rel":"canonical","href":"https://stellasdeutsch-dev.github.io/stellas-demo/en/guide/view/g-044/"}],["$","link","4",{"rel":"alternate","hrefLang":"ru","href":"https://stellasdeutsch-dev.github.io/stellas-demo/guide/view/g-044/"}],["$","link","5",{"rel":"alternate","hrefLang":"en","href":"https://stellasdeutsch-dev.github.io/stellas-demo/en/guide/view/g-044/"}],["$","meta","6",{"property":"og:title","content":"100 irregular verbs, A2 · Stellas"}],["$","meta","7",{"property":"og:description","content":"100 irregular verbs: a level A2 topic explained with examples and a quiz. German for English speakers."}],["$","meta","8",{"property":"og:url","content":"https://stellasdeutsch-dev.github.io/stellas-demo/en/guide/view/g-044/"}],["$","meta","9",{"property":"og:image","content":"https://stellasdeutsch-dev.github.io/stellas-demo/en/og.png"}],["$","meta","10",{"property":"og:image:width","content":"1200"}],["$","meta","11",{"property":"og:image:height","content":"630"}],["$","meta","12",{"property":"og:image:alt","content":"Stellas"}],"$L28","$L29","$L2a","$L2b","$L2c","$L2d","$L2e","$L2f","$L30","$L31"]}]}],null]}],null]}],"p":"$@32","v":null,"s":"$10"}},"a":"$@33","u":"$@34","b":"cL4Fgd9qwJaHwD63WqEA8"}
+35:I[26441,["$2","$3","$4","$5"],"OutletBoundary"]
+37:I[5634,["$2","$3","$4","$5"],"IconMark"]
+1e:["$","script","script-0",{"src":"/stellas-demo/en/_next/static/chunks/0ze9xb2t81h2h.js","async":true}]
+1f:["$","script","script-1",{"src":"/stellas-demo/en/_next/static/chunks/3umu__pzp3e0y.js","async":true}]
+20:["$","script","script-2",{"src":"/stellas-demo/en/_next/static/chunks/2zx9it8hm3949.js","async":true}]
+21:["$","$L35",null,{"children":["$","$27",null,{"name":"Next.MetadataOutlet","children":"$@36"}]}]
+28:["$","meta","13",{"name":"twitter:card","content":"summary_large_image"}]
+29:["$","meta","14",{"name":"twitter:title","content":"100 irregular verbs, A2 · Stellas"}]
+2a:["$","meta","15",{"name":"twitter:description","content":"100 irregular verbs: a level A2 topic explained with examples and a quiz. German for English speakers."}]
+2b:["$","meta","16",{"name":"twitter:image","content":"https://stellasdeutsch-dev.github.io/stellas-demo/en/og.png"}]
+2c:["$","meta","17",{"name":"twitter:image:alt","content":"Stellas"}]
+2d:["$","meta","18",{"name":"twitter:image:width","content":"1200"}]
+2e:["$","meta","19",{"name":"twitter:image:height","content":"630"}]
+2f:["$","link","20",{"rel":"icon","href":"/stellas-demo/en/icon.svg"}]
+30:["$","link","21",{"rel":"apple-touch-icon","href":"/stellas-demo/en/apple-touch-icon.png"}]
+31:["$","$L37","22",{}]
 10:300
-31:true
+36:null
+34:true
 10:C
-30:0
+33:0
 17:"$undefined"
 15:"$undefined"
 12:"$undefined"
 f:"$undefined"
-2f:"$undefined"
-20:"$undefined"
+32:"$undefined"
+22:"$undefined"

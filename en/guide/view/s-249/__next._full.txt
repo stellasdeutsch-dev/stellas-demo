@@ -1,6 +1,6 @@
 1:"$Sreact.fragment"
 2:"/stellas-demo/en/_next/static/chunks/092e1s40qh5wb.js"
-3:"/stellas-demo/en/_next/static/chunks/0qyrt3k3lc37q.js"
+3:"/stellas-demo/en/_next/static/chunks/2yde96ua88x1g.js"
 4:"/stellas-demo/en/_next/static/chunks/0nt-bliao0qqa.js"
 5:"/stellas-demo/en/_next/static/chunks/42z1qy6sgwff-.js"
 6:I[32818,["$2","$3","$4","$5"],"TimeTracker"]
@@ -21,21 +21,341 @@ e:I[45844,["$2","$3","$4","$5"],"SiteSearch"]
 1e:"/stellas-demo/en/_next/static/chunks/2jng3-8iq9ftp.js"
 1f:I[63491,["$2","$3","$4","$5","$1e"],"default"]
 :HL["/stellas-demo/en/_next/static/chunks/1-g1bichyt2uf.css","style"]
-:HL["/stellas-demo/en/_next/static/chunks/03acn5kbx3blz.css","style"]
+:HL["/stellas-demo/en/_next/static/chunks/1tr4hlksj7aod.css","style"]
 :HC["/",""]
 10:X
 13:[["children",{"s":"__PAGE__","h":512,"d":{"r":["$","$1","c",{"children":["$L14",[["$","script","script-0",{"src":"/stellas-demo/en/_next/static/chunks/0ze9xb2t81h2h.js","async":true,"nonce":"$undefined"}],["$","script","script-1",{"src":"/stellas-demo/en/_next/static/chunks/3umu__pzp3e0y.js","async":true,"nonce":"$undefined"}],["$","script","script-2",{"src":"/stellas-demo/en/_next/static/chunks/2zx9it8hm3949.js","async":true,"nonce":"$undefined"}]],["$","$L15",null,{"children":["$","$16",null,{"name":"Next.MetadataOutlet","children":"$@17"}]}]]}],"p":false,"v":null}}]]
 12:[["children",{"s":{"n":"id","t":"d","k":"s-249","s":[]},"h":512,"d":{"r":["$","$1","c",{"children":[null,["$","$L8",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$Lb",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":"$10"},"c":"$Q13"}]]
 11:[["children",{"s":"view","h":512,"d":{"r":["$","$1","c",{"children":[null,["$","$L8",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$Lb",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":"$10"},"c":"$Q12"}]]
 f:[["children",{"s":"guide","h":512,"d":{"r":["$","$1","c",{"children":[null,["$","$L8",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$Lb",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":"$10"},"c":"$Q11"}]]
-0:{"P":null,"c":["","guide","view","s-249",""],"q":"","i":false,"t":{"t":{"s":"","h":528,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/stellas-demo/en/_next/static/chunks/1-g1bichyt2uf.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","link","1",{"rel":"stylesheet","href":"/stellas-demo/en/_next/static/chunks/03acn5kbx3blz.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","script","script-0",{"src":"/stellas-demo/en/_next/static/chunks/092e1s40qh5wb.js","async":true,"nonce":"$undefined"}],["$","script","script-1",{"src":"/stellas-demo/en/_next/static/chunks/0qyrt3k3lc37q.js","async":true,"nonce":"$undefined"}],["$","script","script-2",{"src":"/stellas-demo/en/_next/static/chunks/0nt-bliao0qqa.js","async":true,"nonce":"$undefined"}],["$","script","script-3",{"src":"/stellas-demo/en/_next/static/chunks/42z1qy6sgwff-.js","async":true,"nonce":"$undefined"}]],["$","html",null,{"lang":"en","data-brand":"stellas","children":["$","body",null,{"children":[["$","$L6",null,{}],["$","$L7",null,{"children":["$","$L8",null,{"parallelRouterKey":"children","error":"$a","errorStyles":[],"errorScripts":[["$","script","script-0",{"src":"/stellas-demo/en/_next/static/chunks/3zs1iga1tih_5.js","async":true,"nonce":"$undefined"}]],"template":["$","$Lb",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[["$","div",null,{"className":"relative flex min-h-dvh flex-col items-center justify-center gap-16 px-16 py-24","children":[["$","div",null,{"aria-hidden":true,"className":"fixed inset-0 -z-10 bg-(image:--gradient-app)"}],["$","main",null,{"className":"flex w-full max-w-(--grid-narrow) flex-col gap-16","children":[["$","div",null,{"className":"flex flex-wrap items-center justify-between gap-12","children":[["$","span",null,{"className":"flex items-center gap-12","children":[["$","span",null,{"aria-hidden":true,"className":"flex size-[30px] shrink-0 items-center justify-center rounded-sm bg-accent text-small-strong text-on-accent","children":"S"}],["$","span",null,{"className":"text-body-strong","children":"Stellas"}]]}],null,["$","$Lc",null,{}]]}],["$","section",null,{"className":"flex min-w-0 flex-col gap-12 rounded-lg p-20 md:p-24 bg-surface shadow-[inset_0_0_0_1px_var(--border-card)]","children":[["$","div",null,{"className":"flex flex-col gap-8","children":["$undefined",["$","h1",null,{"className":"text-h1","children":"This page doesn't exist"}],false,["$","p",null,{"className":"card-description text-body text-secondary","children":"The link may be out of date."}]]}],["$","$Ld",null,{"href":"/plan","className":"inline-flex h-[46px] items-center justify-center gap-8 rounded-button text-center text-body-strong transition-[color,background-color,scale] active:scale-[0.97] btn-primary bg-accent px-20 text-on-accent hover:bg-accent-hover w-full","children":["$undefined","Go to plan"]}]]}]]}]]}],[]],"forbidden":"$undefined","unauthorized":"$undefined"}]}],["$","$Le",null,{}]]}]}]]}],"p":false,"v":null},"c":"$Qf"},"h":{"r":["$","$1","h",{"children":[null,["$","$L19",null,{"children":"$L1a"}],["$","$L1c",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$16",null,{"name":"Next.Metadata","children":"$L1d"}]}],null]}],null]}],"p":false,"v":null}},"m":"$undefined","G":["$1f",[["$","link","0",{"rel":"stylesheet","href":"/stellas-demo/en/_next/static/chunks/1-g1bichyt2uf.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","link","1",{"rel":"stylesheet","href":"/stellas-demo/en/_next/static/chunks/03acn5kbx3blz.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]]],"S":true,"r":"$undefined","s":"$undefined","a":"$undefined","l":"$undefined","p":"$undefined","d":"$undefined","b":"wVJhSi5Di4kosqU4i5sw4"}
+0:{"P":null,"c":["","guide","view","s-249",""],"q":"","i":false,"t":{"t":{"s":"","h":528,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/stellas-demo/en/_next/static/chunks/1-g1bichyt2uf.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","link","1",{"rel":"stylesheet","href":"/stellas-demo/en/_next/static/chunks/1tr4hlksj7aod.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","script","script-0",{"src":"/stellas-demo/en/_next/static/chunks/092e1s40qh5wb.js","async":true,"nonce":"$undefined"}],["$","script","script-1",{"src":"/stellas-demo/en/_next/static/chunks/2yde96ua88x1g.js","async":true,"nonce":"$undefined"}],["$","script","script-2",{"src":"/stellas-demo/en/_next/static/chunks/0nt-bliao0qqa.js","async":true,"nonce":"$undefined"}],["$","script","script-3",{"src":"/stellas-demo/en/_next/static/chunks/42z1qy6sgwff-.js","async":true,"nonce":"$undefined"}]],["$","html",null,{"lang":"en","data-brand":"stellas","children":["$","body",null,{"children":[["$","$L6",null,{}],["$","$L7",null,{"children":["$","$L8",null,{"parallelRouterKey":"children","error":"$a","errorStyles":[],"errorScripts":[["$","script","script-0",{"src":"/stellas-demo/en/_next/static/chunks/3zs1iga1tih_5.js","async":true,"nonce":"$undefined"}]],"template":["$","$Lb",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[["$","div",null,{"className":"relative flex min-h-dvh flex-col items-center justify-center gap-16 px-16 py-24","children":[["$","div",null,{"aria-hidden":true,"className":"fixed inset-0 -z-10 bg-(image:--gradient-app)"}],["$","main",null,{"className":"flex w-full max-w-(--grid-narrow) flex-col gap-16","children":[["$","div",null,{"className":"flex flex-wrap items-center justify-between gap-12","children":[["$","span",null,{"className":"flex items-center gap-12","children":[["$","span",null,{"aria-hidden":true,"className":"flex size-[30px] shrink-0 items-center justify-center rounded-sm bg-accent text-small-strong text-on-accent","children":"S"}],["$","span",null,{"className":"text-body-strong","children":"Stellas"}]]}],null,["$","$Lc",null,{}]]}],["$","section",null,{"className":"flex min-w-0 flex-col gap-12 rounded-lg p-20 md:p-24 bg-surface shadow-[inset_0_0_0_1px_var(--border-card)]","children":[["$","div",null,{"className":"flex flex-col gap-8","children":["$undefined",["$","h1",null,{"className":"text-h1","children":"This page doesn't exist"}],false,["$","p",null,{"className":"card-description text-body text-secondary","children":"The link may be out of date."}]]}],["$","$Ld",null,{"href":"/plan","className":"inline-flex h-[46px] items-center justify-center gap-8 rounded-button text-center text-body-strong transition-[color,background-color,scale] active:scale-[0.97] btn-primary bg-accent px-20 text-on-accent hover:bg-accent-hover w-full","children":["$undefined","Go to plan"]}]]}]]}]]}],[]],"forbidden":"$undefined","unauthorized":"$undefined"}]}],["$","$Le",null,{}]]}]}]]}],"p":false,"v":null},"c":"$Qf"},"h":{"r":["$","$1","h",{"children":[null,["$","$L19",null,{"children":"$L1a"}],["$","$L1c",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$16",null,{"name":"Next.Metadata","children":"$L1d"}]}],null]}],null]}],"p":false,"v":null}},"m":"$undefined","G":["$1f",[["$","link","0",{"rel":"stylesheet","href":"/stellas-demo/en/_next/static/chunks/1-g1bichyt2uf.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","link","1",{"rel":"stylesheet","href":"/stellas-demo/en/_next/static/chunks/1tr4hlksj7aod.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]]],"S":true,"r":"$undefined","s":"$undefined","a":"$undefined","l":"$undefined","p":"$undefined","d":"$undefined","b":"cL4Fgd9qwJaHwD63WqEA8"}
 20:"/stellas-demo/en/_next/static/chunks/0ze9xb2t81h2h.js"
 21:"/stellas-demo/en/_next/static/chunks/3umu__pzp3e0y.js"
 22:"/stellas-demo/en/_next/static/chunks/2zx9it8hm3949.js"
 23:I[343,["$2","$3","$4","$5","$20","$21","$22"],"GuideView"]
 10:C
-14:["$","$L23",null,{"id":"s-249","guide":{"title":"Transportation and the city","kind":"lexicon","level":"A1","meta":"Situation, practice in a Gemini chat","materials":[{"label":"Open the situation in a Gemini chat (in Russian)","url":"https://gemini.google.com/share/d0f500d1ede3"}]},"next":"$undefined"}]
+24:T213d,<p>Bike, car, tram or your own two feet: how you get around says a lot about your day, and Germans love to discuss it. This lesson gives you the words for vehicles and places in town, so you can explain how you get to work and why the car stays at home.</p>
+<h2>Words you need</h2>
+<h3>Getting around</h3>
+<div class="guide-table" tabindex="0" role="region" aria-label="Table"><table>
+<thead>
+<tr>
+<th>German</th>
+<th>English</th>
+</tr>
+</thead>
+<tbody><tr>
+<td lang="de">das Fahrrad, -räder</td>
+<td>bicycle</td>
+</tr>
+<tr>
+<td lang="de">das Auto, -s</td>
+<td>car</td>
+</tr>
+<tr>
+<td lang="de">das Taxi, -s</td>
+<td>taxi</td>
+</tr>
+<tr>
+<td lang="de">der Roller, -</td>
+<td>scooter</td>
+</tr>
+<tr>
+<td lang="de">das Motorrad, -räder</td>
+<td>motorcycle</td>
+</tr>
+<tr>
+<td lang="de">das Schiff, -e</td>
+<td>ship, boat</td>
+</tr>
+<tr>
+<td lang="de">der Helm, -e</td>
+<td>helmet</td>
+</tr>
+<tr>
+<td lang="de">zu Fuß</td>
+<td>on foot</td>
+</tr>
+<tr>
+<td lang="de">schnell</td>
+<td>fast</td>
+</tr>
+<tr>
+<td lang="de">langsam</td>
+<td>slow</td>
+</tr>
+<tr>
+<td lang="de">bequem</td>
+<td>comfortable</td>
+</tr>
+</tbody></table></div>
+<h3>In the city</h3>
+<div class="guide-table" tabindex="0" role="region" aria-label="Table"><table>
+<thead>
+<tr>
+<th>German</th>
+<th>English</th>
+</tr>
+</thead>
+<tbody><tr>
+<td lang="de">die Stadt, Städte</td>
+<td>city, town</td>
+</tr>
+<tr>
+<td lang="de">das Zentrum, Zentren</td>
+<td>center, downtown</td>
+</tr>
+<tr>
+<td lang="de">das Dorf, Dörfer</td>
+<td>village</td>
+</tr>
+<tr>
+<td lang="de">der Radweg, -e</td>
+<td>bike lane</td>
+</tr>
+<tr>
+<td lang="de">der Parkplatz, -plätze</td>
+<td>parking space, parking lot</td>
+</tr>
+<tr>
+<td lang="de">die Tankstelle, -n</td>
+<td>gas station</td>
+</tr>
+<tr>
+<td lang="de">der Flughafen, -häfen</td>
+<td>airport</td>
+</tr>
+<tr>
+<td lang="de">der Stau, -s</td>
+<td>traffic jam</td>
+</tr>
+<tr>
+<td lang="de">der Verkehr (sg.)</td>
+<td>traffic</td>
+</tr>
+<tr>
+<td lang="de">laut</td>
+<td>loud, noisy</td>
+</tr>
+<tr>
+<td lang="de">parken</td>
+<td>to park</td>
+</tr>
+</tbody></table></div>
+<h2>What you say</h2>
+<div class="guide-table" tabindex="0" role="region" aria-label="Table"><table>
+<thead>
+<tr>
+<th>German</th>
+<th>English</th>
+</tr>
+</thead>
+<tbody><tr>
+<td lang="de">Ich fahre mit dem Fahrrad zur Arbeit.</td>
+<td>I go to work by bike.</td>
+</tr>
+<tr>
+<td lang="de">Ich gehe immer zu Fuß.</td>
+<td>I always walk.</td>
+</tr>
+<tr>
+<td lang="de">Der Weg dauert zwanzig Minuten.</td>
+<td>The trip takes twenty minutes.</td>
+</tr>
+<tr>
+<td lang="de">Ich habe kein Auto.</td>
+<td>I don&#39;t have a car.</td>
+</tr>
+<tr>
+<td lang="de">Wo kann ich hier parken?</td>
+<td>Where can I park here?</td>
+</tr>
+<tr>
+<td lang="de">Wo kann ich ein Fahrrad leihen?</td>
+<td>Where can I rent a bike?</td>
+</tr>
+<tr>
+<td lang="de">Ich wohne im Zentrum.</td>
+<td>I live downtown.</td>
+</tr>
+<tr>
+<td lang="de">Die Stadt ist schön, aber laut.</td>
+<td>The city is beautiful but noisy.</td>
+</tr>
+<tr>
+<td lang="de">Wie kommst du zur Schule?</td>
+<td>How do you get to school?</td>
+</tr>
+</tbody></table></div>
+<h2>What you hear</h2>
+<div class="guide-table" tabindex="0" role="region" aria-label="Table"><table>
+<thead>
+<tr>
+<th>German</th>
+<th>English</th>
+</tr>
+</thead>
+<tbody><tr>
+<td lang="de">Fahren Sie mit dem Auto oder mit dem Bus?</td>
+<td>Do you go by car or by bus?</td>
+</tr>
+<tr>
+<td lang="de">Wie lange brauchst du?</td>
+<td>How long does it take you?</td>
+</tr>
+<tr>
+<td lang="de">Hier können Sie nicht parken.</td>
+<td>You can&#39;t park here.</td>
+</tr>
+<tr>
+<td lang="de">Das Parkhaus ist voll.</td>
+<td>The parking garage is full.</td>
+</tr>
+<tr>
+<td lang="de">Ich stehe im Stau!</td>
+<td>I&#39;m stuck in traffic!</td>
+</tr>
+<tr>
+<td lang="de">Achtung, das ist der Radweg!</td>
+<td>Watch out, that&#39;s the bike lane!</td>
+</tr>
+<tr>
+<td lang="de">Mit dem Rad bist du schneller.</td>
+<td>You&#39;re faster by bike.</td>
+</tr>
+</tbody></table></div>
+<h2>Dialogue</h2>
+<div class="guide-table" tabindex="0" role="region" aria-label="Table"><table>
+<thead>
+<tr>
+<th>German</th>
+<th>English</th>
+</tr>
+</thead>
+<tbody><tr>
+<td lang="de"><strong>Jonas:</strong> Guten Morgen, Sofia! Wie kommst du zur Arbeit?</td>
+<td>Good morning, Sofia! How do you get to work?</td>
+</tr>
+<tr>
+<td lang="de"><strong>Sofia:</strong> Mit dem Auto. Aber heute war viel Stau.</td>
+<td>By car. But there was a lot of traffic today.</td>
+</tr>
+<tr>
+<td lang="de"><strong>Jonas:</strong> Wie lange brauchst du normalerweise?</td>
+<td>How long does it normally take you?</td>
+</tr>
+<tr>
+<td lang="de"><strong>Sofia:</strong> Vierzig Minuten. Und dann suche ich noch einen Parkplatz.</td>
+<td>Forty minutes. And then I still have to look for a parking space.</td>
+</tr>
+<tr>
+<td lang="de"><strong>Jonas:</strong> Das ist lang! Ich fahre mit dem Fahrrad. Ich brauche nur zwanzig.</td>
+<td>That&#39;s long! I go by bike. It only takes me twenty.</td>
+</tr>
+<tr>
+<td lang="de"><strong>Sofia:</strong> Ist das nicht gefährlich?</td>
+<td>Isn&#39;t that dangerous?</td>
+</tr>
+<tr>
+<td lang="de"><strong>Jonas:</strong> Nein, es gibt einen Radweg, und ich habe einen Helm.</td>
+<td>No, there&#39;s a bike lane, and I have a helmet.</td>
+</tr>
+<tr>
+<td lang="de"><strong>Sofia:</strong> Und im Winter?</td>
+<td>And in winter?</td>
+</tr>
+<tr>
+<td lang="de"><strong>Jonas:</strong> Im Winter nehme ich die Straßenbahn. Die ist warm und bequem.</td>
+<td>In winter I take the tram. It&#39;s warm and comfortable.</td>
+</tr>
+<tr>
+<td lang="de"><strong>Sofia:</strong> Ich habe kein Fahrrad.</td>
+<td>I don&#39;t have a bike.</td>
+</tr>
+<tr>
+<td lang="de"><strong>Jonas:</strong> Du kannst eins leihen. Am Bahnhof gibt es viele.</td>
+<td>You can rent one. There are lots at the station.</td>
+</tr>
+<tr>
+<td lang="de"><strong>Sofia:</strong> Gute Idee. Fahren wir morgen zusammen?</td>
+<td>Good idea. Shall we ride together tomorrow?</td>
+</tr>
+<tr>
+<td lang="de"><strong>Jonas:</strong> Ja, gern! Um acht Uhr am Park?</td>
+<td>Yes, sure! At eight by the park?</td>
+</tr>
+</tbody></table></div>
+<h2>Good to know</h2>
+<ul>
+<li><strong>The bike lane is a real lane.</strong> It is often right next to the sidewalk, sometimes in a different color. Stand on it with a map and you will hear a bell.</li>
+<li><strong>Cars and Umweltzone:</strong> some German cities have a zone where cars need a green sticker, the <strong>Umweltplakette</strong>. Check this before you drive downtown.</li>
+<li><strong>P+R</strong> means Park and Ride. You leave the car outside the center and take the train from there.</li>
+<li><strong>Fahren or gehen?</strong> With wheels, German uses <strong>fahren</strong>. <strong>Gehen</strong> is on foot. “Ich gehe nach Berlin” sounds like a very long hike.</li>
+</ul>
+<h2>Grammar: mit dem, mit der</h2>
+<p>To say what you travel by, use <strong>mit</strong>. After mit, der and das become <strong>dem</strong>, and die becomes <strong>der</strong>. On foot you need no mit at all.</p>
+<div class="guide-table" tabindex="0" role="region" aria-label="Table"><table>
+<thead>
+<tr>
+<th>Vehicle</th>
+<th>By ...</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>der Bus</td>
+<td><strong>mit dem</strong> Bus</td>
+</tr>
+<tr>
+<td>das Auto</td>
+<td><strong>mit dem</strong> Auto</td>
+</tr>
+<tr>
+<td>die Straßenbahn</td>
+<td><strong>mit der</strong> Straßenbahn</td>
+</tr>
+<tr>
+<td>your own feet</td>
+<td><strong>zu</strong> Fuß</td>
+</tr>
+</tbody></table></div>
+<p>For to work and to school, learn the whole chunk: <strong>zur Arbeit</strong>, <strong>zur Schule</strong>. For home it is <strong>nach Hause</strong>.</p>
+<h2>Practice</h2>
+<p><strong>mit dem, mit der or zu?</strong></p>
+<ol>
+<li>Ich fahre ___ Fahrrad.</li>
+<li>Wir fahren ___ U-Bahn.</li>
+<li>Sie geht ___ Fuß.</li>
+<li>Er fährt ___ Taxi zum Flughafen.</li>
+</ol>
+<p><strong>fahren or gehen?</strong> Write the right form.</p>
+<ol start="5">
+<li>Ich ___ mit dem Zug nach Wien.</li>
+<li>Wir ___ zu Fuß ins Zentrum.</li>
+<li>Mein Bruder ___ mit dem Motorrad.</li>
+</ol>
+<p><strong>Say it in German:</strong></p>
+<ol start="8">
+<li>I don&#39;t have a car.</li>
+<li>Where can I park here?</li>
+<li>I live downtown.</li>
+<li>How long does it take you? (to a friend)</li>
+</ol>
+<h2>Answers</h2><details><summary>Show answers</summary>
+<ol>
+<li>mit dem</li>
+<li>mit der</li>
+<li>zu</li>
+<li>mit dem</li>
+<li>fahre</li>
+<li>gehen</li>
+<li>fährt</li>
+<li>Ich habe kein Auto.</li>
+<li>Wo kann ich hier parken?</li>
+<li>Ich wohne im Zentrum.</li>
+<li>Wie lange brauchst du?</li>
+</ol>
+</details>14:["$","$L23",null,{"id":"s-249","guide":{"title":"Transportation and the city","kind":"lexicon","level":"A1","meta":"Lesson","html":"$24","materials":[]},"next":{"title":"Nature, hobbies, and free time","href":"/guide/view/s-250"}}]
 1a:[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1, viewport-fit=cover"}]]
-24:I[5634,["$2","$3","$4","$5"],"IconMark"]
+25:I[5634,["$2","$3","$4","$5"],"IconMark"]
 17:null
-1d:[["$","title","0",{"children":"Transportation and the city, A1 · Stellas"}],["$","meta","1",{"name":"description","content":"Transportation and the city: a level A1 topic explained with examples and a quiz. German for English speakers."}],["$","meta","2",{"name":"robots","content":"noindex, nofollow"}],["$","link","3",{"rel":"canonical","href":"https://stellasdeutsch-dev.github.io/stellas-demo/en/guide/view/s-249/"}],["$","link","4",{"rel":"alternate","hrefLang":"ru","href":"https://stellasdeutsch-dev.github.io/stellas-demo/guide/view/s-249/"}],["$","link","5",{"rel":"alternate","hrefLang":"en","href":"https://stellasdeutsch-dev.github.io/stellas-demo/en/guide/view/s-249/"}],["$","meta","6",{"property":"og:title","content":"Transportation and the city, A1 · Stellas"}],["$","meta","7",{"property":"og:description","content":"Transportation and the city: a level A1 topic explained with examples and a quiz. German for English speakers."}],["$","meta","8",{"property":"og:url","content":"https://stellasdeutsch-dev.github.io/stellas-demo/en/guide/view/s-249/"}],["$","meta","9",{"property":"og:image","content":"https://stellasdeutsch-dev.github.io/stellas-demo/en/og.png"}],["$","meta","10",{"property":"og:image:width","content":"1200"}],["$","meta","11",{"property":"og:image:height","content":"630"}],["$","meta","12",{"property":"og:image:alt","content":"Stellas"}],["$","meta","13",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","14",{"name":"twitter:title","content":"Transportation and the city, A1 · Stellas"}],["$","meta","15",{"name":"twitter:description","content":"Transportation and the city: a level A1 topic explained with examples and a quiz. German for English speakers."}],["$","meta","16",{"name":"twitter:image","content":"https://stellasdeutsch-dev.github.io/stellas-demo/en/og.png"}],["$","meta","17",{"name":"twitter:image:alt","content":"Stellas"}],["$","meta","18",{"name":"twitter:image:width","content":"1200"}],["$","meta","19",{"name":"twitter:image:height","content":"630"}],["$","link","20",{"rel":"icon","href":"/stellas-demo/en/icon.svg"}],["$","link","21",{"rel":"apple-touch-icon","href":"/stellas-demo/en/apple-touch-icon.png"}],["$","$L24","22",{}]]
+1d:[["$","title","0",{"children":"Transportation and the city, A1 · Stellas"}],["$","meta","1",{"name":"description","content":"Transportation and the city: a level A1 topic explained with examples and a quiz. German for English speakers."}],["$","meta","2",{"name":"robots","content":"noindex, nofollow"}],["$","link","3",{"rel":"canonical","href":"https://stellasdeutsch-dev.github.io/stellas-demo/en/guide/view/s-249/"}],["$","link","4",{"rel":"alternate","hrefLang":"ru","href":"https://stellasdeutsch-dev.github.io/stellas-demo/guide/view/s-249/"}],["$","link","5",{"rel":"alternate","hrefLang":"en","href":"https://stellasdeutsch-dev.github.io/stellas-demo/en/guide/view/s-249/"}],["$","meta","6",{"property":"og:title","content":"Transportation and the city, A1 · Stellas"}],["$","meta","7",{"property":"og:description","content":"Transportation and the city: a level A1 topic explained with examples and a quiz. German for English speakers."}],["$","meta","8",{"property":"og:url","content":"https://stellasdeutsch-dev.github.io/stellas-demo/en/guide/view/s-249/"}],["$","meta","9",{"property":"og:image","content":"https://stellasdeutsch-dev.github.io/stellas-demo/en/og.png"}],["$","meta","10",{"property":"og:image:width","content":"1200"}],["$","meta","11",{"property":"og:image:height","content":"630"}],["$","meta","12",{"property":"og:image:alt","content":"Stellas"}],["$","meta","13",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","14",{"name":"twitter:title","content":"Transportation and the city, A1 · Stellas"}],["$","meta","15",{"name":"twitter:description","content":"Transportation and the city: a level A1 topic explained with examples and a quiz. German for English speakers."}],["$","meta","16",{"name":"twitter:image","content":"https://stellasdeutsch-dev.github.io/stellas-demo/en/og.png"}],["$","meta","17",{"name":"twitter:image:alt","content":"Stellas"}],["$","meta","18",{"name":"twitter:image:width","content":"1200"}],["$","meta","19",{"name":"twitter:image:height","content":"630"}],["$","link","20",{"rel":"icon","href":"/stellas-demo/en/icon.svg"}],["$","link","21",{"rel":"apple-touch-icon","href":"/stellas-demo/en/apple-touch-icon.png"}],["$","$L25","22",{}]]

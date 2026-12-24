@@ -1,6 +1,6 @@
 1:"$Sreact.fragment"
 2:"/stellas-demo/en/_next/static/chunks/092e1s40qh5wb.js"
-3:"/stellas-demo/en/_next/static/chunks/0qyrt3k3lc37q.js"
+3:"/stellas-demo/en/_next/static/chunks/2yde96ua88x1g.js"
 4:"/stellas-demo/en/_next/static/chunks/0nt-bliao0qqa.js"
 5:"/stellas-demo/en/_next/static/chunks/42z1qy6sgwff-.js"
 6:I[32818,["$2","$3","$4","$5"],"TimeTracker"]
@@ -16,41 +16,374 @@ e:I[45844,["$2","$3","$4","$5"],"SiteSearch"]
 1a:"/stellas-demo/en/_next/static/chunks/3umu__pzp3e0y.js"
 1b:"/stellas-demo/en/_next/static/chunks/2zx9it8hm3949.js"
 1c:I[343,["$2","$3","$4","$5","$19","$1a","$1b"],"GuideView"]
-1d:I[26441,["$2","$3","$4","$5"],"OutletBoundary"]
-1e:"$Sreact.suspense"
-21:"ViewportBoundary"
-22:I[26441,["$2","$3","$4","$5"],"$21"]
-23:"MetadataBoundary"
+23:"ViewportBoundary"
 24:I[26441,["$2","$3","$4","$5"],"$23"]
+25:"MetadataBoundary"
+26:I[26441,["$2","$3","$4","$5"],"$25"]
+27:"$Sreact.suspense"
 :HL["/stellas-demo/en/_next/static/chunks/1-g1bichyt2uf.css","style"]
-:HL["/stellas-demo/en/_next/static/chunks/03acn5kbx3blz.css","style"]
+:HL["/stellas-demo/en/_next/static/chunks/1tr4hlksj7aod.css","style"]
 10:X
 13:X
 13:C
-18:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[["$","$L1c",null,{"id":"s-233","guide":{"title":"Returning an item","kind":"lexicon","level":"A1","meta":"Situation, practice in a Gemini chat","materials":[{"label":"Open the situation in a Gemini chat (in Russian)","url":"https://gemini.google.com/share/9771def7dcf7"}]}}],[["$","script","script-0",{"src":"/stellas-demo/en/_next/static/chunks/0ze9xb2t81h2h.js","async":true}],["$","script","script-1",{"src":"/stellas-demo/en/_next/static/chunks/3umu__pzp3e0y.js","async":true}],["$","script","script-2",{"src":"/stellas-demo/en/_next/static/chunks/2zx9it8hm3949.js","async":true}]],["$","$L1d",null,{"children":["$","$1e",null,{"name":"Next.MetadataOutlet","children":"$@1f"}]}]]}],"p":"$@20","v":null,"s":"$10"}}]]
+1d:T237a,<p>The toaster looked great in the store. At home it makes no toast. Now you are standing at the service desk with a box, a receipt and a beating heart. Relax: you need one sentence about the problem and one about what you want.</p>
+<h2>Words you need</h2>
+<h3>At the service desk</h3>
+<div class="guide-table" tabindex="0" role="region" aria-label="Table"><table>
+<thead>
+<tr>
+<th>German</th>
+<th>English</th>
+</tr>
+</thead>
+<tbody><tr>
+<td lang="de">der Kundenservice (sg.)</td>
+<td>customer service</td>
+</tr>
+<tr>
+<td lang="de">der Kassenbon, -s</td>
+<td>receipt</td>
+</tr>
+<tr>
+<td lang="de">die Verpackung, -en</td>
+<td>packaging</td>
+</tr>
+<tr>
+<td lang="de">das Gerät, -e</td>
+<td>device, appliance</td>
+</tr>
+<tr>
+<td lang="de">das Geld (sg.)</td>
+<td>money</td>
+</tr>
+<tr>
+<td lang="de">der Gutschein, -e</td>
+<td>voucher, store credit</td>
+</tr>
+<tr>
+<td lang="de">die Garantie, -n</td>
+<td>warranty</td>
+</tr>
+<tr>
+<td lang="de">der Grund, Gründe</td>
+<td>reason</td>
+</tr>
+<tr>
+<td lang="de">die Ware, -n</td>
+<td>goods</td>
+</tr>
+<tr>
+<td lang="de">der Fehler, -</td>
+<td>defect, mistake</td>
+</tr>
+</tbody></table></div>
+<h3>The problem</h3>
+<div class="guide-table" tabindex="0" role="region" aria-label="Table"><table>
+<thead>
+<tr>
+<th>German</th>
+<th>English</th>
+</tr>
+</thead>
+<tbody><tr>
+<td lang="de">kaputt</td>
+<td>broken</td>
+</tr>
+<tr>
+<td lang="de">neu</td>
+<td>new</td>
+</tr>
+<tr>
+<td lang="de">falsch</td>
+<td>wrong</td>
+</tr>
+<tr>
+<td lang="de">zu groß</td>
+<td>too big</td>
+</tr>
+<tr>
+<td lang="de">zu klein</td>
+<td>too small</td>
+</tr>
+<tr>
+<td lang="de">der Fleck, -en</td>
+<td>stain</td>
+</tr>
+<tr>
+<td lang="de">das Loch, Löcher</td>
+<td>hole</td>
+</tr>
+<tr>
+<td lang="de">funktionieren</td>
+<td>to work, to function</td>
+</tr>
+<tr>
+<td lang="de">fehlen</td>
+<td>to be missing</td>
+</tr>
+<tr>
+<td lang="de">zurückgeben</td>
+<td>to return</td>
+</tr>
+<tr>
+<td lang="de">umtauschen</td>
+<td>to exchange</td>
+</tr>
+</tbody></table></div>
+<h2>What you say</h2>
+<div class="guide-table" tabindex="0" role="region" aria-label="Table"><table>
+<thead>
+<tr>
+<th>German</th>
+<th>English</th>
+</tr>
+</thead>
+<tbody><tr>
+<td lang="de">Ich möchte das zurückgeben.</td>
+<td>I&#39;d like to return this.</td>
+</tr>
+<tr>
+<td lang="de">Ich möchte die Lampe umtauschen.</td>
+<td>I&#39;d like to exchange the lamp.</td>
+</tr>
+<tr>
+<td lang="de">Der Toaster funktioniert nicht.</td>
+<td>The toaster doesn&#39;t work.</td>
+</tr>
+<tr>
+<td lang="de">Das Hemd hat ein Loch.</td>
+<td>The shirt has a hole.</td>
+</tr>
+<tr>
+<td lang="de">Hier fehlt ein Teil.</td>
+<td>There&#39;s a part missing here.</td>
+</tr>
+<tr>
+<td lang="de">Hier ist der Kassenbon.</td>
+<td>Here is the receipt.</td>
+</tr>
+<tr>
+<td lang="de">Ich habe keinen Kassenbon.</td>
+<td>I don&#39;t have a receipt.</td>
+</tr>
+<tr>
+<td lang="de">Kann ich mein Geld zurückbekommen?</td>
+<td>Can I get my money back?</td>
+</tr>
+<tr>
+<td lang="de">Ich möchte lieber ein neues Gerät.</td>
+<td>I&#39;d rather have a new one.</td>
+</tr>
+</tbody></table></div>
+<h2>What you hear</h2>
+<div class="guide-table" tabindex="0" role="region" aria-label="Table"><table>
+<thead>
+<tr>
+<th>German</th>
+<th>English</th>
+</tr>
+</thead>
+<tbody><tr>
+<td lang="de">Was ist das Problem?</td>
+<td>What&#39;s the problem?</td>
+</tr>
+<tr>
+<td lang="de">Haben Sie den Kassenbon dabei?</td>
+<td>Do you have the receipt with you?</td>
+</tr>
+<tr>
+<td lang="de">Möchten Sie Ihr Geld zurück?</td>
+<td>Would you like your money back?</td>
+</tr>
+<tr>
+<td lang="de">Möchten Sie einen Gutschein?</td>
+<td>Would you like a voucher?</td>
+</tr>
+<tr>
+<td lang="de">Haben Sie die Verpackung noch?</td>
+<td>Do you still have the packaging?</td>
+</tr>
+<tr>
+<td lang="de">Ich muss kurz fragen.</td>
+<td>I have to ask someone quickly.</td>
+</tr>
+<tr>
+<td lang="de">Umtausch ist leider nicht möglich.</td>
+<td>Unfortunately, an exchange isn&#39;t possible.</td>
+</tr>
+<tr>
+<td lang="de">Unterschreiben Sie bitte hier.</td>
+<td>Please sign here.</td>
+</tr>
+</tbody></table></div>
+<h2>Dialogue</h2>
+<div class="guide-table" tabindex="0" role="region" aria-label="Table"><table>
+<thead>
+<tr>
+<th>German</th>
+<th>English</th>
+</tr>
+</thead>
+<tbody><tr>
+<td lang="de"><strong>Mitarbeiter:</strong> Guten Tag, was kann ich für Sie tun?</td>
+<td>Hello, what can I do for you?</td>
+</tr>
+<tr>
+<td lang="de"><strong>Grace:</strong> Guten Tag. Ich möchte diesen Toaster umtauschen.</td>
+<td>Hello. I&#39;d like to exchange this toaster.</td>
+</tr>
+<tr>
+<td lang="de"><strong>Mitarbeiter:</strong> Was ist das Problem?</td>
+<td>What&#39;s the problem?</td>
+</tr>
+<tr>
+<td lang="de"><strong>Grace:</strong> Er funktioniert nicht. Er wird nicht warm.</td>
+<td>It doesn&#39;t work. It doesn&#39;t get warm.</td>
+</tr>
+<tr>
+<td lang="de"><strong>Mitarbeiter:</strong> Haben Sie den Kassenbon dabei?</td>
+<td>Do you have the receipt with you?</td>
+</tr>
+<tr>
+<td lang="de"><strong>Grace:</strong> Ja, hier, bitte.</td>
+<td>Yes, here you are.</td>
+</tr>
+<tr>
+<td lang="de"><strong>Mitarbeiter:</strong> Danke. Und die Verpackung?</td>
+<td>Thank you. And the packaging?</td>
+</tr>
+<tr>
+<td lang="de"><strong>Grace:</strong> Die ist auch hier.</td>
+<td>That&#39;s here too.</td>
+</tr>
+<tr>
+<td lang="de"><strong>Mitarbeiter:</strong> Sehr gut. Möchten Sie Ihr Geld zurück?</td>
+<td>Very good. Would you like your money back?</td>
+</tr>
+<tr>
+<td lang="de"><strong>Grace:</strong> Nein, ich möchte lieber einen neuen Toaster.</td>
+<td>No, I&#39;d rather have a new toaster.</td>
+</tr>
+<tr>
+<td lang="de"><strong>Mitarbeiter:</strong> Einen Moment, bitte. Ja, wir haben noch zwei.</td>
+<td>One moment, please. Yes, we still have two.</td>
+</tr>
+<tr>
+<td lang="de"><strong>Grace:</strong> Super! Kann ich ihn hier testen?</td>
+<td>Great! Can I test it here?</td>
+</tr>
+<tr>
+<td lang="de"><strong>Mitarbeiter:</strong> Natürlich. Haben Sie Brot dabei?</td>
+<td>Of course. Do you have any bread with you?</td>
+</tr>
+<tr>
+<td lang="de"><strong>Grace:</strong> Leider nein.</td>
+<td>Unfortunately not.</td>
+</tr>
+</tbody></table></div>
+<h2>Good to know</h2>
+<ul>
+<li><strong>Broken and I don&#39;t like it are two different cases.</strong> If the item is defective, you have rights by law. If you simply changed your mind, a German store does not have to take it back. Many do anyway, with a receipt and a time limit.</li>
+<li><strong>Online is different.</strong> For most online orders you can cancel within 14 days, even without a reason. There are exceptions, so check the terms.</li>
+<li><strong>Keep the receipt.</strong> Germans call it <strong>Kassenbon</strong>, <strong>Kassenzettel</strong> or simply <strong>Bon</strong>.</li>
+<li><strong>Vom Umtausch ausgeschlossen</strong> on a sign means no exchanges. You often see it on sale items and swimwear.</li>
+<li><strong>Zurückgeben or umtauschen?</strong> With zurückgeben you want to give it back. With umtauschen you want a different one.</li>
+</ul>
+<h2>Grammar: the second verb waits at the end</h2>
+<p>After <strong>möchte</strong>, <strong>kann</strong> and <strong>muss</strong>, the second verb stays in the infinitive and goes to the very end. Verbs like zurückgeben and umtauschen stay in one piece there.</p>
+<div class="guide-table" tabindex="0" role="region" aria-label="Table"><table>
+<thead>
+<tr>
+<th>Start</th>
+<th>Middle</th>
+<th>End</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Ich <strong>möchte</strong></td>
+<td>die Schuhe</td>
+<td><strong>umtauschen</strong>.</td>
+</tr>
+<tr>
+<td><strong>Kann</strong> ich</td>
+<td>das Buch</td>
+<td><strong>zurückgeben</strong>?</td>
+</tr>
+<tr>
+<td>Ich <strong>muss</strong></td>
+<td>meine Chefin</td>
+<td><strong>fragen</strong>.</td>
+</tr>
+</tbody></table></div>
+<p>Without möchte, the verb splits in two: Ich <strong>gebe</strong> das Buch <strong>zurück</strong>. Ich <strong>tausche</strong> die Schuhe <strong>um</strong>.</p>
+<h2>Practice</h2>
+<p><strong>Put the words in order. Start the statements with ich or Sie:</strong></p>
+<ol>
+<li>möchte / zurückgeben / ich / die Lampe</li>
+<li>ich / umtauschen / kann / das Kleid / ?</li>
+<li>hier / müssen / unterschreiben / Sie</li>
+</ol>
+<p><strong>What is wrong? Choose a to d:</strong></p>
+<ol start="4">
+<li>Das T-Shirt ist rot und hat hier einen weißen Punkt.</li>
+<li>Das Puzzle hat nur 999 Teile.</li>
+<li>Das Radio ist neu, aber ich höre nichts.</li>
+<li>Ich trage Schuhgröße 38. Das ist Größe 41.</li>
+</ol>
+<ul>
+<li>a) Es funktioniert nicht.</li>
+<li>b) Die Schuhe sind zu groß.</li>
+<li>c) Es hat einen Fleck.</li>
+<li>d) Ein Teil fehlt.</li>
+</ul>
+<p><strong>Say it in German:</strong></p>
+<ol start="8">
+<li>I don&#39;t have a receipt.</li>
+<li>Can I get my money back?</li>
+<li>The shirt has a hole.</li>
+</ol>
+<h2>Answers</h2><details><summary>Show answers</summary>
+<ol>
+<li>Ich möchte die Lampe zurückgeben.</li>
+<li>Kann ich das Kleid umtauschen?</li>
+<li>Sie müssen hier unterschreiben.</li>
+<li>c</li>
+<li>d</li>
+<li>a</li>
+<li>b</li>
+<li>Ich habe keinen Kassenbon.</li>
+<li>Kann ich mein Geld zurückbekommen?</li>
+<li>Das Hemd hat ein Loch.</li>
+</ol>
+</details>18:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[["$","$L1c",null,{"id":"s-233","guide":{"title":"Returning an item","kind":"lexicon","level":"A1","meta":"Lesson","html":"$1d","materials":[]},"next":{"title":"At the checkout","href":"/guide/view/s-234"}}],["$L1e","$L1f","$L20"],"$L21"]}],"p":"$@22","v":null,"s":"$10"}}]]
 16:[["children",{"s":{"n":"id","t":"d","k":"s-233","s":[]},"h":96,"d":{"r":["$","$1","c",{"children":[null,["$","$L8",null,{"parallelRouterKey":"children","template":["$","$Lb",null,{}]}]]}],"p":"$@17","v":"$13","s":"$10"},"c":"$Q18"}]]
 14:[["children",{"s":"view","h":96,"d":{"r":["$","$1","c",{"children":[null,["$","$L8",null,{"parallelRouterKey":"children","template":["$","$Lb",null,{}]}]]}],"p":"$@15","v":"$13","s":"$10"},"c":"$Q16"}]]
 11:[["children",{"s":"guide","h":96,"d":{"r":["$","$1","c",{"children":[null,["$","$L8",null,{"parallelRouterKey":"children","template":["$","$Lb",null,{}]}]]}],"p":"$@12","v":"$13","s":"$10"},"c":"$Q14"}]]
-0:{"t":{"t":{"s":"","h":80,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/stellas-demo/en/_next/static/chunks/1-g1bichyt2uf.css","precedence":"next"}],["$","link","1",{"rel":"stylesheet","href":"/stellas-demo/en/_next/static/chunks/03acn5kbx3blz.css","precedence":"next"}],["$","script","script-0",{"src":"/stellas-demo/en/_next/static/chunks/092e1s40qh5wb.js","async":true}],["$","script","script-1",{"src":"/stellas-demo/en/_next/static/chunks/0qyrt3k3lc37q.js","async":true}],["$","script","script-2",{"src":"/stellas-demo/en/_next/static/chunks/0nt-bliao0qqa.js","async":true}],["$","script","script-3",{"src":"/stellas-demo/en/_next/static/chunks/42z1qy6sgwff-.js","async":true}]],["$","html",null,{"lang":"en","data-brand":"stellas","children":["$","body",null,{"children":[["$","$L6",null,{}],["$","$L7",null,{"children":["$","$L8",null,{"parallelRouterKey":"children","error":"$a","errorStyles":[],"errorScripts":[["$","script","script-0",{"src":"/stellas-demo/en/_next/static/chunks/3zs1iga1tih_5.js","async":true}]],"template":["$","$Lb",null,{}],"notFound":[["$","div",null,{"className":"relative flex min-h-dvh flex-col items-center justify-center gap-16 px-16 py-24","children":[["$","div",null,{"aria-hidden":true,"className":"fixed inset-0 -z-10 bg-(image:--gradient-app)"}],["$","main",null,{"className":"flex w-full max-w-(--grid-narrow) flex-col gap-16","children":[["$","div",null,{"className":"flex flex-wrap items-center justify-between gap-12","children":[["$","span",null,{"className":"flex items-center gap-12","children":[["$","span",null,{"aria-hidden":true,"className":"flex size-[30px] shrink-0 items-center justify-center rounded-sm bg-accent text-small-strong text-on-accent","children":"S"}],["$","span",null,{"className":"text-body-strong","children":"Stellas"}]]}],null,["$","$Lc",null,{}]]}],["$","section",null,{"className":"flex min-w-0 flex-col gap-12 rounded-lg p-20 md:p-24 bg-surface shadow-[inset_0_0_0_1px_var(--border-card)]","children":[["$","div",null,{"className":"flex flex-col gap-8","children":["$undefined",["$","h1",null,{"className":"text-h1","children":"This page doesn't exist"}],false,["$","p",null,{"className":"card-description text-body text-secondary","children":"The link may be out of date."}]]}],["$","$Ld",null,{"href":"/plan","className":"inline-flex h-[46px] items-center justify-center gap-8 rounded-button text-center text-body-strong transition-[color,background-color,scale] active:scale-[0.97] btn-primary bg-accent px-20 text-on-accent hover:bg-accent-hover w-full","children":["$undefined","Go to plan"]}]]}]]}]]}],[]]}]}],["$","$Le",null,{}]]}]}]]}],"p":"$@f","v":null,"s":"$10"},"c":"$Q11"},"h":{"r":["$","$1","h",{"children":[null,["$","$L22",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1, viewport-fit=cover"}]]}],["$","$L24",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$1e",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Returning an item, A1 · Stellas"}],["$","meta","1",{"name":"description","content":"Returning an item: a level A1 topic explained with examples and a quiz. German for English speakers."}],["$","meta","2",{"name":"robots","content":"noindex, nofollow"}],["$","link","3",{"rel":"canonical","href":"https://stellasdeutsch-dev.github.io/stellas-demo/en/guide/view/s-233/"}],["$","link","4",{"rel":"alternate","hrefLang":"ru","href":"https://stellasdeutsch-dev.github.io/stellas-demo/guide/view/s-233/"}],["$","link","5",{"rel":"alternate","hrefLang":"en","href":"https://stellasdeutsch-dev.github.io/stellas-demo/en/guide/view/s-233/"}],["$","meta","6",{"property":"og:title","content":"Returning an item, A1 · Stellas"}],["$","meta","7",{"property":"og:description","content":"Returning an item: a level A1 topic explained with examples and a quiz. German for English speakers."}],["$","meta","8",{"property":"og:url","content":"https://stellasdeutsch-dev.github.io/stellas-demo/en/guide/view/s-233/"}],["$","meta","9",{"property":"og:image","content":"https://stellasdeutsch-dev.github.io/stellas-demo/en/og.png"}],["$","meta","10",{"property":"og:image:width","content":"1200"}],["$","meta","11",{"property":"og:image:height","content":"630"}],["$","meta","12",{"property":"og:image:alt","content":"Stellas"}],"$L25","$L26","$L27","$L28","$L29","$L2a","$L2b","$L2c","$L2d","$L2e"]}]}],null]}],null]}],"p":"$@2f","v":null,"s":"$10"}},"a":"$@30","u":"$@31","b":"wVJhSi5Di4kosqU4i5sw4"}
-32:I[5634,["$2","$3","$4","$5"],"IconMark"]
-1f:null
-25:["$","meta","13",{"name":"twitter:card","content":"summary_large_image"}]
-26:["$","meta","14",{"name":"twitter:title","content":"Returning an item, A1 · Stellas"}]
-27:["$","meta","15",{"name":"twitter:description","content":"Returning an item: a level A1 topic explained with examples and a quiz. German for English speakers."}]
-28:["$","meta","16",{"name":"twitter:image","content":"https://stellasdeutsch-dev.github.io/stellas-demo/en/og.png"}]
-29:["$","meta","17",{"name":"twitter:image:alt","content":"Stellas"}]
-2a:["$","meta","18",{"name":"twitter:image:width","content":"1200"}]
-2b:["$","meta","19",{"name":"twitter:image:height","content":"630"}]
-2c:["$","link","20",{"rel":"icon","href":"/stellas-demo/en/icon.svg"}]
-2d:["$","link","21",{"rel":"apple-touch-icon","href":"/stellas-demo/en/apple-touch-icon.png"}]
-2e:["$","$L32","22",{}]
+0:{"t":{"t":{"s":"","h":80,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/stellas-demo/en/_next/static/chunks/1-g1bichyt2uf.css","precedence":"next"}],["$","link","1",{"rel":"stylesheet","href":"/stellas-demo/en/_next/static/chunks/1tr4hlksj7aod.css","precedence":"next"}],["$","script","script-0",{"src":"/stellas-demo/en/_next/static/chunks/092e1s40qh5wb.js","async":true}],["$","script","script-1",{"src":"/stellas-demo/en/_next/static/chunks/2yde96ua88x1g.js","async":true}],["$","script","script-2",{"src":"/stellas-demo/en/_next/static/chunks/0nt-bliao0qqa.js","async":true}],["$","script","script-3",{"src":"/stellas-demo/en/_next/static/chunks/42z1qy6sgwff-.js","async":true}]],["$","html",null,{"lang":"en","data-brand":"stellas","children":["$","body",null,{"children":[["$","$L6",null,{}],["$","$L7",null,{"children":["$","$L8",null,{"parallelRouterKey":"children","error":"$a","errorStyles":[],"errorScripts":[["$","script","script-0",{"src":"/stellas-demo/en/_next/static/chunks/3zs1iga1tih_5.js","async":true}]],"template":["$","$Lb",null,{}],"notFound":[["$","div",null,{"className":"relative flex min-h-dvh flex-col items-center justify-center gap-16 px-16 py-24","children":[["$","div",null,{"aria-hidden":true,"className":"fixed inset-0 -z-10 bg-(image:--gradient-app)"}],["$","main",null,{"className":"flex w-full max-w-(--grid-narrow) flex-col gap-16","children":[["$","div",null,{"className":"flex flex-wrap items-center justify-between gap-12","children":[["$","span",null,{"className":"flex items-center gap-12","children":[["$","span",null,{"aria-hidden":true,"className":"flex size-[30px] shrink-0 items-center justify-center rounded-sm bg-accent text-small-strong text-on-accent","children":"S"}],["$","span",null,{"className":"text-body-strong","children":"Stellas"}]]}],null,["$","$Lc",null,{}]]}],["$","section",null,{"className":"flex min-w-0 flex-col gap-12 rounded-lg p-20 md:p-24 bg-surface shadow-[inset_0_0_0_1px_var(--border-card)]","children":[["$","div",null,{"className":"flex flex-col gap-8","children":["$undefined",["$","h1",null,{"className":"text-h1","children":"This page doesn't exist"}],false,["$","p",null,{"className":"card-description text-body text-secondary","children":"The link may be out of date."}]]}],["$","$Ld",null,{"href":"/plan","className":"inline-flex h-[46px] items-center justify-center gap-8 rounded-button text-center text-body-strong transition-[color,background-color,scale] active:scale-[0.97] btn-primary bg-accent px-20 text-on-accent hover:bg-accent-hover w-full","children":["$undefined","Go to plan"]}]]}]]}]]}],[]]}]}],["$","$Le",null,{}]]}]}]]}],"p":"$@f","v":null,"s":"$10"},"c":"$Q11"},"h":{"r":["$","$1","h",{"children":[null,["$","$L24",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1, viewport-fit=cover"}]]}],["$","$L26",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$27",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Returning an item, A1 · Stellas"}],["$","meta","1",{"name":"description","content":"Returning an item: a level A1 topic explained with examples and a quiz. German for English speakers."}],["$","meta","2",{"name":"robots","content":"noindex, nofollow"}],["$","link","3",{"rel":"canonical","href":"https://stellasdeutsch-dev.github.io/stellas-demo/en/guide/view/s-233/"}],["$","link","4",{"rel":"alternate","hrefLang":"ru","href":"https://stellasdeutsch-dev.github.io/stellas-demo/guide/view/s-233/"}],["$","link","5",{"rel":"alternate","hrefLang":"en","href":"https://stellasdeutsch-dev.github.io/stellas-demo/en/guide/view/s-233/"}],["$","meta","6",{"property":"og:title","content":"Returning an item, A1 · Stellas"}],["$","meta","7",{"property":"og:description","content":"Returning an item: a level A1 topic explained with examples and a quiz. German for English speakers."}],["$","meta","8",{"property":"og:url","content":"https://stellasdeutsch-dev.github.io/stellas-demo/en/guide/view/s-233/"}],["$","meta","9",{"property":"og:image","content":"https://stellasdeutsch-dev.github.io/stellas-demo/en/og.png"}],["$","meta","10",{"property":"og:image:width","content":"1200"}],["$","meta","11",{"property":"og:image:height","content":"630"}],["$","meta","12",{"property":"og:image:alt","content":"Stellas"}],"$L28","$L29","$L2a","$L2b","$L2c","$L2d","$L2e","$L2f","$L30","$L31"]}]}],null]}],null]}],"p":"$@32","v":null,"s":"$10"}},"a":"$@33","u":"$@34","b":"cL4Fgd9qwJaHwD63WqEA8"}
+35:I[26441,["$2","$3","$4","$5"],"OutletBoundary"]
+37:I[5634,["$2","$3","$4","$5"],"IconMark"]
+1e:["$","script","script-0",{"src":"/stellas-demo/en/_next/static/chunks/0ze9xb2t81h2h.js","async":true}]
+1f:["$","script","script-1",{"src":"/stellas-demo/en/_next/static/chunks/3umu__pzp3e0y.js","async":true}]
+20:["$","script","script-2",{"src":"/stellas-demo/en/_next/static/chunks/2zx9it8hm3949.js","async":true}]
+21:["$","$L35",null,{"children":["$","$27",null,{"name":"Next.MetadataOutlet","children":"$@36"}]}]
+28:["$","meta","13",{"name":"twitter:card","content":"summary_large_image"}]
+29:["$","meta","14",{"name":"twitter:title","content":"Returning an item, A1 · Stellas"}]
+2a:["$","meta","15",{"name":"twitter:description","content":"Returning an item: a level A1 topic explained with examples and a quiz. German for English speakers."}]
+2b:["$","meta","16",{"name":"twitter:image","content":"https://stellasdeutsch-dev.github.io/stellas-demo/en/og.png"}]
+2c:["$","meta","17",{"name":"twitter:image:alt","content":"Stellas"}]
+2d:["$","meta","18",{"name":"twitter:image:width","content":"1200"}]
+2e:["$","meta","19",{"name":"twitter:image:height","content":"630"}]
+2f:["$","link","20",{"rel":"icon","href":"/stellas-demo/en/icon.svg"}]
+30:["$","link","21",{"rel":"apple-touch-icon","href":"/stellas-demo/en/apple-touch-icon.png"}]
+31:["$","$L37","22",{}]
 10:300
-31:true
+36:null
+34:true
 10:C
-30:0
+33:0
 17:"$undefined"
 15:"$undefined"
 12:"$undefined"
 f:"$undefined"
-2f:"$undefined"
-20:"$undefined"
+32:"$undefined"
+22:"$undefined"

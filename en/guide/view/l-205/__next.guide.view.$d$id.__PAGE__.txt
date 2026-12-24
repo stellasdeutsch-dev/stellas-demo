@@ -1,6 +1,6 @@
 1:"$Sreact.fragment"
 2:"/stellas-demo/en/_next/static/chunks/092e1s40qh5wb.js"
-3:"/stellas-demo/en/_next/static/chunks/0qyrt3k3lc37q.js"
+3:"/stellas-demo/en/_next/static/chunks/2yde96ua88x1g.js"
 4:"/stellas-demo/en/_next/static/chunks/0nt-bliao0qqa.js"
 5:"/stellas-demo/en/_next/static/chunks/42z1qy6sgwff-.js"
 6:I[32818,["$2","$3","$4","$5"],"TimeTracker"]
@@ -16,41 +16,313 @@ e:I[45844,["$2","$3","$4","$5"],"SiteSearch"]
 1a:"/stellas-demo/en/_next/static/chunks/3umu__pzp3e0y.js"
 1b:"/stellas-demo/en/_next/static/chunks/2zx9it8hm3949.js"
 1c:I[343,["$2","$3","$4","$5","$19","$1a","$1b"],"GuideView"]
-1d:I[26441,["$2","$3","$4","$5"],"OutletBoundary"]
-1e:"$Sreact.suspense"
-21:"ViewportBoundary"
-22:I[26441,["$2","$3","$4","$5"],"$21"]
-23:"MetadataBoundary"
+23:"ViewportBoundary"
 24:I[26441,["$2","$3","$4","$5"],"$23"]
+25:"MetadataBoundary"
+26:I[26441,["$2","$3","$4","$5"],"$25"]
+27:"$Sreact.suspense"
 :HL["/stellas-demo/en/_next/static/chunks/1-g1bichyt2uf.css","style"]
-:HL["/stellas-demo/en/_next/static/chunks/03acn5kbx3blz.css","style"]
+:HL["/stellas-demo/en/_next/static/chunks/1tr4hlksj7aod.css","style"]
 10:X
 13:X
 13:C
-18:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[["$","$L1c",null,{"id":"l-205","guide":{"title":"Reisen und Tourismus","kind":"lexicon","level":"B1","meta":"Interactive page and videos","materials":[{"label":"Interactive page: Reisen und Tourismus (in Russian)","url":"https://claude.ai/public/artifacts/cccd10b2-fdcd-4c14-a795-b4a1539f3cf2"},{"label":"Video 1: Reisen und Tourismus","url":"https://youtu.be/UKuo_6SUkTg?si=CX6-ctwSSt1FxSbH"},{"label":"Video 2: Reisen und Tourismus","url":"https://youtu.be/esE_-a2DUpc?si=oik6WX4sEWQ6ZTns"},{"label":"Video 3: Reisen und Tourismus","url":"https://youtu.be/_5qiEaHmXo4?si=aq-UAkL93BFW5Agk"}]}}],[["$","script","script-0",{"src":"/stellas-demo/en/_next/static/chunks/0ze9xb2t81h2h.js","async":true}],["$","script","script-1",{"src":"/stellas-demo/en/_next/static/chunks/3umu__pzp3e0y.js","async":true}],["$","script","script-2",{"src":"/stellas-demo/en/_next/static/chunks/2zx9it8hm3949.js","async":true}]],["$","$L1d",null,{"children":["$","$1e",null,{"name":"Next.MetadataOutlet","children":"$@1f"}]}]]}],"p":"$@20","v":null,"s":"$10"}}]]
+1d:T21c4,<p>Germans plan their vacations early and discuss them thoroughly. Here are the words for booking, for being there, and for the part everybody enjoys most: telling others what went wrong.</p>
+<h2>Core words</h2>
+<h3>Planning</h3>
+<div class="guide-table" tabindex="0" role="region" aria-label="Table"><table>
+<thead>
+<tr>
+<th>German</th>
+<th>English</th>
+</tr>
+</thead>
+<tbody><tr>
+<td lang="de">das Reiseziel, -e</td>
+<td>destination</td>
+</tr>
+<tr>
+<td lang="de">die Unterkunft, -künfte</td>
+<td>accommodation</td>
+</tr>
+<tr>
+<td lang="de">die Ferienwohnung, -en</td>
+<td>vacation apartment</td>
+</tr>
+<tr>
+<td lang="de">die Pauschalreise, -n</td>
+<td>package vacation</td>
+</tr>
+<tr>
+<td lang="de">die Reservierung, -en</td>
+<td>reservation</td>
+</tr>
+<tr>
+<td lang="de">die Reiseversicherung, -en</td>
+<td>travel insurance</td>
+</tr>
+<tr>
+<td lang="de">der Koffer, -</td>
+<td>suitcase</td>
+</tr>
+<tr>
+<td lang="de">der Reisepass, -pässe</td>
+<td>passport</td>
+</tr>
+<tr>
+<td lang="de">buchen (hat gebucht)</td>
+<td>to book</td>
+</tr>
+<tr>
+<td lang="de">stornieren (hat storniert)</td>
+<td>to cancel (a booking)</td>
+</tr>
+</tbody></table></div>
+<h3>On the way</h3>
+<div class="guide-table" tabindex="0" role="region" aria-label="Table"><table>
+<thead>
+<tr>
+<th>German</th>
+<th>English</th>
+</tr>
+</thead>
+<tbody><tr>
+<td lang="de">der Flughafen, -häfen</td>
+<td>airport</td>
+</tr>
+<tr>
+<td lang="de">der Flug, Flüge</td>
+<td>flight</td>
+</tr>
+<tr>
+<td lang="de">das Gepäck (sg.)</td>
+<td>luggage</td>
+</tr>
+<tr>
+<td lang="de">die Grenze, -n</td>
+<td>border</td>
+</tr>
+<tr>
+<td lang="de">der Zoll (sg.)</td>
+<td>customs</td>
+</tr>
+<tr>
+<td lang="de">die Ankunft, Ankünfte</td>
+<td>arrival</td>
+</tr>
+<tr>
+<td lang="de">der Aufenthalt, -e</td>
+<td>stay</td>
+</tr>
+<tr>
+<td lang="de">die Zwischenlandung, -en</td>
+<td>stopover</td>
+</tr>
+<tr>
+<td lang="de">übernachten (hat übernachtet)</td>
+<td>to stay overnight</td>
+</tr>
+</tbody></table></div>
+<h3>Being a tourist</h3>
+<div class="guide-table" tabindex="0" role="region" aria-label="Table"><table>
+<thead>
+<tr>
+<th>German</th>
+<th>English</th>
+</tr>
+</thead>
+<tbody><tr>
+<td lang="de">der Tourismus (sg.)</td>
+<td>tourism</td>
+</tr>
+<tr>
+<td lang="de">der Reiseführer, -</td>
+<td>travel guide (book or person)</td>
+</tr>
+<tr>
+<td lang="de">die Sehenswürdigkeit, -en</td>
+<td>sight, attraction</td>
+</tr>
+<tr>
+<td lang="de">die Altstadt, -städte</td>
+<td>old town</td>
+</tr>
+<tr>
+<td lang="de">der Ausflug, Ausflüge</td>
+<td>day trip</td>
+</tr>
+<tr>
+<td lang="de">die Führung, -en</td>
+<td>guided tour</td>
+</tr>
+<tr>
+<td lang="de">der Einheimische, -n</td>
+<td>local</td>
+</tr>
+<tr>
+<td lang="de">das Andenken, -</td>
+<td>souvenir</td>
+</tr>
+<tr>
+<td lang="de">besichtigen (hat besichtigt)</td>
+<td>to visit (a sight)</td>
+</tr>
+<tr>
+<td lang="de">überfüllt</td>
+<td>overcrowded</td>
+</tr>
+<tr>
+<td lang="de">erholsam</td>
+<td>relaxing</td>
+</tr>
+</tbody></table></div>
+<h2>Set phrases</h2>
+<div class="guide-table" tabindex="0" role="region" aria-label="Table"><table>
+<thead>
+<tr>
+<th>German</th>
+<th>English</th>
+</tr>
+</thead>
+<tbody><tr>
+<td lang="de"><strong>eine Reise machen:</strong> Im Mai machen wir eine Reise nach Wien.</td>
+<td>In May we&#39;re taking a trip to Vienna.</td>
+</tr>
+<tr>
+<td lang="de"><strong>Urlaub nehmen:</strong> Ich muss noch zwei Tage Urlaub nehmen.</td>
+<td>I still have to take two days off.</td>
+</tr>
+<tr>
+<td lang="de"><strong>unterwegs sein:</strong> Wir sind seit sechs Stunden unterwegs.</td>
+<td>We&#39;ve been on the road for six hours.</td>
+</tr>
+<tr>
+<td lang="de"><strong>sich auf den Weg machen:</strong> Morgen machen wir uns früh auf den Weg.</td>
+<td>Tomorrow we&#39;ll set off early.</td>
+</tr>
+<tr>
+<td lang="de"><strong>ein Zimmer reservieren:</strong> Ich habe ein Doppelzimmer reserviert.</td>
+<td>I&#39;ve reserved a double room.</td>
+</tr>
+<tr>
+<td lang="de"><strong>sich im Hotel beschweren:</strong> Er hat sich über den Lärm beschwert.</td>
+<td>He complained about the noise.</td>
+</tr>
+</tbody></table></div>
+<h2>Text</h2>
+<p>Letzten Sommer wollten wir zwei Wochen an der Ostsee verbringen. Die Ferienwohnung hatten wir schon im Januar gebucht. Als wir nach acht Stunden Fahrt endlich ankamen, passte der Schlüssel nicht. Der Vermieter war nicht zu erreichen, und es regnete. Zum Glück lud uns die Nachbarin zu einem Tee ein und erklärte uns, dass wir im falschen Haus waren: Wir suchten Hausnummer 14, standen aber vor Nummer 41. Von da an lief alles besser. Wir haben eine Radtour gemacht, einen alten Leuchtturm besichtigt und jeden Tag Fischbrötchen gegessen. Am schönsten waren aber die Abende im Garten der Nachbarin, die uns viele Geschichten über den Ort erzählt hat. Solche Dinge stehen in keinem Reiseführer. Nächstes Jahr fahren wir wieder hin, und diesmal schreiben wir uns die Hausnummer auf.</p>
+<p><strong>In English:</strong> Last summer we wanted to spend two weeks on the Baltic Sea. We had booked the vacation apartment back in January. When we finally arrived after an eight-hour drive, the key didn&#39;t fit. The landlord couldn&#39;t be reached, and it was raining. Luckily the neighbor invited us in for tea and explained that we were at the wrong house: we were looking for number 14 but were standing in front of number 41. From then on everything went better. We went on a bike tour, visited an old lighthouse and ate fish sandwiches every day. The best part, though, was the evenings in the garden of the neighbor, who told us many stories about the town. You won&#39;t find things like that in any travel guide. Next year we&#39;re going back, and this time we&#39;ll write down the house number.</p>
+<h2>Watch out: nach, in, an, auf</h2>
+<p>English goes <em>to</em> everything. German first looks at what kind of place it is.</p>
+<div class="guide-table" tabindex="0" role="region" aria-label="Table"><table>
+<thead>
+<tr>
+<th>Where to</th>
+<th>Preposition</th>
+<th>Example</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>cities, most countries</td>
+<td>nach</td>
+<td>nach Rom, nach Italien</td>
+</tr>
+<tr>
+<td>countries with an article</td>
+<td>in</td>
+<td>in die Schweiz, in die USA</td>
+</tr>
+<tr>
+<td>sea, beach, lake</td>
+<td>an</td>
+<td>ans Meer, an den Strand</td>
+</tr>
+<tr>
+<td>islands</td>
+<td>auf (nach for names without an article)</td>
+<td>auf die Insel, nach Sylt</td>
+</tr>
+<tr>
+<td>mountains</td>
+<td>in</td>
+<td>in die Berge</td>
+</tr>
+</tbody></table></div>
+<ul>
+<li>When you are already there, use the Dativ: in <strong>der</strong> Schweiz, <strong>am</strong> Meer, <strong>in den</strong> Bergen, <strong>auf</strong> Sylt.</li>
+<li><strong>Der Urlaub</strong> is time off work, <strong>die Ferien</strong> (pl.) are school vacations. Many people mix them in conversation, but schoolchildren always get Ferien from school.</li>
+<li><strong>besuchen</strong> works for people and places: meine Tante, ein Museum. <strong>besichtigen</strong> is only for buildings and sights, never for your aunt.</li>
+</ul>
+<h2>Talk about it</h2>
+<ol>
+<li>Wohin bist du zuletzt gereist?</li>
+<li>Planst du alles genau, oder fährst du lieber spontan los?</li>
+<li>Meer, Berge oder Stadt: Was ist für dich ein perfekter Urlaub?</li>
+<li>Hat Tourismus auch schlechte Seiten?</li>
+<li>Was muss immer in deinen Koffer?</li>
+</ol>
+<p><strong>Model answer to question 4:</strong> Ja, ich denke schon. Viele Orte leben vom Tourismus, aber im Sommer sind sie oft überfüllt. Für Einheimische kann es dann schwierig werden, eine bezahlbare Wohnung zu finden. Deshalb reise ich lieber im Frühling oder im Herbst.</p>
+<h2>Practice</h2>
+<p><strong>nach, in die, ans or an den?</strong></p>
+<ol>
+<li>Im Juli fliegen wir ___ Spanien.</li>
+<li>Wir fahren jedes Jahr ___ Schweiz.</li>
+<li>Ich möchte ___ Meer fahren.</li>
+<li>Kommst du mit ___ Strand?</li>
+<li>Im Winter fahren viele Leute zum Skifahren ___ Berge.</li>
+</ol>
+<p><strong>Choose the right verb:</strong></p>
+<ol start="6">
+<li>Am Samstag haben wir meine Großeltern ___. (besucht / besichtigt)</li>
+<li>Mein Flug wurde ___. (storniert / übernachtet)</li>
+<li>Wir haben drei Nächte bei Freunden ___. (gebucht / übernachtet)</li>
+</ol>
+<p><strong>Say it in German:</strong></p>
+<ol start="9">
+<li>We&#39;ve been on the road for three hours.</li>
+<li>I&#39;d like to reserve a double room.</li>
+</ol>
+<h2>Answers</h2><details><summary>Show answers</summary>
+<ol>
+<li>nach</li>
+<li>in die</li>
+<li>ans</li>
+<li>an den</li>
+<li>in die</li>
+<li>besucht</li>
+<li>storniert</li>
+<li>übernachtet</li>
+<li>Wir sind seit drei Stunden unterwegs.</li>
+<li>For example: Ich möchte ein Doppelzimmer reservieren.</li>
+</ol>
+</details>18:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[["$","$L1c",null,{"id":"l-205","guide":{"title":"Reisen und Tourismus","kind":"lexicon","level":"B1","meta":"Lesson","html":"$1d","materials":[{"label":"Video 1: Reisen und Tourismus","url":"https://youtu.be/UKuo_6SUkTg?si=CX6-ctwSSt1FxSbH"},{"label":"Video 2: Reisen und Tourismus","url":"https://youtu.be/esE_-a2DUpc?si=oik6WX4sEWQ6ZTns"},{"label":"Video 3: Reisen und Tourismus","url":"https://youtu.be/_5qiEaHmXo4?si=aq-UAkL93BFW5Agk"}]},"next":{"title":"Wetter und Jahreszeiten","href":"/guide/view/l-206"}}],["$L1e","$L1f","$L20"],"$L21"]}],"p":"$@22","v":null,"s":"$10"}}]]
 16:[["children",{"s":{"n":"id","t":"d","k":"l-205","s":[]},"h":96,"d":{"r":["$","$1","c",{"children":[null,["$","$L8",null,{"parallelRouterKey":"children","template":["$","$Lb",null,{}]}]]}],"p":"$@17","v":"$13","s":"$10"},"c":"$Q18"}]]
 14:[["children",{"s":"view","h":96,"d":{"r":["$","$1","c",{"children":[null,["$","$L8",null,{"parallelRouterKey":"children","template":["$","$Lb",null,{}]}]]}],"p":"$@15","v":"$13","s":"$10"},"c":"$Q16"}]]
 11:[["children",{"s":"guide","h":96,"d":{"r":["$","$1","c",{"children":[null,["$","$L8",null,{"parallelRouterKey":"children","template":["$","$Lb",null,{}]}]]}],"p":"$@12","v":"$13","s":"$10"},"c":"$Q14"}]]
-0:{"t":{"t":{"s":"","h":80,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/stellas-demo/en/_next/static/chunks/1-g1bichyt2uf.css","precedence":"next"}],["$","link","1",{"rel":"stylesheet","href":"/stellas-demo/en/_next/static/chunks/03acn5kbx3blz.css","precedence":"next"}],["$","script","script-0",{"src":"/stellas-demo/en/_next/static/chunks/092e1s40qh5wb.js","async":true}],["$","script","script-1",{"src":"/stellas-demo/en/_next/static/chunks/0qyrt3k3lc37q.js","async":true}],["$","script","script-2",{"src":"/stellas-demo/en/_next/static/chunks/0nt-bliao0qqa.js","async":true}],["$","script","script-3",{"src":"/stellas-demo/en/_next/static/chunks/42z1qy6sgwff-.js","async":true}]],["$","html",null,{"lang":"en","data-brand":"stellas","children":["$","body",null,{"children":[["$","$L6",null,{}],["$","$L7",null,{"children":["$","$L8",null,{"parallelRouterKey":"children","error":"$a","errorStyles":[],"errorScripts":[["$","script","script-0",{"src":"/stellas-demo/en/_next/static/chunks/3zs1iga1tih_5.js","async":true}]],"template":["$","$Lb",null,{}],"notFound":[["$","div",null,{"className":"relative flex min-h-dvh flex-col items-center justify-center gap-16 px-16 py-24","children":[["$","div",null,{"aria-hidden":true,"className":"fixed inset-0 -z-10 bg-(image:--gradient-app)"}],["$","main",null,{"className":"flex w-full max-w-(--grid-narrow) flex-col gap-16","children":[["$","div",null,{"className":"flex flex-wrap items-center justify-between gap-12","children":[["$","span",null,{"className":"flex items-center gap-12","children":[["$","span",null,{"aria-hidden":true,"className":"flex size-[30px] shrink-0 items-center justify-center rounded-sm bg-accent text-small-strong text-on-accent","children":"S"}],["$","span",null,{"className":"text-body-strong","children":"Stellas"}]]}],null,["$","$Lc",null,{}]]}],["$","section",null,{"className":"flex min-w-0 flex-col gap-12 rounded-lg p-20 md:p-24 bg-surface shadow-[inset_0_0_0_1px_var(--border-card)]","children":[["$","div",null,{"className":"flex flex-col gap-8","children":["$undefined",["$","h1",null,{"className":"text-h1","children":"This page doesn't exist"}],false,["$","p",null,{"className":"card-description text-body text-secondary","children":"The link may be out of date."}]]}],["$","$Ld",null,{"href":"/plan","className":"inline-flex h-[46px] items-center justify-center gap-8 rounded-button text-center text-body-strong transition-[color,background-color,scale] active:scale-[0.97] btn-primary bg-accent px-20 text-on-accent hover:bg-accent-hover w-full","children":["$undefined","Go to plan"]}]]}]]}]]}],[]]}]}],["$","$Le",null,{}]]}]}]]}],"p":"$@f","v":null,"s":"$10"},"c":"$Q11"},"h":{"r":["$","$1","h",{"children":[null,["$","$L22",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1, viewport-fit=cover"}]]}],["$","$L24",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$1e",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Reisen und Tourismus, B1 · Stellas"}],["$","meta","1",{"name":"description","content":"Reisen und Tourismus: a level B1 topic explained with examples and a quiz. German for English speakers."}],["$","meta","2",{"name":"robots","content":"noindex, nofollow"}],["$","link","3",{"rel":"canonical","href":"https://stellasdeutsch-dev.github.io/stellas-demo/en/guide/view/l-205/"}],["$","link","4",{"rel":"alternate","hrefLang":"ru","href":"https://stellasdeutsch-dev.github.io/stellas-demo/guide/view/l-205/"}],["$","link","5",{"rel":"alternate","hrefLang":"en","href":"https://stellasdeutsch-dev.github.io/stellas-demo/en/guide/view/l-205/"}],["$","meta","6",{"property":"og:title","content":"Reisen und Tourismus, B1 · Stellas"}],["$","meta","7",{"property":"og:description","content":"Reisen und Tourismus: a level B1 topic explained with examples and a quiz. German for English speakers."}],["$","meta","8",{"property":"og:url","content":"https://stellasdeutsch-dev.github.io/stellas-demo/en/guide/view/l-205/"}],["$","meta","9",{"property":"og:image","content":"https://stellasdeutsch-dev.github.io/stellas-demo/en/og.png"}],["$","meta","10",{"property":"og:image:width","content":"1200"}],["$","meta","11",{"property":"og:image:height","content":"630"}],["$","meta","12",{"property":"og:image:alt","content":"Stellas"}],"$L25","$L26","$L27","$L28","$L29","$L2a","$L2b","$L2c","$L2d","$L2e"]}]}],null]}],null]}],"p":"$@2f","v":null,"s":"$10"}},"a":"$@30","u":"$@31","b":"wVJhSi5Di4kosqU4i5sw4"}
-32:I[5634,["$2","$3","$4","$5"],"IconMark"]
-1f:null
-25:["$","meta","13",{"name":"twitter:card","content":"summary_large_image"}]
-26:["$","meta","14",{"name":"twitter:title","content":"Reisen und Tourismus, B1 · Stellas"}]
-27:["$","meta","15",{"name":"twitter:description","content":"Reisen und Tourismus: a level B1 topic explained with examples and a quiz. German for English speakers."}]
-28:["$","meta","16",{"name":"twitter:image","content":"https://stellasdeutsch-dev.github.io/stellas-demo/en/og.png"}]
-29:["$","meta","17",{"name":"twitter:image:alt","content":"Stellas"}]
-2a:["$","meta","18",{"name":"twitter:image:width","content":"1200"}]
-2b:["$","meta","19",{"name":"twitter:image:height","content":"630"}]
-2c:["$","link","20",{"rel":"icon","href":"/stellas-demo/en/icon.svg"}]
-2d:["$","link","21",{"rel":"apple-touch-icon","href":"/stellas-demo/en/apple-touch-icon.png"}]
-2e:["$","$L32","22",{}]
+0:{"t":{"t":{"s":"","h":80,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/stellas-demo/en/_next/static/chunks/1-g1bichyt2uf.css","precedence":"next"}],["$","link","1",{"rel":"stylesheet","href":"/stellas-demo/en/_next/static/chunks/1tr4hlksj7aod.css","precedence":"next"}],["$","script","script-0",{"src":"/stellas-demo/en/_next/static/chunks/092e1s40qh5wb.js","async":true}],["$","script","script-1",{"src":"/stellas-demo/en/_next/static/chunks/2yde96ua88x1g.js","async":true}],["$","script","script-2",{"src":"/stellas-demo/en/_next/static/chunks/0nt-bliao0qqa.js","async":true}],["$","script","script-3",{"src":"/stellas-demo/en/_next/static/chunks/42z1qy6sgwff-.js","async":true}]],["$","html",null,{"lang":"en","data-brand":"stellas","children":["$","body",null,{"children":[["$","$L6",null,{}],["$","$L7",null,{"children":["$","$L8",null,{"parallelRouterKey":"children","error":"$a","errorStyles":[],"errorScripts":[["$","script","script-0",{"src":"/stellas-demo/en/_next/static/chunks/3zs1iga1tih_5.js","async":true}]],"template":["$","$Lb",null,{}],"notFound":[["$","div",null,{"className":"relative flex min-h-dvh flex-col items-center justify-center gap-16 px-16 py-24","children":[["$","div",null,{"aria-hidden":true,"className":"fixed inset-0 -z-10 bg-(image:--gradient-app)"}],["$","main",null,{"className":"flex w-full max-w-(--grid-narrow) flex-col gap-16","children":[["$","div",null,{"className":"flex flex-wrap items-center justify-between gap-12","children":[["$","span",null,{"className":"flex items-center gap-12","children":[["$","span",null,{"aria-hidden":true,"className":"flex size-[30px] shrink-0 items-center justify-center rounded-sm bg-accent text-small-strong text-on-accent","children":"S"}],["$","span",null,{"className":"text-body-strong","children":"Stellas"}]]}],null,["$","$Lc",null,{}]]}],["$","section",null,{"className":"flex min-w-0 flex-col gap-12 rounded-lg p-20 md:p-24 bg-surface shadow-[inset_0_0_0_1px_var(--border-card)]","children":[["$","div",null,{"className":"flex flex-col gap-8","children":["$undefined",["$","h1",null,{"className":"text-h1","children":"This page doesn't exist"}],false,["$","p",null,{"className":"card-description text-body text-secondary","children":"The link may be out of date."}]]}],["$","$Ld",null,{"href":"/plan","className":"inline-flex h-[46px] items-center justify-center gap-8 rounded-button text-center text-body-strong transition-[color,background-color,scale] active:scale-[0.97] btn-primary bg-accent px-20 text-on-accent hover:bg-accent-hover w-full","children":["$undefined","Go to plan"]}]]}]]}]]}],[]]}]}],["$","$Le",null,{}]]}]}]]}],"p":"$@f","v":null,"s":"$10"},"c":"$Q11"},"h":{"r":["$","$1","h",{"children":[null,["$","$L24",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1, viewport-fit=cover"}]]}],["$","$L26",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$27",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Reisen und Tourismus, B1 · Stellas"}],["$","meta","1",{"name":"description","content":"Reisen und Tourismus: a level B1 topic explained with examples and a quiz. German for English speakers."}],["$","meta","2",{"name":"robots","content":"noindex, nofollow"}],["$","link","3",{"rel":"canonical","href":"https://stellasdeutsch-dev.github.io/stellas-demo/en/guide/view/l-205/"}],["$","link","4",{"rel":"alternate","hrefLang":"ru","href":"https://stellasdeutsch-dev.github.io/stellas-demo/guide/view/l-205/"}],["$","link","5",{"rel":"alternate","hrefLang":"en","href":"https://stellasdeutsch-dev.github.io/stellas-demo/en/guide/view/l-205/"}],["$","meta","6",{"property":"og:title","content":"Reisen und Tourismus, B1 · Stellas"}],["$","meta","7",{"property":"og:description","content":"Reisen und Tourismus: a level B1 topic explained with examples and a quiz. German for English speakers."}],["$","meta","8",{"property":"og:url","content":"https://stellasdeutsch-dev.github.io/stellas-demo/en/guide/view/l-205/"}],["$","meta","9",{"property":"og:image","content":"https://stellasdeutsch-dev.github.io/stellas-demo/en/og.png"}],["$","meta","10",{"property":"og:image:width","content":"1200"}],["$","meta","11",{"property":"og:image:height","content":"630"}],["$","meta","12",{"property":"og:image:alt","content":"Stellas"}],"$L28","$L29","$L2a","$L2b","$L2c","$L2d","$L2e","$L2f","$L30","$L31"]}]}],null]}],null]}],"p":"$@32","v":null,"s":"$10"}},"a":"$@33","u":"$@34","b":"cL4Fgd9qwJaHwD63WqEA8"}
+35:I[26441,["$2","$3","$4","$5"],"OutletBoundary"]
+37:I[5634,["$2","$3","$4","$5"],"IconMark"]
+1e:["$","script","script-0",{"src":"/stellas-demo/en/_next/static/chunks/0ze9xb2t81h2h.js","async":true}]
+1f:["$","script","script-1",{"src":"/stellas-demo/en/_next/static/chunks/3umu__pzp3e0y.js","async":true}]
+20:["$","script","script-2",{"src":"/stellas-demo/en/_next/static/chunks/2zx9it8hm3949.js","async":true}]
+21:["$","$L35",null,{"children":["$","$27",null,{"name":"Next.MetadataOutlet","children":"$@36"}]}]
+28:["$","meta","13",{"name":"twitter:card","content":"summary_large_image"}]
+29:["$","meta","14",{"name":"twitter:title","content":"Reisen und Tourismus, B1 · Stellas"}]
+2a:["$","meta","15",{"name":"twitter:description","content":"Reisen und Tourismus: a level B1 topic explained with examples and a quiz. German for English speakers."}]
+2b:["$","meta","16",{"name":"twitter:image","content":"https://stellasdeutsch-dev.github.io/stellas-demo/en/og.png"}]
+2c:["$","meta","17",{"name":"twitter:image:alt","content":"Stellas"}]
+2d:["$","meta","18",{"name":"twitter:image:width","content":"1200"}]
+2e:["$","meta","19",{"name":"twitter:image:height","content":"630"}]
+2f:["$","link","20",{"rel":"icon","href":"/stellas-demo/en/icon.svg"}]
+30:["$","link","21",{"rel":"apple-touch-icon","href":"/stellas-demo/en/apple-touch-icon.png"}]
+31:["$","$L37","22",{}]
 10:300
-31:true
+36:null
+34:true
 10:C
-30:0
+33:0
 17:"$undefined"
 15:"$undefined"
 12:"$undefined"
 f:"$undefined"
-2f:"$undefined"
-20:"$undefined"
+32:"$undefined"
+22:"$undefined"

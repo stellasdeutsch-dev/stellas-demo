@@ -1,6 +1,6 @@
 1:"$Sreact.fragment"
 2:"/stellas-demo/en/_next/static/chunks/092e1s40qh5wb.js"
-3:"/stellas-demo/en/_next/static/chunks/0qyrt3k3lc37q.js"
+3:"/stellas-demo/en/_next/static/chunks/2yde96ua88x1g.js"
 4:"/stellas-demo/en/_next/static/chunks/0nt-bliao0qqa.js"
 5:"/stellas-demo/en/_next/static/chunks/42z1qy6sgwff-.js"
 6:I[32818,["$2","$3","$4","$5"],"TimeTracker"]
@@ -16,41 +16,320 @@ e:I[45844,["$2","$3","$4","$5"],"SiteSearch"]
 1a:"/stellas-demo/en/_next/static/chunks/3umu__pzp3e0y.js"
 1b:"/stellas-demo/en/_next/static/chunks/2zx9it8hm3949.js"
 1c:I[343,["$2","$3","$4","$5","$19","$1a","$1b"],"GuideView"]
-1d:I[26441,["$2","$3","$4","$5"],"OutletBoundary"]
-1e:"$Sreact.suspense"
-21:"ViewportBoundary"
-22:I[26441,["$2","$3","$4","$5"],"$21"]
-23:"MetadataBoundary"
+23:"ViewportBoundary"
 24:I[26441,["$2","$3","$4","$5"],"$23"]
+25:"MetadataBoundary"
+26:I[26441,["$2","$3","$4","$5"],"$25"]
+27:"$Sreact.suspense"
 :HL["/stellas-demo/en/_next/static/chunks/1-g1bichyt2uf.css","style"]
-:HL["/stellas-demo/en/_next/static/chunks/03acn5kbx3blz.css","style"]
+:HL["/stellas-demo/en/_next/static/chunks/1tr4hlksj7aod.css","style"]
 10:X
 13:X
 13:C
-18:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[["$","$L1c",null,{"id":"l-196","guide":{"title":"Freizeit & Hobbys","kind":"lexicon","level":"B1","meta":"Interactive page and videos","materials":[{"label":"Interactive page: Freizeit & Hobbys (in Russian)","url":"https://claude.ai/public/artifacts/b8e22d46-efb8-45a2-82ce-7e3e8b6b51b4"},{"label":"Video 1: Freizeit & Hobbys","url":"https://youtu.be/Vh12nTR3gfo?si=cdDhcGrvG_GNi09i"},{"label":"Video 2: Freizeit & Hobbys","url":"https://youtu.be/nuGpXkhxx6o?si=nCFtoImZFqAuZ-tJ"},{"label":"Video 3: Freizeit & Hobbys","url":"https://youtu.be/Aet1bZ_4O94?si=PJemsxtfqp3QYQkO"}]}}],[["$","script","script-0",{"src":"/stellas-demo/en/_next/static/chunks/0ze9xb2t81h2h.js","async":true}],["$","script","script-1",{"src":"/stellas-demo/en/_next/static/chunks/3umu__pzp3e0y.js","async":true}],["$","script","script-2",{"src":"/stellas-demo/en/_next/static/chunks/2zx9it8hm3949.js","async":true}]],["$","$L1d",null,{"children":["$","$1e",null,{"name":"Next.MetadataOutlet","children":"$@1f"}]}]]}],"p":"$@20","v":null,"s":"$10"}}]]
+1d:T2207,<p>Germans have a word for the evening after work, <strong>der Feierabend</strong>, and they defend it. What you do with it is a favorite question at parties and in the B1 exam. Collecting stamps, climbing walls, lying on the sofa: with these words all of it sounds like a plan.</p>
+<h2>Core words</h2>
+<h3>Hobbies</h3>
+<div class="guide-table" tabindex="0" role="region" aria-label="Table"><table>
+<thead>
+<tr>
+<th>German</th>
+<th>English</th>
+</tr>
+</thead>
+<tbody><tr>
+<td lang="de">die Freizeit (sg.)</td>
+<td>free time</td>
+</tr>
+<tr>
+<td lang="de">das Hobby, -s</td>
+<td>hobby</td>
+</tr>
+<tr>
+<td lang="de">der Verein, -e</td>
+<td>club, association</td>
+</tr>
+<tr>
+<td lang="de">das Mitglied, -er</td>
+<td>member</td>
+</tr>
+<tr>
+<td lang="de">die Mannschaft, -en</td>
+<td>team</td>
+</tr>
+<tr>
+<td lang="de">das Instrument, -e</td>
+<td>instrument</td>
+</tr>
+<tr>
+<td lang="de">der Chor, Chöre</td>
+<td>choir</td>
+</tr>
+<tr>
+<td lang="de">das Gesellschaftsspiel, -e</td>
+<td>board game</td>
+</tr>
+<tr>
+<td lang="de">die Handarbeit, -en</td>
+<td>needlework</td>
+</tr>
+<tr>
+<td lang="de">basteln</td>
+<td>to make things, to do crafts</td>
+</tr>
+</tbody></table></div>
+<h3>Out and about</h3>
+<div class="guide-table" tabindex="0" role="region" aria-label="Table"><table>
+<thead>
+<tr>
+<th>German</th>
+<th>English</th>
+</tr>
+</thead>
+<tbody><tr>
+<td lang="de">die Veranstaltung, -en</td>
+<td>event</td>
+</tr>
+<tr>
+<td lang="de">die Ausstellung, -en</td>
+<td>exhibition</td>
+</tr>
+<tr>
+<td lang="de">die Eintrittskarte, -n</td>
+<td>admission ticket</td>
+</tr>
+<tr>
+<td lang="de">der Ausflug, Ausflüge</td>
+<td>trip, outing</td>
+</tr>
+<tr>
+<td lang="de">die Wanderung, -en</td>
+<td>hike</td>
+</tr>
+<tr>
+<td lang="de">das Schwimmbad, -bäder</td>
+<td>swimming pool</td>
+</tr>
+<tr>
+<td lang="de">der Spaziergang, -gänge</td>
+<td>walk</td>
+</tr>
+<tr>
+<td lang="de">klettern (ist geklettert)</td>
+<td>to climb</td>
+</tr>
+<tr>
+<td lang="de">besichtigen</td>
+<td>to visit, to view (a sight)</td>
+</tr>
+<tr>
+<td lang="de">draußen</td>
+<td>outdoors</td>
+</tr>
+</tbody></table></div>
+<h3>Rest and motivation</h3>
+<div class="guide-table" tabindex="0" role="region" aria-label="Table"><table>
+<thead>
+<tr>
+<th>German</th>
+<th>English</th>
+</tr>
+</thead>
+<tbody><tr>
+<td lang="de">die Erholung (sg.)</td>
+<td>rest, recovery</td>
+</tr>
+<tr>
+<td lang="de">die Langeweile (sg.)</td>
+<td>boredom</td>
+</tr>
+<tr>
+<td lang="de">der Ausgleich (sg.)</td>
+<td>balance</td>
+</tr>
+<tr>
+<td lang="de">die Leidenschaft, -en</td>
+<td>passion</td>
+</tr>
+<tr>
+<td lang="de">der Anfänger, -</td>
+<td>beginner</td>
+</tr>
+<tr>
+<td lang="de">sich entspannen</td>
+<td>to relax</td>
+</tr>
+<tr>
+<td lang="de">sich langweilen</td>
+<td>to be bored</td>
+</tr>
+<tr>
+<td lang="de">sich verabreden mit</td>
+<td>to arrange to meet</td>
+</tr>
+<tr>
+<td lang="de">faulenzen</td>
+<td>to laze around</td>
+</tr>
+<tr>
+<td lang="de">abwechslungsreich</td>
+<td>varied</td>
+</tr>
+</tbody></table></div>
+<h2>Set phrases</h2>
+<div class="guide-table" tabindex="0" role="region" aria-label="Table"><table>
+<thead>
+<tr>
+<th>German</th>
+<th>English</th>
+</tr>
+</thead>
+<tbody><tr>
+<td lang="de">Sport treiben: Früher habe ich mehr Sport getrieben.</td>
+<td>to do sports: I used to do more sports.</td>
+</tr>
+<tr>
+<td lang="de">Mitglied werden: Mein Sohn ist Mitglied im Fußballverein geworden.</td>
+<td>to become a member: My son became a member of the soccer club.</td>
+</tr>
+<tr>
+<td lang="de">Spaß machen: Das Klettern macht mir großen Spaß.</td>
+<td>to be fun: I really enjoy climbing.</td>
+</tr>
+<tr>
+<td lang="de">Lust haben auf: Hast du Lust auf einen Spaziergang?</td>
+<td>to feel like: Do you feel like going for a walk?</td>
+</tr>
+<tr>
+<td lang="de">ein Hobby ausüben: Dieses Hobby kann man überall ausüben.</td>
+<td>to pursue a hobby: You can pursue this hobby anywhere.</td>
+</tr>
+<tr>
+<td lang="de">ins Grüne fahren: Am Sonntag fahren wir ins Grüne.</td>
+<td>to go out into nature: On Sunday we&#39;re going out to the countryside.</td>
+</tr>
+<tr>
+<td lang="de">neue Kraft tanken: Im Garten tanke ich neue Kraft.</td>
+<td>to recharge: In the garden I recharge my batteries.</td>
+</tr>
+</tbody></table></div>
+<h2>Text</h2>
+<p>Vor zwei Jahren habe ich nur gearbeitet und abends Serien geschaut. Dann hat mich eine Nachbarin gefragt, ob ich Lust habe, in ihrem Chor mitzusingen. Ich habe gelacht, denn ich kann keine Noten lesen. “Das macht nichts”, hat sie gesagt, “bei uns zählt die Freude.”</p>
+<p>Seitdem gehe ich jeden Mittwoch zur Probe. Die ersten Wochen waren anstrengend, weil ich die Texte nicht kannte und immer zu früh angefangen habe. Inzwischen kenne ich dreißig Lieder und noch mehr Leute. Nach der Probe gehen wir oft etwas trinken, und im Sommer machen wir einen gemeinsamen Ausflug.</p>
+<p>Für mich ist das Singen ein guter Ausgleich zum Büro. Ich bin danach zwar müde, aber gut gelaunt. Und die Serien? Die laufen jetzt eben ohne mich.</p>
+<p><strong>Translation:</strong> Two years ago I did nothing but work, and in the evening I watched series. Then a neighbor asked me whether I felt like singing in her choir. I laughed, because I can&#39;t read music. “That doesn&#39;t matter,” she said, “with us it&#39;s the joy that counts.”</p>
+<p>Since then I&#39;ve been going to rehearsal every Wednesday. The first weeks were exhausting, because I didn&#39;t know the lyrics and always came in too early. By now I know thirty songs and even more people. After rehearsal we often go for a drink, and in the summer we take a trip together.</p>
+<p>For me, singing is a good balance to the office. Afterward I&#39;m tired, but in a good mood. And the series? They just run without me now.</p>
+<h2>Watch out: small words around hobbies</h2>
+<div class="guide-table" tabindex="0" role="region" aria-label="Table"><table>
+<thead>
+<tr>
+<th>English</th>
+<th>German</th>
+<th>Note</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>to play the guitar</td>
+<td lang="de">Gitarre spielen</td>
+<td>no article</td>
+</tr>
+<tr>
+<td>to play soccer</td>
+<td lang="de">Fußball spielen</td>
+<td>no article</td>
+</tr>
+<tr>
+<td>I like swimming.</td>
+<td lang="de">Ich schwimme gern.</td>
+<td>verb + gern</td>
+</tr>
+<tr>
+<td>to be interested in</td>
+<td lang="de">sich interessieren <strong>für</strong> + Akkusativ</td>
+<td>never in</td>
+</tr>
+<tr>
+<td>to be free, off work</td>
+<td lang="de">frei haben</td>
+<td>not frei sein</td>
+</tr>
+</tbody></table></div>
+<ul>
+<li><strong>Der Urlaub</strong> is time off work, <strong>die Ferien</strong> (pl.) are school vacations, and <strong>der Feiertag</strong> is a public holiday.</li>
+<li><strong>Viel Spaß!</strong> is for fun, <strong>Viel Erfolg!</strong> for a test or a match.</li>
+<li><strong>Spielen</strong> is for games, sports with a ball and instruments. For yoga or judo you say <strong>machen</strong>: Ich mache Yoga.</li>
+</ul>
+<h2>Talk about it</h2>
+<ol>
+<li>Was machen Sie nach Feierabend am liebsten?</li>
+<li>Welches Hobby möchten Sie gern einmal ausprobieren?</li>
+<li>Sind Sie lieber allein aktiv oder in einer Gruppe?</li>
+<li>Haben Kinder heute zu viele Termine in ihrer Freizeit?</li>
+<li>Muss ein Hobby Geld kosten?</li>
+</ol>
+<p><strong>A model answer to question 3:</strong> Das kommt darauf an. Beim Joggen bin ich lieber allein, weil ich dabei gut nachdenken kann. Mannschaftssport finde ich aber motivierender. Wenn die anderen auf mich warten, bleibe ich nicht auf dem Sofa. Deshalb spiele ich einmal in der Woche mit Kollegen Volleyball.</p>
+<h2>Practice</h2>
+<p><strong>Fill in the missing word:</strong> Verein, Eintrittskarten, Anfänger, Ausgleich, Langeweile</p>
+<ol>
+<li>Der Kurs ist für ___, man braucht keine Erfahrung.</li>
+<li>Sport ist für mich ein guter ___ zur Arbeit.</li>
+<li>Ich spiele seit Jahren in einem ___ Handball.</li>
+<li>Hast du die ___ für das Konzert schon gekauft?</li>
+<li>Aus ___ hat er angefangen, Brot zu backen.</li>
+</ol>
+<p><strong>Find the mistake and write the correct sentence:</strong></p>
+<ol start="6">
+<li>Ich interessiere mich in Fotografie.</li>
+<li>Sie spielt die Gitarre seit fünf Jahren.</li>
+<li>Am Freitag bin ich frei, ich muss nicht arbeiten.</li>
+</ol>
+<p><strong>Say it in German:</strong></p>
+<ol start="9">
+<li>Do you feel like going for a walk? (to a friend)</li>
+<li>I like swimming.</li>
+</ol>
+<h2>Answers</h2><details><summary>Show answers</summary>
+<ol>
+<li>Anfänger</li>
+<li>Ausgleich</li>
+<li>Verein</li>
+<li>Eintrittskarten</li>
+<li>Langeweile</li>
+<li>Ich interessiere mich für Fotografie.</li>
+<li>Sie spielt seit fünf Jahren Gitarre.</li>
+<li>Am Freitag habe ich frei, ich muss nicht arbeiten.</li>
+<li>Hast du Lust auf einen Spaziergang?</li>
+<li>Ich schwimme gern.</li>
+</ol>
+</details>18:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[["$","$L1c",null,{"id":"l-196","guide":{"title":"Freizeit & Hobbys","kind":"lexicon","level":"B1","meta":"Lesson","html":"$1d","materials":[{"label":"Video 1: Freizeit & Hobbys","url":"https://youtu.be/Vh12nTR3gfo?si=cdDhcGrvG_GNi09i"},{"label":"Video 2: Freizeit & Hobbys","url":"https://youtu.be/nuGpXkhxx6o?si=nCFtoImZFqAuZ-tJ"},{"label":"Video 3: Freizeit & Hobbys","url":"https://youtu.be/Aet1bZ_4O94?si=PJemsxtfqp3QYQkO"}]},"next":{"title":"Essen & Ernährung","href":"/guide/view/l-197"}}],["$L1e","$L1f","$L20"],"$L21"]}],"p":"$@22","v":null,"s":"$10"}}]]
 16:[["children",{"s":{"n":"id","t":"d","k":"l-196","s":[]},"h":96,"d":{"r":["$","$1","c",{"children":[null,["$","$L8",null,{"parallelRouterKey":"children","template":["$","$Lb",null,{}]}]]}],"p":"$@17","v":"$13","s":"$10"},"c":"$Q18"}]]
 14:[["children",{"s":"view","h":96,"d":{"r":["$","$1","c",{"children":[null,["$","$L8",null,{"parallelRouterKey":"children","template":["$","$Lb",null,{}]}]]}],"p":"$@15","v":"$13","s":"$10"},"c":"$Q16"}]]
 11:[["children",{"s":"guide","h":96,"d":{"r":["$","$1","c",{"children":[null,["$","$L8",null,{"parallelRouterKey":"children","template":["$","$Lb",null,{}]}]]}],"p":"$@12","v":"$13","s":"$10"},"c":"$Q14"}]]
-0:{"t":{"t":{"s":"","h":80,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/stellas-demo/en/_next/static/chunks/1-g1bichyt2uf.css","precedence":"next"}],["$","link","1",{"rel":"stylesheet","href":"/stellas-demo/en/_next/static/chunks/03acn5kbx3blz.css","precedence":"next"}],["$","script","script-0",{"src":"/stellas-demo/en/_next/static/chunks/092e1s40qh5wb.js","async":true}],["$","script","script-1",{"src":"/stellas-demo/en/_next/static/chunks/0qyrt3k3lc37q.js","async":true}],["$","script","script-2",{"src":"/stellas-demo/en/_next/static/chunks/0nt-bliao0qqa.js","async":true}],["$","script","script-3",{"src":"/stellas-demo/en/_next/static/chunks/42z1qy6sgwff-.js","async":true}]],["$","html",null,{"lang":"en","data-brand":"stellas","children":["$","body",null,{"children":[["$","$L6",null,{}],["$","$L7",null,{"children":["$","$L8",null,{"parallelRouterKey":"children","error":"$a","errorStyles":[],"errorScripts":[["$","script","script-0",{"src":"/stellas-demo/en/_next/static/chunks/3zs1iga1tih_5.js","async":true}]],"template":["$","$Lb",null,{}],"notFound":[["$","div",null,{"className":"relative flex min-h-dvh flex-col items-center justify-center gap-16 px-16 py-24","children":[["$","div",null,{"aria-hidden":true,"className":"fixed inset-0 -z-10 bg-(image:--gradient-app)"}],["$","main",null,{"className":"flex w-full max-w-(--grid-narrow) flex-col gap-16","children":[["$","div",null,{"className":"flex flex-wrap items-center justify-between gap-12","children":[["$","span",null,{"className":"flex items-center gap-12","children":[["$","span",null,{"aria-hidden":true,"className":"flex size-[30px] shrink-0 items-center justify-center rounded-sm bg-accent text-small-strong text-on-accent","children":"S"}],["$","span",null,{"className":"text-body-strong","children":"Stellas"}]]}],null,["$","$Lc",null,{}]]}],["$","section",null,{"className":"flex min-w-0 flex-col gap-12 rounded-lg p-20 md:p-24 bg-surface shadow-[inset_0_0_0_1px_var(--border-card)]","children":[["$","div",null,{"className":"flex flex-col gap-8","children":["$undefined",["$","h1",null,{"className":"text-h1","children":"This page doesn't exist"}],false,["$","p",null,{"className":"card-description text-body text-secondary","children":"The link may be out of date."}]]}],["$","$Ld",null,{"href":"/plan","className":"inline-flex h-[46px] items-center justify-center gap-8 rounded-button text-center text-body-strong transition-[color,background-color,scale] active:scale-[0.97] btn-primary bg-accent px-20 text-on-accent hover:bg-accent-hover w-full","children":["$undefined","Go to plan"]}]]}]]}]]}],[]]}]}],["$","$Le",null,{}]]}]}]]}],"p":"$@f","v":null,"s":"$10"},"c":"$Q11"},"h":{"r":["$","$1","h",{"children":[null,["$","$L22",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1, viewport-fit=cover"}]]}],["$","$L24",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$1e",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Freizeit & Hobbys, B1 · Stellas"}],["$","meta","1",{"name":"description","content":"Freizeit & Hobbys: a level B1 topic explained with examples and a quiz. German for English speakers."}],["$","meta","2",{"name":"robots","content":"noindex, nofollow"}],["$","link","3",{"rel":"canonical","href":"https://stellasdeutsch-dev.github.io/stellas-demo/en/guide/view/l-196/"}],["$","link","4",{"rel":"alternate","hrefLang":"ru","href":"https://stellasdeutsch-dev.github.io/stellas-demo/guide/view/l-196/"}],["$","link","5",{"rel":"alternate","hrefLang":"en","href":"https://stellasdeutsch-dev.github.io/stellas-demo/en/guide/view/l-196/"}],["$","meta","6",{"property":"og:title","content":"Freizeit & Hobbys, B1 · Stellas"}],["$","meta","7",{"property":"og:description","content":"Freizeit & Hobbys: a level B1 topic explained with examples and a quiz. German for English speakers."}],["$","meta","8",{"property":"og:url","content":"https://stellasdeutsch-dev.github.io/stellas-demo/en/guide/view/l-196/"}],["$","meta","9",{"property":"og:image","content":"https://stellasdeutsch-dev.github.io/stellas-demo/en/og.png"}],["$","meta","10",{"property":"og:image:width","content":"1200"}],["$","meta","11",{"property":"og:image:height","content":"630"}],["$","meta","12",{"property":"og:image:alt","content":"Stellas"}],"$L25","$L26","$L27","$L28","$L29","$L2a","$L2b","$L2c","$L2d","$L2e"]}]}],null]}],null]}],"p":"$@2f","v":null,"s":"$10"}},"a":"$@30","u":"$@31","b":"wVJhSi5Di4kosqU4i5sw4"}
-32:I[5634,["$2","$3","$4","$5"],"IconMark"]
-1f:null
-25:["$","meta","13",{"name":"twitter:card","content":"summary_large_image"}]
-26:["$","meta","14",{"name":"twitter:title","content":"Freizeit & Hobbys, B1 · Stellas"}]
-27:["$","meta","15",{"name":"twitter:description","content":"Freizeit & Hobbys: a level B1 topic explained with examples and a quiz. German for English speakers."}]
-28:["$","meta","16",{"name":"twitter:image","content":"https://stellasdeutsch-dev.github.io/stellas-demo/en/og.png"}]
-29:["$","meta","17",{"name":"twitter:image:alt","content":"Stellas"}]
-2a:["$","meta","18",{"name":"twitter:image:width","content":"1200"}]
-2b:["$","meta","19",{"name":"twitter:image:height","content":"630"}]
-2c:["$","link","20",{"rel":"icon","href":"/stellas-demo/en/icon.svg"}]
-2d:["$","link","21",{"rel":"apple-touch-icon","href":"/stellas-demo/en/apple-touch-icon.png"}]
-2e:["$","$L32","22",{}]
+0:{"t":{"t":{"s":"","h":80,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/stellas-demo/en/_next/static/chunks/1-g1bichyt2uf.css","precedence":"next"}],["$","link","1",{"rel":"stylesheet","href":"/stellas-demo/en/_next/static/chunks/1tr4hlksj7aod.css","precedence":"next"}],["$","script","script-0",{"src":"/stellas-demo/en/_next/static/chunks/092e1s40qh5wb.js","async":true}],["$","script","script-1",{"src":"/stellas-demo/en/_next/static/chunks/2yde96ua88x1g.js","async":true}],["$","script","script-2",{"src":"/stellas-demo/en/_next/static/chunks/0nt-bliao0qqa.js","async":true}],["$","script","script-3",{"src":"/stellas-demo/en/_next/static/chunks/42z1qy6sgwff-.js","async":true}]],["$","html",null,{"lang":"en","data-brand":"stellas","children":["$","body",null,{"children":[["$","$L6",null,{}],["$","$L7",null,{"children":["$","$L8",null,{"parallelRouterKey":"children","error":"$a","errorStyles":[],"errorScripts":[["$","script","script-0",{"src":"/stellas-demo/en/_next/static/chunks/3zs1iga1tih_5.js","async":true}]],"template":["$","$Lb",null,{}],"notFound":[["$","div",null,{"className":"relative flex min-h-dvh flex-col items-center justify-center gap-16 px-16 py-24","children":[["$","div",null,{"aria-hidden":true,"className":"fixed inset-0 -z-10 bg-(image:--gradient-app)"}],["$","main",null,{"className":"flex w-full max-w-(--grid-narrow) flex-col gap-16","children":[["$","div",null,{"className":"flex flex-wrap items-center justify-between gap-12","children":[["$","span",null,{"className":"flex items-center gap-12","children":[["$","span",null,{"aria-hidden":true,"className":"flex size-[30px] shrink-0 items-center justify-center rounded-sm bg-accent text-small-strong text-on-accent","children":"S"}],["$","span",null,{"className":"text-body-strong","children":"Stellas"}]]}],null,["$","$Lc",null,{}]]}],["$","section",null,{"className":"flex min-w-0 flex-col gap-12 rounded-lg p-20 md:p-24 bg-surface shadow-[inset_0_0_0_1px_var(--border-card)]","children":[["$","div",null,{"className":"flex flex-col gap-8","children":["$undefined",["$","h1",null,{"className":"text-h1","children":"This page doesn't exist"}],false,["$","p",null,{"className":"card-description text-body text-secondary","children":"The link may be out of date."}]]}],["$","$Ld",null,{"href":"/plan","className":"inline-flex h-[46px] items-center justify-center gap-8 rounded-button text-center text-body-strong transition-[color,background-color,scale] active:scale-[0.97] btn-primary bg-accent px-20 text-on-accent hover:bg-accent-hover w-full","children":["$undefined","Go to plan"]}]]}]]}]]}],[]]}]}],["$","$Le",null,{}]]}]}]]}],"p":"$@f","v":null,"s":"$10"},"c":"$Q11"},"h":{"r":["$","$1","h",{"children":[null,["$","$L24",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1, viewport-fit=cover"}]]}],["$","$L26",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$27",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Freizeit & Hobbys, B1 · Stellas"}],["$","meta","1",{"name":"description","content":"Freizeit & Hobbys: a level B1 topic explained with examples and a quiz. German for English speakers."}],["$","meta","2",{"name":"robots","content":"noindex, nofollow"}],["$","link","3",{"rel":"canonical","href":"https://stellasdeutsch-dev.github.io/stellas-demo/en/guide/view/l-196/"}],["$","link","4",{"rel":"alternate","hrefLang":"ru","href":"https://stellasdeutsch-dev.github.io/stellas-demo/guide/view/l-196/"}],["$","link","5",{"rel":"alternate","hrefLang":"en","href":"https://stellasdeutsch-dev.github.io/stellas-demo/en/guide/view/l-196/"}],["$","meta","6",{"property":"og:title","content":"Freizeit & Hobbys, B1 · Stellas"}],["$","meta","7",{"property":"og:description","content":"Freizeit & Hobbys: a level B1 topic explained with examples and a quiz. German for English speakers."}],["$","meta","8",{"property":"og:url","content":"https://stellasdeutsch-dev.github.io/stellas-demo/en/guide/view/l-196/"}],["$","meta","9",{"property":"og:image","content":"https://stellasdeutsch-dev.github.io/stellas-demo/en/og.png"}],["$","meta","10",{"property":"og:image:width","content":"1200"}],["$","meta","11",{"property":"og:image:height","content":"630"}],["$","meta","12",{"property":"og:image:alt","content":"Stellas"}],"$L28","$L29","$L2a","$L2b","$L2c","$L2d","$L2e","$L2f","$L30","$L31"]}]}],null]}],null]}],"p":"$@32","v":null,"s":"$10"}},"a":"$@33","u":"$@34","b":"cL4Fgd9qwJaHwD63WqEA8"}
+35:I[26441,["$2","$3","$4","$5"],"OutletBoundary"]
+37:I[5634,["$2","$3","$4","$5"],"IconMark"]
+1e:["$","script","script-0",{"src":"/stellas-demo/en/_next/static/chunks/0ze9xb2t81h2h.js","async":true}]
+1f:["$","script","script-1",{"src":"/stellas-demo/en/_next/static/chunks/3umu__pzp3e0y.js","async":true}]
+20:["$","script","script-2",{"src":"/stellas-demo/en/_next/static/chunks/2zx9it8hm3949.js","async":true}]
+21:["$","$L35",null,{"children":["$","$27",null,{"name":"Next.MetadataOutlet","children":"$@36"}]}]
+28:["$","meta","13",{"name":"twitter:card","content":"summary_large_image"}]
+29:["$","meta","14",{"name":"twitter:title","content":"Freizeit & Hobbys, B1 · Stellas"}]
+2a:["$","meta","15",{"name":"twitter:description","content":"Freizeit & Hobbys: a level B1 topic explained with examples and a quiz. German for English speakers."}]
+2b:["$","meta","16",{"name":"twitter:image","content":"https://stellasdeutsch-dev.github.io/stellas-demo/en/og.png"}]
+2c:["$","meta","17",{"name":"twitter:image:alt","content":"Stellas"}]
+2d:["$","meta","18",{"name":"twitter:image:width","content":"1200"}]
+2e:["$","meta","19",{"name":"twitter:image:height","content":"630"}]
+2f:["$","link","20",{"rel":"icon","href":"/stellas-demo/en/icon.svg"}]
+30:["$","link","21",{"rel":"apple-touch-icon","href":"/stellas-demo/en/apple-touch-icon.png"}]
+31:["$","$L37","22",{}]
 10:300
-31:true
+36:null
+34:true
 10:C
-30:0
+33:0
 17:"$undefined"
 15:"$undefined"
 12:"$undefined"
 f:"$undefined"
-2f:"$undefined"
-20:"$undefined"
+32:"$undefined"
+22:"$undefined"

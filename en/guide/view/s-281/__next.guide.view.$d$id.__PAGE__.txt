@@ -1,6 +1,6 @@
 1:"$Sreact.fragment"
 2:"/stellas-demo/en/_next/static/chunks/092e1s40qh5wb.js"
-3:"/stellas-demo/en/_next/static/chunks/0qyrt3k3lc37q.js"
+3:"/stellas-demo/en/_next/static/chunks/2yde96ua88x1g.js"
 4:"/stellas-demo/en/_next/static/chunks/0nt-bliao0qqa.js"
 5:"/stellas-demo/en/_next/static/chunks/42z1qy6sgwff-.js"
 6:I[32818,["$2","$3","$4","$5"],"TimeTracker"]
@@ -16,42 +16,259 @@ e:I[45844,["$2","$3","$4","$5"],"SiteSearch"]
 1a:"/stellas-demo/en/_next/static/chunks/3umu__pzp3e0y.js"
 1b:"/stellas-demo/en/_next/static/chunks/2zx9it8hm3949.js"
 1c:I[343,["$2","$3","$4","$5","$19","$1a","$1b"],"GuideView"]
-1d:I[26441,["$2","$3","$4","$5"],"OutletBoundary"]
-1e:"$Sreact.suspense"
-21:"ViewportBoundary"
-22:I[26441,["$2","$3","$4","$5"],"$21"]
-23:"MetadataBoundary"
+23:"ViewportBoundary"
 24:I[26441,["$2","$3","$4","$5"],"$23"]
+25:"MetadataBoundary"
+26:I[26441,["$2","$3","$4","$5"],"$25"]
+27:"$Sreact.suspense"
 :HL["/stellas-demo/en/_next/static/chunks/1-g1bichyt2uf.css","style"]
-:HL["/stellas-demo/en/_next/static/chunks/03acn5kbx3blz.css","style"]
+:HL["/stellas-demo/en/_next/static/chunks/1tr4hlksj7aod.css","style"]
 10:X
 13:X
 13:C
-18:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[["$","$L1c",null,{"id":"s-281","guide":{"title":"Klimawandel & Eigenverantwortung","kind":"lexicon","level":"B2","meta":"Situation, practice in a Gemini chat","materials":[{"label":"Open the situation in a Gemini chat (in Russian)","url":"https://gemini.google.com/share/db26ff3040bf"}]}}],[["$","script","script-0",{"src":"/stellas-demo/en/_next/static/chunks/0ze9xb2t81h2h.js","async":true}],["$","script","script-1",{"src":"/stellas-demo/en/_next/static/chunks/3umu__pzp3e0y.js","async":true}],["$","script","script-2",{"src":"/stellas-demo/en/_next/static/chunks/2zx9it8hm3949.js","async":true}]],["$","$L1d",null,{"children":["$","$1e",null,{"name":"Next.MetadataOutlet","children":"$@1f"}]}]]}],"p":"$@20","v":null,"s":"$10"}}]]
+1d:T2093,<p>You sort your trash, you take the train, and then a private jet flies over your head. Does personal effort matter for the climate at all? <strong>Eigenverantwortung</strong>, personal responsibility, is a word Germans like a lot. The debate is about how much of it one person can carry.</p>
+<h2>Core words</h2>
+<h3>The climate</h3>
+<div class="guide-table" tabindex="0" role="region" aria-label="Table"><table>
+<thead>
+<tr>
+<th>German</th>
+<th>English</th>
+</tr>
+</thead>
+<tbody><tr>
+<td lang="de">der Klimawandel (sg.)</td>
+<td>climate change</td>
+</tr>
+<tr>
+<td lang="de">der Klimaschutz (sg.)</td>
+<td>climate protection</td>
+</tr>
+<tr>
+<td lang="de">das Treibhausgas, -e</td>
+<td>greenhouse gas</td>
+</tr>
+<tr>
+<td lang="de">die Erderwärmung (sg.)</td>
+<td>global warming</td>
+</tr>
+<tr>
+<td lang="de">die Dürre, -n</td>
+<td>drought</td>
+</tr>
+<tr>
+<td lang="de">die Überschwemmung, -en</td>
+<td>flood</td>
+</tr>
+<tr>
+<td lang="de">die Folge, -n</td>
+<td>consequence</td>
+</tr>
+<tr>
+<td lang="de">ansteigen (ist angestiegen)</td>
+<td>to rise</td>
+</tr>
+</tbody></table></div>
+<h3>Responsibility</h3>
+<div class="guide-table" tabindex="0" role="region" aria-label="Table"><table>
+<thead>
+<tr>
+<th>German</th>
+<th>English</th>
+</tr>
+</thead>
+<tbody><tr>
+<td lang="de">die Eigenverantwortung (sg.)</td>
+<td>personal responsibility</td>
+</tr>
+<tr>
+<td lang="de">der Beitrag, Beiträge</td>
+<td>contribution</td>
+</tr>
+<tr>
+<td lang="de">der Verzicht (sg.)</td>
+<td>going without</td>
+</tr>
+<tr>
+<td lang="de">die Gewohnheit, -en</td>
+<td>habit</td>
+</tr>
+<tr>
+<td lang="de">die Vorschrift, -en</td>
+<td>regulation</td>
+</tr>
+<tr>
+<td lang="de">das schlechte Gewissen (sg.)</td>
+<td>guilty conscience</td>
+</tr>
+<tr>
+<td lang="de">handeln</td>
+<td>to act</td>
+</tr>
+<tr>
+<td lang="de">freiwillig</td>
+<td>voluntary</td>
+</tr>
+</tbody></table></div>
+<h2>Arguments for</h2>
+<p>These say that every individual counts.</p>
+<div class="guide-table" tabindex="0" role="region" aria-label="Table"><table>
+<thead>
+<tr>
+<th>German</th>
+<th>English</th>
+</tr>
+</thead>
+<tbody><tr>
+<td lang="de">Viele kleine Schritte ergeben zusammen eine große Wirkung.</td>
+<td>Many small steps add up to a large effect.</td>
+</tr>
+<tr>
+<td lang="de">Mit dem eigenen Verhalten kann man andere anstecken.</td>
+<td>With your own behavior you can inspire others.</td>
+</tr>
+<tr>
+<td lang="de">Wer selbst handelt, fühlt sich weniger hilflos.</td>
+<td>People who act themselves feel less helpless.</td>
+</tr>
+<tr>
+<td lang="de">Politiker reagieren, wenn vielen Wählern das Klima wichtig ist.</td>
+<td>Politicians react when the climate matters to many voters.</td>
+</tr>
+</tbody></table></div>
+<h2>Arguments against</h2>
+<p>These say that the individual is the wrong place to start.</p>
+<div class="guide-table" tabindex="0" role="region" aria-label="Table"><table>
+<thead>
+<tr>
+<th>German</th>
+<th>English</th>
+</tr>
+</thead>
+<tbody><tr>
+<td lang="de">Ein Einzelner kann den Klimawandel nicht aufhalten.</td>
+<td>One individual cannot stop climate change.</td>
+</tr>
+<tr>
+<td lang="de">Große Unternehmen verursachen deutlich mehr Treibhausgase als ein Haushalt.</td>
+<td>Large companies cause far more greenhouse gases than one household.</td>
+</tr>
+<tr>
+<td lang="de">Ohne gute Bahnverbindung hat man oft keine echte Wahl.</td>
+<td>Without a good train connection, you often have no real choice.</td>
+</tr>
+<tr>
+<td lang="de">Wer ständig ein schlechtes Gewissen hat, schaltet irgendwann ab.</td>
+<td>If you constantly feel guilty, you tune out at some point.</td>
+</tr>
+</tbody></table></div>
+<h2>Phrases for a discussion</h2>
+<div class="guide-table" tabindex="0" role="region" aria-label="Table"><table>
+<thead>
+<tr>
+<th>German</th>
+<th>English</th>
+</tr>
+</thead>
+<tbody><tr>
+<td lang="de">Das eine schließt das andere nicht aus.</td>
+<td>One doesn&#39;t rule out the other.</td>
+</tr>
+<tr>
+<td lang="de">Machen wir es uns damit nicht zu einfach?</td>
+<td>Aren&#39;t we making it too easy for ourselves?</td>
+</tr>
+<tr>
+<td lang="de">Das ist ein berechtigter Einwand.</td>
+<td>That&#39;s a valid objection.</td>
+</tr>
+<tr>
+<td lang="de">Ich gebe zu, dass ich selbst nicht perfekt bin.</td>
+<td>I admit that I&#39;m not perfect myself.</td>
+</tr>
+<tr>
+<td lang="de">Was kann man denn konkret tun?</td>
+<td>So what can people do in concrete terms?</td>
+</tr>
+</tbody></table></div>
+<h3>Je …, desto …</h3>
+<p>This pair is made for climate topics. After <strong>je</strong> the verb goes to the end, after <strong>desto</strong> it follows the comparative (plus its noun, if there is one): <strong>Je</strong> mehr Menschen mitmachen, <strong>desto</strong> größer ist die Wirkung. (The more people join in, the greater the effect.)</p>
+<h2>Model answer</h2>
+<p>The task: write a forum post on the question “Can I do anything about climate change myself?”.</p>
+<p>“Was bringt es, wenn ich das Licht ausmache?” Diese Frage höre ich oft, und ich kann sie gut verstehen. Trotzdem ist meine Antwort: Es bringt etwas, aber es genügt nicht.</p>
+<p>Ich habe vor zwei Jahren angefangen, meine Gewohnheiten zu ändern. Kurze Strecken fahre ich mit dem Rad, und Fleisch esse ich nur noch selten. Das Überraschende war, dass ein paar Kollegen irgendwann mitgemacht haben. Je mehr Menschen so handeln, desto normaler wird es.</p>
+<p>Allerdings stört es mich, wenn die ganze Verantwortung auf den Einzelnen geschoben wird. Wer auf dem Land wohnt, wo kein Bus fährt, kann kaum auf das Auto verzichten. Hier sind Politik und Wirtschaft gefragt. Klimafreundliches Verhalten muss einfacher und billiger werden als klimaschädliches.</p>
+<p>Statt ein schlechtes Gewissen zu verbreiten, sollten wir deshalb über praktische Lösungen reden. Eine Möglichkeit wären Fahrgemeinschaften, die man im Dorf gemeinsam organisiert. Sie schonen das Klima und den Geldbeutel.</p>
+<p>Mich interessiert, was ihr im Alltag ändert und wo ihr an Grenzen stoßt.</p>
+<h3>In English</h3>
+<p>“What good does it do if I turn off the light?” I often hear this question, and I can understand it well. Still, my answer is: it does some good, but it isn&#39;t enough.</p>
+<p>Two years ago I started changing my habits. I cover short distances by bike, and I only rarely eat meat now. The surprising thing was that a few colleagues joined in at some point. The more people act this way, the more normal it becomes.</p>
+<p>It does bother me, however, when all the responsibility is pushed onto the individual. Those who live in the country, where no bus runs, can hardly do without a car. This is where politics and business are called on. Climate-friendly behavior has to become easier and cheaper than behavior that harms the climate.</p>
+<p>Instead of spreading a guilty conscience, we should therefore talk about practical solutions. One option would be carpools organized together in the village. They are easy on the climate and on your wallet.</p>
+<p>I&#39;m interested in what you change in everyday life and where you reach your limits.</p>
+<h2>Practice</h2>
+<p><strong>Build a sentence with je …, desto …:</strong></p>
+<ol>
+<li>Man fährt viel Auto. Der Ausstoß ist hoch. (mehr, höher)</li>
+<li>Der Bus kommt oft. Viele Menschen nutzen ihn. (öfter, mehr)</li>
+<li>Wir handeln früh. Die Folgen sind klein. (früher, kleiner)</li>
+</ol>
+<p><strong>Choose the right word:</strong></p>
+<ol start="4">
+<li>Viele Menschen möchten einen (Beitrag / Vertrag) zum Klimaschutz leisten.</li>
+<li>Ich verzichte (auf / über) Kurzstreckenflüge.</li>
+<li>Nach dem starken Regen gab es eine (Dürre / Überschwemmung).</li>
+<li>Die Temperaturen sind (angestiegen / angestanden).</li>
+</ol>
+<p><strong>Say it in German:</strong></p>
+<ol start="8">
+<li>That&#39;s a valid objection.</li>
+<li>One doesn&#39;t rule out the other.</li>
+<li>I admit that I&#39;m not perfect.</li>
+</ol>
+<h2>Answers</h2><details><summary>Show answers</summary>
+<ol>
+<li>Je mehr man Auto fährt, desto höher ist der Ausstoß.</li>
+<li>Je öfter der Bus kommt, desto mehr Menschen nutzen ihn.</li>
+<li>Je früher wir handeln, desto kleiner sind die Folgen.</li>
+<li>Beitrag</li>
+<li>auf</li>
+<li>Überschwemmung</li>
+<li>angestiegen</li>
+<li>Das ist ein berechtigter Einwand.</li>
+<li>Das eine schließt das andere nicht aus.</li>
+<li>Ich gebe zu, dass ich nicht perfekt bin.</li>
+</ol>
+</details>18:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[["$","$L1c",null,{"id":"s-281","guide":{"title":"Klimawandel & Eigenverantwortung","kind":"lexicon","level":"B2","meta":"Lesson","html":"$1d","materials":[]},"next":{"title":"Social-Media-Sucht","href":"/guide/view/s-282"}}],["$L1e","$L1f","$L20"],"$L21"]}],"p":"$@22","v":null,"s":"$10"}}]]
 16:[["children",{"s":{"n":"id","t":"d","k":"s-281","s":[]},"h":96,"d":{"r":["$","$1","c",{"children":[null,["$","$L8",null,{"parallelRouterKey":"children","template":["$","$Lb",null,{}]}]]}],"p":"$@17","v":"$13","s":"$10"},"c":"$Q18"}]]
 14:[["children",{"s":"view","h":96,"d":{"r":["$","$1","c",{"children":[null,["$","$L8",null,{"parallelRouterKey":"children","template":["$","$Lb",null,{}]}]]}],"p":"$@15","v":"$13","s":"$10"},"c":"$Q16"}]]
 11:[["children",{"s":"guide","h":96,"d":{"r":["$","$1","c",{"children":[null,["$","$L8",null,{"parallelRouterKey":"children","template":["$","$Lb",null,{}]}]]}],"p":"$@12","v":"$13","s":"$10"},"c":"$Q14"}]]
-0:{"t":{"t":{"s":"","h":80,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/stellas-demo/en/_next/static/chunks/1-g1bichyt2uf.css","precedence":"next"}],["$","link","1",{"rel":"stylesheet","href":"/stellas-demo/en/_next/static/chunks/03acn5kbx3blz.css","precedence":"next"}],["$","script","script-0",{"src":"/stellas-demo/en/_next/static/chunks/092e1s40qh5wb.js","async":true}],["$","script","script-1",{"src":"/stellas-demo/en/_next/static/chunks/0qyrt3k3lc37q.js","async":true}],["$","script","script-2",{"src":"/stellas-demo/en/_next/static/chunks/0nt-bliao0qqa.js","async":true}],["$","script","script-3",{"src":"/stellas-demo/en/_next/static/chunks/42z1qy6sgwff-.js","async":true}]],["$","html",null,{"lang":"en","data-brand":"stellas","children":["$","body",null,{"children":[["$","$L6",null,{}],["$","$L7",null,{"children":["$","$L8",null,{"parallelRouterKey":"children","error":"$a","errorStyles":[],"errorScripts":[["$","script","script-0",{"src":"/stellas-demo/en/_next/static/chunks/3zs1iga1tih_5.js","async":true}]],"template":["$","$Lb",null,{}],"notFound":[["$","div",null,{"className":"relative flex min-h-dvh flex-col items-center justify-center gap-16 px-16 py-24","children":[["$","div",null,{"aria-hidden":true,"className":"fixed inset-0 -z-10 bg-(image:--gradient-app)"}],["$","main",null,{"className":"flex w-full max-w-(--grid-narrow) flex-col gap-16","children":[["$","div",null,{"className":"flex flex-wrap items-center justify-between gap-12","children":[["$","span",null,{"className":"flex items-center gap-12","children":[["$","span",null,{"aria-hidden":true,"className":"flex size-[30px] shrink-0 items-center justify-center rounded-sm bg-accent text-small-strong text-on-accent","children":"S"}],["$","span",null,{"className":"text-body-strong","children":"Stellas"}]]}],null,["$","$Lc",null,{}]]}],["$","section",null,{"className":"flex min-w-0 flex-col gap-12 rounded-lg p-20 md:p-24 bg-surface shadow-[inset_0_0_0_1px_var(--border-card)]","children":[["$","div",null,{"className":"flex flex-col gap-8","children":["$undefined",["$","h1",null,{"className":"text-h1","children":"This page doesn't exist"}],false,["$","p",null,{"className":"card-description text-body text-secondary","children":"The link may be out of date."}]]}],["$","$Ld",null,{"href":"/plan","className":"inline-flex h-[46px] items-center justify-center gap-8 rounded-button text-center text-body-strong transition-[color,background-color,scale] active:scale-[0.97] btn-primary bg-accent px-20 text-on-accent hover:bg-accent-hover w-full","children":["$undefined","Go to plan"]}]]}]]}]]}],[]]}]}],["$","$Le",null,{}]]}]}]]}],"p":"$@f","v":null,"s":"$10"},"c":"$Q11"},"h":{"r":["$","$1","h",{"children":[null,["$","$L22",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1, viewport-fit=cover"}]]}],["$","$L24",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$1e",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Klimawandel & Eigenverantwortung, B2 · Stellas"}],["$","meta","1",{"name":"description","content":"Klimawandel & Eigenverantwortung: a level B2 topic explained with examples and a quiz. German for English speakers."}],["$","meta","2",{"name":"robots","content":"noindex, nofollow"}],["$","link","3",{"rel":"canonical","href":"https://stellasdeutsch-dev.github.io/stellas-demo/en/guide/view/s-281/"}],["$","link","4",{"rel":"alternate","hrefLang":"ru","href":"https://stellasdeutsch-dev.github.io/stellas-demo/guide/view/s-281/"}],["$","link","5",{"rel":"alternate","hrefLang":"en","href":"https://stellasdeutsch-dev.github.io/stellas-demo/en/guide/view/s-281/"}],["$","meta","6",{"property":"og:title","content":"Klimawandel & Eigenverantwortung, B2 · Stellas"}],["$","meta","7",{"property":"og:description","content":"Klimawandel & Eigenverantwortung: a level B2 topic explained with examples and a quiz. German for English speakers."}],["$","meta","8",{"property":"og:url","content":"https://stellasdeutsch-dev.github.io/stellas-demo/en/guide/view/s-281/"}],["$","meta","9",{"property":"og:image","content":"https://stellasdeutsch-dev.github.io/stellas-demo/en/og.png"}],["$","meta","10",{"property":"og:image:width","content":"1200"}],["$","meta","11",{"property":"og:image:height","content":"630"}],"$L25","$L26","$L27","$L28","$L29","$L2a","$L2b","$L2c","$L2d","$L2e","$L2f"]}]}],null]}],null]}],"p":"$@30","v":null,"s":"$10"}},"a":"$@31","u":"$@32","b":"wVJhSi5Di4kosqU4i5sw4"}
-33:I[5634,["$2","$3","$4","$5"],"IconMark"]
-1f:null
-25:["$","meta","12",{"property":"og:image:alt","content":"Stellas"}]
-26:["$","meta","13",{"name":"twitter:card","content":"summary_large_image"}]
-27:["$","meta","14",{"name":"twitter:title","content":"Klimawandel & Eigenverantwortung, B2 · Stellas"}]
-28:["$","meta","15",{"name":"twitter:description","content":"Klimawandel & Eigenverantwortung: a level B2 topic explained with examples and a quiz. German for English speakers."}]
-29:["$","meta","16",{"name":"twitter:image","content":"https://stellasdeutsch-dev.github.io/stellas-demo/en/og.png"}]
-2a:["$","meta","17",{"name":"twitter:image:alt","content":"Stellas"}]
-2b:["$","meta","18",{"name":"twitter:image:width","content":"1200"}]
-2c:["$","meta","19",{"name":"twitter:image:height","content":"630"}]
-2d:["$","link","20",{"rel":"icon","href":"/stellas-demo/en/icon.svg"}]
-2e:["$","link","21",{"rel":"apple-touch-icon","href":"/stellas-demo/en/apple-touch-icon.png"}]
-2f:["$","$L33","22",{}]
+0:{"t":{"t":{"s":"","h":80,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/stellas-demo/en/_next/static/chunks/1-g1bichyt2uf.css","precedence":"next"}],["$","link","1",{"rel":"stylesheet","href":"/stellas-demo/en/_next/static/chunks/1tr4hlksj7aod.css","precedence":"next"}],["$","script","script-0",{"src":"/stellas-demo/en/_next/static/chunks/092e1s40qh5wb.js","async":true}],["$","script","script-1",{"src":"/stellas-demo/en/_next/static/chunks/2yde96ua88x1g.js","async":true}],["$","script","script-2",{"src":"/stellas-demo/en/_next/static/chunks/0nt-bliao0qqa.js","async":true}],["$","script","script-3",{"src":"/stellas-demo/en/_next/static/chunks/42z1qy6sgwff-.js","async":true}]],["$","html",null,{"lang":"en","data-brand":"stellas","children":["$","body",null,{"children":[["$","$L6",null,{}],["$","$L7",null,{"children":["$","$L8",null,{"parallelRouterKey":"children","error":"$a","errorStyles":[],"errorScripts":[["$","script","script-0",{"src":"/stellas-demo/en/_next/static/chunks/3zs1iga1tih_5.js","async":true}]],"template":["$","$Lb",null,{}],"notFound":[["$","div",null,{"className":"relative flex min-h-dvh flex-col items-center justify-center gap-16 px-16 py-24","children":[["$","div",null,{"aria-hidden":true,"className":"fixed inset-0 -z-10 bg-(image:--gradient-app)"}],["$","main",null,{"className":"flex w-full max-w-(--grid-narrow) flex-col gap-16","children":[["$","div",null,{"className":"flex flex-wrap items-center justify-between gap-12","children":[["$","span",null,{"className":"flex items-center gap-12","children":[["$","span",null,{"aria-hidden":true,"className":"flex size-[30px] shrink-0 items-center justify-center rounded-sm bg-accent text-small-strong text-on-accent","children":"S"}],["$","span",null,{"className":"text-body-strong","children":"Stellas"}]]}],null,["$","$Lc",null,{}]]}],["$","section",null,{"className":"flex min-w-0 flex-col gap-12 rounded-lg p-20 md:p-24 bg-surface shadow-[inset_0_0_0_1px_var(--border-card)]","children":[["$","div",null,{"className":"flex flex-col gap-8","children":["$undefined",["$","h1",null,{"className":"text-h1","children":"This page doesn't exist"}],false,["$","p",null,{"className":"card-description text-body text-secondary","children":"The link may be out of date."}]]}],["$","$Ld",null,{"href":"/plan","className":"inline-flex h-[46px] items-center justify-center gap-8 rounded-button text-center text-body-strong transition-[color,background-color,scale] active:scale-[0.97] btn-primary bg-accent px-20 text-on-accent hover:bg-accent-hover w-full","children":["$undefined","Go to plan"]}]]}]]}]]}],[]]}]}],["$","$Le",null,{}]]}]}]]}],"p":"$@f","v":null,"s":"$10"},"c":"$Q11"},"h":{"r":["$","$1","h",{"children":[null,["$","$L24",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1, viewport-fit=cover"}]]}],["$","$L26",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$27",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Klimawandel & Eigenverantwortung, B2 · Stellas"}],["$","meta","1",{"name":"description","content":"Klimawandel & Eigenverantwortung: a level B2 topic explained with examples and a quiz. German for English speakers."}],["$","meta","2",{"name":"robots","content":"noindex, nofollow"}],["$","link","3",{"rel":"canonical","href":"https://stellasdeutsch-dev.github.io/stellas-demo/en/guide/view/s-281/"}],["$","link","4",{"rel":"alternate","hrefLang":"ru","href":"https://stellasdeutsch-dev.github.io/stellas-demo/guide/view/s-281/"}],["$","link","5",{"rel":"alternate","hrefLang":"en","href":"https://stellasdeutsch-dev.github.io/stellas-demo/en/guide/view/s-281/"}],["$","meta","6",{"property":"og:title","content":"Klimawandel & Eigenverantwortung, B2 · Stellas"}],["$","meta","7",{"property":"og:description","content":"Klimawandel & Eigenverantwortung: a level B2 topic explained with examples and a quiz. German for English speakers."}],["$","meta","8",{"property":"og:url","content":"https://stellasdeutsch-dev.github.io/stellas-demo/en/guide/view/s-281/"}],["$","meta","9",{"property":"og:image","content":"https://stellasdeutsch-dev.github.io/stellas-demo/en/og.png"}],["$","meta","10",{"property":"og:image:width","content":"1200"}],["$","meta","11",{"property":"og:image:height","content":"630"}],"$L28","$L29","$L2a","$L2b","$L2c","$L2d","$L2e","$L2f","$L30","$L31","$L32"]}]}],null]}],null]}],"p":"$@33","v":null,"s":"$10"}},"a":"$@34","u":"$@35","b":"cL4Fgd9qwJaHwD63WqEA8"}
+36:I[26441,["$2","$3","$4","$5"],"OutletBoundary"]
+38:I[5634,["$2","$3","$4","$5"],"IconMark"]
+1e:["$","script","script-0",{"src":"/stellas-demo/en/_next/static/chunks/0ze9xb2t81h2h.js","async":true}]
+1f:["$","script","script-1",{"src":"/stellas-demo/en/_next/static/chunks/3umu__pzp3e0y.js","async":true}]
+20:["$","script","script-2",{"src":"/stellas-demo/en/_next/static/chunks/2zx9it8hm3949.js","async":true}]
+21:["$","$L36",null,{"children":["$","$27",null,{"name":"Next.MetadataOutlet","children":"$@37"}]}]
+28:["$","meta","12",{"property":"og:image:alt","content":"Stellas"}]
+29:["$","meta","13",{"name":"twitter:card","content":"summary_large_image"}]
+2a:["$","meta","14",{"name":"twitter:title","content":"Klimawandel & Eigenverantwortung, B2 · Stellas"}]
+2b:["$","meta","15",{"name":"twitter:description","content":"Klimawandel & Eigenverantwortung: a level B2 topic explained with examples and a quiz. German for English speakers."}]
+2c:["$","meta","16",{"name":"twitter:image","content":"https://stellasdeutsch-dev.github.io/stellas-demo/en/og.png"}]
+2d:["$","meta","17",{"name":"twitter:image:alt","content":"Stellas"}]
+2e:["$","meta","18",{"name":"twitter:image:width","content":"1200"}]
+2f:["$","meta","19",{"name":"twitter:image:height","content":"630"}]
+30:["$","link","20",{"rel":"icon","href":"/stellas-demo/en/icon.svg"}]
+31:["$","link","21",{"rel":"apple-touch-icon","href":"/stellas-demo/en/apple-touch-icon.png"}]
+32:["$","$L38","22",{}]
 10:300
-32:true
+37:null
+35:true
 10:C
-31:0
+34:0
 17:"$undefined"
 15:"$undefined"
 12:"$undefined"
 f:"$undefined"
-30:"$undefined"
-20:"$undefined"
+33:"$undefined"
+22:"$undefined"

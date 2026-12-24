@@ -1,6 +1,6 @@
 1:"$Sreact.fragment"
 2:"/stellas-demo/en/_next/static/chunks/092e1s40qh5wb.js"
-3:"/stellas-demo/en/_next/static/chunks/0qyrt3k3lc37q.js"
+3:"/stellas-demo/en/_next/static/chunks/2yde96ua88x1g.js"
 4:"/stellas-demo/en/_next/static/chunks/0nt-bliao0qqa.js"
 5:"/stellas-demo/en/_next/static/chunks/42z1qy6sgwff-.js"
 6:I[32818,["$2","$3","$4","$5"],"TimeTracker"]
@@ -16,41 +16,305 @@ e:I[45844,["$2","$3","$4","$5"],"SiteSearch"]
 1a:"/stellas-demo/en/_next/static/chunks/3umu__pzp3e0y.js"
 1b:"/stellas-demo/en/_next/static/chunks/2zx9it8hm3949.js"
 1c:I[343,["$2","$3","$4","$5","$19","$1a","$1b"],"GuideView"]
-1d:I[26441,["$2","$3","$4","$5"],"OutletBoundary"]
-1e:"$Sreact.suspense"
-21:"ViewportBoundary"
-22:I[26441,["$2","$3","$4","$5"],"$21"]
-23:"MetadataBoundary"
+23:"ViewportBoundary"
 24:I[26441,["$2","$3","$4","$5"],"$23"]
+25:"MetadataBoundary"
+26:I[26441,["$2","$3","$4","$5"],"$25"]
+27:"$Sreact.suspense"
 :HL["/stellas-demo/en/_next/static/chunks/1-g1bichyt2uf.css","style"]
-:HL["/stellas-demo/en/_next/static/chunks/03acn5kbx3blz.css","style"]
+:HL["/stellas-demo/en/_next/static/chunks/1tr4hlksj7aod.css","style"]
 10:X
 13:X
 13:C
-18:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[["$","$L1c",null,{"id":"s-297","guide":{"title":"Demografischer Wandel","kind":"lexicon","level":"C1","meta":"Situation, practice in a Gemini chat","materials":[{"label":"Open the situation in a Gemini chat (in Russian)","url":"https://gemini.google.com/share/86ee6fd7831c"}]}}],[["$","script","script-0",{"src":"/stellas-demo/en/_next/static/chunks/0ze9xb2t81h2h.js","async":true}],["$","script","script-1",{"src":"/stellas-demo/en/_next/static/chunks/3umu__pzp3e0y.js","async":true}],["$","script","script-2",{"src":"/stellas-demo/en/_next/static/chunks/2zx9it8hm3949.js","async":true}]],["$","$L1d",null,{"children":["$","$1e",null,{"name":"Next.MetadataOutlet","children":"$@1f"}]}]]}],"p":"$@20","v":null,"s":"$10"}}]]
+1d:T293d,<p>In Germany people live longer than their grandparents did, and for decades fewer children have been born than would be needed to keep the population stable without immigration. Add the large postwar generation, now moving into retirement, and you have the subject of countless talk shows. The question: <strong>Wie soll eine alternde Gesellschaft ihren Wohlstand und ihre Renten sichern? Führt an einer längeren Lebensarbeitszeit ein Weg vorbei?</strong></p>
+<h2>Core words</h2>
+<h3>Population</h3>
+<div class="guide-table" tabindex="0" role="region" aria-label="Table"><table>
+<thead>
+<tr>
+<th>German</th>
+<th>English</th>
+</tr>
+</thead>
+<tbody><tr>
+<td lang="de">der demografische Wandel (sg.)</td>
+<td>demographic change</td>
+</tr>
+<tr>
+<td lang="de">die Geburtenrate, -n</td>
+<td>birth rate</td>
+</tr>
+<tr>
+<td lang="de">die Lebenserwartung (sg.)</td>
+<td>life expectancy</td>
+</tr>
+<tr>
+<td lang="de">die Alterung (sg.)</td>
+<td>aging</td>
+</tr>
+<tr>
+<td lang="de">die geburtenstarken Jahrgänge (pl.)</td>
+<td>the baby boomers (literally: high-birth years)</td>
+</tr>
+<tr>
+<td lang="de">die Bevölkerungspyramide, -n</td>
+<td>population pyramid</td>
+</tr>
+</tbody></table></div>
+<h3>Work and pensions</h3>
+<div class="guide-table" tabindex="0" role="region" aria-label="Table"><table>
+<thead>
+<tr>
+<th>German</th>
+<th>English</th>
+</tr>
+</thead>
+<tbody><tr>
+<td lang="de">der Fachkräftemangel (sg.)</td>
+<td>shortage of skilled workers</td>
+</tr>
+<tr>
+<td lang="de">das Renteneintrittsalter (sg.)</td>
+<td>retirement age</td>
+</tr>
+<tr>
+<td lang="de">der Beitragszahler, -</td>
+<td>contributor (to social insurance)</td>
+</tr>
+<tr>
+<td lang="de">der Generationenvertrag (sg.)</td>
+<td>intergenerational contract</td>
+</tr>
+<tr>
+<td lang="de">die Pflegebedürftigkeit (sg.)</td>
+<td>need for long-term care</td>
+</tr>
+<tr>
+<td lang="de">die Vereinbarkeit von Familie und Beruf (sg.)</td>
+<td>reconciling family and career</td>
+</tr>
+<tr>
+<td lang="de">die Erwerbstätigkeit (sg.)</td>
+<td>gainful employment</td>
+</tr>
+</tbody></table></div>
+<h3>Nouns with their verbs</h3>
+<div class="guide-table" tabindex="0" role="region" aria-label="Table"><table>
+<thead>
+<tr>
+<th>German</th>
+<th>English</th>
+</tr>
+</thead>
+<tbody><tr>
+<td lang="de">eine Herausforderung bewältigen</td>
+<td>to cope with a challenge</td>
+</tr>
+<tr>
+<td lang="de">einen Beitrag leisten</td>
+<td>to make a contribution</td>
+</tr>
+<tr>
+<td lang="de">Maßnahmen ergreifen (hat ergriffen)</td>
+<td>to take measures</td>
+</tr>
+<tr>
+<td lang="de">in den Ruhestand treten (ist getreten)</td>
+<td>to retire (formal)</td>
+</tr>
+<tr>
+<td lang="de">ins Gewicht fallen (ist gefallen)</td>
+<td>to carry weight, to matter</td>
+</tr>
+<tr>
+<td lang="de">Anreize schaffen (hat geschaffen)</td>
+<td>to create incentives</td>
+</tr>
+</tbody></table></div>
+<p><strong>Der Generationenvertrag</strong> is a contract that nobody has ever signed. It describes the principle behind the statutory pension: those who work today pay for those who are retired today, and trust that the next generation will do the same.</p>
+<h2>Arguments for</h2>
+<p>For a longer working life.</p>
+<div class="guide-table" tabindex="0" role="region" aria-label="Table"><table>
+<thead>
+<tr>
+<th>German</th>
+<th>English</th>
+</tr>
+</thead>
+<tbody><tr>
+<td lang="de">Bei steigender Lebenserwartung verlängert sich auch die Dauer des Rentenbezugs.</td>
+<td>With rising life expectancy, the period of drawing a pension gets longer too.</td>
+</tr>
+<tr>
+<td lang="de">Das Verhältnis zwischen Beitragszahlern und Rentnern bliebe ausgewogener.</td>
+<td>The ratio of contributors to pensioners would remain more balanced.</td>
+</tr>
+<tr>
+<td lang="de">Mit dem Ausscheiden älterer Beschäftigter geht wertvolles Wissen verloren.</td>
+<td>When older employees leave, valuable knowledge is lost.</td>
+</tr>
+<tr>
+<td lang="de">Viele fühlen sich mit Mitte sechzig noch leistungsfähig und möchten gebraucht werden.</td>
+<td>Many still feel fit for work in their mid-sixties and want to be needed.</td>
+</tr>
+</tbody></table></div>
+<h2>Arguments against</h2>
+<div class="guide-table" tabindex="0" role="region" aria-label="Table"><table>
+<thead>
+<tr>
+<th>German</th>
+<th>English</th>
+</tr>
+</thead>
+<tbody><tr>
+<td lang="de">In körperlich belastenden Berufen ist ein späterer Renteneintritt kaum zumutbar.</td>
+<td>In physically demanding jobs, later retirement can hardly be expected of people.</td>
+</tr>
+<tr>
+<td lang="de">Für jene, die vorzeitig ausscheiden müssen, käme die Reform einer Rentenkürzung gleich.</td>
+<td>For those who have to leave early, the reform would amount to a pension cut.</td>
+</tr>
+<tr>
+<td lang="de">Das Potenzial von Zuwanderung und Teilzeitkräften ist bei Weitem nicht ausgeschöpft.</td>
+<td>The potential of immigration and part-time workers is far from exhausted.</td>
+</tr>
+<tr>
+<td lang="de">Großeltern, die länger arbeiten, stehen für die Betreuung der Enkel nicht zur Verfügung.</td>
+<td>Grandparents who work longer are not available to look after grandchildren.</td>
+</tr>
+</tbody></table></div>
+<h2>Phrases for a discussion</h2>
+<div class="guide-table" tabindex="0" role="region" aria-label="Table"><table>
+<thead>
+<tr>
+<th>German</th>
+<th>English</th>
+</tr>
+</thead>
+<tbody><tr>
+<td lang="de">Es gilt zu bedenken, dass ...</td>
+<td>It must be borne in mind that ...</td>
+</tr>
+<tr>
+<td lang="de">Nicht minder wichtig ist ...</td>
+<td>No less important is ...</td>
+</tr>
+<tr>
+<td lang="de">Dies darf nicht darüber hinwegtäuschen, dass ...</td>
+<td>This must not obscure the fact that ...</td>
+</tr>
+<tr>
+<td lang="de">Insofern teile ich Ihre Einschätzung nur bedingt.</td>
+<td>To that extent I share your assessment only with reservations.</td>
+</tr>
+<tr>
+<td lang="de">Um es auf den Punkt zu bringen: ...</td>
+<td>To put it in a nutshell: ...</td>
+</tr>
+<tr>
+<td lang="de">Daran führt kein Weg vorbei.</td>
+<td>There&#39;s no way around it.</td>
+</tr>
+</tbody></table></div>
+<h3>Passive without a passive</h3>
+<p>Formal German likes to say what must or can be done without naming who does it. Three models:</p>
+<div class="guide-table" tabindex="0" role="region" aria-label="Table"><table>
+<thead>
+<tr>
+<th>Model</th>
+<th>Example</th>
+<th>Meaning</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>sein + zu + Infinitiv</td>
+<td>Die Folgen sind zu bedenken.</td>
+<td>must be considered</td>
+</tr>
+<tr>
+<td>Adjective in -bar</td>
+<td>Die Entwicklung ist vorhersehbar.</td>
+<td>can be foreseen</td>
+</tr>
+<tr>
+<td>zu + Partizip I</td>
+<td>die zu bewältigenden Aufgaben</td>
+<td>the tasks to be dealt with</td>
+</tr>
+</tbody></table></div>
+<p>Context decides whether <em>sein + zu</em> means must or can: <em>Das ist kaum zu schaffen</em> is clearly the second, and a sigh.</p>
+<h2>Model answer</h2>
+<p>Der demografische Wandel vollzieht sich langsam, seine Folgen sind jedoch absehbar. Immer weniger Erwerbstätige müssen für immer mehr Rentner aufkommen. Zu erörtern ist, ob eine Verlängerung der Lebensarbeitszeit eine angemessene Antwort darauf darstellt.</p>
+<p>Rein rechnerisch spricht einiges dafür. Wer länger arbeitet, zahlt länger ein und bezieht kürzer Rente. Zudem ließe sich auf diese Weise der Fachkräftemangel zumindest abmildern.</p>
+<p>Dies darf indes nicht darüber hinwegtäuschen, dass die Belastungen höchst ungleich verteilt sind. Einer Professorin mag die Arbeit mit siebzig noch Freude bereiten; ein Dachdecker hingegen dürfte schon mit sechzig an seine Grenzen stoßen. Eine starre Altersgrenze würde diesen Unterschieden nicht gerecht.</p>
+<p>Ich spreche mich daher für flexible Übergänge aus, bei denen Beruf und Gesundheitszustand berücksichtigt werden. Nicht minder wichtig sind der Ausbau der Kinderbetreuung sowie eine geregelte Zuwanderung von Fachkräften. Keine dieser Maßnahmen wird für sich genommen ausreichen. Erst ihr Zusammenspiel könnte gewährleisten, dass der Generationenvertrag auch künftig Bestand hat, ohne eine Generation über Gebühr zu belasten.</p>
+<p><strong>In English</strong></p>
+<p>Demographic change happens slowly, but its consequences are foreseeable. Fewer and fewer working people have to provide for more and more pensioners. It must be discussed whether extending working life is an appropriate response.</p>
+<p>In purely mathematical terms, there is something to be said for it. People who work longer pay in for longer and draw a pension for a shorter time. Moreover, the shortage of skilled workers could at least be eased in this way.</p>
+<p>However, this must not obscure the fact that the burdens are very unequally distributed. A professor may still enjoy her work at seventy; a roofer, on the other hand, is likely to reach his limits as early as sixty. A rigid age limit would not do justice to these differences.</p>
+<p>I therefore argue for flexible transitions that take occupation and state of health into account. No less important are the expansion of childcare and the regulated immigration of skilled workers. None of these measures will be enough by itself. Only their interplay could ensure that the intergenerational contract endures in the future without placing an undue burden on one generation.</p>
+<h2>Practice</h2>
+<p><strong>Replace the passive with sein + zu + Infinitiv:</strong></p>
+<ol>
+<li>Die Folgen müssen sorgfältig geprüft werden.</li>
+<li>Diese Entwicklung kann kaum aufgehalten werden.</li>
+<li>Dabei muss die Gesundheit der Beschäftigten berücksichtigt werden.</li>
+</ol>
+<p><strong>Choose the verb that belongs to the noun:</strong> ergreifen, leisten, treten, bewältigen, fallen</p>
+<ol start="4">
+<li>Die Regierung muss rasch Maßnahmen ___.</li>
+<li>Auch Ältere können einen wichtigen Beitrag ___.</li>
+<li>Viele Lehrkräfte werden bald in den Ruhestand ___.</li>
+<li>Die Kosten dürften kaum ins Gewicht ___.</li>
+<li>Diese Herausforderung lässt sich nur gemeinsam ___.</li>
+</ol>
+<p><strong>Certain or probable?</strong> Rewrite with <em>dürfte</em>, so that the statement becomes a cautious guess.</p>
+<ol start="9">
+<li>Der Fachkräftemangel nimmt weiter zu.</li>
+<li>Die Reform ist umstritten.</li>
+</ol>
+<h2>Answers</h2><details><summary>Show answers</summary>
+<ol>
+<li>Die Folgen sind sorgfältig zu prüfen.</li>
+<li>Diese Entwicklung ist kaum aufzuhalten.</li>
+<li>Dabei ist die Gesundheit der Beschäftigten zu berücksichtigen.</li>
+<li>ergreifen</li>
+<li>leisten</li>
+<li>treten</li>
+<li>fallen</li>
+<li>bewältigen</li>
+<li>Der Fachkräftemangel dürfte weiter zunehmen.</li>
+<li>Die Reform dürfte umstritten sein.</li>
+</ol>
+</details>18:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[["$","$L1c",null,{"id":"s-297","guide":{"title":"Demografischer Wandel","kind":"lexicon","level":"C1","meta":"Lesson","html":"$1d","materials":[]}}],["$L1e","$L1f","$L20"],"$L21"]}],"p":"$@22","v":null,"s":"$10"}}]]
 16:[["children",{"s":{"n":"id","t":"d","k":"s-297","s":[]},"h":96,"d":{"r":["$","$1","c",{"children":[null,["$","$L8",null,{"parallelRouterKey":"children","template":["$","$Lb",null,{}]}]]}],"p":"$@17","v":"$13","s":"$10"},"c":"$Q18"}]]
 14:[["children",{"s":"view","h":96,"d":{"r":["$","$1","c",{"children":[null,["$","$L8",null,{"parallelRouterKey":"children","template":["$","$Lb",null,{}]}]]}],"p":"$@15","v":"$13","s":"$10"},"c":"$Q16"}]]
 11:[["children",{"s":"guide","h":96,"d":{"r":["$","$1","c",{"children":[null,["$","$L8",null,{"parallelRouterKey":"children","template":["$","$Lb",null,{}]}]]}],"p":"$@12","v":"$13","s":"$10"},"c":"$Q14"}]]
-0:{"t":{"t":{"s":"","h":80,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/stellas-demo/en/_next/static/chunks/1-g1bichyt2uf.css","precedence":"next"}],["$","link","1",{"rel":"stylesheet","href":"/stellas-demo/en/_next/static/chunks/03acn5kbx3blz.css","precedence":"next"}],["$","script","script-0",{"src":"/stellas-demo/en/_next/static/chunks/092e1s40qh5wb.js","async":true}],["$","script","script-1",{"src":"/stellas-demo/en/_next/static/chunks/0qyrt3k3lc37q.js","async":true}],["$","script","script-2",{"src":"/stellas-demo/en/_next/static/chunks/0nt-bliao0qqa.js","async":true}],["$","script","script-3",{"src":"/stellas-demo/en/_next/static/chunks/42z1qy6sgwff-.js","async":true}]],["$","html",null,{"lang":"en","data-brand":"stellas","children":["$","body",null,{"children":[["$","$L6",null,{}],["$","$L7",null,{"children":["$","$L8",null,{"parallelRouterKey":"children","error":"$a","errorStyles":[],"errorScripts":[["$","script","script-0",{"src":"/stellas-demo/en/_next/static/chunks/3zs1iga1tih_5.js","async":true}]],"template":["$","$Lb",null,{}],"notFound":[["$","div",null,{"className":"relative flex min-h-dvh flex-col items-center justify-center gap-16 px-16 py-24","children":[["$","div",null,{"aria-hidden":true,"className":"fixed inset-0 -z-10 bg-(image:--gradient-app)"}],["$","main",null,{"className":"flex w-full max-w-(--grid-narrow) flex-col gap-16","children":[["$","div",null,{"className":"flex flex-wrap items-center justify-between gap-12","children":[["$","span",null,{"className":"flex items-center gap-12","children":[["$","span",null,{"aria-hidden":true,"className":"flex size-[30px] shrink-0 items-center justify-center rounded-sm bg-accent text-small-strong text-on-accent","children":"S"}],["$","span",null,{"className":"text-body-strong","children":"Stellas"}]]}],null,["$","$Lc",null,{}]]}],["$","section",null,{"className":"flex min-w-0 flex-col gap-12 rounded-lg p-20 md:p-24 bg-surface shadow-[inset_0_0_0_1px_var(--border-card)]","children":[["$","div",null,{"className":"flex flex-col gap-8","children":["$undefined",["$","h1",null,{"className":"text-h1","children":"This page doesn't exist"}],false,["$","p",null,{"className":"card-description text-body text-secondary","children":"The link may be out of date."}]]}],["$","$Ld",null,{"href":"/plan","className":"inline-flex h-[46px] items-center justify-center gap-8 rounded-button text-center text-body-strong transition-[color,background-color,scale] active:scale-[0.97] btn-primary bg-accent px-20 text-on-accent hover:bg-accent-hover w-full","children":["$undefined","Go to plan"]}]]}]]}]]}],[]]}]}],["$","$Le",null,{}]]}]}]]}],"p":"$@f","v":null,"s":"$10"},"c":"$Q11"},"h":{"r":["$","$1","h",{"children":[null,["$","$L22",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1, viewport-fit=cover"}]]}],["$","$L24",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$1e",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Demografischer Wandel, C1 · Stellas"}],["$","meta","1",{"name":"description","content":"Demografischer Wandel: a level C1 topic explained with examples and a quiz. German for English speakers."}],["$","meta","2",{"name":"robots","content":"noindex, nofollow"}],["$","link","3",{"rel":"canonical","href":"https://stellasdeutsch-dev.github.io/stellas-demo/en/guide/view/s-297/"}],["$","link","4",{"rel":"alternate","hrefLang":"ru","href":"https://stellasdeutsch-dev.github.io/stellas-demo/guide/view/s-297/"}],["$","link","5",{"rel":"alternate","hrefLang":"en","href":"https://stellasdeutsch-dev.github.io/stellas-demo/en/guide/view/s-297/"}],["$","meta","6",{"property":"og:title","content":"Demografischer Wandel, C1 · Stellas"}],["$","meta","7",{"property":"og:description","content":"Demografischer Wandel: a level C1 topic explained with examples and a quiz. German for English speakers."}],["$","meta","8",{"property":"og:url","content":"https://stellasdeutsch-dev.github.io/stellas-demo/en/guide/view/s-297/"}],["$","meta","9",{"property":"og:image","content":"https://stellasdeutsch-dev.github.io/stellas-demo/en/og.png"}],["$","meta","10",{"property":"og:image:width","content":"1200"}],["$","meta","11",{"property":"og:image:height","content":"630"}],["$","meta","12",{"property":"og:image:alt","content":"Stellas"}],"$L25","$L26","$L27","$L28","$L29","$L2a","$L2b","$L2c","$L2d","$L2e"]}]}],null]}],null]}],"p":"$@2f","v":null,"s":"$10"}},"a":"$@30","u":"$@31","b":"wVJhSi5Di4kosqU4i5sw4"}
-32:I[5634,["$2","$3","$4","$5"],"IconMark"]
-1f:null
-25:["$","meta","13",{"name":"twitter:card","content":"summary_large_image"}]
-26:["$","meta","14",{"name":"twitter:title","content":"Demografischer Wandel, C1 · Stellas"}]
-27:["$","meta","15",{"name":"twitter:description","content":"Demografischer Wandel: a level C1 topic explained with examples and a quiz. German for English speakers."}]
-28:["$","meta","16",{"name":"twitter:image","content":"https://stellasdeutsch-dev.github.io/stellas-demo/en/og.png"}]
-29:["$","meta","17",{"name":"twitter:image:alt","content":"Stellas"}]
-2a:["$","meta","18",{"name":"twitter:image:width","content":"1200"}]
-2b:["$","meta","19",{"name":"twitter:image:height","content":"630"}]
-2c:["$","link","20",{"rel":"icon","href":"/stellas-demo/en/icon.svg"}]
-2d:["$","link","21",{"rel":"apple-touch-icon","href":"/stellas-demo/en/apple-touch-icon.png"}]
-2e:["$","$L32","22",{}]
+0:{"t":{"t":{"s":"","h":80,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/stellas-demo/en/_next/static/chunks/1-g1bichyt2uf.css","precedence":"next"}],["$","link","1",{"rel":"stylesheet","href":"/stellas-demo/en/_next/static/chunks/1tr4hlksj7aod.css","precedence":"next"}],["$","script","script-0",{"src":"/stellas-demo/en/_next/static/chunks/092e1s40qh5wb.js","async":true}],["$","script","script-1",{"src":"/stellas-demo/en/_next/static/chunks/2yde96ua88x1g.js","async":true}],["$","script","script-2",{"src":"/stellas-demo/en/_next/static/chunks/0nt-bliao0qqa.js","async":true}],["$","script","script-3",{"src":"/stellas-demo/en/_next/static/chunks/42z1qy6sgwff-.js","async":true}]],["$","html",null,{"lang":"en","data-brand":"stellas","children":["$","body",null,{"children":[["$","$L6",null,{}],["$","$L7",null,{"children":["$","$L8",null,{"parallelRouterKey":"children","error":"$a","errorStyles":[],"errorScripts":[["$","script","script-0",{"src":"/stellas-demo/en/_next/static/chunks/3zs1iga1tih_5.js","async":true}]],"template":["$","$Lb",null,{}],"notFound":[["$","div",null,{"className":"relative flex min-h-dvh flex-col items-center justify-center gap-16 px-16 py-24","children":[["$","div",null,{"aria-hidden":true,"className":"fixed inset-0 -z-10 bg-(image:--gradient-app)"}],["$","main",null,{"className":"flex w-full max-w-(--grid-narrow) flex-col gap-16","children":[["$","div",null,{"className":"flex flex-wrap items-center justify-between gap-12","children":[["$","span",null,{"className":"flex items-center gap-12","children":[["$","span",null,{"aria-hidden":true,"className":"flex size-[30px] shrink-0 items-center justify-center rounded-sm bg-accent text-small-strong text-on-accent","children":"S"}],["$","span",null,{"className":"text-body-strong","children":"Stellas"}]]}],null,["$","$Lc",null,{}]]}],["$","section",null,{"className":"flex min-w-0 flex-col gap-12 rounded-lg p-20 md:p-24 bg-surface shadow-[inset_0_0_0_1px_var(--border-card)]","children":[["$","div",null,{"className":"flex flex-col gap-8","children":["$undefined",["$","h1",null,{"className":"text-h1","children":"This page doesn't exist"}],false,["$","p",null,{"className":"card-description text-body text-secondary","children":"The link may be out of date."}]]}],["$","$Ld",null,{"href":"/plan","className":"inline-flex h-[46px] items-center justify-center gap-8 rounded-button text-center text-body-strong transition-[color,background-color,scale] active:scale-[0.97] btn-primary bg-accent px-20 text-on-accent hover:bg-accent-hover w-full","children":["$undefined","Go to plan"]}]]}]]}]]}],[]]}]}],["$","$Le",null,{}]]}]}]]}],"p":"$@f","v":null,"s":"$10"},"c":"$Q11"},"h":{"r":["$","$1","h",{"children":[null,["$","$L24",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1, viewport-fit=cover"}]]}],["$","$L26",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$27",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Demografischer Wandel, C1 · Stellas"}],["$","meta","1",{"name":"description","content":"Demografischer Wandel: a level C1 topic explained with examples and a quiz. German for English speakers."}],["$","meta","2",{"name":"robots","content":"noindex, nofollow"}],["$","link","3",{"rel":"canonical","href":"https://stellasdeutsch-dev.github.io/stellas-demo/en/guide/view/s-297/"}],["$","link","4",{"rel":"alternate","hrefLang":"ru","href":"https://stellasdeutsch-dev.github.io/stellas-demo/guide/view/s-297/"}],["$","link","5",{"rel":"alternate","hrefLang":"en","href":"https://stellasdeutsch-dev.github.io/stellas-demo/en/guide/view/s-297/"}],["$","meta","6",{"property":"og:title","content":"Demografischer Wandel, C1 · Stellas"}],["$","meta","7",{"property":"og:description","content":"Demografischer Wandel: a level C1 topic explained with examples and a quiz. German for English speakers."}],["$","meta","8",{"property":"og:url","content":"https://stellasdeutsch-dev.github.io/stellas-demo/en/guide/view/s-297/"}],["$","meta","9",{"property":"og:image","content":"https://stellasdeutsch-dev.github.io/stellas-demo/en/og.png"}],["$","meta","10",{"property":"og:image:width","content":"1200"}],["$","meta","11",{"property":"og:image:height","content":"630"}],["$","meta","12",{"property":"og:image:alt","content":"Stellas"}],"$L28","$L29","$L2a","$L2b","$L2c","$L2d","$L2e","$L2f","$L30","$L31"]}]}],null]}],null]}],"p":"$@32","v":null,"s":"$10"}},"a":"$@33","u":"$@34","b":"cL4Fgd9qwJaHwD63WqEA8"}
+35:I[26441,["$2","$3","$4","$5"],"OutletBoundary"]
+37:I[5634,["$2","$3","$4","$5"],"IconMark"]
+1e:["$","script","script-0",{"src":"/stellas-demo/en/_next/static/chunks/0ze9xb2t81h2h.js","async":true}]
+1f:["$","script","script-1",{"src":"/stellas-demo/en/_next/static/chunks/3umu__pzp3e0y.js","async":true}]
+20:["$","script","script-2",{"src":"/stellas-demo/en/_next/static/chunks/2zx9it8hm3949.js","async":true}]
+21:["$","$L35",null,{"children":["$","$27",null,{"name":"Next.MetadataOutlet","children":"$@36"}]}]
+28:["$","meta","13",{"name":"twitter:card","content":"summary_large_image"}]
+29:["$","meta","14",{"name":"twitter:title","content":"Demografischer Wandel, C1 · Stellas"}]
+2a:["$","meta","15",{"name":"twitter:description","content":"Demografischer Wandel: a level C1 topic explained with examples and a quiz. German for English speakers."}]
+2b:["$","meta","16",{"name":"twitter:image","content":"https://stellasdeutsch-dev.github.io/stellas-demo/en/og.png"}]
+2c:["$","meta","17",{"name":"twitter:image:alt","content":"Stellas"}]
+2d:["$","meta","18",{"name":"twitter:image:width","content":"1200"}]
+2e:["$","meta","19",{"name":"twitter:image:height","content":"630"}]
+2f:["$","link","20",{"rel":"icon","href":"/stellas-demo/en/icon.svg"}]
+30:["$","link","21",{"rel":"apple-touch-icon","href":"/stellas-demo/en/apple-touch-icon.png"}]
+31:["$","$L37","22",{}]
 10:300
-31:true
+36:null
+34:true
 10:C
-30:0
+33:0
 17:"$undefined"
 15:"$undefined"
 12:"$undefined"
 f:"$undefined"
-2f:"$undefined"
-20:"$undefined"
+32:"$undefined"
+22:"$undefined"

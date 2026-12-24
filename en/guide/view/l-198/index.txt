@@ -1,6 +1,6 @@
 1:"$Sreact.fragment"
 2:"/stellas-demo/en/_next/static/chunks/092e1s40qh5wb.js"
-3:"/stellas-demo/en/_next/static/chunks/0qyrt3k3lc37q.js"
+3:"/stellas-demo/en/_next/static/chunks/2yde96ua88x1g.js"
 4:"/stellas-demo/en/_next/static/chunks/0nt-bliao0qqa.js"
 5:"/stellas-demo/en/_next/static/chunks/42z1qy6sgwff-.js"
 6:I[32818,["$2","$3","$4","$5"],"TimeTracker"]
@@ -21,21 +21,292 @@ e:I[45844,["$2","$3","$4","$5"],"SiteSearch"]
 1e:"/stellas-demo/en/_next/static/chunks/2jng3-8iq9ftp.js"
 1f:I[63491,["$2","$3","$4","$5","$1e"],"default"]
 :HL["/stellas-demo/en/_next/static/chunks/1-g1bichyt2uf.css","style"]
-:HL["/stellas-demo/en/_next/static/chunks/03acn5kbx3blz.css","style"]
+:HL["/stellas-demo/en/_next/static/chunks/1tr4hlksj7aod.css","style"]
 :HC["/",""]
 10:X
 13:[["children",{"s":"__PAGE__","h":512,"d":{"r":["$","$1","c",{"children":["$L14",[["$","script","script-0",{"src":"/stellas-demo/en/_next/static/chunks/0ze9xb2t81h2h.js","async":true,"nonce":"$undefined"}],["$","script","script-1",{"src":"/stellas-demo/en/_next/static/chunks/3umu__pzp3e0y.js","async":true,"nonce":"$undefined"}],["$","script","script-2",{"src":"/stellas-demo/en/_next/static/chunks/2zx9it8hm3949.js","async":true,"nonce":"$undefined"}]],["$","$L15",null,{"children":["$","$16",null,{"name":"Next.MetadataOutlet","children":"$@17"}]}]]}],"p":false,"v":null}}]]
 12:[["children",{"s":{"n":"id","t":"d","k":"l-198","s":[]},"h":512,"d":{"r":["$","$1","c",{"children":[null,["$","$L8",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$Lb",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":"$10"},"c":"$Q13"}]]
 11:[["children",{"s":"view","h":512,"d":{"r":["$","$1","c",{"children":[null,["$","$L8",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$Lb",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":"$10"},"c":"$Q12"}]]
 f:[["children",{"s":"guide","h":512,"d":{"r":["$","$1","c",{"children":[null,["$","$L8",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$Lb",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":"$10"},"c":"$Q11"}]]
-0:{"P":null,"c":["","guide","view","l-198",""],"q":"","i":false,"t":{"t":{"s":"","h":528,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/stellas-demo/en/_next/static/chunks/1-g1bichyt2uf.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","link","1",{"rel":"stylesheet","href":"/stellas-demo/en/_next/static/chunks/03acn5kbx3blz.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","script","script-0",{"src":"/stellas-demo/en/_next/static/chunks/092e1s40qh5wb.js","async":true,"nonce":"$undefined"}],["$","script","script-1",{"src":"/stellas-demo/en/_next/static/chunks/0qyrt3k3lc37q.js","async":true,"nonce":"$undefined"}],["$","script","script-2",{"src":"/stellas-demo/en/_next/static/chunks/0nt-bliao0qqa.js","async":true,"nonce":"$undefined"}],["$","script","script-3",{"src":"/stellas-demo/en/_next/static/chunks/42z1qy6sgwff-.js","async":true,"nonce":"$undefined"}]],["$","html",null,{"lang":"en","data-brand":"stellas","children":["$","body",null,{"children":[["$","$L6",null,{}],["$","$L7",null,{"children":["$","$L8",null,{"parallelRouterKey":"children","error":"$a","errorStyles":[],"errorScripts":[["$","script","script-0",{"src":"/stellas-demo/en/_next/static/chunks/3zs1iga1tih_5.js","async":true,"nonce":"$undefined"}]],"template":["$","$Lb",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[["$","div",null,{"className":"relative flex min-h-dvh flex-col items-center justify-center gap-16 px-16 py-24","children":[["$","div",null,{"aria-hidden":true,"className":"fixed inset-0 -z-10 bg-(image:--gradient-app)"}],["$","main",null,{"className":"flex w-full max-w-(--grid-narrow) flex-col gap-16","children":[["$","div",null,{"className":"flex flex-wrap items-center justify-between gap-12","children":[["$","span",null,{"className":"flex items-center gap-12","children":[["$","span",null,{"aria-hidden":true,"className":"flex size-[30px] shrink-0 items-center justify-center rounded-sm bg-accent text-small-strong text-on-accent","children":"S"}],["$","span",null,{"className":"text-body-strong","children":"Stellas"}]]}],null,["$","$Lc",null,{}]]}],["$","section",null,{"className":"flex min-w-0 flex-col gap-12 rounded-lg p-20 md:p-24 bg-surface shadow-[inset_0_0_0_1px_var(--border-card)]","children":[["$","div",null,{"className":"flex flex-col gap-8","children":["$undefined",["$","h1",null,{"className":"text-h1","children":"This page doesn't exist"}],false,["$","p",null,{"className":"card-description text-body text-secondary","children":"The link may be out of date."}]]}],["$","$Ld",null,{"href":"/plan","className":"inline-flex h-[46px] items-center justify-center gap-8 rounded-button text-center text-body-strong transition-[color,background-color,scale] active:scale-[0.97] btn-primary bg-accent px-20 text-on-accent hover:bg-accent-hover w-full","children":["$undefined","Go to plan"]}]]}]]}]]}],[]],"forbidden":"$undefined","unauthorized":"$undefined"}]}],["$","$Le",null,{}]]}]}]]}],"p":false,"v":null},"c":"$Qf"},"h":{"r":["$","$1","h",{"children":[null,["$","$L19",null,{"children":"$L1a"}],["$","$L1c",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$16",null,{"name":"Next.Metadata","children":"$L1d"}]}],null]}],null]}],"p":false,"v":null}},"m":"$undefined","G":["$1f",[["$","link","0",{"rel":"stylesheet","href":"/stellas-demo/en/_next/static/chunks/1-g1bichyt2uf.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","link","1",{"rel":"stylesheet","href":"/stellas-demo/en/_next/static/chunks/03acn5kbx3blz.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]]],"S":true,"r":"$undefined","s":"$undefined","a":"$undefined","l":"$undefined","p":"$undefined","d":"$undefined","b":"wVJhSi5Di4kosqU4i5sw4"}
+0:{"P":null,"c":["","guide","view","l-198",""],"q":"","i":false,"t":{"t":{"s":"","h":528,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/stellas-demo/en/_next/static/chunks/1-g1bichyt2uf.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","link","1",{"rel":"stylesheet","href":"/stellas-demo/en/_next/static/chunks/1tr4hlksj7aod.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","script","script-0",{"src":"/stellas-demo/en/_next/static/chunks/092e1s40qh5wb.js","async":true,"nonce":"$undefined"}],["$","script","script-1",{"src":"/stellas-demo/en/_next/static/chunks/2yde96ua88x1g.js","async":true,"nonce":"$undefined"}],["$","script","script-2",{"src":"/stellas-demo/en/_next/static/chunks/0nt-bliao0qqa.js","async":true,"nonce":"$undefined"}],["$","script","script-3",{"src":"/stellas-demo/en/_next/static/chunks/42z1qy6sgwff-.js","async":true,"nonce":"$undefined"}]],["$","html",null,{"lang":"en","data-brand":"stellas","children":["$","body",null,{"children":[["$","$L6",null,{}],["$","$L7",null,{"children":["$","$L8",null,{"parallelRouterKey":"children","error":"$a","errorStyles":[],"errorScripts":[["$","script","script-0",{"src":"/stellas-demo/en/_next/static/chunks/3zs1iga1tih_5.js","async":true,"nonce":"$undefined"}]],"template":["$","$Lb",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[["$","div",null,{"className":"relative flex min-h-dvh flex-col items-center justify-center gap-16 px-16 py-24","children":[["$","div",null,{"aria-hidden":true,"className":"fixed inset-0 -z-10 bg-(image:--gradient-app)"}],["$","main",null,{"className":"flex w-full max-w-(--grid-narrow) flex-col gap-16","children":[["$","div",null,{"className":"flex flex-wrap items-center justify-between gap-12","children":[["$","span",null,{"className":"flex items-center gap-12","children":[["$","span",null,{"aria-hidden":true,"className":"flex size-[30px] shrink-0 items-center justify-center rounded-sm bg-accent text-small-strong text-on-accent","children":"S"}],["$","span",null,{"className":"text-body-strong","children":"Stellas"}]]}],null,["$","$Lc",null,{}]]}],["$","section",null,{"className":"flex min-w-0 flex-col gap-12 rounded-lg p-20 md:p-24 bg-surface shadow-[inset_0_0_0_1px_var(--border-card)]","children":[["$","div",null,{"className":"flex flex-col gap-8","children":["$undefined",["$","h1",null,{"className":"text-h1","children":"This page doesn't exist"}],false,["$","p",null,{"className":"card-description text-body text-secondary","children":"The link may be out of date."}]]}],["$","$Ld",null,{"href":"/plan","className":"inline-flex h-[46px] items-center justify-center gap-8 rounded-button text-center text-body-strong transition-[color,background-color,scale] active:scale-[0.97] btn-primary bg-accent px-20 text-on-accent hover:bg-accent-hover w-full","children":["$undefined","Go to plan"]}]]}]]}]]}],[]],"forbidden":"$undefined","unauthorized":"$undefined"}]}],["$","$Le",null,{}]]}]}]]}],"p":false,"v":null},"c":"$Qf"},"h":{"r":["$","$1","h",{"children":[null,["$","$L19",null,{"children":"$L1a"}],["$","$L1c",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$16",null,{"name":"Next.Metadata","children":"$L1d"}]}],null]}],null]}],"p":false,"v":null}},"m":"$undefined","G":["$1f",[["$","link","0",{"rel":"stylesheet","href":"/stellas-demo/en/_next/static/chunks/1-g1bichyt2uf.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","link","1",{"rel":"stylesheet","href":"/stellas-demo/en/_next/static/chunks/1tr4hlksj7aod.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]]],"S":true,"r":"$undefined","s":"$undefined","a":"$undefined","l":"$undefined","p":"$undefined","d":"$undefined","b":"cL4Fgd9qwJaHwD63WqEA8"}
 20:"/stellas-demo/en/_next/static/chunks/0ze9xb2t81h2h.js"
 21:"/stellas-demo/en/_next/static/chunks/3umu__pzp3e0y.js"
 22:"/stellas-demo/en/_next/static/chunks/2zx9it8hm3949.js"
 23:I[343,["$2","$3","$4","$5","$20","$21","$22"],"GuideView"]
 10:C
-14:["$","$L23",null,{"id":"l-198","guide":{"title":"Einkaufen & Konsum","kind":"lexicon","level":"B1","meta":"Interactive page and videos","materials":[{"label":"Interactive page: Einkaufen & Konsum (in Russian)","url":"https://claude.ai/public/artifacts/f151298a-7bbe-4d15-a867-ccb20cfe45e1"},{"label":"Video 1: Einkaufen & Konsum","url":"https://youtu.be/CAMxGKoVXVQ?si=crlyC_3_lmUo5Y4e"},{"label":"Video 2: Einkaufen & Konsum","url":"https://youtu.be/GlFc6nba2Ps?si=dLUR_pm4-iHF5FE4"},{"label":"Video 3: Einkaufen & Konsum","url":"https://youtu.be/KQNLPl6j8Zo?si=zOQ-JUd_yFNwuon4"}]},"next":"$undefined"}]
+24:T2278,<p>You went in for milk and came out with a candle, a waffle iron and no milk. Shopping is one part need, one part advertising and one part mystery. This lesson gives you the words for bargains, returns and the big B1 question: do we really need all this stuff?</p>
+<h2>Core words</h2>
+<h3>In the store</h3>
+<div class="guide-table" tabindex="0" role="region" aria-label="Table"><table>
+<thead>
+<tr>
+<th>German</th>
+<th>English</th>
+</tr>
+</thead>
+<tbody><tr>
+<td lang="de">das Geschäft, -e</td>
+<td>store</td>
+</tr>
+<tr>
+<td lang="de">das Kaufhaus, -häuser</td>
+<td>department store</td>
+</tr>
+<tr>
+<td lang="de">die Auswahl (sg.)</td>
+<td>selection</td>
+</tr>
+<tr>
+<td lang="de">das Angebot, -e</td>
+<td>offer, deal</td>
+</tr>
+<tr>
+<td lang="de">der Rabatt, -e</td>
+<td>discount</td>
+</tr>
+<tr>
+<td lang="de">das Sonderangebot, -e</td>
+<td>special offer</td>
+</tr>
+<tr>
+<td lang="de">die Umkleidekabine, -n</td>
+<td>fitting room</td>
+</tr>
+<tr>
+<td lang="de">die Schlange, -n</td>
+<td>line</td>
+</tr>
+<tr>
+<td lang="de">die Kasse, -n</td>
+<td>checkout</td>
+</tr>
+<tr>
+<td lang="de">die Quittung, -en</td>
+<td>receipt</td>
+</tr>
+</tbody></table></div>
+<h3>Online and after the purchase</h3>
+<div class="guide-table" tabindex="0" role="region" aria-label="Table"><table>
+<thead>
+<tr>
+<th>German</th>
+<th>English</th>
+</tr>
+</thead>
+<tbody><tr>
+<td lang="de">die Bestellung, -en</td>
+<td>order</td>
+</tr>
+<tr>
+<td lang="de">die Lieferung, -en</td>
+<td>delivery</td>
+</tr>
+<tr>
+<td lang="de">das Paket, -e</td>
+<td>package</td>
+</tr>
+<tr>
+<td lang="de">die Rücksendung, -en</td>
+<td>return shipment</td>
+</tr>
+<tr>
+<td lang="de">die Garantie, -n</td>
+<td>warranty</td>
+</tr>
+<tr>
+<td lang="de">die Rechnung, -en</td>
+<td>invoice, bill</td>
+</tr>
+<tr>
+<td lang="de">umtauschen</td>
+<td>to exchange</td>
+</tr>
+<tr>
+<td lang="de">zurückgeben (hat zurückgegeben)</td>
+<td>to return (a thing)</td>
+</tr>
+<tr>
+<td lang="de">sich beschweren über</td>
+<td>to complain about</td>
+</tr>
+<tr>
+<td lang="de">beschädigt</td>
+<td>damaged</td>
+</tr>
+</tbody></table></div>
+<h3>Consumption</h3>
+<div class="guide-table" tabindex="0" role="region" aria-label="Table"><table>
+<thead>
+<tr>
+<th>German</th>
+<th>English</th>
+</tr>
+</thead>
+<tbody><tr>
+<td lang="de">der Konsum (sg.)</td>
+<td>consumption</td>
+</tr>
+<tr>
+<td lang="de">der Verbraucher, -</td>
+<td>consumer</td>
+</tr>
+<tr>
+<td lang="de">die Werbung (sg.)</td>
+<td>advertising</td>
+</tr>
+<tr>
+<td lang="de">die Marke, -n</td>
+<td>brand</td>
+</tr>
+<tr>
+<td lang="de">die Qualität, -en</td>
+<td>quality</td>
+</tr>
+<tr>
+<td lang="de">das Bedürfnis, -se</td>
+<td>need</td>
+</tr>
+<tr>
+<td lang="de">die Verschwendung (sg.)</td>
+<td>waste</td>
+</tr>
+<tr>
+<td lang="de">gebraucht</td>
+<td>used, second-hand</td>
+</tr>
+<tr>
+<td lang="de">überflüssig</td>
+<td>unnecessary</td>
+</tr>
+<tr>
+<td lang="de">nachhaltig</td>
+<td>sustainable</td>
+</tr>
+</tbody></table></div>
+<h2>Set phrases</h2>
+<div class="guide-table" tabindex="0" role="region" aria-label="Table"><table>
+<thead>
+<tr>
+<th>German</th>
+<th>English</th>
+</tr>
+</thead>
+<tbody><tr>
+<td lang="de">Preise vergleichen: Vor dem Kauf vergleiche ich immer die Preise.</td>
+<td>to compare prices: Before buying I always compare prices.</td>
+</tr>
+<tr>
+<td lang="de">Geld ausgeben: Für Kleidung gebe ich wenig Geld aus.</td>
+<td>to spend money: I spend little money on clothes.</td>
+</tr>
+<tr>
+<td lang="de">im Angebot sein: Der Kaffee ist diese Woche im Angebot.</td>
+<td>to be on sale: The coffee is on sale this week.</td>
+</tr>
+<tr>
+<td lang="de">einen Einkaufsbummel machen: Am Samstag machen wir einen Einkaufsbummel.</td>
+<td>to go on a shopping stroll: On Saturday we&#39;re going for a stroll around the stores.</td>
+</tr>
+<tr>
+<td lang="de">sich etwas leisten: Dieses Sofa können wir uns nicht leisten.</td>
+<td>to afford something: We can&#39;t afford this sofa.</td>
+</tr>
+<tr>
+<td lang="de">Schlange stehen: Vor der Bäckerei stehen die Leute Schlange.</td>
+<td>to stand in line: People are standing in line outside the bakery.</td>
+</tr>
+<tr>
+<td lang="de">Wert legen auf: Ich lege Wert auf gute Qualität.</td>
+<td>to attach importance to: Good quality is important to me.</td>
+</tr>
+</tbody></table></div>
+<h2>Text</h2>
+<p>Letztes Jahr habe ich ein Experiment gemacht: Drei Monate lang wollte ich nur kaufen, was ich wirklich brauche. Lebensmittel, Seife und Fahrkarten waren erlaubt, neue Kleidung und Dekoration nicht.</p>
+<p>Der erste Monat war schwierig. Ich habe gemerkt, dass ich oft aus Langeweile im Internet einkaufe. Also habe ich die Werbung per E-Mail abbestellt und die Einkaufs-Apps gelöscht. Als meine Kaffeemaschine kaputtging, habe ich sie in ein Reparaturcafé gebracht, statt eine neue zu bestellen. Dort hat mir ein älterer Herr gezeigt, wie man sie reinigt. Sie war gar nicht kaputt, nur schmutzig.</p>
+<p>Nach drei Monaten hatte ich mehr Geld und mehr Platz im Schrank. Seitdem warte ich vor jedem größeren Kauf eine Woche. Meistens habe ich den Wunsch dann schon vergessen.</p>
+<p><strong>Translation:</strong> Last year I did an experiment: for three months I wanted to buy only what I really need. Groceries, soap and transit tickets were allowed, new clothes and decorations were not.</p>
+<p>The first month was difficult. I noticed that I often shop online out of boredom. So I unsubscribed from the advertising emails and deleted the shopping apps. When my coffee machine broke down, I took it to a repair café instead of ordering a new one. There an older gentleman showed me how to clean it. It wasn&#39;t broken at all, only dirty.</p>
+<p>After three months I had more money and more space in my closet. Since then I&#39;ve been waiting a week before every bigger purchase. Mostly I&#39;ve forgotten the wish by then.</p>
+<h2>Watch out: the kaufen family</h2>
+<div class="guide-table" tabindex="0" role="region" aria-label="Table"><table>
+<thead>
+<tr>
+<th>Verb</th>
+<th>Meaning</th>
+<th>Example</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>kaufen</td>
+<td>to buy a thing</td>
+<td>Ich kaufe eine Jacke.</td>
+</tr>
+<tr>
+<td>einkaufen</td>
+<td>to do the shopping</td>
+<td>Ich muss noch einkaufen.</td>
+</tr>
+<tr>
+<td>verkaufen</td>
+<td>to sell</td>
+<td>Er verkauft sein altes Rad.</td>
+</tr>
+<tr>
+<td>ausverkauft</td>
+<td>sold out</td>
+<td>Die Größe ist leider ausverkauft.</td>
+</tr>
+</tbody></table></div>
+<ul>
+<li><strong>Einkaufen gehen</strong> is the weekly groceries. <strong>Shoppen</strong> is for fun, and German uses it happily.</li>
+<li><strong>Umtauschen</strong> means you get another item, <strong>zurückgeben</strong> means you get your money back. In a store, ask first: rules for things that are simply not to your taste depend on the shop.</li>
+<li><strong>Billig</strong> can sound like poor quality. A good price is <strong>günstig</strong>.</li>
+<li><strong>Das Geschäft</strong> is a store and also a deal: ein gutes Geschäft machen.</li>
+</ul>
+<h2>Talk about it</h2>
+<ol>
+<li>Kaufen Sie lieber im Geschäft oder im Internet? Warum?</li>
+<li>Worauf legen Sie beim Einkaufen Wert?</li>
+<li>Welchen Einkauf haben Sie schon einmal bereut?</li>
+<li>Kaufen Sie auch gebrauchte Sachen?</li>
+<li>Wie stark beeinflusst uns die Werbung?</li>
+</ol>
+<p><strong>A model answer to question 1:</strong> Kleidung kaufe ich lieber im Geschäft, weil ich sie dort anprobieren und den Stoff anfassen kann. Außerdem muss ich keine Pakete zurückschicken. Bücher und Technik bestelle ich dagegen oft im Internet, denn die Auswahl ist größer, und ich kann die Preise schnell vergleichen. Beides hat also Vorteile.</p>
+<h2>Practice</h2>
+<p><strong>Fill in kaufen, einkaufen or verkaufen in the right form:</strong></p>
+<ol>
+<li>Wir ziehen um und ___ deshalb unser altes Sofa. Wer möchte es haben?</li>
+<li>Der Kühlschrank ist leer. Wir müssen heute noch ___.</li>
+<li>Gestern habe ich mir ein neues Handy ___.</li>
+</ol>
+<p><strong>Match the reply. Write the letter:</strong> a) Ja, haben Sie die Quittung noch? b) Nein, die ist leider ausverkauft. c) Ja, 20 Prozent auf alle Schuhe. d) Da hinten rechts.</p>
+<ol start="4">
+<li>Wo sind die Umkleidekabinen?</li>
+<li>Haben Sie die Hose auch in Größe 40?</li>
+<li>Kann ich diesen Pullover umtauschen?</li>
+<li>Gibt es heute Rabatt?</li>
+</ol>
+<p><strong>Say it in German:</strong></p>
+<ol start="8">
+<li>We can&#39;t afford this sofa.</li>
+<li>The coffee is on sale this week.</li>
+<li>Before buying I always compare prices.</li>
+</ol>
+<h2>Answers</h2><details><summary>Show answers</summary>
+<ol>
+<li>verkaufen</li>
+<li>einkaufen</li>
+<li>gekauft</li>
+<li>d</li>
+<li>b</li>
+<li>a</li>
+<li>c</li>
+<li>Dieses Sofa können wir uns nicht leisten. Also correct: Wir können uns dieses Sofa nicht leisten.</li>
+<li>Der Kaffee ist diese Woche im Angebot.</li>
+<li>Vor dem Kauf vergleiche ich immer die Preise.</li>
+</ol>
+</details>14:["$","$L23",null,{"id":"l-198","guide":{"title":"Einkaufen & Konsum","kind":"lexicon","level":"B1","meta":"Lesson","html":"$24","materials":[{"label":"Video 1: Einkaufen & Konsum","url":"https://youtu.be/CAMxGKoVXVQ?si=crlyC_3_lmUo5Y4e"},{"label":"Video 2: Einkaufen & Konsum","url":"https://youtu.be/GlFc6nba2Ps?si=dLUR_pm4-iHF5FE4"},{"label":"Video 3: Einkaufen & Konsum","url":"https://youtu.be/KQNLPl6j8Zo?si=zOQ-JUd_yFNwuon4"}]},"next":{"title":"Verkehr & Mobilität","href":"/guide/view/l-199"}}]
 1a:[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1, viewport-fit=cover"}]]
-24:I[5634,["$2","$3","$4","$5"],"IconMark"]
+25:I[5634,["$2","$3","$4","$5"],"IconMark"]
 17:null
-1d:[["$","title","0",{"children":"Einkaufen & Konsum, B1 · Stellas"}],["$","meta","1",{"name":"description","content":"Einkaufen & Konsum: a level B1 topic explained with examples and a quiz. German for English speakers."}],["$","meta","2",{"name":"robots","content":"noindex, nofollow"}],["$","link","3",{"rel":"canonical","href":"https://stellasdeutsch-dev.github.io/stellas-demo/en/guide/view/l-198/"}],["$","link","4",{"rel":"alternate","hrefLang":"ru","href":"https://stellasdeutsch-dev.github.io/stellas-demo/guide/view/l-198/"}],["$","link","5",{"rel":"alternate","hrefLang":"en","href":"https://stellasdeutsch-dev.github.io/stellas-demo/en/guide/view/l-198/"}],["$","meta","6",{"property":"og:title","content":"Einkaufen & Konsum, B1 · Stellas"}],["$","meta","7",{"property":"og:description","content":"Einkaufen & Konsum: a level B1 topic explained with examples and a quiz. German for English speakers."}],["$","meta","8",{"property":"og:url","content":"https://stellasdeutsch-dev.github.io/stellas-demo/en/guide/view/l-198/"}],["$","meta","9",{"property":"og:image","content":"https://stellasdeutsch-dev.github.io/stellas-demo/en/og.png"}],["$","meta","10",{"property":"og:image:width","content":"1200"}],["$","meta","11",{"property":"og:image:height","content":"630"}],["$","meta","12",{"property":"og:image:alt","content":"Stellas"}],["$","meta","13",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","14",{"name":"twitter:title","content":"Einkaufen & Konsum, B1 · Stellas"}],["$","meta","15",{"name":"twitter:description","content":"Einkaufen & Konsum: a level B1 topic explained with examples and a quiz. German for English speakers."}],["$","meta","16",{"name":"twitter:image","content":"https://stellasdeutsch-dev.github.io/stellas-demo/en/og.png"}],["$","meta","17",{"name":"twitter:image:alt","content":"Stellas"}],["$","meta","18",{"name":"twitter:image:width","content":"1200"}],["$","meta","19",{"name":"twitter:image:height","content":"630"}],["$","link","20",{"rel":"icon","href":"/stellas-demo/en/icon.svg"}],["$","link","21",{"rel":"apple-touch-icon","href":"/stellas-demo/en/apple-touch-icon.png"}],["$","$L24","22",{}]]
+1d:[["$","title","0",{"children":"Einkaufen & Konsum, B1 · Stellas"}],["$","meta","1",{"name":"description","content":"Einkaufen & Konsum: a level B1 topic explained with examples and a quiz. German for English speakers."}],["$","meta","2",{"name":"robots","content":"noindex, nofollow"}],["$","link","3",{"rel":"canonical","href":"https://stellasdeutsch-dev.github.io/stellas-demo/en/guide/view/l-198/"}],["$","link","4",{"rel":"alternate","hrefLang":"ru","href":"https://stellasdeutsch-dev.github.io/stellas-demo/guide/view/l-198/"}],["$","link","5",{"rel":"alternate","hrefLang":"en","href":"https://stellasdeutsch-dev.github.io/stellas-demo/en/guide/view/l-198/"}],["$","meta","6",{"property":"og:title","content":"Einkaufen & Konsum, B1 · Stellas"}],["$","meta","7",{"property":"og:description","content":"Einkaufen & Konsum: a level B1 topic explained with examples and a quiz. German for English speakers."}],["$","meta","8",{"property":"og:url","content":"https://stellasdeutsch-dev.github.io/stellas-demo/en/guide/view/l-198/"}],["$","meta","9",{"property":"og:image","content":"https://stellasdeutsch-dev.github.io/stellas-demo/en/og.png"}],["$","meta","10",{"property":"og:image:width","content":"1200"}],["$","meta","11",{"property":"og:image:height","content":"630"}],["$","meta","12",{"property":"og:image:alt","content":"Stellas"}],["$","meta","13",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","14",{"name":"twitter:title","content":"Einkaufen & Konsum, B1 · Stellas"}],["$","meta","15",{"name":"twitter:description","content":"Einkaufen & Konsum: a level B1 topic explained with examples and a quiz. German for English speakers."}],["$","meta","16",{"name":"twitter:image","content":"https://stellasdeutsch-dev.github.io/stellas-demo/en/og.png"}],["$","meta","17",{"name":"twitter:image:alt","content":"Stellas"}],["$","meta","18",{"name":"twitter:image:width","content":"1200"}],["$","meta","19",{"name":"twitter:image:height","content":"630"}],["$","link","20",{"rel":"icon","href":"/stellas-demo/en/icon.svg"}],["$","link","21",{"rel":"apple-touch-icon","href":"/stellas-demo/en/apple-touch-icon.png"}],["$","$L25","22",{}]]

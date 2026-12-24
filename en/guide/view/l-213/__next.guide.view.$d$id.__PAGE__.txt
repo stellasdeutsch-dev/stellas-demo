@@ -1,6 +1,6 @@
 1:"$Sreact.fragment"
 2:"/stellas-demo/en/_next/static/chunks/092e1s40qh5wb.js"
-3:"/stellas-demo/en/_next/static/chunks/0qyrt3k3lc37q.js"
+3:"/stellas-demo/en/_next/static/chunks/2yde96ua88x1g.js"
 4:"/stellas-demo/en/_next/static/chunks/0nt-bliao0qqa.js"
 5:"/stellas-demo/en/_next/static/chunks/42z1qy6sgwff-.js"
 6:I[32818,["$2","$3","$4","$5"],"TimeTracker"]
@@ -16,41 +16,299 @@ e:I[45844,["$2","$3","$4","$5"],"SiteSearch"]
 1a:"/stellas-demo/en/_next/static/chunks/3umu__pzp3e0y.js"
 1b:"/stellas-demo/en/_next/static/chunks/2zx9it8hm3949.js"
 1c:I[343,["$2","$3","$4","$5","$19","$1a","$1b"],"GuideView"]
-1d:I[26441,["$2","$3","$4","$5"],"OutletBoundary"]
-1e:"$Sreact.suspense"
-21:"ViewportBoundary"
-22:I[26441,["$2","$3","$4","$5"],"$21"]
-23:"MetadataBoundary"
+23:"ViewportBoundary"
 24:I[26441,["$2","$3","$4","$5"],"$23"]
+25:"MetadataBoundary"
+26:I[26441,["$2","$3","$4","$5"],"$25"]
+27:"$Sreact.suspense"
 :HL["/stellas-demo/en/_next/static/chunks/1-g1bichyt2uf.css","style"]
-:HL["/stellas-demo/en/_next/static/chunks/03acn5kbx3blz.css","style"]
+:HL["/stellas-demo/en/_next/static/chunks/1tr4hlksj7aod.css","style"]
 10:X
 13:X
 13:C
-18:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[["$","$L1c",null,{"id":"l-213","guide":{"title":"Umwelt und Umweltschutz","kind":"lexicon","level":"B2","meta":"Interactive page and videos","materials":[{"label":"Interactive page: Umwelt und Umweltschutz (in Russian)","url":"https://claude.ai/public/artifacts/7eba8dea-fbe4-4733-b5b3-686b10b76622"}]}}],[["$","script","script-0",{"src":"/stellas-demo/en/_next/static/chunks/0ze9xb2t81h2h.js","async":true}],["$","script","script-1",{"src":"/stellas-demo/en/_next/static/chunks/3umu__pzp3e0y.js","async":true}],["$","script","script-2",{"src":"/stellas-demo/en/_next/static/chunks/2zx9it8hm3949.js","async":true}]],["$","$L1d",null,{"children":["$","$1e",null,{"name":"Next.MetadataOutlet","children":"$@1f"}]}]]}],"p":"$@20","v":null,"s":"$10"}}]]
+1d:T23b2,<p>In Germany, environmental protection begins in the kitchen, with several trash cans and a discussion about which one gets the yogurt cup. This lesson stays close to the ground: waste, water, soil and what people can do. The climate and energy have lessons of their own.</p>
+<h2>Core words</h2>
+<h3>Waste</h3>
+<div class="guide-table" tabindex="0" role="region" aria-label="Table"><table>
+<thead>
+<tr>
+<th>German</th>
+<th>English</th>
+</tr>
+</thead>
+<tbody><tr>
+<td lang="de">der Müll (sg.)</td>
+<td>trash</td>
+</tr>
+<tr>
+<td lang="de">der Abfall, Abfälle</td>
+<td>waste</td>
+</tr>
+<tr>
+<td lang="de">die Mülltrennung (sg.)</td>
+<td>sorting of trash</td>
+</tr>
+<tr>
+<td lang="de">die Verpackung, -en</td>
+<td>packaging</td>
+</tr>
+<tr>
+<td lang="de">der Kunststoff, -e</td>
+<td>plastic</td>
+</tr>
+<tr>
+<td lang="de">das Altpapier (sg.)</td>
+<td>waste paper</td>
+</tr>
+<tr>
+<td lang="de">die Pfandflasche, -n</td>
+<td>deposit bottle</td>
+</tr>
+<tr>
+<td lang="de">die Mehrwegflasche, -n</td>
+<td>reusable bottle</td>
+</tr>
+<tr>
+<td lang="de">die Wegwerfgesellschaft, -en</td>
+<td>throwaway society</td>
+</tr>
+<tr>
+<td lang="de">die Wiederverwertung (sg.)</td>
+<td>recycling</td>
+</tr>
+</tbody></table></div>
+<h3>Nature under pressure</h3>
+<div class="guide-table" tabindex="0" role="region" aria-label="Table"><table>
+<thead>
+<tr>
+<th>German</th>
+<th>English</th>
+</tr>
+</thead>
+<tbody><tr>
+<td lang="de">die Umweltverschmutzung (sg.)</td>
+<td>pollution</td>
+</tr>
+<tr>
+<td lang="de">das Grundwasser (sg.)</td>
+<td>groundwater</td>
+</tr>
+<tr>
+<td lang="de">das Abwasser, -wässer</td>
+<td>waste water</td>
+</tr>
+<tr>
+<td lang="de">der Schadstoff, -e</td>
+<td>pollutant, harmful substance</td>
+</tr>
+<tr>
+<td lang="de">der Lärm (sg.)</td>
+<td>noise</td>
+</tr>
+<tr>
+<td lang="de">das Artensterben (sg.)</td>
+<td>extinction of species</td>
+</tr>
+<tr>
+<td lang="de">der Lebensraum, -räume</td>
+<td>habitat</td>
+</tr>
+<tr>
+<td lang="de">die Abholzung, -en</td>
+<td>deforestation</td>
+</tr>
+<tr>
+<td lang="de">das Naturschutzgebiet, -e</td>
+<td>nature reserve</td>
+</tr>
+</tbody></table></div>
+<h3>Acting</h3>
+<div class="guide-table" tabindex="0" role="region" aria-label="Table"><table>
+<thead>
+<tr>
+<th>German</th>
+<th>English</th>
+</tr>
+</thead>
+<tbody><tr>
+<td lang="de">vermeiden (hat vermieden)</td>
+<td>to avoid</td>
+</tr>
+<tr>
+<td lang="de">verschmutzen (hat verschmutzt)</td>
+<td>to pollute</td>
+</tr>
+<tr>
+<td lang="de">verschwenden (hat verschwendet)</td>
+<td>to waste</td>
+</tr>
+<tr>
+<td lang="de">entsorgen (hat entsorgt)</td>
+<td>to dispose of</td>
+</tr>
+<tr>
+<td lang="de">wiederverwenden (hat wiederverwendet)</td>
+<td>to reuse</td>
+</tr>
+<tr>
+<td lang="de">nachhaltig</td>
+<td>sustainable</td>
+</tr>
+<tr>
+<td lang="de">schädlich</td>
+<td>harmful</td>
+</tr>
+<tr>
+<td lang="de">giftig</td>
+<td>toxic</td>
+</tr>
+<tr>
+<td lang="de">biologisch abbaubar</td>
+<td>biodegradable</td>
+</tr>
+</tbody></table></div>
+<h2>Set phrases</h2>
+<div class="guide-table" tabindex="0" role="region" aria-label="Table"><table>
+<thead>
+<tr>
+<th>German</th>
+<th>English</th>
+</tr>
+</thead>
+<tbody><tr>
+<td lang="de"><strong>einen Beitrag leisten:</strong> Jeder kann einen Beitrag zum Umweltschutz leisten.</td>
+<td>Everyone can contribute to protecting the environment.</td>
+</tr>
+<tr>
+<td lang="de"><strong>Müll trennen:</strong> In unserem Haus trennen alle ihren Müll.</td>
+<td>Everyone in our building sorts their trash.</td>
+</tr>
+<tr>
+<td lang="de"><strong>die Umwelt belasten:</strong> Viele Reinigungsmittel belasten die Umwelt.</td>
+<td>Many cleaning products put a strain on the environment.</td>
+</tr>
+<tr>
+<td lang="de"><strong>Maßnahmen ergreifen:</strong> Die Stadt muss endlich Maßnahmen ergreifen.</td>
+<td>The city must finally take measures.</td>
+</tr>
+<tr>
+<td lang="de"><strong>sorgsam mit etwas umgehen:</strong> Wir sollten sorgsam mit Wasser umgehen.</td>
+<td>We should use water with care.</td>
+</tr>
+<tr>
+<td lang="de"><strong>unter Naturschutz stehen:</strong> Diese Pflanze steht unter Naturschutz.</td>
+<td>This plant is protected by law.</td>
+</tr>
+</tbody></table></div>
+<h2>Text</h2>
+<p>Seit einigen Jahren entstehen in vielen Städten sogenannte Reparaturcafés. Das Prinzip ist einfach: Wer einen defekten Toaster, ein Kleid mit kaputtem Reißverschluss oder ein wackliges Regal besitzt, bringt den Gegenstand mit und repariert ihn gemeinsam mit Freiwilligen. Die Initiatoren wollen damit ein Zeichen gegen die Wegwerfgesellschaft setzen. Zahlreiche Geräte landen nämlich im Müll, obwohl nur ein kleines Teil fehlt. Dabei steckt der größte Teil der Umweltbelastung oft schon in der Herstellung, für die Rohstoffe abgebaut und lange Transportwege in Kauf genommen werden. Je länger ein Produkt benutzt wird, desto besser fällt daher seine Bilanz aus. Kritiker wenden ein, dass sich manche Geräte kaum noch öffnen lassen, weil sie verklebt sind. Hier seien die Hersteller gefragt. Die Besucher lassen sich davon nicht entmutigen. Viele kommen ohnehin nicht nur wegen der Reparatur, sondern auch wegen des Kuchens.</p>
+<p><strong>In English:</strong> For some years now, so-called repair cafés have been springing up in many cities. The principle is simple: anyone who owns a defective toaster, a dress with a broken zipper or a wobbly shelf brings the item along and repairs it together with volunteers. The initiators want to send a signal against the throwaway society. Numerous appliances end up in the trash although only one small part is missing. Yet most of the environmental impact often lies in the production, for which raw materials are extracted and long transport routes are accepted. So the longer a product is used, the better its record. Critics object that some devices can hardly be opened anymore because they are glued together. Here, they say, manufacturers have to act. The visitors don&#39;t let that discourage them. Many come not only for the repair anyway, but also for the cake.</p>
+<h2>Watch out: the prefix ver- and the compound Umwelt-</h2>
+<p><strong>ver-</strong> often signals that something is used up, spoiled or done wrong. Environmental texts are full of it.</p>
+<div class="guide-table" tabindex="0" role="region" aria-label="Table"><table>
+<thead>
+<tr>
+<th>Verb</th>
+<th>Noun</th>
+<th>English</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>verbrauchen</td>
+<td>der Verbrauch (sg.)</td>
+<td>to use up, consumption</td>
+</tr>
+<tr>
+<td>verschmutzen</td>
+<td>die Verschmutzung</td>
+<td>to pollute, pollution</td>
+</tr>
+<tr>
+<td>verschwenden</td>
+<td>die Verschwendung</td>
+<td>to waste, waste</td>
+</tr>
+<tr>
+<td>vergiften</td>
+<td>die Vergiftung</td>
+<td>to poison, poisoning</td>
+</tr>
+</tbody></table></div>
+<ul>
+<li><strong>umweltfreundlich</strong> is friendly to the environment, <strong>umweltschädlich</strong> is harmful to it, <strong>umweltbewusst</strong> describes a person who cares.</li>
+<li><strong>je ... desto</strong> needs two comparatives, and the word order flips in the second half: <strong>Je</strong> weniger man kauft, <strong>desto</strong> weniger <strong>wirft</strong> man weg.</li>
+<li><strong>Die Umwelt</strong> has no plural. <strong>Die Umgebung</strong> is your surroundings or neighborhood.</li>
+</ul>
+<h2>Talk about it</h2>
+<ol>
+<li>Wie funktioniert die Mülltrennung in Ihrem Land?</li>
+<li>Auf welche Verpackungen könnte man leicht verzichten?</li>
+<li>Sollten Hersteller verpflichtet werden, reparierbare Geräte zu bauen?</li>
+<li>Was bringt mehr: strengere Gesetze oder freiwilliges Handeln?</li>
+</ol>
+<p><strong>Model answer to question 4:</strong> Ich bin der Ansicht, dass man beides braucht. Freiwilliges Handeln ist wichtig, weil es Gewohnheiten verändert. Allerdings erreicht man damit vor allem Menschen, die ohnehin umweltbewusst sind. Verbindliche Regeln gelten dagegen für alle, auch für große Unternehmen.</p>
+<h2>Practice</h2>
+<p><strong>Make one sentence with</strong> je ... desto:</p>
+<ol>
+<li>Man kauft weniger. Es entsteht weniger Müll.</li>
+<li>Ein Gerät hält lange. Es ist umweltfreundlich.</li>
+</ol>
+<p><strong>Fill in the word:</strong> Pfandflaschen, Schadstoffe, Maßnahmen, Lebensraum, Verpackung</p>
+<ol start="3">
+<li>Durch den Bau der Straße verlieren viele Tiere ihren ___.</li>
+<li>___ bringt man zurück in den Supermarkt.</li>
+<li>Im Boden der alten Fabrik wurden gefährliche ___ gefunden.</li>
+<li>Das Gemüse wird ohne ___ verkauft.</li>
+<li>Gegen den Lärm will die Stadt ___ ergreifen.</li>
+</ol>
+<p><strong>Choose:</strong></p>
+<ol start="8">
+<li>Dreh bitte den Hahn zu, wir wollen kein Wasser ___. (verschwenden / verwenden)</li>
+<li>In der ___ meiner Wohnung gibt es viele Parks. (Umwelt / Umgebung)</li>
+<li>Sie kauft fast nur gebraucht, sie ist sehr ___. (umweltbewusst / umweltschädlich)</li>
+</ol>
+<h2>Answers</h2><details><summary>Show answers</summary>
+<ol>
+<li>Je weniger man kauft, desto weniger Müll entsteht.</li>
+<li>Je länger ein Gerät hält, desto umweltfreundlicher ist es.</li>
+<li>Lebensraum</li>
+<li>Pfandflaschen</li>
+<li>Schadstoffe</li>
+<li>Verpackung</li>
+<li>Maßnahmen</li>
+<li>verschwenden</li>
+<li>Umgebung</li>
+<li>umweltbewusst</li>
+</ol>
+</details>18:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[["$","$L1c",null,{"id":"l-213","guide":{"title":"Umwelt und Umweltschutz","kind":"lexicon","level":"B2","meta":"Lesson","html":"$1d","materials":[]},"next":{"title":"Klima und Klimawandel","href":"/guide/view/l-214"}}],["$L1e","$L1f","$L20"],"$L21"]}],"p":"$@22","v":null,"s":"$10"}}]]
 16:[["children",{"s":{"n":"id","t":"d","k":"l-213","s":[]},"h":96,"d":{"r":["$","$1","c",{"children":[null,["$","$L8",null,{"parallelRouterKey":"children","template":["$","$Lb",null,{}]}]]}],"p":"$@17","v":"$13","s":"$10"},"c":"$Q18"}]]
 14:[["children",{"s":"view","h":96,"d":{"r":["$","$1","c",{"children":[null,["$","$L8",null,{"parallelRouterKey":"children","template":["$","$Lb",null,{}]}]]}],"p":"$@15","v":"$13","s":"$10"},"c":"$Q16"}]]
 11:[["children",{"s":"guide","h":96,"d":{"r":["$","$1","c",{"children":[null,["$","$L8",null,{"parallelRouterKey":"children","template":["$","$Lb",null,{}]}]]}],"p":"$@12","v":"$13","s":"$10"},"c":"$Q14"}]]
-0:{"t":{"t":{"s":"","h":80,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/stellas-demo/en/_next/static/chunks/1-g1bichyt2uf.css","precedence":"next"}],["$","link","1",{"rel":"stylesheet","href":"/stellas-demo/en/_next/static/chunks/03acn5kbx3blz.css","precedence":"next"}],["$","script","script-0",{"src":"/stellas-demo/en/_next/static/chunks/092e1s40qh5wb.js","async":true}],["$","script","script-1",{"src":"/stellas-demo/en/_next/static/chunks/0qyrt3k3lc37q.js","async":true}],["$","script","script-2",{"src":"/stellas-demo/en/_next/static/chunks/0nt-bliao0qqa.js","async":true}],["$","script","script-3",{"src":"/stellas-demo/en/_next/static/chunks/42z1qy6sgwff-.js","async":true}]],["$","html",null,{"lang":"en","data-brand":"stellas","children":["$","body",null,{"children":[["$","$L6",null,{}],["$","$L7",null,{"children":["$","$L8",null,{"parallelRouterKey":"children","error":"$a","errorStyles":[],"errorScripts":[["$","script","script-0",{"src":"/stellas-demo/en/_next/static/chunks/3zs1iga1tih_5.js","async":true}]],"template":["$","$Lb",null,{}],"notFound":[["$","div",null,{"className":"relative flex min-h-dvh flex-col items-center justify-center gap-16 px-16 py-24","children":[["$","div",null,{"aria-hidden":true,"className":"fixed inset-0 -z-10 bg-(image:--gradient-app)"}],["$","main",null,{"className":"flex w-full max-w-(--grid-narrow) flex-col gap-16","children":[["$","div",null,{"className":"flex flex-wrap items-center justify-between gap-12","children":[["$","span",null,{"className":"flex items-center gap-12","children":[["$","span",null,{"aria-hidden":true,"className":"flex size-[30px] shrink-0 items-center justify-center rounded-sm bg-accent text-small-strong text-on-accent","children":"S"}],["$","span",null,{"className":"text-body-strong","children":"Stellas"}]]}],null,["$","$Lc",null,{}]]}],["$","section",null,{"className":"flex min-w-0 flex-col gap-12 rounded-lg p-20 md:p-24 bg-surface shadow-[inset_0_0_0_1px_var(--border-card)]","children":[["$","div",null,{"className":"flex flex-col gap-8","children":["$undefined",["$","h1",null,{"className":"text-h1","children":"This page doesn't exist"}],false,["$","p",null,{"className":"card-description text-body text-secondary","children":"The link may be out of date."}]]}],["$","$Ld",null,{"href":"/plan","className":"inline-flex h-[46px] items-center justify-center gap-8 rounded-button text-center text-body-strong transition-[color,background-color,scale] active:scale-[0.97] btn-primary bg-accent px-20 text-on-accent hover:bg-accent-hover w-full","children":["$undefined","Go to plan"]}]]}]]}]]}],[]]}]}],["$","$Le",null,{}]]}]}]]}],"p":"$@f","v":null,"s":"$10"},"c":"$Q11"},"h":{"r":["$","$1","h",{"children":[null,["$","$L22",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1, viewport-fit=cover"}]]}],["$","$L24",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$1e",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Umwelt und Umweltschutz, B2 · Stellas"}],["$","meta","1",{"name":"description","content":"Umwelt und Umweltschutz: a level B2 topic explained with examples and a quiz. German for English speakers."}],["$","meta","2",{"name":"robots","content":"noindex, nofollow"}],["$","link","3",{"rel":"canonical","href":"https://stellasdeutsch-dev.github.io/stellas-demo/en/guide/view/l-213/"}],["$","link","4",{"rel":"alternate","hrefLang":"ru","href":"https://stellasdeutsch-dev.github.io/stellas-demo/guide/view/l-213/"}],["$","link","5",{"rel":"alternate","hrefLang":"en","href":"https://stellasdeutsch-dev.github.io/stellas-demo/en/guide/view/l-213/"}],["$","meta","6",{"property":"og:title","content":"Umwelt und Umweltschutz, B2 · Stellas"}],["$","meta","7",{"property":"og:description","content":"Umwelt und Umweltschutz: a level B2 topic explained with examples and a quiz. German for English speakers."}],["$","meta","8",{"property":"og:url","content":"https://stellasdeutsch-dev.github.io/stellas-demo/en/guide/view/l-213/"}],["$","meta","9",{"property":"og:image","content":"https://stellasdeutsch-dev.github.io/stellas-demo/en/og.png"}],["$","meta","10",{"property":"og:image:width","content":"1200"}],["$","meta","11",{"property":"og:image:height","content":"630"}],["$","meta","12",{"property":"og:image:alt","content":"Stellas"}],"$L25","$L26","$L27","$L28","$L29","$L2a","$L2b","$L2c","$L2d","$L2e"]}]}],null]}],null]}],"p":"$@2f","v":null,"s":"$10"}},"a":"$@30","u":"$@31","b":"wVJhSi5Di4kosqU4i5sw4"}
-32:I[5634,["$2","$3","$4","$5"],"IconMark"]
-1f:null
-25:["$","meta","13",{"name":"twitter:card","content":"summary_large_image"}]
-26:["$","meta","14",{"name":"twitter:title","content":"Umwelt und Umweltschutz, B2 · Stellas"}]
-27:["$","meta","15",{"name":"twitter:description","content":"Umwelt und Umweltschutz: a level B2 topic explained with examples and a quiz. German for English speakers."}]
-28:["$","meta","16",{"name":"twitter:image","content":"https://stellasdeutsch-dev.github.io/stellas-demo/en/og.png"}]
-29:["$","meta","17",{"name":"twitter:image:alt","content":"Stellas"}]
-2a:["$","meta","18",{"name":"twitter:image:width","content":"1200"}]
-2b:["$","meta","19",{"name":"twitter:image:height","content":"630"}]
-2c:["$","link","20",{"rel":"icon","href":"/stellas-demo/en/icon.svg"}]
-2d:["$","link","21",{"rel":"apple-touch-icon","href":"/stellas-demo/en/apple-touch-icon.png"}]
-2e:["$","$L32","22",{}]
+0:{"t":{"t":{"s":"","h":80,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/stellas-demo/en/_next/static/chunks/1-g1bichyt2uf.css","precedence":"next"}],["$","link","1",{"rel":"stylesheet","href":"/stellas-demo/en/_next/static/chunks/1tr4hlksj7aod.css","precedence":"next"}],["$","script","script-0",{"src":"/stellas-demo/en/_next/static/chunks/092e1s40qh5wb.js","async":true}],["$","script","script-1",{"src":"/stellas-demo/en/_next/static/chunks/2yde96ua88x1g.js","async":true}],["$","script","script-2",{"src":"/stellas-demo/en/_next/static/chunks/0nt-bliao0qqa.js","async":true}],["$","script","script-3",{"src":"/stellas-demo/en/_next/static/chunks/42z1qy6sgwff-.js","async":true}]],["$","html",null,{"lang":"en","data-brand":"stellas","children":["$","body",null,{"children":[["$","$L6",null,{}],["$","$L7",null,{"children":["$","$L8",null,{"parallelRouterKey":"children","error":"$a","errorStyles":[],"errorScripts":[["$","script","script-0",{"src":"/stellas-demo/en/_next/static/chunks/3zs1iga1tih_5.js","async":true}]],"template":["$","$Lb",null,{}],"notFound":[["$","div",null,{"className":"relative flex min-h-dvh flex-col items-center justify-center gap-16 px-16 py-24","children":[["$","div",null,{"aria-hidden":true,"className":"fixed inset-0 -z-10 bg-(image:--gradient-app)"}],["$","main",null,{"className":"flex w-full max-w-(--grid-narrow) flex-col gap-16","children":[["$","div",null,{"className":"flex flex-wrap items-center justify-between gap-12","children":[["$","span",null,{"className":"flex items-center gap-12","children":[["$","span",null,{"aria-hidden":true,"className":"flex size-[30px] shrink-0 items-center justify-center rounded-sm bg-accent text-small-strong text-on-accent","children":"S"}],["$","span",null,{"className":"text-body-strong","children":"Stellas"}]]}],null,["$","$Lc",null,{}]]}],["$","section",null,{"className":"flex min-w-0 flex-col gap-12 rounded-lg p-20 md:p-24 bg-surface shadow-[inset_0_0_0_1px_var(--border-card)]","children":[["$","div",null,{"className":"flex flex-col gap-8","children":["$undefined",["$","h1",null,{"className":"text-h1","children":"This page doesn't exist"}],false,["$","p",null,{"className":"card-description text-body text-secondary","children":"The link may be out of date."}]]}],["$","$Ld",null,{"href":"/plan","className":"inline-flex h-[46px] items-center justify-center gap-8 rounded-button text-center text-body-strong transition-[color,background-color,scale] active:scale-[0.97] btn-primary bg-accent px-20 text-on-accent hover:bg-accent-hover w-full","children":["$undefined","Go to plan"]}]]}]]}]]}],[]]}]}],["$","$Le",null,{}]]}]}]]}],"p":"$@f","v":null,"s":"$10"},"c":"$Q11"},"h":{"r":["$","$1","h",{"children":[null,["$","$L24",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1, viewport-fit=cover"}]]}],["$","$L26",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$27",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Umwelt und Umweltschutz, B2 · Stellas"}],["$","meta","1",{"name":"description","content":"Umwelt und Umweltschutz: a level B2 topic explained with examples and a quiz. German for English speakers."}],["$","meta","2",{"name":"robots","content":"noindex, nofollow"}],["$","link","3",{"rel":"canonical","href":"https://stellasdeutsch-dev.github.io/stellas-demo/en/guide/view/l-213/"}],["$","link","4",{"rel":"alternate","hrefLang":"ru","href":"https://stellasdeutsch-dev.github.io/stellas-demo/guide/view/l-213/"}],["$","link","5",{"rel":"alternate","hrefLang":"en","href":"https://stellasdeutsch-dev.github.io/stellas-demo/en/guide/view/l-213/"}],["$","meta","6",{"property":"og:title","content":"Umwelt und Umweltschutz, B2 · Stellas"}],["$","meta","7",{"property":"og:description","content":"Umwelt und Umweltschutz: a level B2 topic explained with examples and a quiz. German for English speakers."}],["$","meta","8",{"property":"og:url","content":"https://stellasdeutsch-dev.github.io/stellas-demo/en/guide/view/l-213/"}],["$","meta","9",{"property":"og:image","content":"https://stellasdeutsch-dev.github.io/stellas-demo/en/og.png"}],["$","meta","10",{"property":"og:image:width","content":"1200"}],["$","meta","11",{"property":"og:image:height","content":"630"}],["$","meta","12",{"property":"og:image:alt","content":"Stellas"}],"$L28","$L29","$L2a","$L2b","$L2c","$L2d","$L2e","$L2f","$L30","$L31"]}]}],null]}],null]}],"p":"$@32","v":null,"s":"$10"}},"a":"$@33","u":"$@34","b":"cL4Fgd9qwJaHwD63WqEA8"}
+35:I[26441,["$2","$3","$4","$5"],"OutletBoundary"]
+37:I[5634,["$2","$3","$4","$5"],"IconMark"]
+1e:["$","script","script-0",{"src":"/stellas-demo/en/_next/static/chunks/0ze9xb2t81h2h.js","async":true}]
+1f:["$","script","script-1",{"src":"/stellas-demo/en/_next/static/chunks/3umu__pzp3e0y.js","async":true}]
+20:["$","script","script-2",{"src":"/stellas-demo/en/_next/static/chunks/2zx9it8hm3949.js","async":true}]
+21:["$","$L35",null,{"children":["$","$27",null,{"name":"Next.MetadataOutlet","children":"$@36"}]}]
+28:["$","meta","13",{"name":"twitter:card","content":"summary_large_image"}]
+29:["$","meta","14",{"name":"twitter:title","content":"Umwelt und Umweltschutz, B2 · Stellas"}]
+2a:["$","meta","15",{"name":"twitter:description","content":"Umwelt und Umweltschutz: a level B2 topic explained with examples and a quiz. German for English speakers."}]
+2b:["$","meta","16",{"name":"twitter:image","content":"https://stellasdeutsch-dev.github.io/stellas-demo/en/og.png"}]
+2c:["$","meta","17",{"name":"twitter:image:alt","content":"Stellas"}]
+2d:["$","meta","18",{"name":"twitter:image:width","content":"1200"}]
+2e:["$","meta","19",{"name":"twitter:image:height","content":"630"}]
+2f:["$","link","20",{"rel":"icon","href":"/stellas-demo/en/icon.svg"}]
+30:["$","link","21",{"rel":"apple-touch-icon","href":"/stellas-demo/en/apple-touch-icon.png"}]
+31:["$","$L37","22",{}]
 10:300
-31:true
+36:null
+34:true
 10:C
-30:0
+33:0
 17:"$undefined"
 15:"$undefined"
 12:"$undefined"
 f:"$undefined"
-2f:"$undefined"
-20:"$undefined"
+32:"$undefined"
+22:"$undefined"

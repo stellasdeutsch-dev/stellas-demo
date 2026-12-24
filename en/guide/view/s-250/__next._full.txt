@@ -1,6 +1,6 @@
 1:"$Sreact.fragment"
 2:"/stellas-demo/en/_next/static/chunks/092e1s40qh5wb.js"
-3:"/stellas-demo/en/_next/static/chunks/0qyrt3k3lc37q.js"
+3:"/stellas-demo/en/_next/static/chunks/2yde96ua88x1g.js"
 4:"/stellas-demo/en/_next/static/chunks/0nt-bliao0qqa.js"
 5:"/stellas-demo/en/_next/static/chunks/42z1qy6sgwff-.js"
 6:I[32818,["$2","$3","$4","$5"],"TimeTracker"]
@@ -21,21 +21,354 @@ e:I[45844,["$2","$3","$4","$5"],"SiteSearch"]
 1e:"/stellas-demo/en/_next/static/chunks/2jng3-8iq9ftp.js"
 1f:I[63491,["$2","$3","$4","$5","$1e"],"default"]
 :HL["/stellas-demo/en/_next/static/chunks/1-g1bichyt2uf.css","style"]
-:HL["/stellas-demo/en/_next/static/chunks/03acn5kbx3blz.css","style"]
+:HL["/stellas-demo/en/_next/static/chunks/1tr4hlksj7aod.css","style"]
 :HC["/",""]
 10:X
 13:[["children",{"s":"__PAGE__","h":512,"d":{"r":["$","$1","c",{"children":["$L14",[["$","script","script-0",{"src":"/stellas-demo/en/_next/static/chunks/0ze9xb2t81h2h.js","async":true,"nonce":"$undefined"}],["$","script","script-1",{"src":"/stellas-demo/en/_next/static/chunks/3umu__pzp3e0y.js","async":true,"nonce":"$undefined"}],["$","script","script-2",{"src":"/stellas-demo/en/_next/static/chunks/2zx9it8hm3949.js","async":true,"nonce":"$undefined"}]],["$","$L15",null,{"children":["$","$16",null,{"name":"Next.MetadataOutlet","children":"$@17"}]}]]}],"p":false,"v":null}}]]
 12:[["children",{"s":{"n":"id","t":"d","k":"s-250","s":[]},"h":512,"d":{"r":["$","$1","c",{"children":[null,["$","$L8",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$Lb",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":"$10"},"c":"$Q13"}]]
 11:[["children",{"s":"view","h":512,"d":{"r":["$","$1","c",{"children":[null,["$","$L8",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$Lb",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":"$10"},"c":"$Q12"}]]
 f:[["children",{"s":"guide","h":512,"d":{"r":["$","$1","c",{"children":[null,["$","$L8",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$Lb",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":"$10"},"c":"$Q11"}]]
-0:{"P":null,"c":["","guide","view","s-250",""],"q":"","i":false,"t":{"t":{"s":"","h":528,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/stellas-demo/en/_next/static/chunks/1-g1bichyt2uf.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","link","1",{"rel":"stylesheet","href":"/stellas-demo/en/_next/static/chunks/03acn5kbx3blz.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","script","script-0",{"src":"/stellas-demo/en/_next/static/chunks/092e1s40qh5wb.js","async":true,"nonce":"$undefined"}],["$","script","script-1",{"src":"/stellas-demo/en/_next/static/chunks/0qyrt3k3lc37q.js","async":true,"nonce":"$undefined"}],["$","script","script-2",{"src":"/stellas-demo/en/_next/static/chunks/0nt-bliao0qqa.js","async":true,"nonce":"$undefined"}],["$","script","script-3",{"src":"/stellas-demo/en/_next/static/chunks/42z1qy6sgwff-.js","async":true,"nonce":"$undefined"}]],["$","html",null,{"lang":"en","data-brand":"stellas","children":["$","body",null,{"children":[["$","$L6",null,{}],["$","$L7",null,{"children":["$","$L8",null,{"parallelRouterKey":"children","error":"$a","errorStyles":[],"errorScripts":[["$","script","script-0",{"src":"/stellas-demo/en/_next/static/chunks/3zs1iga1tih_5.js","async":true,"nonce":"$undefined"}]],"template":["$","$Lb",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[["$","div",null,{"className":"relative flex min-h-dvh flex-col items-center justify-center gap-16 px-16 py-24","children":[["$","div",null,{"aria-hidden":true,"className":"fixed inset-0 -z-10 bg-(image:--gradient-app)"}],["$","main",null,{"className":"flex w-full max-w-(--grid-narrow) flex-col gap-16","children":[["$","div",null,{"className":"flex flex-wrap items-center justify-between gap-12","children":[["$","span",null,{"className":"flex items-center gap-12","children":[["$","span",null,{"aria-hidden":true,"className":"flex size-[30px] shrink-0 items-center justify-center rounded-sm bg-accent text-small-strong text-on-accent","children":"S"}],["$","span",null,{"className":"text-body-strong","children":"Stellas"}]]}],null,["$","$Lc",null,{}]]}],["$","section",null,{"className":"flex min-w-0 flex-col gap-12 rounded-lg p-20 md:p-24 bg-surface shadow-[inset_0_0_0_1px_var(--border-card)]","children":[["$","div",null,{"className":"flex flex-col gap-8","children":["$undefined",["$","h1",null,{"className":"text-h1","children":"This page doesn't exist"}],false,["$","p",null,{"className":"card-description text-body text-secondary","children":"The link may be out of date."}]]}],["$","$Ld",null,{"href":"/plan","className":"inline-flex h-[46px] items-center justify-center gap-8 rounded-button text-center text-body-strong transition-[color,background-color,scale] active:scale-[0.97] btn-primary bg-accent px-20 text-on-accent hover:bg-accent-hover w-full","children":["$undefined","Go to plan"]}]]}]]}]]}],[]],"forbidden":"$undefined","unauthorized":"$undefined"}]}],["$","$Le",null,{}]]}]}]]}],"p":false,"v":null},"c":"$Qf"},"h":{"r":["$","$1","h",{"children":[null,["$","$L19",null,{"children":"$L1a"}],["$","$L1c",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$16",null,{"name":"Next.Metadata","children":"$L1d"}]}],null]}],null]}],"p":false,"v":null}},"m":"$undefined","G":["$1f",[["$","link","0",{"rel":"stylesheet","href":"/stellas-demo/en/_next/static/chunks/1-g1bichyt2uf.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","link","1",{"rel":"stylesheet","href":"/stellas-demo/en/_next/static/chunks/03acn5kbx3blz.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]]],"S":true,"r":"$undefined","s":"$undefined","a":"$undefined","l":"$undefined","p":"$undefined","d":"$undefined","b":"wVJhSi5Di4kosqU4i5sw4"}
+0:{"P":null,"c":["","guide","view","s-250",""],"q":"","i":false,"t":{"t":{"s":"","h":528,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/stellas-demo/en/_next/static/chunks/1-g1bichyt2uf.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","link","1",{"rel":"stylesheet","href":"/stellas-demo/en/_next/static/chunks/1tr4hlksj7aod.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","script","script-0",{"src":"/stellas-demo/en/_next/static/chunks/092e1s40qh5wb.js","async":true,"nonce":"$undefined"}],["$","script","script-1",{"src":"/stellas-demo/en/_next/static/chunks/2yde96ua88x1g.js","async":true,"nonce":"$undefined"}],["$","script","script-2",{"src":"/stellas-demo/en/_next/static/chunks/0nt-bliao0qqa.js","async":true,"nonce":"$undefined"}],["$","script","script-3",{"src":"/stellas-demo/en/_next/static/chunks/42z1qy6sgwff-.js","async":true,"nonce":"$undefined"}]],["$","html",null,{"lang":"en","data-brand":"stellas","children":["$","body",null,{"children":[["$","$L6",null,{}],["$","$L7",null,{"children":["$","$L8",null,{"parallelRouterKey":"children","error":"$a","errorStyles":[],"errorScripts":[["$","script","script-0",{"src":"/stellas-demo/en/_next/static/chunks/3zs1iga1tih_5.js","async":true,"nonce":"$undefined"}]],"template":["$","$Lb",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[["$","div",null,{"className":"relative flex min-h-dvh flex-col items-center justify-center gap-16 px-16 py-24","children":[["$","div",null,{"aria-hidden":true,"className":"fixed inset-0 -z-10 bg-(image:--gradient-app)"}],["$","main",null,{"className":"flex w-full max-w-(--grid-narrow) flex-col gap-16","children":[["$","div",null,{"className":"flex flex-wrap items-center justify-between gap-12","children":[["$","span",null,{"className":"flex items-center gap-12","children":[["$","span",null,{"aria-hidden":true,"className":"flex size-[30px] shrink-0 items-center justify-center rounded-sm bg-accent text-small-strong text-on-accent","children":"S"}],["$","span",null,{"className":"text-body-strong","children":"Stellas"}]]}],null,["$","$Lc",null,{}]]}],["$","section",null,{"className":"flex min-w-0 flex-col gap-12 rounded-lg p-20 md:p-24 bg-surface shadow-[inset_0_0_0_1px_var(--border-card)]","children":[["$","div",null,{"className":"flex flex-col gap-8","children":["$undefined",["$","h1",null,{"className":"text-h1","children":"This page doesn't exist"}],false,["$","p",null,{"className":"card-description text-body text-secondary","children":"The link may be out of date."}]]}],["$","$Ld",null,{"href":"/plan","className":"inline-flex h-[46px] items-center justify-center gap-8 rounded-button text-center text-body-strong transition-[color,background-color,scale] active:scale-[0.97] btn-primary bg-accent px-20 text-on-accent hover:bg-accent-hover w-full","children":["$undefined","Go to plan"]}]]}]]}]]}],[]],"forbidden":"$undefined","unauthorized":"$undefined"}]}],["$","$Le",null,{}]]}]}]]}],"p":false,"v":null},"c":"$Qf"},"h":{"r":["$","$1","h",{"children":[null,["$","$L19",null,{"children":"$L1a"}],["$","$L1c",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$16",null,{"name":"Next.Metadata","children":"$L1d"}]}],null]}],null]}],"p":false,"v":null}},"m":"$undefined","G":["$1f",[["$","link","0",{"rel":"stylesheet","href":"/stellas-demo/en/_next/static/chunks/1-g1bichyt2uf.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","link","1",{"rel":"stylesheet","href":"/stellas-demo/en/_next/static/chunks/1tr4hlksj7aod.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]]],"S":true,"r":"$undefined","s":"$undefined","a":"$undefined","l":"$undefined","p":"$undefined","d":"$undefined","b":"cL4Fgd9qwJaHwD63WqEA8"}
 20:"/stellas-demo/en/_next/static/chunks/0ze9xb2t81h2h.js"
 21:"/stellas-demo/en/_next/static/chunks/3umu__pzp3e0y.js"
 22:"/stellas-demo/en/_next/static/chunks/2zx9it8hm3949.js"
 23:I[343,["$2","$3","$4","$5","$20","$21","$22"],"GuideView"]
 10:C
-14:["$","$L23",null,{"id":"s-250","guide":{"title":"Nature, hobbies, and free time","kind":"lexicon","level":"A1","meta":"Situation, practice in a Gemini chat","materials":[{"label":"Open the situation in a Gemini chat (in Russian)","url":"https://gemini.google.com/share/fd72294d5b1e"}]},"next":"$undefined"}]
+24:T22e4,<p>“Und was machst du in deiner Freizeit?” You will hear this at every party, in every German class and on every first date. “Nothing” is honest but ends the conversation. Here are better answers, many of them with trees in them.</p>
+<h2>Words you need</h2>
+<h3>Outdoors</h3>
+<div class="guide-table" tabindex="0" role="region" aria-label="Table"><table>
+<thead>
+<tr>
+<th>German</th>
+<th>English</th>
+</tr>
+</thead>
+<tbody><tr>
+<td lang="de">der Wald, Wälder</td>
+<td>forest</td>
+</tr>
+<tr>
+<td lang="de">der Berg, -e</td>
+<td>mountain</td>
+</tr>
+<tr>
+<td lang="de">der See, -n</td>
+<td>lake</td>
+</tr>
+<tr>
+<td lang="de">das Meer, -e</td>
+<td>sea</td>
+</tr>
+<tr>
+<td lang="de">der Fluss, Flüsse</td>
+<td>river</td>
+</tr>
+<tr>
+<td lang="de">der Baum, Bäume</td>
+<td>tree</td>
+</tr>
+<tr>
+<td lang="de">die Blume, -n</td>
+<td>flower</td>
+</tr>
+<tr>
+<td lang="de">das Wetter (sg.)</td>
+<td>weather</td>
+</tr>
+<tr>
+<td lang="de">der Rucksack, -säcke</td>
+<td>backpack</td>
+</tr>
+<tr>
+<td lang="de">draußen</td>
+<td>outside</td>
+</tr>
+</tbody></table></div>
+<h3>Hobbies</h3>
+<div class="guide-table" tabindex="0" role="region" aria-label="Table"><table>
+<thead>
+<tr>
+<th>German</th>
+<th>English</th>
+</tr>
+</thead>
+<tbody><tr>
+<td lang="de">die Freizeit (sg.)</td>
+<td>free time</td>
+</tr>
+<tr>
+<td lang="de">das Hobby, -s</td>
+<td>hobby</td>
+</tr>
+<tr>
+<td lang="de">wandern</td>
+<td>to hike</td>
+</tr>
+<tr>
+<td lang="de">schwimmen</td>
+<td>to swim</td>
+</tr>
+<tr>
+<td lang="de">lesen</td>
+<td>to read</td>
+</tr>
+<tr>
+<td lang="de">kochen</td>
+<td>to cook</td>
+</tr>
+<tr>
+<td lang="de">malen</td>
+<td>to paint</td>
+</tr>
+<tr>
+<td lang="de">tanzen</td>
+<td>to dance</td>
+</tr>
+<tr>
+<td lang="de">fernsehen</td>
+<td>to watch TV</td>
+</tr>
+<tr>
+<td lang="de">Fußball spielen</td>
+<td>to play soccer</td>
+</tr>
+<tr>
+<td lang="de">Gitarre spielen</td>
+<td>to play the guitar</td>
+</tr>
+<tr>
+<td lang="de">der Verein, -e</td>
+<td>club</td>
+</tr>
+</tbody></table></div>
+<h2>What you say</h2>
+<div class="guide-table" tabindex="0" role="region" aria-label="Table"><table>
+<thead>
+<tr>
+<th>German</th>
+<th>English</th>
+</tr>
+</thead>
+<tbody><tr>
+<td lang="de">Ich wandere gern.</td>
+<td>I like hiking.</td>
+</tr>
+<tr>
+<td lang="de">In meiner Freizeit lese ich viel.</td>
+<td>In my free time I read a lot.</td>
+</tr>
+<tr>
+<td lang="de">Ich spiele seit zwei Jahren Gitarre.</td>
+<td>I&#39;ve been playing the guitar for two years.</td>
+</tr>
+<tr>
+<td lang="de">Mein Hobby ist Kochen.</td>
+<td>My hobby is cooking.</td>
+</tr>
+<tr>
+<td lang="de">Ich kann nicht gut schwimmen.</td>
+<td>I can&#39;t swim very well.</td>
+</tr>
+<tr>
+<td lang="de">Am Wochenende bin ich gern draußen.</td>
+<td>I like being outside on the weekend.</td>
+</tr>
+<tr>
+<td lang="de">Hast du Lust?</td>
+<td>Do you feel like it?</td>
+</tr>
+<tr>
+<td lang="de">Möchtest du mitkommen?</td>
+<td>Would you like to come along?</td>
+</tr>
+<tr>
+<td lang="de">Und du? Was machst du gern?</td>
+<td>And you? What do you like doing?</td>
+</tr>
+</tbody></table></div>
+<h2>What you hear</h2>
+<div class="guide-table" tabindex="0" role="region" aria-label="Table"><table>
+<thead>
+<tr>
+<th>German</th>
+<th>English</th>
+</tr>
+</thead>
+<tbody><tr>
+<td lang="de">Was machst du in deiner Freizeit?</td>
+<td>What do you do in your free time?</td>
+</tr>
+<tr>
+<td lang="de">Machst du Sport?</td>
+<td>Do you do any sports?</td>
+</tr>
+<tr>
+<td lang="de">Was machst du am Wochenende?</td>
+<td>What are you doing on the weekend?</td>
+</tr>
+<tr>
+<td lang="de">Wir gehen am Samstag wandern.</td>
+<td>We&#39;re going hiking on Saturday.</td>
+</tr>
+<tr>
+<td lang="de">Das macht Spaß!</td>
+<td>It&#39;s fun!</td>
+</tr>
+<tr>
+<td lang="de">Das Wetter ist super.</td>
+<td>The weather is great.</td>
+</tr>
+<tr>
+<td lang="de">Leider habe ich keine Zeit.</td>
+<td>Unfortunately I don&#39;t have time.</td>
+</tr>
+<tr>
+<td lang="de">Vielleicht nächste Woche.</td>
+<td>Maybe next week.</td>
+</tr>
+</tbody></table></div>
+<h2>Dialogue</h2>
+<div class="guide-table" tabindex="0" role="region" aria-label="Table"><table>
+<thead>
+<tr>
+<th>German</th>
+<th>English</th>
+</tr>
+</thead>
+<tbody><tr>
+<td lang="de"><strong>Paul:</strong> Hallo, Aisha! Was machst du am Wochenende?</td>
+<td>Hi, Aisha! What are you doing on the weekend?</td>
+</tr>
+<tr>
+<td lang="de"><strong>Aisha:</strong> Ich weiß noch nicht. Vielleicht lese ich ein Buch.</td>
+<td>I don&#39;t know yet. Maybe I&#39;ll read a book.</td>
+</tr>
+<tr>
+<td lang="de"><strong>Paul:</strong> Wir gehen am Sonntag wandern. Möchtest du mitkommen?</td>
+<td>We&#39;re going hiking on Sunday. Would you like to come along?</td>
+</tr>
+<tr>
+<td lang="de"><strong>Aisha:</strong> Wohin geht ihr?</td>
+<td>Where are you going?</td>
+</tr>
+<tr>
+<td lang="de"><strong>Paul:</strong> In den Wald und dann an einen See.</td>
+<td>Into the forest, and then to a lake.</td>
+</tr>
+<tr>
+<td lang="de"><strong>Aisha:</strong> Oh, schön! Ich bin gern am See. Kann man dort schwimmen?</td>
+<td>Oh, nice! I like being by the lake. Can you swim there?</td>
+</tr>
+<tr>
+<td lang="de"><strong>Paul:</strong> Ja, aber das Wasser ist kalt.</td>
+<td>Yes, but the water is cold.</td>
+</tr>
+<tr>
+<td lang="de"><strong>Aisha:</strong> Dann schwimme ich lieber nicht. Wie lange wandert ihr?</td>
+<td>Then I&#39;d rather not swim. How long are you hiking?</td>
+</tr>
+<tr>
+<td lang="de"><strong>Paul:</strong> Drei Stunden. Mit Pause!</td>
+<td>Three hours. With a break!</td>
+</tr>
+<tr>
+<td lang="de"><strong>Aisha:</strong> Gut, ich komme mit. Was brauche ich?</td>
+<td>OK, I&#39;ll come. What do I need?</td>
+</tr>
+<tr>
+<td lang="de"><strong>Paul:</strong> Gute Schuhe, Wasser und etwas zu essen.</td>
+<td>Good shoes, water and something to eat.</td>
+</tr>
+<tr>
+<td lang="de"><strong>Aisha:</strong> Ich mache einen Salat. Ich koche gern.</td>
+<td>I&#39;ll make a salad. I like cooking.</td>
+</tr>
+<tr>
+<td lang="de"><strong>Paul:</strong> Super! Und ich bringe meine Gitarre mit.</td>
+<td>Great! And I&#39;ll bring my guitar.</td>
+</tr>
+<tr>
+<td lang="de"><strong>Aisha:</strong> Drei Stunden mit Gitarre? Viel Spaß!</td>
+<td>Three hours with a guitar? Have fun!</td>
+</tr>
+</tbody></table></div>
+<h2>Good to know</h2>
+<ul>
+<li><strong>Wandern and spazieren gehen are different.</strong> Spazieren gehen is an easy walk, often on a Sunday, often before cake. Wandern needs proper shoes and a backpack.</li>
+<li><strong>The Verein.</strong> Soccer, choir, chess, gardening: for almost every hobby there is a club. Joining one is an excellent way to meet people and practice German.</li>
+<li><strong>Der See or die See?</strong> Der See is a lake. Die See is the sea, like das Meer. One article makes a lot of difference to your swimwear.</li>
+<li><strong>Sunday is quiet.</strong> Most stores are closed and loud work is a bad idea, so many people go outside.</li>
+</ul>
+<h2>Grammar: gern after the verb</h2>
+<p>English has a verb for it: I like. German uses the normal verb and adds the little word <strong>gern</strong> after it. For a preference, use <strong>lieber</strong>.</p>
+<div class="guide-table" tabindex="0" role="region" aria-label="Table"><table>
+<thead>
+<tr>
+<th>German</th>
+<th>English</th>
+</tr>
+</thead>
+<tbody><tr>
+<td lang="de">Ich tanze <strong>gern</strong>.</td>
+<td>I like dancing.</td>
+</tr>
+<tr>
+<td lang="de">Er liest <strong>nicht gern</strong>.</td>
+<td>He doesn&#39;t like reading.</td>
+</tr>
+<tr>
+<td lang="de">Spielst du <strong>gern</strong> Tennis?</td>
+<td>Do you like playing tennis?</td>
+</tr>
+<tr>
+<td lang="de">Ich koche <strong>lieber</strong>.</td>
+<td>I prefer cooking.</td>
+</tr>
+</tbody></table></div>
+<p>For things, not activities, use <strong>mögen</strong>: Ich mag Blumen. Ich mag den Wald.</p>
+<h2>Practice</h2>
+<p><strong>Say that you like it.</strong> Use Ich and gern.</p>
+<ol>
+<li>schwimmen</li>
+<li>Fußball spielen</li>
+<li>kochen</li>
+<li>im Wald wandern</li>
+</ol>
+<p><strong>Which word does not fit?</strong></p>
+<ol start="5">
+<li>der Wald, der Berg, die Gitarre, der See</li>
+<li>malen, tanzen, lesen, der Fluss</li>
+<li>die Blume, der Baum, der Verein, der Wald</li>
+</ol>
+<p><strong>Find the mistake.</strong> Write the sentence correctly.</p>
+<ol start="8">
+<li>Ich gern lese Bücher.</li>
+<li>Ich mag wandere. (use gern)</li>
+<li>Möchtest du kommst mit?</li>
+</ol>
+<p><strong>Say it in German:</strong></p>
+<ol start="11">
+<li>What do you do in your free time? (to a friend)</li>
+<li>I like being outside on the weekend.</li>
+</ol>
+<h2>Answers</h2><details><summary>Show answers</summary>
+<ol>
+<li>Ich schwimme gern.</li>
+<li>Ich spiele gern Fußball.</li>
+<li>Ich koche gern.</li>
+<li>Ich wandere gern im Wald.</li>
+<li>die Gitarre</li>
+<li>der Fluss</li>
+<li>der Verein</li>
+<li>Ich lese gern Bücher.</li>
+<li>Ich wandere gern.</li>
+<li>Möchtest du mitkommen?</li>
+<li>Was machst du in deiner Freizeit?</li>
+<li>Am Wochenende bin ich gern draußen. Or: Ich bin am Wochenende gern draußen.</li>
+</ol>
+</details>14:["$","$L23",null,{"id":"s-250","guide":{"title":"Nature, hobbies, and free time","kind":"lexicon","level":"A1","meta":"Lesson","html":"$24","materials":[]},"next":{"title":"At the bakery","href":"/guide/view/s-251"}}]
 1a:[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1, viewport-fit=cover"}]]
-24:I[5634,["$2","$3","$4","$5"],"IconMark"]
+25:I[5634,["$2","$3","$4","$5"],"IconMark"]
 17:null
-1d:[["$","title","0",{"children":"Nature, hobbies, and free time, A1 · Stellas"}],["$","meta","1",{"name":"description","content":"Nature, hobbies, and free time: a level A1 topic explained with examples and a quiz. German for English speakers."}],["$","meta","2",{"name":"robots","content":"noindex, nofollow"}],["$","link","3",{"rel":"canonical","href":"https://stellasdeutsch-dev.github.io/stellas-demo/en/guide/view/s-250/"}],["$","link","4",{"rel":"alternate","hrefLang":"ru","href":"https://stellasdeutsch-dev.github.io/stellas-demo/guide/view/s-250/"}],["$","link","5",{"rel":"alternate","hrefLang":"en","href":"https://stellasdeutsch-dev.github.io/stellas-demo/en/guide/view/s-250/"}],["$","meta","6",{"property":"og:title","content":"Nature, hobbies, and free time, A1 · Stellas"}],["$","meta","7",{"property":"og:description","content":"Nature, hobbies, and free time: a level A1 topic explained with examples and a quiz. German for English speakers."}],["$","meta","8",{"property":"og:url","content":"https://stellasdeutsch-dev.github.io/stellas-demo/en/guide/view/s-250/"}],["$","meta","9",{"property":"og:image","content":"https://stellasdeutsch-dev.github.io/stellas-demo/en/og.png"}],["$","meta","10",{"property":"og:image:width","content":"1200"}],["$","meta","11",{"property":"og:image:height","content":"630"}],["$","meta","12",{"property":"og:image:alt","content":"Stellas"}],["$","meta","13",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","14",{"name":"twitter:title","content":"Nature, hobbies, and free time, A1 · Stellas"}],["$","meta","15",{"name":"twitter:description","content":"Nature, hobbies, and free time: a level A1 topic explained with examples and a quiz. German for English speakers."}],["$","meta","16",{"name":"twitter:image","content":"https://stellasdeutsch-dev.github.io/stellas-demo/en/og.png"}],["$","meta","17",{"name":"twitter:image:alt","content":"Stellas"}],["$","meta","18",{"name":"twitter:image:width","content":"1200"}],["$","meta","19",{"name":"twitter:image:height","content":"630"}],["$","link","20",{"rel":"icon","href":"/stellas-demo/en/icon.svg"}],["$","link","21",{"rel":"apple-touch-icon","href":"/stellas-demo/en/apple-touch-icon.png"}],["$","$L24","22",{}]]
+1d:[["$","title","0",{"children":"Nature, hobbies, and free time, A1 · Stellas"}],["$","meta","1",{"name":"description","content":"Nature, hobbies, and free time: a level A1 topic explained with examples and a quiz. German for English speakers."}],["$","meta","2",{"name":"robots","content":"noindex, nofollow"}],["$","link","3",{"rel":"canonical","href":"https://stellasdeutsch-dev.github.io/stellas-demo/en/guide/view/s-250/"}],["$","link","4",{"rel":"alternate","hrefLang":"ru","href":"https://stellasdeutsch-dev.github.io/stellas-demo/guide/view/s-250/"}],["$","link","5",{"rel":"alternate","hrefLang":"en","href":"https://stellasdeutsch-dev.github.io/stellas-demo/en/guide/view/s-250/"}],["$","meta","6",{"property":"og:title","content":"Nature, hobbies, and free time, A1 · Stellas"}],["$","meta","7",{"property":"og:description","content":"Nature, hobbies, and free time: a level A1 topic explained with examples and a quiz. German for English speakers."}],["$","meta","8",{"property":"og:url","content":"https://stellasdeutsch-dev.github.io/stellas-demo/en/guide/view/s-250/"}],["$","meta","9",{"property":"og:image","content":"https://stellasdeutsch-dev.github.io/stellas-demo/en/og.png"}],["$","meta","10",{"property":"og:image:width","content":"1200"}],["$","meta","11",{"property":"og:image:height","content":"630"}],["$","meta","12",{"property":"og:image:alt","content":"Stellas"}],["$","meta","13",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","14",{"name":"twitter:title","content":"Nature, hobbies, and free time, A1 · Stellas"}],["$","meta","15",{"name":"twitter:description","content":"Nature, hobbies, and free time: a level A1 topic explained with examples and a quiz. German for English speakers."}],["$","meta","16",{"name":"twitter:image","content":"https://stellasdeutsch-dev.github.io/stellas-demo/en/og.png"}],["$","meta","17",{"name":"twitter:image:alt","content":"Stellas"}],["$","meta","18",{"name":"twitter:image:width","content":"1200"}],["$","meta","19",{"name":"twitter:image:height","content":"630"}],["$","link","20",{"rel":"icon","href":"/stellas-demo/en/icon.svg"}],["$","link","21",{"rel":"apple-touch-icon","href":"/stellas-demo/en/apple-touch-icon.png"}],["$","$L25","22",{}]]

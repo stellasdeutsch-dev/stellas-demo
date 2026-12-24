@@ -1,6 +1,6 @@
 1:"$Sreact.fragment"
 2:"/stellas-demo/en/_next/static/chunks/092e1s40qh5wb.js"
-3:"/stellas-demo/en/_next/static/chunks/0qyrt3k3lc37q.js"
+3:"/stellas-demo/en/_next/static/chunks/2yde96ua88x1g.js"
 4:"/stellas-demo/en/_next/static/chunks/0nt-bliao0qqa.js"
 5:"/stellas-demo/en/_next/static/chunks/42z1qy6sgwff-.js"
 6:I[32818,["$2","$3","$4","$5"],"TimeTracker"]
@@ -16,40 +16,364 @@ e:I[45844,["$2","$3","$4","$5"],"SiteSearch"]
 1a:"/stellas-demo/en/_next/static/chunks/3umu__pzp3e0y.js"
 1b:"/stellas-demo/en/_next/static/chunks/2zx9it8hm3949.js"
 1c:I[343,["$2","$3","$4","$5","$19","$1a","$1b"],"GuideView"]
-1d:I[26441,["$2","$3","$4","$5"],"OutletBoundary"]
-1e:"$Sreact.suspense"
-21:"ViewportBoundary"
-22:I[26441,["$2","$3","$4","$5"],"$21"]
-23:"MetadataBoundary"
+23:"ViewportBoundary"
 24:I[26441,["$2","$3","$4","$5"],"$23"]
+25:"MetadataBoundary"
+26:I[26441,["$2","$3","$4","$5"],"$25"]
+27:"$Sreact.suspense"
 :HL["/stellas-demo/en/_next/static/chunks/1-g1bichyt2uf.css","style"]
-:HL["/stellas-demo/en/_next/static/chunks/03acn5kbx3blz.css","style"]
+:HL["/stellas-demo/en/_next/static/chunks/1tr4hlksj7aod.css","style"]
 10:X
 13:X
 13:C
-18:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[["$","$L1c",null,{"id":"s-265","guide":{"title":"At school","kind":"lexicon","level":"A2","meta":"Situation, practice in a Gemini chat","materials":[{"label":"Open the situation in a Gemini chat (in Russian)","url":"https://gemini.google.com/share/908278b14643"}]}}],[["$","script","script-0",{"src":"/stellas-demo/en/_next/static/chunks/0ze9xb2t81h2h.js","async":true}],["$","script","script-1",{"src":"/stellas-demo/en/_next/static/chunks/3umu__pzp3e0y.js","async":true}],["$","script","script-2",{"src":"/stellas-demo/en/_next/static/chunks/2zx9it8hm3949.js","async":true}]],["$","$L1d",null,{"children":["$","$1e",null,{"name":"Next.MetadataOutlet","children":"$@1f"}]}]]}],"p":"$@20","v":null,"s":"$10"}}]]
+1d:T2328,<p>First day at a German school: thirty faces, a class schedule full of abbreviations, and a break that is over before you find the cafeteria. This lesson is the school day from the inside, for students and for parents who want to understand what their child is talking about at dinner.</p>
+<h2>Words you need</h2>
+<h3>Around the school</h3>
+<div class="guide-table" tabindex="0" role="region" aria-label="Table"><table>
+<thead>
+<tr>
+<th>German</th>
+<th>English</th>
+</tr>
+</thead>
+<tbody><tr>
+<td lang="de">die Schule, -n</td>
+<td>school</td>
+</tr>
+<tr>
+<td lang="de">die Klasse, -n</td>
+<td>class</td>
+</tr>
+<tr>
+<td lang="de">das Klassenzimmer, -</td>
+<td>classroom</td>
+</tr>
+<tr>
+<td lang="de">der Schüler, -</td>
+<td>student (boy)</td>
+</tr>
+<tr>
+<td lang="de">die Schülerin, -nen</td>
+<td>student (girl)</td>
+</tr>
+<tr>
+<td lang="de">der Stundenplan, -pläne</td>
+<td>class schedule</td>
+</tr>
+<tr>
+<td lang="de">die Pause, -n</td>
+<td>break</td>
+</tr>
+<tr>
+<td lang="de">die Mensa, Mensen</td>
+<td>cafeteria</td>
+</tr>
+<tr>
+<td lang="de">die Turnhalle, -n</td>
+<td>gym</td>
+</tr>
+<tr>
+<td lang="de">der Schulhof, -höfe</td>
+<td>schoolyard</td>
+</tr>
+</tbody></table></div>
+<h3>In the lesson</h3>
+<div class="guide-table" tabindex="0" role="region" aria-label="Table"><table>
+<thead>
+<tr>
+<th>German</th>
+<th>English</th>
+</tr>
+</thead>
+<tbody><tr>
+<td lang="de">der Unterricht (sg.)</td>
+<td>lessons, class</td>
+</tr>
+<tr>
+<td lang="de">das Fach, Fächer</td>
+<td>subject</td>
+</tr>
+<tr>
+<td lang="de">das Heft, -e</td>
+<td>notebook</td>
+</tr>
+<tr>
+<td lang="de">das Mäppchen, -</td>
+<td>pencil case</td>
+</tr>
+<tr>
+<td lang="de">der Rucksack, -säcke</td>
+<td>backpack</td>
+</tr>
+<tr>
+<td lang="de">die Tafel, -n</td>
+<td>board</td>
+</tr>
+<tr>
+<td lang="de">die Klassenarbeit, -en</td>
+<td>written test</td>
+</tr>
+<tr>
+<td lang="de">der Ausflug, Ausflüge</td>
+<td>field trip</td>
+</tr>
+<tr>
+<td lang="de">ausfallen (ist ausgefallen)</td>
+<td>to be canceled</td>
+</tr>
+<tr>
+<td lang="de">aufschreiben (hat aufgeschrieben)</td>
+<td>to write down</td>
+</tr>
+<tr>
+<td lang="de">leihen (hat geliehen)</td>
+<td>to lend, to borrow</td>
+</tr>
+</tbody></table></div>
+<h2>What you say</h2>
+<div class="guide-table" tabindex="0" role="region" aria-label="Table"><table>
+<thead>
+<tr>
+<th>German</th>
+<th>English</th>
+</tr>
+</thead>
+<tbody><tr>
+<td lang="de">Ich bin neu in der Klasse 7b.</td>
+<td>I&#39;m new in class 7b.</td>
+</tr>
+<tr>
+<td lang="de">Wo ist Raum 204?</td>
+<td>Where is room 204?</td>
+</tr>
+<tr>
+<td lang="de">Was haben wir jetzt?</td>
+<td>What do we have now?</td>
+</tr>
+<tr>
+<td lang="de">Kannst du mir einen Stift leihen?</td>
+<td>Can you lend me a pen?</td>
+</tr>
+<tr>
+<td lang="de">Darf ich neben dir sitzen?</td>
+<td>May I sit next to you?</td>
+</tr>
+<tr>
+<td lang="de">Ich habe die Aufgabe nicht verstanden.</td>
+<td>I didn&#39;t understand the task.</td>
+</tr>
+<tr>
+<td lang="de">Können Sie das bitte an die Tafel schreiben?</td>
+<td>Can you write that on the board, please?</td>
+</tr>
+<tr>
+<td lang="de">Darf ich bitte auf die Toilette gehen?</td>
+<td>May I go to the bathroom, please?</td>
+</tr>
+<tr>
+<td lang="de">Auf welcher Seite sind wir?</td>
+<td>What page are we on?</td>
+</tr>
+</tbody></table></div>
+<h2>What you hear</h2>
+<div class="guide-table" tabindex="0" role="region" aria-label="Table"><table>
+<thead>
+<tr>
+<th>German</th>
+<th>English</th>
+</tr>
+</thead>
+<tbody><tr>
+<td lang="de">Schlagt bitte das Buch auf Seite 30 auf.</td>
+<td>Please open your books to page 30.</td>
+</tr>
+<tr>
+<td lang="de">Meldet euch, bitte!</td>
+<td>Raise your hands, please!</td>
+</tr>
+<tr>
+<td lang="de">Arbeitet zu zweit.</td>
+<td>Work in pairs.</td>
+</tr>
+<tr>
+<td lang="de">Wer möchte vorlesen?</td>
+<td>Who would like to read aloud?</td>
+</tr>
+<tr>
+<td lang="de">Seid bitte leise!</td>
+<td>Be quiet, please!</td>
+</tr>
+<tr>
+<td lang="de">Die sechste Stunde fällt heute aus.</td>
+<td>Sixth period is canceled today.</td>
+</tr>
+<tr>
+<td lang="de">Morgen schreiben wir einen Test.</td>
+<td>We&#39;re having a test tomorrow.</td>
+</tr>
+</tbody></table></div>
+<h2>Dialogue</h2>
+<div class="guide-table" tabindex="0" role="region" aria-label="Table"><table>
+<thead>
+<tr>
+<th>German</th>
+<th>English</th>
+</tr>
+</thead>
+<tbody><tr>
+<td lang="de"><strong>Mia:</strong> Hallo, bist du neu hier?</td>
+<td>Hi, are you new here?</td>
+</tr>
+<tr>
+<td lang="de"><strong>Tyler:</strong> Ja, ich bin Tyler. Heute ist mein erster Tag.</td>
+<td>Yes, I&#39;m Tyler. Today is my first day.</td>
+</tr>
+<tr>
+<td lang="de"><strong>Mia:</strong> Ich bin Mia. Der Platz neben mir ist frei.</td>
+<td>I&#39;m Mia. The seat next to me is free.</td>
+</tr>
+<tr>
+<td lang="de"><strong>Tyler:</strong> Danke! Was haben wir jetzt?</td>
+<td>Thanks! What do we have now?</td>
+</tr>
+<tr>
+<td lang="de"><strong>Mia:</strong> Mathe bei Frau Sommer. Danach haben wir zwei Stunden Sport.</td>
+<td>Math with Ms. Sommer. After that we have two periods of PE.</td>
+</tr>
+<tr>
+<td lang="de"><strong>Tyler:</strong> Sport? Ich habe keine Sportsachen dabei.</td>
+<td>PE? I don&#39;t have any gym clothes with me.</td>
+</tr>
+<tr>
+<td lang="de"><strong>Mia:</strong> Nicht schlimm. Am ersten Tag darfst du zuschauen.</td>
+<td>No problem. On the first day you&#39;re allowed to watch.</td>
+</tr>
+<tr>
+<td lang="de"><strong>Tyler:</strong> Und wo ist die Turnhalle?</td>
+<td>And where is the gym?</td>
+</tr>
+<tr>
+<td lang="de"><strong>Mia:</strong> Hinter dem Schulhof. Wir gehen zusammen hin.</td>
+<td>Behind the schoolyard. We&#39;ll go there together.</td>
+</tr>
+<tr>
+<td lang="de"><strong>Tyler:</strong> Super. Dürfen wir in der Pause das Handy benutzen?</td>
+<td>Great. Are we allowed to use our phones at break?</td>
+</tr>
+<tr>
+<td lang="de"><strong>Mia:</strong> Nein, bei uns muss es im Rucksack bleiben.</td>
+<td>No, at our school it has to stay in the backpack.</td>
+</tr>
+<tr>
+<td lang="de"><strong>Tyler:</strong> Okay. Kannst du mir noch einen Stift leihen?</td>
+<td>Okay. Can you lend me a pen, too?</td>
+</tr>
+<tr>
+<td lang="de"><strong>Mia:</strong> Klar, hier. Aber ich will ihn wiederhaben!</td>
+<td>Sure, here. But I want it back!</td>
+</tr>
+</tbody></table></div>
+<h2>Good to know</h2>
+<ul>
+<li><strong>Student is a false friend.</strong> At school you are a <strong>Schüler</strong> or a <strong>Schülerin</strong>. A <strong>Student</strong> goes to university.</li>
+<li><strong>Students say Sie and Frau Sommer</strong> to their teachers. Teachers say du to children. In the upper grades many teachers switch to Sie.</li>
+<li><strong>Eine Stunde</strong> at school is a lesson, and it often lasts 45 minutes. Only at school can an hour be that short.</li>
+<li><strong>School is a matter of the state.</strong> Each German state has its own holidays, school types and rules, so your cousin in Bavaria may live by a different calendar.</li>
+<li><strong>Die Schultüte</strong> is a big paper cone full of sweets and small gifts. Children get it on their very first day of first grade.</li>
+</ul>
+<h2>Grammar: dürfen, müssen, nicht dürfen</h2>
+<p>School runs on rules, and rules run on two verbs. <strong>Dürfen</strong> is permission, <strong>müssen</strong> is duty. Careful with the negative: <strong>nicht dürfen</strong> means must not, while <strong>nicht müssen</strong> means don&#39;t have to.</p>
+<div class="guide-table" tabindex="0" role="region" aria-label="Table"><table>
+<thead>
+<tr>
+<th>Person</th>
+<th>dürfen</th>
+<th>müssen</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>ich, er, sie</td>
+<td>darf</td>
+<td>muss</td>
+</tr>
+<tr>
+<td>du</td>
+<td>darfst</td>
+<td>musst</td>
+</tr>
+<tr>
+<td>wir, sie</td>
+<td>dürfen</td>
+<td>müssen</td>
+</tr>
+<tr>
+<td>ihr</td>
+<td>dürft</td>
+<td>müsst</td>
+</tr>
+</tbody></table></div>
+<p>Ihr <strong>dürft</strong> im Unterricht <strong>nicht</strong> essen. Heute ist Samstag, wir <strong>müssen nicht</strong> aufstehen.</p>
+<h2>Practice</h2>
+<p><strong>Fill in the right form of dürfen or müssen:</strong></p>
+<ol>
+<li>___ ich bitte das Fenster aufmachen?</li>
+<li>Es regnet. Wir ___ nicht auf dem Schulhof spielen, die Lehrerin erlaubt es nicht.</li>
+<li>Morgen ist ein Test. Du ___ heute lernen.</li>
+<li>Der Unterricht fällt aus. Ihr ___ nicht in die Schule kommen, ihr könnt schlafen.</li>
+</ol>
+<p><strong>Who says it, the teacher or the student? Write Lehrer or Schüler:</strong></p>
+<ol start="5">
+<li>Schlagt bitte das Buch auf Seite 12 auf.</li>
+<li>Darf ich bitte auf die Toilette gehen?</li>
+<li>Seid bitte leise!</li>
+</ol>
+<p><strong>Say it in German:</strong></p>
+<ol start="8">
+<li>Can you lend me a pen? (to a classmate)</li>
+<li>I didn&#39;t understand the task.</li>
+<li>What page are we on?</li>
+</ol>
+<h2>Answers</h2><details><summary>Show answers</summary>
+<ol>
+<li>Darf</li>
+<li>dürfen</li>
+<li>musst</li>
+<li>müsst</li>
+<li>Lehrer</li>
+<li>Schüler</li>
+<li>Lehrer</li>
+<li>Kannst du mir einen Stift leihen?</li>
+<li>Ich habe die Aufgabe nicht verstanden.</li>
+<li>Auf welcher Seite sind wir?</li>
+</ol>
+</details>18:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[["$","$L1c",null,{"id":"s-265","guide":{"title":"At school","kind":"lexicon","level":"A2","meta":"Lesson","html":"$1d","materials":[]},"next":{"title":"At daycare","href":"/guide/view/s-266"}}],["$L1e","$L1f","$L20"],"$L21"]}],"p":"$@22","v":null,"s":"$10"}}]]
 16:[["children",{"s":{"n":"id","t":"d","k":"s-265","s":[]},"h":96,"d":{"r":["$","$1","c",{"children":[null,["$","$L8",null,{"parallelRouterKey":"children","template":["$","$Lb",null,{}]}]]}],"p":"$@17","v":"$13","s":"$10"},"c":"$Q18"}]]
 14:[["children",{"s":"view","h":96,"d":{"r":["$","$1","c",{"children":[null,["$","$L8",null,{"parallelRouterKey":"children","template":["$","$Lb",null,{}]}]]}],"p":"$@15","v":"$13","s":"$10"},"c":"$Q16"}]]
 11:[["children",{"s":"guide","h":96,"d":{"r":["$","$1","c",{"children":[null,["$","$L8",null,{"parallelRouterKey":"children","template":["$","$Lb",null,{}]}]]}],"p":"$@12","v":"$13","s":"$10"},"c":"$Q14"}]]
-0:{"t":{"t":{"s":"","h":80,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/stellas-demo/en/_next/static/chunks/1-g1bichyt2uf.css","precedence":"next"}],["$","link","1",{"rel":"stylesheet","href":"/stellas-demo/en/_next/static/chunks/03acn5kbx3blz.css","precedence":"next"}],["$","script","script-0",{"src":"/stellas-demo/en/_next/static/chunks/092e1s40qh5wb.js","async":true}],["$","script","script-1",{"src":"/stellas-demo/en/_next/static/chunks/0qyrt3k3lc37q.js","async":true}],["$","script","script-2",{"src":"/stellas-demo/en/_next/static/chunks/0nt-bliao0qqa.js","async":true}],["$","script","script-3",{"src":"/stellas-demo/en/_next/static/chunks/42z1qy6sgwff-.js","async":true}]],["$","html",null,{"lang":"en","data-brand":"stellas","children":["$","body",null,{"children":[["$","$L6",null,{}],["$","$L7",null,{"children":["$","$L8",null,{"parallelRouterKey":"children","error":"$a","errorStyles":[],"errorScripts":[["$","script","script-0",{"src":"/stellas-demo/en/_next/static/chunks/3zs1iga1tih_5.js","async":true}]],"template":["$","$Lb",null,{}],"notFound":[["$","div",null,{"className":"relative flex min-h-dvh flex-col items-center justify-center gap-16 px-16 py-24","children":[["$","div",null,{"aria-hidden":true,"className":"fixed inset-0 -z-10 bg-(image:--gradient-app)"}],["$","main",null,{"className":"flex w-full max-w-(--grid-narrow) flex-col gap-16","children":[["$","div",null,{"className":"flex flex-wrap items-center justify-between gap-12","children":[["$","span",null,{"className":"flex items-center gap-12","children":[["$","span",null,{"aria-hidden":true,"className":"flex size-[30px] shrink-0 items-center justify-center rounded-sm bg-accent text-small-strong text-on-accent","children":"S"}],["$","span",null,{"className":"text-body-strong","children":"Stellas"}]]}],null,["$","$Lc",null,{}]]}],["$","section",null,{"className":"flex min-w-0 flex-col gap-12 rounded-lg p-20 md:p-24 bg-surface shadow-[inset_0_0_0_1px_var(--border-card)]","children":[["$","div",null,{"className":"flex flex-col gap-8","children":["$undefined",["$","h1",null,{"className":"text-h1","children":"This page doesn't exist"}],false,["$","p",null,{"className":"card-description text-body text-secondary","children":"The link may be out of date."}]]}],["$","$Ld",null,{"href":"/plan","className":"inline-flex h-[46px] items-center justify-center gap-8 rounded-button text-center text-body-strong transition-[color,background-color,scale] active:scale-[0.97] btn-primary bg-accent px-20 text-on-accent hover:bg-accent-hover w-full","children":["$undefined","Go to plan"]}]]}]]}]]}],[]]}]}],["$","$Le",null,{}]]}]}]]}],"p":"$@f","v":null,"s":"$10"},"c":"$Q11"},"h":{"r":["$","$1","h",{"children":[null,["$","$L22",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1, viewport-fit=cover"}]]}],["$","$L24",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$1e",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"At school, A2 · Stellas"}],["$","meta","1",{"name":"description","content":"At school: a level A2 topic explained with examples and a quiz. German for English speakers."}],["$","meta","2",{"name":"robots","content":"noindex, nofollow"}],["$","link","3",{"rel":"canonical","href":"https://stellasdeutsch-dev.github.io/stellas-demo/en/guide/view/s-265/"}],["$","link","4",{"rel":"alternate","hrefLang":"ru","href":"https://stellasdeutsch-dev.github.io/stellas-demo/guide/view/s-265/"}],["$","link","5",{"rel":"alternate","hrefLang":"en","href":"https://stellasdeutsch-dev.github.io/stellas-demo/en/guide/view/s-265/"}],["$","meta","6",{"property":"og:title","content":"At school, A2 · Stellas"}],["$","meta","7",{"property":"og:description","content":"At school: a level A2 topic explained with examples and a quiz. German for English speakers."}],["$","meta","8",{"property":"og:url","content":"https://stellasdeutsch-dev.github.io/stellas-demo/en/guide/view/s-265/"}],["$","meta","9",{"property":"og:image","content":"https://stellasdeutsch-dev.github.io/stellas-demo/en/og.png"}],["$","meta","10",{"property":"og:image:width","content":"1200"}],["$","meta","11",{"property":"og:image:height","content":"630"}],["$","meta","12",{"property":"og:image:alt","content":"Stellas"}],["$","meta","13",{"name":"twitter:card","content":"summary_large_image"}],"$L25","$L26","$L27","$L28","$L29","$L2a","$L2b","$L2c","$L2d"]}]}],null]}],null]}],"p":"$@2e","v":null,"s":"$10"}},"a":"$@2f","u":"$@30","b":"wVJhSi5Di4kosqU4i5sw4"}
-31:I[5634,["$2","$3","$4","$5"],"IconMark"]
-1f:null
-25:["$","meta","14",{"name":"twitter:title","content":"At school, A2 · Stellas"}]
-26:["$","meta","15",{"name":"twitter:description","content":"At school: a level A2 topic explained with examples and a quiz. German for English speakers."}]
-27:["$","meta","16",{"name":"twitter:image","content":"https://stellasdeutsch-dev.github.io/stellas-demo/en/og.png"}]
-28:["$","meta","17",{"name":"twitter:image:alt","content":"Stellas"}]
-29:["$","meta","18",{"name":"twitter:image:width","content":"1200"}]
-2a:["$","meta","19",{"name":"twitter:image:height","content":"630"}]
-2b:["$","link","20",{"rel":"icon","href":"/stellas-demo/en/icon.svg"}]
-2c:["$","link","21",{"rel":"apple-touch-icon","href":"/stellas-demo/en/apple-touch-icon.png"}]
-2d:["$","$L31","22",{}]
+0:{"t":{"t":{"s":"","h":80,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/stellas-demo/en/_next/static/chunks/1-g1bichyt2uf.css","precedence":"next"}],["$","link","1",{"rel":"stylesheet","href":"/stellas-demo/en/_next/static/chunks/1tr4hlksj7aod.css","precedence":"next"}],["$","script","script-0",{"src":"/stellas-demo/en/_next/static/chunks/092e1s40qh5wb.js","async":true}],["$","script","script-1",{"src":"/stellas-demo/en/_next/static/chunks/2yde96ua88x1g.js","async":true}],["$","script","script-2",{"src":"/stellas-demo/en/_next/static/chunks/0nt-bliao0qqa.js","async":true}],["$","script","script-3",{"src":"/stellas-demo/en/_next/static/chunks/42z1qy6sgwff-.js","async":true}]],["$","html",null,{"lang":"en","data-brand":"stellas","children":["$","body",null,{"children":[["$","$L6",null,{}],["$","$L7",null,{"children":["$","$L8",null,{"parallelRouterKey":"children","error":"$a","errorStyles":[],"errorScripts":[["$","script","script-0",{"src":"/stellas-demo/en/_next/static/chunks/3zs1iga1tih_5.js","async":true}]],"template":["$","$Lb",null,{}],"notFound":[["$","div",null,{"className":"relative flex min-h-dvh flex-col items-center justify-center gap-16 px-16 py-24","children":[["$","div",null,{"aria-hidden":true,"className":"fixed inset-0 -z-10 bg-(image:--gradient-app)"}],["$","main",null,{"className":"flex w-full max-w-(--grid-narrow) flex-col gap-16","children":[["$","div",null,{"className":"flex flex-wrap items-center justify-between gap-12","children":[["$","span",null,{"className":"flex items-center gap-12","children":[["$","span",null,{"aria-hidden":true,"className":"flex size-[30px] shrink-0 items-center justify-center rounded-sm bg-accent text-small-strong text-on-accent","children":"S"}],["$","span",null,{"className":"text-body-strong","children":"Stellas"}]]}],null,["$","$Lc",null,{}]]}],["$","section",null,{"className":"flex min-w-0 flex-col gap-12 rounded-lg p-20 md:p-24 bg-surface shadow-[inset_0_0_0_1px_var(--border-card)]","children":[["$","div",null,{"className":"flex flex-col gap-8","children":["$undefined",["$","h1",null,{"className":"text-h1","children":"This page doesn't exist"}],false,["$","p",null,{"className":"card-description text-body text-secondary","children":"The link may be out of date."}]]}],["$","$Ld",null,{"href":"/plan","className":"inline-flex h-[46px] items-center justify-center gap-8 rounded-button text-center text-body-strong transition-[color,background-color,scale] active:scale-[0.97] btn-primary bg-accent px-20 text-on-accent hover:bg-accent-hover w-full","children":["$undefined","Go to plan"]}]]}]]}]]}],[]]}]}],["$","$Le",null,{}]]}]}]]}],"p":"$@f","v":null,"s":"$10"},"c":"$Q11"},"h":{"r":["$","$1","h",{"children":[null,["$","$L24",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1, viewport-fit=cover"}]]}],["$","$L26",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$27",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"At school, A2 · Stellas"}],["$","meta","1",{"name":"description","content":"At school: a level A2 topic explained with examples and a quiz. German for English speakers."}],["$","meta","2",{"name":"robots","content":"noindex, nofollow"}],["$","link","3",{"rel":"canonical","href":"https://stellasdeutsch-dev.github.io/stellas-demo/en/guide/view/s-265/"}],["$","link","4",{"rel":"alternate","hrefLang":"ru","href":"https://stellasdeutsch-dev.github.io/stellas-demo/guide/view/s-265/"}],["$","link","5",{"rel":"alternate","hrefLang":"en","href":"https://stellasdeutsch-dev.github.io/stellas-demo/en/guide/view/s-265/"}],["$","meta","6",{"property":"og:title","content":"At school, A2 · Stellas"}],["$","meta","7",{"property":"og:description","content":"At school: a level A2 topic explained with examples and a quiz. German for English speakers."}],["$","meta","8",{"property":"og:url","content":"https://stellasdeutsch-dev.github.io/stellas-demo/en/guide/view/s-265/"}],["$","meta","9",{"property":"og:image","content":"https://stellasdeutsch-dev.github.io/stellas-demo/en/og.png"}],["$","meta","10",{"property":"og:image:width","content":"1200"}],["$","meta","11",{"property":"og:image:height","content":"630"}],["$","meta","12",{"property":"og:image:alt","content":"Stellas"}],["$","meta","13",{"name":"twitter:card","content":"summary_large_image"}],"$L28","$L29","$L2a","$L2b","$L2c","$L2d","$L2e","$L2f","$L30"]}]}],null]}],null]}],"p":"$@31","v":null,"s":"$10"}},"a":"$@32","u":"$@33","b":"cL4Fgd9qwJaHwD63WqEA8"}
+34:I[26441,["$2","$3","$4","$5"],"OutletBoundary"]
+36:I[5634,["$2","$3","$4","$5"],"IconMark"]
+1e:["$","script","script-0",{"src":"/stellas-demo/en/_next/static/chunks/0ze9xb2t81h2h.js","async":true}]
+1f:["$","script","script-1",{"src":"/stellas-demo/en/_next/static/chunks/3umu__pzp3e0y.js","async":true}]
+20:["$","script","script-2",{"src":"/stellas-demo/en/_next/static/chunks/2zx9it8hm3949.js","async":true}]
+21:["$","$L34",null,{"children":["$","$27",null,{"name":"Next.MetadataOutlet","children":"$@35"}]}]
+28:["$","meta","14",{"name":"twitter:title","content":"At school, A2 · Stellas"}]
+29:["$","meta","15",{"name":"twitter:description","content":"At school: a level A2 topic explained with examples and a quiz. German for English speakers."}]
+2a:["$","meta","16",{"name":"twitter:image","content":"https://stellasdeutsch-dev.github.io/stellas-demo/en/og.png"}]
+2b:["$","meta","17",{"name":"twitter:image:alt","content":"Stellas"}]
+2c:["$","meta","18",{"name":"twitter:image:width","content":"1200"}]
+2d:["$","meta","19",{"name":"twitter:image:height","content":"630"}]
+2e:["$","link","20",{"rel":"icon","href":"/stellas-demo/en/icon.svg"}]
+2f:["$","link","21",{"rel":"apple-touch-icon","href":"/stellas-demo/en/apple-touch-icon.png"}]
+30:["$","$L36","22",{}]
 10:300
-30:true
+35:null
+33:true
 10:C
-2f:0
+32:0
 17:"$undefined"
 15:"$undefined"
 12:"$undefined"
 f:"$undefined"
-2e:"$undefined"
-20:"$undefined"
+31:"$undefined"
+22:"$undefined"

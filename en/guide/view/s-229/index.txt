@@ -1,6 +1,6 @@
 1:"$Sreact.fragment"
 2:"/stellas-demo/en/_next/static/chunks/092e1s40qh5wb.js"
-3:"/stellas-demo/en/_next/static/chunks/0qyrt3k3lc37q.js"
+3:"/stellas-demo/en/_next/static/chunks/2yde96ua88x1g.js"
 4:"/stellas-demo/en/_next/static/chunks/0nt-bliao0qqa.js"
 5:"/stellas-demo/en/_next/static/chunks/42z1qy6sgwff-.js"
 6:I[32818,["$2","$3","$4","$5"],"TimeTracker"]
@@ -21,21 +21,355 @@ e:I[45844,["$2","$3","$4","$5"],"SiteSearch"]
 1e:"/stellas-demo/en/_next/static/chunks/2jng3-8iq9ftp.js"
 1f:I[63491,["$2","$3","$4","$5","$1e"],"default"]
 :HL["/stellas-demo/en/_next/static/chunks/1-g1bichyt2uf.css","style"]
-:HL["/stellas-demo/en/_next/static/chunks/03acn5kbx3blz.css","style"]
+:HL["/stellas-demo/en/_next/static/chunks/1tr4hlksj7aod.css","style"]
 :HC["/",""]
 10:X
 13:[["children",{"s":"__PAGE__","h":512,"d":{"r":["$","$1","c",{"children":["$L14",[["$","script","script-0",{"src":"/stellas-demo/en/_next/static/chunks/0ze9xb2t81h2h.js","async":true,"nonce":"$undefined"}],["$","script","script-1",{"src":"/stellas-demo/en/_next/static/chunks/3umu__pzp3e0y.js","async":true,"nonce":"$undefined"}],["$","script","script-2",{"src":"/stellas-demo/en/_next/static/chunks/2zx9it8hm3949.js","async":true,"nonce":"$undefined"}]],["$","$L15",null,{"children":["$","$16",null,{"name":"Next.MetadataOutlet","children":"$@17"}]}]]}],"p":false,"v":null}}]]
 12:[["children",{"s":{"n":"id","t":"d","k":"s-229","s":[]},"h":512,"d":{"r":["$","$1","c",{"children":[null,["$","$L8",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$Lb",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":"$10"},"c":"$Q13"}]]
 11:[["children",{"s":"view","h":512,"d":{"r":["$","$1","c",{"children":[null,["$","$L8",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$Lb",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":"$10"},"c":"$Q12"}]]
 f:[["children",{"s":"guide","h":512,"d":{"r":["$","$1","c",{"children":[null,["$","$L8",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$Lb",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":"$10"},"c":"$Q11"}]]
-0:{"P":null,"c":["","guide","view","s-229",""],"q":"","i":false,"t":{"t":{"s":"","h":528,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/stellas-demo/en/_next/static/chunks/1-g1bichyt2uf.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","link","1",{"rel":"stylesheet","href":"/stellas-demo/en/_next/static/chunks/03acn5kbx3blz.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","script","script-0",{"src":"/stellas-demo/en/_next/static/chunks/092e1s40qh5wb.js","async":true,"nonce":"$undefined"}],["$","script","script-1",{"src":"/stellas-demo/en/_next/static/chunks/0qyrt3k3lc37q.js","async":true,"nonce":"$undefined"}],["$","script","script-2",{"src":"/stellas-demo/en/_next/static/chunks/0nt-bliao0qqa.js","async":true,"nonce":"$undefined"}],["$","script","script-3",{"src":"/stellas-demo/en/_next/static/chunks/42z1qy6sgwff-.js","async":true,"nonce":"$undefined"}]],["$","html",null,{"lang":"en","data-brand":"stellas","children":["$","body",null,{"children":[["$","$L6",null,{}],["$","$L7",null,{"children":["$","$L8",null,{"parallelRouterKey":"children","error":"$a","errorStyles":[],"errorScripts":[["$","script","script-0",{"src":"/stellas-demo/en/_next/static/chunks/3zs1iga1tih_5.js","async":true,"nonce":"$undefined"}]],"template":["$","$Lb",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[["$","div",null,{"className":"relative flex min-h-dvh flex-col items-center justify-center gap-16 px-16 py-24","children":[["$","div",null,{"aria-hidden":true,"className":"fixed inset-0 -z-10 bg-(image:--gradient-app)"}],["$","main",null,{"className":"flex w-full max-w-(--grid-narrow) flex-col gap-16","children":[["$","div",null,{"className":"flex flex-wrap items-center justify-between gap-12","children":[["$","span",null,{"className":"flex items-center gap-12","children":[["$","span",null,{"aria-hidden":true,"className":"flex size-[30px] shrink-0 items-center justify-center rounded-sm bg-accent text-small-strong text-on-accent","children":"S"}],["$","span",null,{"className":"text-body-strong","children":"Stellas"}]]}],null,["$","$Lc",null,{}]]}],["$","section",null,{"className":"flex min-w-0 flex-col gap-12 rounded-lg p-20 md:p-24 bg-surface shadow-[inset_0_0_0_1px_var(--border-card)]","children":[["$","div",null,{"className":"flex flex-col gap-8","children":["$undefined",["$","h1",null,{"className":"text-h1","children":"This page doesn't exist"}],false,["$","p",null,{"className":"card-description text-body text-secondary","children":"The link may be out of date."}]]}],["$","$Ld",null,{"href":"/plan","className":"inline-flex h-[46px] items-center justify-center gap-8 rounded-button text-center text-body-strong transition-[color,background-color,scale] active:scale-[0.97] btn-primary bg-accent px-20 text-on-accent hover:bg-accent-hover w-full","children":["$undefined","Go to plan"]}]]}]]}]]}],[]],"forbidden":"$undefined","unauthorized":"$undefined"}]}],["$","$Le",null,{}]]}]}]]}],"p":false,"v":null},"c":"$Qf"},"h":{"r":["$","$1","h",{"children":[null,["$","$L19",null,{"children":"$L1a"}],["$","$L1c",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$16",null,{"name":"Next.Metadata","children":"$L1d"}]}],null]}],null]}],"p":false,"v":null}},"m":"$undefined","G":["$1f",[["$","link","0",{"rel":"stylesheet","href":"/stellas-demo/en/_next/static/chunks/1-g1bichyt2uf.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","link","1",{"rel":"stylesheet","href":"/stellas-demo/en/_next/static/chunks/03acn5kbx3blz.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]]],"S":true,"r":"$undefined","s":"$undefined","a":"$undefined","l":"$undefined","p":"$undefined","d":"$undefined","b":"wVJhSi5Di4kosqU4i5sw4"}
+0:{"P":null,"c":["","guide","view","s-229",""],"q":"","i":false,"t":{"t":{"s":"","h":528,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/stellas-demo/en/_next/static/chunks/1-g1bichyt2uf.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","link","1",{"rel":"stylesheet","href":"/stellas-demo/en/_next/static/chunks/1tr4hlksj7aod.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","script","script-0",{"src":"/stellas-demo/en/_next/static/chunks/092e1s40qh5wb.js","async":true,"nonce":"$undefined"}],["$","script","script-1",{"src":"/stellas-demo/en/_next/static/chunks/2yde96ua88x1g.js","async":true,"nonce":"$undefined"}],["$","script","script-2",{"src":"/stellas-demo/en/_next/static/chunks/0nt-bliao0qqa.js","async":true,"nonce":"$undefined"}],["$","script","script-3",{"src":"/stellas-demo/en/_next/static/chunks/42z1qy6sgwff-.js","async":true,"nonce":"$undefined"}]],["$","html",null,{"lang":"en","data-brand":"stellas","children":["$","body",null,{"children":[["$","$L6",null,{}],["$","$L7",null,{"children":["$","$L8",null,{"parallelRouterKey":"children","error":"$a","errorStyles":[],"errorScripts":[["$","script","script-0",{"src":"/stellas-demo/en/_next/static/chunks/3zs1iga1tih_5.js","async":true,"nonce":"$undefined"}]],"template":["$","$Lb",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[["$","div",null,{"className":"relative flex min-h-dvh flex-col items-center justify-center gap-16 px-16 py-24","children":[["$","div",null,{"aria-hidden":true,"className":"fixed inset-0 -z-10 bg-(image:--gradient-app)"}],["$","main",null,{"className":"flex w-full max-w-(--grid-narrow) flex-col gap-16","children":[["$","div",null,{"className":"flex flex-wrap items-center justify-between gap-12","children":[["$","span",null,{"className":"flex items-center gap-12","children":[["$","span",null,{"aria-hidden":true,"className":"flex size-[30px] shrink-0 items-center justify-center rounded-sm bg-accent text-small-strong text-on-accent","children":"S"}],["$","span",null,{"className":"text-body-strong","children":"Stellas"}]]}],null,["$","$Lc",null,{}]]}],["$","section",null,{"className":"flex min-w-0 flex-col gap-12 rounded-lg p-20 md:p-24 bg-surface shadow-[inset_0_0_0_1px_var(--border-card)]","children":[["$","div",null,{"className":"flex flex-col gap-8","children":["$undefined",["$","h1",null,{"className":"text-h1","children":"This page doesn't exist"}],false,["$","p",null,{"className":"card-description text-body text-secondary","children":"The link may be out of date."}]]}],["$","$Ld",null,{"href":"/plan","className":"inline-flex h-[46px] items-center justify-center gap-8 rounded-button text-center text-body-strong transition-[color,background-color,scale] active:scale-[0.97] btn-primary bg-accent px-20 text-on-accent hover:bg-accent-hover w-full","children":["$undefined","Go to plan"]}]]}]]}]]}],[]],"forbidden":"$undefined","unauthorized":"$undefined"}]}],["$","$Le",null,{}]]}]}]]}],"p":false,"v":null},"c":"$Qf"},"h":{"r":["$","$1","h",{"children":[null,["$","$L19",null,{"children":"$L1a"}],["$","$L1c",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$16",null,{"name":"Next.Metadata","children":"$L1d"}]}],null]}],null]}],"p":false,"v":null}},"m":"$undefined","G":["$1f",[["$","link","0",{"rel":"stylesheet","href":"/stellas-demo/en/_next/static/chunks/1-g1bichyt2uf.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","link","1",{"rel":"stylesheet","href":"/stellas-demo/en/_next/static/chunks/1tr4hlksj7aod.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]]],"S":true,"r":"$undefined","s":"$undefined","a":"$undefined","l":"$undefined","p":"$undefined","d":"$undefined","b":"cL4Fgd9qwJaHwD63WqEA8"}
 20:"/stellas-demo/en/_next/static/chunks/0ze9xb2t81h2h.js"
 21:"/stellas-demo/en/_next/static/chunks/3umu__pzp3e0y.js"
 22:"/stellas-demo/en/_next/static/chunks/2zx9it8hm3949.js"
 23:I[343,["$2","$3","$4","$5","$20","$21","$22"],"GuideView"]
 10:C
-14:["$","$L23",null,{"id":"s-229","guide":{"title":"Calling an ambulance","kind":"lexicon","level":"A2","meta":"Situation, practice in a Gemini chat","materials":[{"label":"Open the situation in a Gemini chat (in Russian)","url":"https://gemini.google.com/share/fb7a14d02124"}]},"next":"$undefined"}]
+24:T231e,<p>Nobody wants to need this lesson, and that is why you should do it on a calm day. In an emergency you need about six short sentences. The person on the line asks for everything else and tells you what to do.</p>
+<p><strong>112</strong> is the number for ambulance and fire, free of charge and valid across the European Union. Austria also uses <strong>144</strong> for the ambulance.</p>
+<h2>Words you need</h2>
+<h3>The emergency</h3>
+<div class="guide-table" tabindex="0" role="region" aria-label="Table"><table>
+<thead>
+<tr>
+<th>German</th>
+<th>English</th>
+</tr>
+</thead>
+<tbody><tr>
+<td lang="de">der Notruf, -e</td>
+<td>emergency call</td>
+</tr>
+<tr>
+<td lang="de">der Notfall, -fälle</td>
+<td>emergency</td>
+</tr>
+<tr>
+<td lang="de">der Rettungswagen, -</td>
+<td>ambulance</td>
+</tr>
+<tr>
+<td lang="de">der Notarzt, -ärzte</td>
+<td>emergency doctor</td>
+</tr>
+<tr>
+<td lang="de">die Leitstelle, -n</td>
+<td>dispatch center</td>
+</tr>
+<tr>
+<td lang="de">die Adresse, -n</td>
+<td>address</td>
+</tr>
+<tr>
+<td lang="de">die Hausnummer, -n</td>
+<td>house number</td>
+</tr>
+<tr>
+<td lang="de">der Eingang, Eingänge</td>
+<td>entrance</td>
+</tr>
+<tr>
+<td lang="de">die Kreuzung, -en</td>
+<td>intersection</td>
+</tr>
+</tbody></table></div>
+<h3>What is wrong</h3>
+<div class="guide-table" tabindex="0" role="region" aria-label="Table"><table>
+<thead>
+<tr>
+<th>German</th>
+<th>English</th>
+</tr>
+</thead>
+<tbody><tr>
+<td lang="de">bewusstlos</td>
+<td>unconscious</td>
+</tr>
+<tr>
+<td lang="de">ansprechbar</td>
+<td>responsive</td>
+</tr>
+<tr>
+<td lang="de">verletzt</td>
+<td>injured</td>
+</tr>
+<tr>
+<td lang="de">atmen (hat geatmet)</td>
+<td>to breathe</td>
+</tr>
+<tr>
+<td lang="de">der Puls (sg.)</td>
+<td>pulse</td>
+</tr>
+<tr>
+<td lang="de">der Herzinfarkt, -e</td>
+<td>heart attack</td>
+</tr>
+<tr>
+<td lang="de">der Schlaganfall, -anfälle</td>
+<td>stroke</td>
+</tr>
+<tr>
+<td lang="de">der Krampfanfall, -anfälle</td>
+<td>seizure</td>
+</tr>
+<tr>
+<td lang="de">die Vergiftung, -en</td>
+<td>poisoning</td>
+</tr>
+<tr>
+<td lang="de">zusammenbrechen (ist zusammengebrochen)</td>
+<td>to collapse</td>
+</tr>
+</tbody></table></div>
+<h2>What you say</h2>
+<div class="guide-table" tabindex="0" role="region" aria-label="Table"><table>
+<thead>
+<tr>
+<th>German</th>
+<th>English</th>
+</tr>
+</thead>
+<tbody><tr>
+<td lang="de">Ich brauche einen Rettungswagen!</td>
+<td>I need an ambulance!</td>
+</tr>
+<tr>
+<td lang="de">Mein Name ist Jack Wilson.</td>
+<td>My name is Jack Wilson.</td>
+</tr>
+<tr>
+<td lang="de">Ich bin in der Gartenstraße 12.</td>
+<td>I&#39;m at 12 Gartenstraße.</td>
+</tr>
+<tr>
+<td lang="de">Hier ist ein Mann zusammengebrochen.</td>
+<td>A man has collapsed here.</td>
+</tr>
+<tr>
+<td lang="de">Sie atmet nicht.</td>
+<td>She isn&#39;t breathing.</td>
+</tr>
+<tr>
+<td lang="de">Er ist nicht ansprechbar.</td>
+<td>He isn&#39;t responsive.</td>
+</tr>
+<tr>
+<td lang="de">Sie hat starke Schmerzen in der Brust.</td>
+<td>She has severe chest pain.</td>
+</tr>
+<tr>
+<td lang="de">Er blutet stark am Kopf.</td>
+<td>He is bleeding heavily from the head.</td>
+</tr>
+<tr>
+<td lang="de">Ich spreche nicht gut Deutsch. Sprechen Sie Englisch?</td>
+<td>I don&#39;t speak German well. Do you speak English?</td>
+</tr>
+</tbody></table></div>
+<h2>What you hear</h2>
+<div class="guide-table" tabindex="0" role="region" aria-label="Table"><table>
+<thead>
+<tr>
+<th>German</th>
+<th>English</th>
+</tr>
+</thead>
+<tbody><tr>
+<td lang="de">Notruf Feuerwehr und Rettungsdienst.</td>
+<td>Fire and ambulance emergency line.</td>
+</tr>
+<tr>
+<td lang="de">Wo genau ist der Notfall?</td>
+<td>Where exactly is the emergency?</td>
+</tr>
+<tr>
+<td lang="de">Was ist passiert?</td>
+<td>What happened?</td>
+</tr>
+<tr>
+<td lang="de">Wie viele Personen sind verletzt?</td>
+<td>How many people are injured?</td>
+</tr>
+<tr>
+<td lang="de">Atmet die Person normal?</td>
+<td>Is the person breathing normally?</td>
+</tr>
+<tr>
+<td lang="de">Legen Sie nicht auf!</td>
+<td>Don&#39;t hang up!</td>
+</tr>
+<tr>
+<td lang="de">Bleiben Sie bei ihm.</td>
+<td>Stay with him.</td>
+</tr>
+<tr>
+<td lang="de">Der Rettungswagen ist unterwegs.</td>
+<td>The ambulance is on its way.</td>
+</tr>
+</tbody></table></div>
+<h2>Dialogue</h2>
+<div class="guide-table" tabindex="0" role="region" aria-label="Table"><table>
+<thead>
+<tr>
+<th>German</th>
+<th>English</th>
+</tr>
+</thead>
+<tbody><tr>
+<td lang="de"><strong>Leitstelle:</strong> Notruf Feuerwehr und Rettungsdienst. Wo genau ist der Notfall?</td>
+<td>Fire and ambulance emergency line. Where exactly is the emergency?</td>
+</tr>
+<tr>
+<td lang="de"><strong>Jack:</strong> In der Gartenstraße 12, im zweiten Stock.</td>
+<td>At 12 Gartenstraße, on the third floor.</td>
+</tr>
+<tr>
+<td lang="de"><strong>Leitstelle:</strong> In welcher Stadt?</td>
+<td>In which city?</td>
+</tr>
+<tr>
+<td lang="de"><strong>Jack:</strong> In Kassel.</td>
+<td>In Kassel.</td>
+</tr>
+<tr>
+<td lang="de"><strong>Leitstelle:</strong> Was ist passiert?</td>
+<td>What happened?</td>
+</tr>
+<tr>
+<td lang="de"><strong>Jack:</strong> Mein Nachbar ist zusammengebrochen. Er hat starke Schmerzen in der Brust.</td>
+<td>My neighbor has collapsed. He has severe chest pain.</td>
+</tr>
+<tr>
+<td lang="de"><strong>Leitstelle:</strong> Ist er ansprechbar?</td>
+<td>Is he responsive?</td>
+</tr>
+<tr>
+<td lang="de"><strong>Jack:</strong> Ja, aber er spricht sehr leise.</td>
+<td>Yes, but he is speaking very quietly.</td>
+</tr>
+<tr>
+<td lang="de"><strong>Leitstelle:</strong> Atmet er normal?</td>
+<td>Is he breathing normally?</td>
+</tr>
+<tr>
+<td lang="de"><strong>Jack:</strong> Nein, er atmet sehr schnell.</td>
+<td>No, he is breathing very fast.</td>
+</tr>
+<tr>
+<td lang="de"><strong>Leitstelle:</strong> Der Rettungswagen ist unterwegs. Wie heißt der Nachbar?</td>
+<td>The ambulance is on its way. What is your neighbor&#39;s name?</td>
+</tr>
+<tr>
+<td lang="de"><strong>Jack:</strong> Schröder. Der Name steht an der Klingel.</td>
+<td>Schröder. The name is on the doorbell.</td>
+</tr>
+<tr>
+<td lang="de"><strong>Leitstelle:</strong> Gut. Ist die Haustür offen?</td>
+<td>Good. Is the front door open?</td>
+</tr>
+<tr>
+<td lang="de"><strong>Jack:</strong> Ich mache sie jetzt auf.</td>
+<td>I&#39;m opening it now.</td>
+</tr>
+<tr>
+<td lang="de"><strong>Leitstelle:</strong> Legen Sie nicht auf. Ich bleibe am Telefon.</td>
+<td>Don&#39;t hang up. I&#39;ll stay on the line.</td>
+</tr>
+</tbody></table></div>
+<h2>Good to know</h2>
+<ul>
+<li><strong>Say where first.</strong> If the line breaks, they can still find you. City, street, house number, floor, and the name on the doorbell.</li>
+<li><strong>The dispatcher ends the call, never you.</strong> They may still have questions, or tell you what to do until help comes.</li>
+<li><strong>Police in Germany is 110</strong>, in Austria 133. If you call the wrong one in a panic, they will still help you.</li>
+<li><strong>For an illness that is unpleasant but not dangerous</strong> at night or on the weekend, Germany has the out-of-hours doctor at <strong>116 117</strong>.</li>
+<li><strong>In Austria the ambulance is called die Rettung.</strong> It is the everyday word there: Rufen Sie die Rettung!</li>
+</ul>
+<h2>Grammar: where you are takes the Dativ</h2>
+<p>The most important sentence of the call answers <strong>Wo?</strong> After in, an, auf and vor, that means Dativ.</p>
+<div class="guide-table" tabindex="0" role="region" aria-label="Table"><table>
+<thead>
+<tr>
+<th>Nominativ</th>
+<th>Where?</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>der Park</td>
+<td>im Park (in + dem)</td>
+</tr>
+<tr>
+<td>das Büro</td>
+<td>im Büro (in + dem)</td>
+</tr>
+<tr>
+<td>der Bahnhof</td>
+<td>am Bahnhof (an + dem)</td>
+</tr>
+<tr>
+<td>der Parkplatz</td>
+<td>auf <strong>dem</strong> Parkplatz</td>
+</tr>
+<tr>
+<td>die Schule</td>
+<td>vor <strong>der</strong> Schule</td>
+</tr>
+<tr>
+<td>die Kreuzung</td>
+<td>an <strong>der</strong> Kreuzung</td>
+</tr>
+</tbody></table></div>
+<h2>Practice</h2>
+<p><strong>Answer the dispatcher. Match the reply (a to e):</strong></p>
+<ol>
+<li>Wo genau ist der Notfall?</li>
+<li>Was ist passiert?</li>
+<li>Atmet sie normal?</li>
+<li>Wie viele Personen sind verletzt?</li>
+<li>Ist die Haustür offen?</li>
+</ol>
+<ul>
+<li>a) Zwei, ein Mann und ein Kind.</li>
+<li>b) Nein, bitte klingeln Sie bei Schröder.</li>
+<li>c) Vor dem Hotel am Marktplatz.</li>
+<li>d) Eine Frau ist die Treppe heruntergefallen.</li>
+<li>e) Nein, sehr langsam.</li>
+</ul>
+<p><strong>Where are you? Use the preposition and the Dativ:</strong></p>
+<ol start="6">
+<li>Ich bin ___ ___ Kreuzung. (an, die Kreuzung)</li>
+<li>Wir sind ___ Park. (in, der Park)</li>
+<li>Der Mann liegt ___ ___ Parkplatz. (auf, der Parkplatz)</li>
+</ol>
+<p><strong>Say it in German:</strong></p>
+<ol start="9">
+<li>I need an ambulance!</li>
+<li>He isn&#39;t breathing.</li>
+</ol>
+<h2>Answers</h2><details><summary>Show answers</summary>
+<ol>
+<li>c</li>
+<li>d</li>
+<li>e</li>
+<li>a</li>
+<li>b</li>
+<li>an der</li>
+<li>im</li>
+<li>auf dem</li>
+<li>Ich brauche einen Rettungswagen!</li>
+<li>Er atmet nicht.</li>
+</ol>
+</details>14:["$","$L23",null,{"id":"s-229","guide":{"title":"Calling an ambulance","kind":"lexicon","level":"A2","meta":"Lesson","html":"$24","materials":[]},"next":{"title":"Taking care of your health","href":"/guide/view/s-230"}}]
 1a:[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1, viewport-fit=cover"}]]
-24:I[5634,["$2","$3","$4","$5"],"IconMark"]
+25:I[5634,["$2","$3","$4","$5"],"IconMark"]
 17:null
-1d:[["$","title","0",{"children":"Calling an ambulance, A2 · Stellas"}],["$","meta","1",{"name":"description","content":"Calling an ambulance: a level A2 topic explained with examples and a quiz. German for English speakers."}],["$","meta","2",{"name":"robots","content":"noindex, nofollow"}],["$","link","3",{"rel":"canonical","href":"https://stellasdeutsch-dev.github.io/stellas-demo/en/guide/view/s-229/"}],["$","link","4",{"rel":"alternate","hrefLang":"ru","href":"https://stellasdeutsch-dev.github.io/stellas-demo/guide/view/s-229/"}],["$","link","5",{"rel":"alternate","hrefLang":"en","href":"https://stellasdeutsch-dev.github.io/stellas-demo/en/guide/view/s-229/"}],["$","meta","6",{"property":"og:title","content":"Calling an ambulance, A2 · Stellas"}],["$","meta","7",{"property":"og:description","content":"Calling an ambulance: a level A2 topic explained with examples and a quiz. German for English speakers."}],["$","meta","8",{"property":"og:url","content":"https://stellasdeutsch-dev.github.io/stellas-demo/en/guide/view/s-229/"}],["$","meta","9",{"property":"og:image","content":"https://stellasdeutsch-dev.github.io/stellas-demo/en/og.png"}],["$","meta","10",{"property":"og:image:width","content":"1200"}],["$","meta","11",{"property":"og:image:height","content":"630"}],["$","meta","12",{"property":"og:image:alt","content":"Stellas"}],["$","meta","13",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","14",{"name":"twitter:title","content":"Calling an ambulance, A2 · Stellas"}],["$","meta","15",{"name":"twitter:description","content":"Calling an ambulance: a level A2 topic explained with examples and a quiz. German for English speakers."}],["$","meta","16",{"name":"twitter:image","content":"https://stellasdeutsch-dev.github.io/stellas-demo/en/og.png"}],["$","meta","17",{"name":"twitter:image:alt","content":"Stellas"}],["$","meta","18",{"name":"twitter:image:width","content":"1200"}],["$","meta","19",{"name":"twitter:image:height","content":"630"}],["$","link","20",{"rel":"icon","href":"/stellas-demo/en/icon.svg"}],["$","link","21",{"rel":"apple-touch-icon","href":"/stellas-demo/en/apple-touch-icon.png"}],["$","$L24","22",{}]]
+1d:[["$","title","0",{"children":"Calling an ambulance, A2 · Stellas"}],["$","meta","1",{"name":"description","content":"Calling an ambulance: a level A2 topic explained with examples and a quiz. German for English speakers."}],["$","meta","2",{"name":"robots","content":"noindex, nofollow"}],["$","link","3",{"rel":"canonical","href":"https://stellasdeutsch-dev.github.io/stellas-demo/en/guide/view/s-229/"}],["$","link","4",{"rel":"alternate","hrefLang":"ru","href":"https://stellasdeutsch-dev.github.io/stellas-demo/guide/view/s-229/"}],["$","link","5",{"rel":"alternate","hrefLang":"en","href":"https://stellasdeutsch-dev.github.io/stellas-demo/en/guide/view/s-229/"}],["$","meta","6",{"property":"og:title","content":"Calling an ambulance, A2 · Stellas"}],["$","meta","7",{"property":"og:description","content":"Calling an ambulance: a level A2 topic explained with examples and a quiz. German for English speakers."}],["$","meta","8",{"property":"og:url","content":"https://stellasdeutsch-dev.github.io/stellas-demo/en/guide/view/s-229/"}],["$","meta","9",{"property":"og:image","content":"https://stellasdeutsch-dev.github.io/stellas-demo/en/og.png"}],["$","meta","10",{"property":"og:image:width","content":"1200"}],["$","meta","11",{"property":"og:image:height","content":"630"}],["$","meta","12",{"property":"og:image:alt","content":"Stellas"}],["$","meta","13",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","14",{"name":"twitter:title","content":"Calling an ambulance, A2 · Stellas"}],["$","meta","15",{"name":"twitter:description","content":"Calling an ambulance: a level A2 topic explained with examples and a quiz. German for English speakers."}],["$","meta","16",{"name":"twitter:image","content":"https://stellasdeutsch-dev.github.io/stellas-demo/en/og.png"}],["$","meta","17",{"name":"twitter:image:alt","content":"Stellas"}],["$","meta","18",{"name":"twitter:image:width","content":"1200"}],["$","meta","19",{"name":"twitter:image:height","content":"630"}],["$","link","20",{"rel":"icon","href":"/stellas-demo/en/icon.svg"}],["$","link","21",{"rel":"apple-touch-icon","href":"/stellas-demo/en/apple-touch-icon.png"}],["$","$L25","22",{}]]

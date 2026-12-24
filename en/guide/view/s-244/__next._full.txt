@@ -1,6 +1,6 @@
 1:"$Sreact.fragment"
 2:"/stellas-demo/en/_next/static/chunks/092e1s40qh5wb.js"
-3:"/stellas-demo/en/_next/static/chunks/0qyrt3k3lc37q.js"
+3:"/stellas-demo/en/_next/static/chunks/2yde96ua88x1g.js"
 4:"/stellas-demo/en/_next/static/chunks/0nt-bliao0qqa.js"
 5:"/stellas-demo/en/_next/static/chunks/42z1qy6sgwff-.js"
 6:I[32818,["$2","$3","$4","$5"],"TimeTracker"]
@@ -21,21 +21,359 @@ e:I[45844,["$2","$3","$4","$5"],"SiteSearch"]
 1e:"/stellas-demo/en/_next/static/chunks/2jng3-8iq9ftp.js"
 1f:I[63491,["$2","$3","$4","$5","$1e"],"default"]
 :HL["/stellas-demo/en/_next/static/chunks/1-g1bichyt2uf.css","style"]
-:HL["/stellas-demo/en/_next/static/chunks/03acn5kbx3blz.css","style"]
+:HL["/stellas-demo/en/_next/static/chunks/1tr4hlksj7aod.css","style"]
 :HC["/",""]
 10:X
 13:[["children",{"s":"__PAGE__","h":512,"d":{"r":["$","$1","c",{"children":["$L14",[["$","script","script-0",{"src":"/stellas-demo/en/_next/static/chunks/0ze9xb2t81h2h.js","async":true,"nonce":"$undefined"}],["$","script","script-1",{"src":"/stellas-demo/en/_next/static/chunks/3umu__pzp3e0y.js","async":true,"nonce":"$undefined"}],["$","script","script-2",{"src":"/stellas-demo/en/_next/static/chunks/2zx9it8hm3949.js","async":true,"nonce":"$undefined"}]],["$","$L15",null,{"children":["$","$16",null,{"name":"Next.MetadataOutlet","children":"$@17"}]}]]}],"p":false,"v":null}}]]
 12:[["children",{"s":{"n":"id","t":"d","k":"s-244","s":[]},"h":512,"d":{"r":["$","$1","c",{"children":[null,["$","$L8",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$Lb",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":"$10"},"c":"$Q13"}]]
 11:[["children",{"s":"view","h":512,"d":{"r":["$","$1","c",{"children":[null,["$","$L8",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$Lb",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":"$10"},"c":"$Q12"}]]
 f:[["children",{"s":"guide","h":512,"d":{"r":["$","$1","c",{"children":[null,["$","$L8",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$Lb",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":"$10"},"c":"$Q11"}]]
-0:{"P":null,"c":["","guide","view","s-244",""],"q":"","i":false,"t":{"t":{"s":"","h":528,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/stellas-demo/en/_next/static/chunks/1-g1bichyt2uf.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","link","1",{"rel":"stylesheet","href":"/stellas-demo/en/_next/static/chunks/03acn5kbx3blz.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","script","script-0",{"src":"/stellas-demo/en/_next/static/chunks/092e1s40qh5wb.js","async":true,"nonce":"$undefined"}],["$","script","script-1",{"src":"/stellas-demo/en/_next/static/chunks/0qyrt3k3lc37q.js","async":true,"nonce":"$undefined"}],["$","script","script-2",{"src":"/stellas-demo/en/_next/static/chunks/0nt-bliao0qqa.js","async":true,"nonce":"$undefined"}],["$","script","script-3",{"src":"/stellas-demo/en/_next/static/chunks/42z1qy6sgwff-.js","async":true,"nonce":"$undefined"}]],["$","html",null,{"lang":"en","data-brand":"stellas","children":["$","body",null,{"children":[["$","$L6",null,{}],["$","$L7",null,{"children":["$","$L8",null,{"parallelRouterKey":"children","error":"$a","errorStyles":[],"errorScripts":[["$","script","script-0",{"src":"/stellas-demo/en/_next/static/chunks/3zs1iga1tih_5.js","async":true,"nonce":"$undefined"}]],"template":["$","$Lb",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[["$","div",null,{"className":"relative flex min-h-dvh flex-col items-center justify-center gap-16 px-16 py-24","children":[["$","div",null,{"aria-hidden":true,"className":"fixed inset-0 -z-10 bg-(image:--gradient-app)"}],["$","main",null,{"className":"flex w-full max-w-(--grid-narrow) flex-col gap-16","children":[["$","div",null,{"className":"flex flex-wrap items-center justify-between gap-12","children":[["$","span",null,{"className":"flex items-center gap-12","children":[["$","span",null,{"aria-hidden":true,"className":"flex size-[30px] shrink-0 items-center justify-center rounded-sm bg-accent text-small-strong text-on-accent","children":"S"}],["$","span",null,{"className":"text-body-strong","children":"Stellas"}]]}],null,["$","$Lc",null,{}]]}],["$","section",null,{"className":"flex min-w-0 flex-col gap-12 rounded-lg p-20 md:p-24 bg-surface shadow-[inset_0_0_0_1px_var(--border-card)]","children":[["$","div",null,{"className":"flex flex-col gap-8","children":["$undefined",["$","h1",null,{"className":"text-h1","children":"This page doesn't exist"}],false,["$","p",null,{"className":"card-description text-body text-secondary","children":"The link may be out of date."}]]}],["$","$Ld",null,{"href":"/plan","className":"inline-flex h-[46px] items-center justify-center gap-8 rounded-button text-center text-body-strong transition-[color,background-color,scale] active:scale-[0.97] btn-primary bg-accent px-20 text-on-accent hover:bg-accent-hover w-full","children":["$undefined","Go to plan"]}]]}]]}]]}],[]],"forbidden":"$undefined","unauthorized":"$undefined"}]}],["$","$Le",null,{}]]}]}]]}],"p":false,"v":null},"c":"$Qf"},"h":{"r":["$","$1","h",{"children":[null,["$","$L19",null,{"children":"$L1a"}],["$","$L1c",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$16",null,{"name":"Next.Metadata","children":"$L1d"}]}],null]}],null]}],"p":false,"v":null}},"m":"$undefined","G":["$1f",[["$","link","0",{"rel":"stylesheet","href":"/stellas-demo/en/_next/static/chunks/1-g1bichyt2uf.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","link","1",{"rel":"stylesheet","href":"/stellas-demo/en/_next/static/chunks/03acn5kbx3blz.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]]],"S":true,"r":"$undefined","s":"$undefined","a":"$undefined","l":"$undefined","p":"$undefined","d":"$undefined","b":"wVJhSi5Di4kosqU4i5sw4"}
+0:{"P":null,"c":["","guide","view","s-244",""],"q":"","i":false,"t":{"t":{"s":"","h":528,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/stellas-demo/en/_next/static/chunks/1-g1bichyt2uf.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","link","1",{"rel":"stylesheet","href":"/stellas-demo/en/_next/static/chunks/1tr4hlksj7aod.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","script","script-0",{"src":"/stellas-demo/en/_next/static/chunks/092e1s40qh5wb.js","async":true,"nonce":"$undefined"}],["$","script","script-1",{"src":"/stellas-demo/en/_next/static/chunks/2yde96ua88x1g.js","async":true,"nonce":"$undefined"}],["$","script","script-2",{"src":"/stellas-demo/en/_next/static/chunks/0nt-bliao0qqa.js","async":true,"nonce":"$undefined"}],["$","script","script-3",{"src":"/stellas-demo/en/_next/static/chunks/42z1qy6sgwff-.js","async":true,"nonce":"$undefined"}]],["$","html",null,{"lang":"en","data-brand":"stellas","children":["$","body",null,{"children":[["$","$L6",null,{}],["$","$L7",null,{"children":["$","$L8",null,{"parallelRouterKey":"children","error":"$a","errorStyles":[],"errorScripts":[["$","script","script-0",{"src":"/stellas-demo/en/_next/static/chunks/3zs1iga1tih_5.js","async":true,"nonce":"$undefined"}]],"template":["$","$Lb",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[["$","div",null,{"className":"relative flex min-h-dvh flex-col items-center justify-center gap-16 px-16 py-24","children":[["$","div",null,{"aria-hidden":true,"className":"fixed inset-0 -z-10 bg-(image:--gradient-app)"}],["$","main",null,{"className":"flex w-full max-w-(--grid-narrow) flex-col gap-16","children":[["$","div",null,{"className":"flex flex-wrap items-center justify-between gap-12","children":[["$","span",null,{"className":"flex items-center gap-12","children":[["$","span",null,{"aria-hidden":true,"className":"flex size-[30px] shrink-0 items-center justify-center rounded-sm bg-accent text-small-strong text-on-accent","children":"S"}],["$","span",null,{"className":"text-body-strong","children":"Stellas"}]]}],null,["$","$Lc",null,{}]]}],["$","section",null,{"className":"flex min-w-0 flex-col gap-12 rounded-lg p-20 md:p-24 bg-surface shadow-[inset_0_0_0_1px_var(--border-card)]","children":[["$","div",null,{"className":"flex flex-col gap-8","children":["$undefined",["$","h1",null,{"className":"text-h1","children":"This page doesn't exist"}],false,["$","p",null,{"className":"card-description text-body text-secondary","children":"The link may be out of date."}]]}],["$","$Ld",null,{"href":"/plan","className":"inline-flex h-[46px] items-center justify-center gap-8 rounded-button text-center text-body-strong transition-[color,background-color,scale] active:scale-[0.97] btn-primary bg-accent px-20 text-on-accent hover:bg-accent-hover w-full","children":["$undefined","Go to plan"]}]]}]]}]]}],[]],"forbidden":"$undefined","unauthorized":"$undefined"}]}],["$","$Le",null,{}]]}]}]]}],"p":false,"v":null},"c":"$Qf"},"h":{"r":["$","$1","h",{"children":[null,["$","$L19",null,{"children":"$L1a"}],["$","$L1c",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$16",null,{"name":"Next.Metadata","children":"$L1d"}]}],null]}],null]}],"p":false,"v":null}},"m":"$undefined","G":["$1f",[["$","link","0",{"rel":"stylesheet","href":"/stellas-demo/en/_next/static/chunks/1-g1bichyt2uf.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","link","1",{"rel":"stylesheet","href":"/stellas-demo/en/_next/static/chunks/1tr4hlksj7aod.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]]],"S":true,"r":"$undefined","s":"$undefined","a":"$undefined","l":"$undefined","p":"$undefined","d":"$undefined","b":"cL4Fgd9qwJaHwD63WqEA8"}
 20:"/stellas-demo/en/_next/static/chunks/0ze9xb2t81h2h.js"
 21:"/stellas-demo/en/_next/static/chunks/3umu__pzp3e0y.js"
 22:"/stellas-demo/en/_next/static/chunks/2zx9it8hm3949.js"
 23:I[343,["$2","$3","$4","$5","$20","$21","$22"],"GuideView"]
 10:C
-14:["$","$L23",null,{"id":"s-244","guide":{"title":"On the street, asking for directions","kind":"lexicon","level":"A1","meta":"Situation, practice in a Gemini chat","materials":[{"label":"Open the situation in a Gemini chat (in Russian)","url":"https://gemini.google.com/share/13ed9306da48"}]},"next":"$undefined"}]
+24:T228c,<p>Your phone has two percent battery and the street names all end in -straße. Time to ask a human. The question is easy. The answer comes fast, so learn to listen for three words: <strong>links</strong>, <strong>rechts</strong>, <strong>geradeaus</strong>.</p>
+<h2>Words you need</h2>
+<h3>Which way?</h3>
+<div class="guide-table" tabindex="0" role="region" aria-label="Table"><table>
+<thead>
+<tr>
+<th>German</th>
+<th>English</th>
+</tr>
+</thead>
+<tbody><tr>
+<td lang="de">links</td>
+<td>left</td>
+</tr>
+<tr>
+<td lang="de">rechts</td>
+<td>right</td>
+</tr>
+<tr>
+<td lang="de">geradeaus</td>
+<td>straight ahead</td>
+</tr>
+<tr>
+<td lang="de">zurück</td>
+<td>back</td>
+</tr>
+<tr>
+<td lang="de">die Ecke, -n</td>
+<td>corner</td>
+</tr>
+<tr>
+<td lang="de">hier</td>
+<td>here</td>
+</tr>
+<tr>
+<td lang="de">dort</td>
+<td>there</td>
+</tr>
+<tr>
+<td lang="de">nah</td>
+<td>near</td>
+</tr>
+<tr>
+<td lang="de">weit</td>
+<td>far</td>
+</tr>
+<tr>
+<td lang="de">gegenüber</td>
+<td>across the street, opposite</td>
+</tr>
+</tbody></table></div>
+<h3>In the street</h3>
+<div class="guide-table" tabindex="0" role="region" aria-label="Table"><table>
+<thead>
+<tr>
+<th>German</th>
+<th>English</th>
+</tr>
+</thead>
+<tbody><tr>
+<td lang="de">die Straße, -n</td>
+<td>street</td>
+</tr>
+<tr>
+<td lang="de">der Platz, Plätze</td>
+<td>square</td>
+</tr>
+<tr>
+<td lang="de">die Kreuzung, -en</td>
+<td>intersection</td>
+</tr>
+<tr>
+<td lang="de">die Ampel, -n</td>
+<td>traffic light</td>
+</tr>
+<tr>
+<td lang="de">die Brücke, -n</td>
+<td>bridge</td>
+</tr>
+<tr>
+<td lang="de">der Bahnhof, -höfe</td>
+<td>train station</td>
+</tr>
+<tr>
+<td lang="de">das Rathaus, -häuser</td>
+<td>town hall</td>
+</tr>
+<tr>
+<td lang="de">das Krankenhaus, -häuser</td>
+<td>hospital</td>
+</tr>
+<tr>
+<td lang="de">der Eingang, Eingänge</td>
+<td>entrance</td>
+</tr>
+<tr>
+<td lang="de">der Stadtplan, -pläne</td>
+<td>city map</td>
+</tr>
+<tr>
+<td lang="de">gehen</td>
+<td>to go, to walk</td>
+</tr>
+<tr>
+<td lang="de">suchen</td>
+<td>to look for</td>
+</tr>
+</tbody></table></div>
+<h2>What you say</h2>
+<div class="guide-table" tabindex="0" role="region" aria-label="Table"><table>
+<thead>
+<tr>
+<th>German</th>
+<th>English</th>
+</tr>
+</thead>
+<tbody><tr>
+<td lang="de">Entschuldigung, wo ist der Bahnhof?</td>
+<td>Excuse me, where is the train station?</td>
+</tr>
+<tr>
+<td lang="de">Wie komme ich zum Rathaus?</td>
+<td>How do I get to the town hall?</td>
+</tr>
+<tr>
+<td lang="de">Ich suche die Schillerstraße.</td>
+<td>I&#39;m looking for Schillerstraße.</td>
+</tr>
+<tr>
+<td lang="de">Ist das weit von hier?</td>
+<td>Is it far from here?</td>
+</tr>
+<tr>
+<td lang="de">Kann ich zu Fuß gehen?</td>
+<td>Can I walk?</td>
+</tr>
+<tr>
+<td lang="de">Links oder rechts?</td>
+<td>Left or right?</td>
+</tr>
+<tr>
+<td lang="de">Können Sie das bitte wiederholen?</td>
+<td>Can you repeat that, please?</td>
+</tr>
+<tr>
+<td lang="de">Bitte langsam, ich lerne Deutsch.</td>
+<td>Slowly, please, I&#39;m learning German.</td>
+</tr>
+<tr>
+<td lang="de">Können Sie mir das auf dem Handy zeigen?</td>
+<td>Can you show me on my phone?</td>
+</tr>
+</tbody></table></div>
+<h2>What you hear</h2>
+<div class="guide-table" tabindex="0" role="region" aria-label="Table"><table>
+<thead>
+<tr>
+<th>German</th>
+<th>English</th>
+</tr>
+</thead>
+<tbody><tr>
+<td lang="de">Gehen Sie hier geradeaus.</td>
+<td>Go straight ahead here.</td>
+</tr>
+<tr>
+<td lang="de">Gehen Sie die zweite Straße links.</td>
+<td>Take the second street on the left.</td>
+</tr>
+<tr>
+<td lang="de">An der Ampel rechts.</td>
+<td>Right at the traffic light.</td>
+</tr>
+<tr>
+<td lang="de">Das ist gleich um die Ecke.</td>
+<td>It&#39;s just around the corner.</td>
+</tr>
+<tr>
+<td lang="de">Das sind nur fünf Minuten zu Fuß.</td>
+<td>It&#39;s only five minutes on foot.</td>
+</tr>
+<tr>
+<td lang="de">Das ist zu weit. Nehmen Sie den Bus.</td>
+<td>That&#39;s too far. Take the bus.</td>
+</tr>
+<tr>
+<td lang="de">Tut mir leid, ich bin nicht von hier.</td>
+<td>Sorry, I&#39;m not from here.</td>
+</tr>
+</tbody></table></div>
+<h2>Dialogue</h2>
+<div class="guide-table" tabindex="0" role="region" aria-label="Table"><table>
+<thead>
+<tr>
+<th>German</th>
+<th>English</th>
+</tr>
+</thead>
+<tbody><tr>
+<td lang="de"><strong>Emma:</strong> Entschuldigung, können Sie mir helfen?</td>
+<td>Excuse me, can you help me?</td>
+</tr>
+<tr>
+<td lang="de"><strong>Mann:</strong> Ja, gern. Was suchen Sie?</td>
+<td>Yes, sure. What are you looking for?</td>
+</tr>
+<tr>
+<td lang="de"><strong>Emma:</strong> Ich suche das Stadtmuseum. Ist das hier?</td>
+<td>I&#39;m looking for the city museum. Is it here?</td>
+</tr>
+<tr>
+<td lang="de"><strong>Mann:</strong> Nein, hier ist das Rathaus. Gehen Sie geradeaus bis zur Ampel.</td>
+<td>No, this is the town hall. Go straight ahead to the traffic light.</td>
+</tr>
+<tr>
+<td lang="de"><strong>Emma:</strong> Geradeaus bis zur Ampel. Gut. Und dann?</td>
+<td>Straight ahead to the traffic light. Good. And then?</td>
+</tr>
+<tr>
+<td lang="de"><strong>Mann:</strong> Dann gehen Sie links und über die Brücke.</td>
+<td>Then go left and across the bridge.</td>
+</tr>
+<tr>
+<td lang="de"><strong>Emma:</strong> Entschuldigung, bitte langsam. Links oder rechts?</td>
+<td>Sorry, slowly, please. Left or right?</td>
+</tr>
+<tr>
+<td lang="de"><strong>Mann:</strong> Links. Dann sehen Sie einen Platz. Dort ist das Museum.</td>
+<td>Left. Then you&#39;ll see a square. The museum is there.</td>
+</tr>
+<tr>
+<td lang="de"><strong>Emma:</strong> Ist das weit?</td>
+<td>Is it far?</td>
+</tr>
+<tr>
+<td lang="de"><strong>Mann:</strong> Nein, zehn Minuten zu Fuß.</td>
+<td>No, ten minutes on foot.</td>
+</tr>
+<tr>
+<td lang="de"><strong>Emma:</strong> Also: geradeaus, an der Ampel links, über die Brücke.</td>
+<td>So: straight ahead, left at the light, across the bridge.</td>
+</tr>
+<tr>
+<td lang="de"><strong>Mann:</strong> Genau! Der Eingang ist gegenüber der Kirche.</td>
+<td>Exactly! The entrance is across from the church.</td>
+</tr>
+<tr>
+<td lang="de"><strong>Emma:</strong> Vielen Dank!</td>
+<td>Thank you very much!</td>
+</tr>
+<tr>
+<td lang="de"><strong>Mann:</strong> Gern geschehen. Schönen Tag noch!</td>
+<td>You&#39;re welcome. Have a nice day!</td>
+</tr>
+</tbody></table></div>
+<h2>Good to know</h2>
+<ul>
+<li><strong>Start with Entschuldigung.</strong> It works like “Excuse me” and makes people stop. A question without it feels abrupt.</li>
+<li><strong>Repeat the directions out loud.</strong> The other person will nod or correct you. If you got it right, you hear <strong>Genau!</strong></li>
+<li><strong>Wait at the red light.</strong> At a pedestrian crossing, many people wait for green even when no car is in sight, above all when children are there.</li>
+<li><strong>Street or square?</strong> Names ending in -straße, -weg and -gasse are streets and lanes. Names ending in -platz are squares, and -allee is a street with trees.</li>
+</ul>
+<h2>Grammar: polite commands, and zum or zur</h2>
+<p>Directions are commands. With Sie, put the verb first and Sie right after it.</p>
+<div class="guide-table" tabindex="0" role="region" aria-label="Table"><table>
+<thead>
+<tr>
+<th>Statement</th>
+<th>Command</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Sie gehen geradeaus.</td>
+<td><strong>Gehen Sie</strong> geradeaus!</td>
+</tr>
+<tr>
+<td>Sie nehmen den Bus.</td>
+<td><strong>Nehmen Sie</strong> den Bus!</td>
+</tr>
+<tr>
+<td>Sie fragen dort.</td>
+<td><strong>Fragen Sie</strong> dort!</td>
+</tr>
+</tbody></table></div>
+<p>For “to” a place in town, learn two words: <strong>zum</strong> for der and das, <strong>zur</strong> for die.</p>
+<div class="guide-table" tabindex="0" role="region" aria-label="Table"><table>
+<thead>
+<tr>
+<th>Place</th>
+<th>How do I get there?</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>der Bahnhof</td>
+<td>Wie komme ich <strong>zum</strong> Bahnhof?</td>
+</tr>
+<tr>
+<td>das Museum</td>
+<td>Wie komme ich <strong>zum</strong> Museum?</td>
+</tr>
+<tr>
+<td>die Post</td>
+<td>Wie komme ich <strong>zur</strong> Post?</td>
+</tr>
+</tbody></table></div>
+<h2>Practice</h2>
+<p><strong>zum or zur?</strong></p>
+<ol>
+<li>Wie komme ich ___ Krankenhaus?</li>
+<li>Wie komme ich ___ Brücke?</li>
+<li>Wie komme ich ___ Marktplatz?</li>
+<li>Wie komme ich ___ Goethestraße?</li>
+</ol>
+<p><strong>Make a polite command with Sie:</strong></p>
+<ol start="5">
+<li>geradeaus gehen</li>
+<li>den Bus nehmen</li>
+<li>an der Ecke fragen</li>
+</ol>
+<p><strong>Say it in German:</strong></p>
+<ol start="8">
+<li>Is it far from here?</li>
+<li>Can you repeat that, please?</li>
+<li>I&#39;m looking for the town hall.</li>
+</ol>
+<h2>Answers</h2><details><summary>Show answers</summary>
+<ol>
+<li>zum</li>
+<li>zur</li>
+<li>zum</li>
+<li>zur</li>
+<li>Gehen Sie geradeaus!</li>
+<li>Nehmen Sie den Bus!</li>
+<li>Fragen Sie an der Ecke!</li>
+<li>Ist das weit von hier?</li>
+<li>Können Sie das bitte wiederholen?</li>
+<li>Ich suche das Rathaus.</li>
+</ol>
+</details>14:["$","$L23",null,{"id":"s-244","guide":{"title":"On the street, asking for directions","kind":"lexicon","level":"A1","meta":"Lesson","html":"$24","materials":[]},"next":{"title":"On public transportation","href":"/guide/view/s-245"}}]
 1a:[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1, viewport-fit=cover"}]]
-24:I[5634,["$2","$3","$4","$5"],"IconMark"]
+25:I[5634,["$2","$3","$4","$5"],"IconMark"]
 17:null
-1d:[["$","title","0",{"children":"On the street, asking for directions, A1 · Stellas"}],["$","meta","1",{"name":"description","content":"On the street, asking for directions: a level A1 topic explained with examples and a quiz. German for English speakers."}],["$","meta","2",{"name":"robots","content":"noindex, nofollow"}],["$","link","3",{"rel":"canonical","href":"https://stellasdeutsch-dev.github.io/stellas-demo/en/guide/view/s-244/"}],["$","link","4",{"rel":"alternate","hrefLang":"ru","href":"https://stellasdeutsch-dev.github.io/stellas-demo/guide/view/s-244/"}],["$","link","5",{"rel":"alternate","hrefLang":"en","href":"https://stellasdeutsch-dev.github.io/stellas-demo/en/guide/view/s-244/"}],["$","meta","6",{"property":"og:title","content":"On the street, asking for directions, A1 · Stellas"}],["$","meta","7",{"property":"og:description","content":"On the street, asking for directions: a level A1 topic explained with examples and a quiz. German for English speakers."}],["$","meta","8",{"property":"og:url","content":"https://stellasdeutsch-dev.github.io/stellas-demo/en/guide/view/s-244/"}],["$","meta","9",{"property":"og:image","content":"https://stellasdeutsch-dev.github.io/stellas-demo/en/og.png"}],["$","meta","10",{"property":"og:image:width","content":"1200"}],["$","meta","11",{"property":"og:image:height","content":"630"}],["$","meta","12",{"property":"og:image:alt","content":"Stellas"}],["$","meta","13",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","14",{"name":"twitter:title","content":"On the street, asking for directions, A1 · Stellas"}],["$","meta","15",{"name":"twitter:description","content":"On the street, asking for directions: a level A1 topic explained with examples and a quiz. German for English speakers."}],["$","meta","16",{"name":"twitter:image","content":"https://stellasdeutsch-dev.github.io/stellas-demo/en/og.png"}],["$","meta","17",{"name":"twitter:image:alt","content":"Stellas"}],["$","meta","18",{"name":"twitter:image:width","content":"1200"}],["$","meta","19",{"name":"twitter:image:height","content":"630"}],["$","link","20",{"rel":"icon","href":"/stellas-demo/en/icon.svg"}],["$","link","21",{"rel":"apple-touch-icon","href":"/stellas-demo/en/apple-touch-icon.png"}],["$","$L24","22",{}]]
+1d:[["$","title","0",{"children":"On the street, asking for directions, A1 · Stellas"}],["$","meta","1",{"name":"description","content":"On the street, asking for directions: a level A1 topic explained with examples and a quiz. German for English speakers."}],["$","meta","2",{"name":"robots","content":"noindex, nofollow"}],["$","link","3",{"rel":"canonical","href":"https://stellasdeutsch-dev.github.io/stellas-demo/en/guide/view/s-244/"}],["$","link","4",{"rel":"alternate","hrefLang":"ru","href":"https://stellasdeutsch-dev.github.io/stellas-demo/guide/view/s-244/"}],["$","link","5",{"rel":"alternate","hrefLang":"en","href":"https://stellasdeutsch-dev.github.io/stellas-demo/en/guide/view/s-244/"}],["$","meta","6",{"property":"og:title","content":"On the street, asking for directions, A1 · Stellas"}],["$","meta","7",{"property":"og:description","content":"On the street, asking for directions: a level A1 topic explained with examples and a quiz. German for English speakers."}],["$","meta","8",{"property":"og:url","content":"https://stellasdeutsch-dev.github.io/stellas-demo/en/guide/view/s-244/"}],["$","meta","9",{"property":"og:image","content":"https://stellasdeutsch-dev.github.io/stellas-demo/en/og.png"}],["$","meta","10",{"property":"og:image:width","content":"1200"}],["$","meta","11",{"property":"og:image:height","content":"630"}],["$","meta","12",{"property":"og:image:alt","content":"Stellas"}],["$","meta","13",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","14",{"name":"twitter:title","content":"On the street, asking for directions, A1 · Stellas"}],["$","meta","15",{"name":"twitter:description","content":"On the street, asking for directions: a level A1 topic explained with examples and a quiz. German for English speakers."}],["$","meta","16",{"name":"twitter:image","content":"https://stellasdeutsch-dev.github.io/stellas-demo/en/og.png"}],["$","meta","17",{"name":"twitter:image:alt","content":"Stellas"}],["$","meta","18",{"name":"twitter:image:width","content":"1200"}],["$","meta","19",{"name":"twitter:image:height","content":"630"}],["$","link","20",{"rel":"icon","href":"/stellas-demo/en/icon.svg"}],["$","link","21",{"rel":"apple-touch-icon","href":"/stellas-demo/en/apple-touch-icon.png"}],["$","$L25","22",{}]]
