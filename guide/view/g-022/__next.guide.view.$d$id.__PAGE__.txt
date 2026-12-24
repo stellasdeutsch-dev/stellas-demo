@@ -1,31 +1,32 @@
 1:"$Sreact.fragment"
-2:"/stellas-demo/_next/static/chunks/009buemm985f7.js"
-3:"/stellas-demo/_next/static/chunks/1wogn5k0n_chw.js"
-4:"/stellas-demo/_next/static/chunks/3bho5og-je0rk.js"
-5:"/stellas-demo/_next/static/chunks/0kupinq3zyggs.js"
+2:"/stellas-demo/_next/static/chunks/1g8jaq9wa7wue.js"
+3:"/stellas-demo/_next/static/chunks/27njq8u5spadv.js"
+4:"/stellas-demo/_next/static/chunks/35r1xkpwdrz8i.js"
+5:"/stellas-demo/_next/static/chunks/1x7_trhj2fodn.js"
 6:I[32818,["$2","$3","$4","$5"],"TimeTracker"]
 7:I[47168,["$2","$3","$4","$5"],"LiveProvider"]
 8:I[77511,["$2","$3","$4","$5"],"default"]
 9:"/stellas-demo/_next/static/chunks/3zs1iga1tih_5.js"
 a:I[58298,["$2","$3","$4","$5","$9"],"default"]
 b:I[82787,["$2","$3","$4","$5"],"default"]
-c:I[64482,["$2","$3","$4","$5"],""]
-d:I[45844,["$2","$3","$4","$5"],"SiteSearch"]
-18:"/stellas-demo/_next/static/chunks/3le6brafj52v6.js"
-19:"/stellas-demo/_next/static/chunks/0fw9jbqk9x4lr.js"
-1a:"/stellas-demo/_next/static/chunks/2_-62zhylf8_r.js"
-1b:I[343,["$2","$3","$4","$5","$18","$19","$1a"],"GuideView"]
+c:I[68546,["$2","$3","$4","$5"],"LanguageSwitch"]
+d:I[64482,["$2","$3","$4","$5"],""]
+e:I[45844,["$2","$3","$4","$5"],"SiteSearch"]
+19:"/stellas-demo/_next/static/chunks/0ze9xb2t81h2h.js"
+1a:"/stellas-demo/_next/static/chunks/3umu__pzp3e0y.js"
+1b:"/stellas-demo/_next/static/chunks/2zx9it8hm3949.js"
+1c:I[343,["$2","$3","$4","$5","$19","$1a","$1b"],"GuideView"]
 23:"ViewportBoundary"
 24:I[26441,["$2","$3","$4","$5"],"$23"]
 25:"MetadataBoundary"
 26:I[26441,["$2","$3","$4","$5"],"$25"]
 27:"$Sreact.suspense"
 :HL["/stellas-demo/_next/static/chunks/1-g1bichyt2uf.css","style"]
-:HL["/stellas-demo/_next/static/chunks/1qijfe8r30mhs.css","style"]
-f:X
-12:X
-12:C
-1c:T1e49,<div class="guide-media"><a href="https://gemini.google.com/share/48d92fc7ae0d" target="_blank" rel="noopener noreferrer">Разбор в чате Gemini</a></div>
+:HL["/stellas-demo/_next/static/chunks/03acn5kbx3blz.css","style"]
+10:X
+13:X
+13:C
+1d:T1c47,<div class="guide-media"><a href="https://gemini.google.com/share/48d92fc7ae0d" target="_blank" rel="noopener noreferrer">Разбор в чате Gemini</a></div>
 
 <p>Выучить порядок слов в вопросах на немецком: важный шаг в изучении языка. Разберём, как задавать вопросы, какие типы существуют, и какие правила применяются.</p>
 <hr>
@@ -96,8 +97,6 @@ f:X
 <li>Отрицание (<i>nicht</i>) остаётся на месте, независимо от типа вопроса.</li>
 </ul>
 <hr>
-<p><b>Хотите задавать вопросы по-немецки без путаницы?</b></p>
-<p>Запишитесь на курсы в Deutsch Online, где вы научитесь разбираться в грамматике и говорить уверенно. Занятия проходят с носителями языка и сертифицированными преподавателями. Места ограничены, начните учиться уже сегодня!</p>
 <h3>Видео</h3>
 <div class="guide-media"><a href="https://youtu.be/gGU4_K7PKCI?si=0Djcc4dwTm49gRaO" target="_blank" rel="noopener noreferrer">Смотреть видео на YouTube</a></div>
 
@@ -137,144 +136,34 @@ f:X
 </ul>
 </li>
 </ol>
-</details>1d:T1637,<div class="guide-media"><a href="https://gemini.google.com/share/48d92fc7ae0d" target="_blank" rel="noopener noreferrer">Walkthrough in a Gemini chat (in Russian)</a></div>
-
-<p>Learning the word order of German questions is an important step. Let's look at how to ask questions, what types there are and which rules apply.</p>
-<hr>
-<h2><b>Types of questions in German</b></h2>
-<p>1. <b>Yes/no questions (Ja/Nein-Fragen):</b></p>
-<p>Questions without a question word. You can answer “yes” or “no.”</p>
-<p>Example:</p>
-<ul>
-<li><b>Gehst du?</b> Are you going?<br>Word order: <b>verb</b> → 1st place, <b>subject</b> → 2nd place, then everything else.</li>
-</ul>
-<div class="guide-table" tabindex="0" role="region" aria-label="Table"><table> <tr> <td> <b>Predicate</b> </td> <td> <b>Subject</b> </td> <td> <b>The rest</b> </td> </tr> <tr> <td> Gehst </td> <td> du </td> <td> ? </td> </tr> <tr> <td> Ist </td> <td> das </td> <td> ein Tisch? </td> </tr> </table></div>
-
-<p>If the predicate has two parts:</p>
-<ul>
-<li><b>V1 (the conjugated part)</b>: in first place.</li>
-<li><b>V2 (the part that doesn't change)</b>: at the end.</li>
-</ul>
-<p>Examples:</p>
-<ul>
-<li><b>Kann ich heute arbeiten?</b> Can I work today?</li>
-<li><b>Habe ich viel zu tun?</b> Do I have a lot to do?</li>
-</ul>
-<hr>
-<p>2. <b>Information questions (W-Fragen):</b></p>
-<p>These questions start with a question word (<i>W-Wort</i>) and call for a fuller answer.</p>
-<p>Example:</p>
-<ul>
-<li><b>Wann kommst du?</b> When are you coming?<br>Word order: <b>W-word</b> → 1st place, <b>verb</b> → 2nd place, <b>subject</b> → 3rd place.</li>
-</ul>
-<div class="guide-table" tabindex="0" role="region" aria-label="Table"><table> <tr> <td> <b>W-word</b> </td> <td> <b>Predicate</b> </td> <td> <b>Subject</b> </td> <td> <b>The rest</b> </td> </tr> <tr> <td> Wann </td> <td> gehst </td> <td> du </td> <td> ? </td> </tr> <tr> <td> Warum </td> <td> ist </td> <td> dieser Tisch </td> <td> schön? </td> </tr> </table></div>
-
-<p>If the predicate has two parts:</p>
-<ul>
-<li>W-word → V1 → subject → V2 at the end.<br>Example: <b>Wie kann ich heute arbeiten?</b></li>
-</ul>
-<hr>
-<p>3. <b>Alternative questions:</b></p>
-<p>Questions with the conjunction <b>oder</b> (“or”). They clarify things and offer options to choose from.</p>
-<p>Examples:</p>
-<ul>
-<li><b>Gehst du spazieren oder gehst du nicht?</b> Are you going for a walk or not?</li>
-<li><b>Das ist ein Tisch, oder?</b> That's a table, right?</li>
-</ul>
-<p><b>Oder</b> can stand:</p>
-<ul>
-<li>In the middle of a question, joining two parts.</li>
-<li>At the end of a statement, as a tag: “right?”</li>
-</ul>
-<p>The word order doesn't change.</p>
-<hr>
-<p>4. <b>Combined questions:</b></p>
-<p>These are questions that combine several structures.</p>
-<p>Example:</p>
-<ul>
-<li><b>Könnten Sie bitte sagen, wie spät es ist?</b><br>(Could you please tell me what time it is?)</li>
-</ul>
-<p>Word order:</p>
-<ol>
-<li>The first part is a yes/no question.</li>
-<li>The second part is an indirect question (verb at the end).</li>
-</ol>
-<hr>
-<h3><b>Key points</b></h3>
-<ul>
-<li>With a W-word, the order is: W-word → verb → subject → the rest.</li>
-<li>Without a W-word, the order is: verb → subject → the rest.</li>
-<li><b>Oder</b> adds a clarification but doesn't affect the word order.</li>
-<li>The negation (<i>nicht</i>) stays where it is, whatever the type of question.</li>
-</ul>
-<hr>
-<p><b>Want to ask questions in German without getting mixed up?</b></p>
-<p>Sign up for a course at Deutsch Online, where you'll learn to handle the grammar and speak with confidence. Classes are taught by native speakers and certified teachers. Spots are limited, so start learning today!</p>
-<h3>Video</h3>
-<div class="guide-media"><a href="https://youtu.be/gGU4_K7PKCI?si=0Djcc4dwTm49gRaO" target="_blank" rel="noopener noreferrer">Watch the video on YouTube (in Russian)</a></div>
-
-<h3>Exercise: build questions in German</h3>
-<p>Turn the statements into different types of questions: <b>Ja/Nein-Fragen, W-Fragen, alternative questions</b>.</p>
-<ol>
-<li>Du gehst morgen ins Kino. (Ja/Nein-Frage)</li>
-<li>Er arbeitet am Samstag im Büro. (W-Frage: Wann)</li>
-<li>Sie trinkt Kaffee oder Tee. (Alternativfrage)</li>
-<li>Du kannst mir heute helfen. (Ja/Nein-Frage with a modal verb)</li>
-<li>Wir fahren nächste Woche nach Berlin. (W-Frage: Wohin)</li>
-</ol>
-<hr>
-<h3>
-Answers with explanations 
-</h3><details><summary>Show answers</summary>
-
-<ol>
-<li><b>Gehst du morgen ins Kino?</b><ul>
-<li><i>Explanation:</i> Ja/Nein-Frage → the verb <b>gehst</b> comes first → the subject <b>du</b> second → then the rest of the sentence.</li>
-</ul>
-</li>
-<li><b>Wann arbeitet er im Büro?</b><ul>
-<li><i>Explanation:</i> W-Frage → the W-word <b>Wann</b> comes first → the verb <b>arbeitet</b> second → the subject <b>er</b> third → then the rest of the sentence. Am Samstag is the answer, so the question leaves it out.</li>
-</ul>
-</li>
-<li><b>Trinkt sie Kaffee oder Tee?</b><ul>
-<li><i>Explanation:</i> Alternative question → the verb <b>trinkt</b> comes first → the subject <b>sie</b> second → then the options joined by <b>oder</b>.</li>
-</ul>
-</li>
-<li><b>Kannst du mir heute helfen?</b><ul>
-<li><i>Explanation:</i> Ja/Nein-Frage with a modal verb → the modal verb <b>kannst</b> comes first → the subject <b>du</b> second → the infinitive <b>helfen</b> at the end.</li>
-</ul>
-</li>
-<li><b>Wohin fahren wir nächste Woche?</b><ul>
-<li><i>Explanation:</i> W-Frage → the W-word <b>Wohin</b> comes first → the verb <b>fahren</b> second → the subject <b>wir</b> third → then the rest of the sentence.</li>
-</ul>
-</li>
-</ol>
-</details>17:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[["$","$L1b",null,{"id":"g-022","guide":{"title":"Как задавать вопросы","kind":"grammar","level":"A1","html":"$1c","materials":[],"meta":"Недели 5–6","en":{"title":"How to ask questions","html":"$1d"}},"next":{"title":"Вопросы Ja/Nein","href":"/guide/view/g-023"}}],["$L1e","$L1f","$L20"],"$L21"]}],"p":"$@22","v":null,"s":"$f"}}]]
-15:[["children",{"s":{"n":"id","t":"d","k":"g-022","s":[]},"h":96,"d":{"r":["$","$1","c",{"children":[null,["$","$L8",null,{"parallelRouterKey":"children","template":["$","$Lb",null,{}]}]]}],"p":"$@16","v":"$12","s":"$f"},"c":"$Q17"}]]
-13:[["children",{"s":"view","h":96,"d":{"r":["$","$1","c",{"children":[null,["$","$L8",null,{"parallelRouterKey":"children","template":["$","$Lb",null,{}]}]]}],"p":"$@14","v":"$12","s":"$f"},"c":"$Q15"}]]
-10:[["children",{"s":"guide","h":96,"d":{"r":["$","$1","c",{"children":[null,["$","$L8",null,{"parallelRouterKey":"children","template":["$","$Lb",null,{}]}]]}],"p":"$@11","v":"$12","s":"$f"},"c":"$Q13"}]]
-0:{"t":{"t":{"s":"","h":80,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/stellas-demo/_next/static/chunks/1-g1bichyt2uf.css","precedence":"next"}],["$","link","1",{"rel":"stylesheet","href":"/stellas-demo/_next/static/chunks/1qijfe8r30mhs.css","precedence":"next"}],["$","script","script-0",{"src":"/stellas-demo/_next/static/chunks/009buemm985f7.js","async":true}],["$","script","script-1",{"src":"/stellas-demo/_next/static/chunks/1wogn5k0n_chw.js","async":true}],["$","script","script-2",{"src":"/stellas-demo/_next/static/chunks/3bho5og-je0rk.js","async":true}],["$","script","script-3",{"src":"/stellas-demo/_next/static/chunks/0kupinq3zyggs.js","async":true}]],["$","html",null,{"lang":"ru","data-brand":"stellas","children":["$","body",null,{"children":[["$","$L6",null,{}],["$","$L7",null,{"children":["$","$L8",null,{"parallelRouterKey":"children","error":"$a","errorStyles":[],"errorScripts":[["$","script","script-0",{"src":"/stellas-demo/_next/static/chunks/3zs1iga1tih_5.js","async":true}]],"template":["$","$Lb",null,{}],"notFound":[["$","div",null,{"className":"relative flex min-h-dvh flex-col items-center justify-center gap-16 px-16 py-24","children":[["$","div",null,{"aria-hidden":true,"className":"fixed inset-0 -z-10 bg-(image:--gradient-app)"}],["$","main",null,{"className":"flex w-full max-w-(--grid-narrow) flex-col gap-16","children":[["$","div",null,{"className":"flex flex-wrap items-center justify-between gap-12","children":[["$","span",null,{"className":"flex items-center gap-12","children":[["$","span",null,{"aria-hidden":true,"className":"flex size-[30px] shrink-0 items-center justify-center rounded-sm bg-accent text-small-strong text-on-accent","children":"S"}],["$","span",null,{"className":"text-body-strong","children":"Stellas"}]]}],null]}],["$","section",null,{"className":"flex min-w-0 flex-col gap-12 rounded-lg p-20 md:p-24 bg-surface shadow-[inset_0_0_0_1px_var(--border-card)]","children":[["$","div",null,{"className":"flex flex-col gap-8","children":["$undefined",["$","h1",null,{"className":"text-h1","children":"Такой страницы нет"}],false,["$","p",null,{"className":"card-description text-body text-secondary","children":"Возможно, ссылка устарела."}]]}],["$","$Lc",null,{"href":"/plan","className":"inline-flex h-[46px] items-center justify-center gap-8 rounded-button text-center text-body-strong transition-[color,background-color,scale] active:scale-[0.97] btn-primary bg-accent px-20 text-on-accent hover:bg-accent-hover w-full","children":["$undefined","К плану"]}]]}]]}]]}],[]]}]}],["$","$Ld",null,{}]]}]}]]}],"p":"$@e","v":null,"s":"$f"},"c":"$Q10"},"h":{"r":["$","$1","h",{"children":[null,["$","$L24",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1, viewport-fit=cover"}]]}],["$","$L26",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$27",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Как задавать вопросы, A1 · Stellas"}],["$","meta","1",{"name":"description","content":"Как задавать вопросы: разбор темы уровня A1 с примерами и проверкой. Немецкий для русскоязычных."}],["$","meta","2",{"name":"robots","content":"noindex, nofollow"}],["$","link","3",{"rel":"canonical","href":"https://stellasdeutsch-dev.github.io/stellas-demo/guide/view/g-022/"}],["$","meta","4",{"property":"og:title","content":"Как задавать вопросы, A1 · Stellas"}],["$","meta","5",{"property":"og:description","content":"Как задавать вопросы: разбор темы уровня A1 с примерами и проверкой. Немецкий для русскоязычных."}],["$","meta","6",{"property":"og:url","content":"https://stellasdeutsch-dev.github.io/stellas-demo/guide/view/g-022/"}],["$","meta","7",{"property":"og:image","content":"https://stellasdeutsch-dev.github.io/stellas-demo/og.png"}],["$","meta","8",{"property":"og:image:width","content":"1200"}],["$","meta","9",{"property":"og:image:height","content":"630"}],["$","meta","10",{"property":"og:image:alt","content":"Stellas"}],["$","meta","11",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","12",{"name":"twitter:title","content":"Как задавать вопросы, A1 · Stellas"}],["$","meta","13",{"name":"twitter:description","content":"Как задавать вопросы: разбор темы уровня A1 с примерами и проверкой. Немецкий для русскоязычных."}],"$L28","$L29","$L2a","$L2b","$L2c","$L2d","$L2e"]}]}],null]}],null]}],"p":"$@2f","v":null,"s":"$f"}},"a":"$@30","u":"$@31","b":"Y1rfTOqDI5VDSEKsdzLRI"}
-32:I[26441,["$2","$3","$4","$5"],"OutletBoundary"]
-34:I[5634,["$2","$3","$4","$5"],"IconMark"]
-1e:["$","script","script-0",{"src":"/stellas-demo/_next/static/chunks/3le6brafj52v6.js","async":true}]
-1f:["$","script","script-1",{"src":"/stellas-demo/_next/static/chunks/0fw9jbqk9x4lr.js","async":true}]
-20:["$","script","script-2",{"src":"/stellas-demo/_next/static/chunks/2_-62zhylf8_r.js","async":true}]
-21:["$","$L32",null,{"children":["$","$27",null,{"name":"Next.MetadataOutlet","children":"$@33"}]}]
-28:["$","meta","14",{"name":"twitter:image","content":"https://stellasdeutsch-dev.github.io/stellas-demo/og.png"}]
-29:["$","meta","15",{"name":"twitter:image:alt","content":"Stellas"}]
-2a:["$","meta","16",{"name":"twitter:image:width","content":"1200"}]
-2b:["$","meta","17",{"name":"twitter:image:height","content":"630"}]
-2c:["$","link","18",{"rel":"icon","href":"/stellas-demo/icon.svg"}]
-2d:["$","link","19",{"rel":"apple-touch-icon","href":"/stellas-demo/apple-touch-icon.png"}]
-2e:["$","$L34","20",{}]
-f:300
-33:null
-31:true
-f:C
-30:0
-16:"$undefined"
-14:"$undefined"
-11:"$undefined"
-e:"$undefined"
-2f:"$undefined"
+</details>18:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[["$","$L1c",null,{"id":"g-022","guide":{"title":"Как задавать вопросы","kind":"grammar","level":"A1","html":"$1d","materials":[],"meta":"Недели 5–6"},"next":{"title":"Вопросы Ja/Nein","href":"/guide/view/g-023"}}],["$L1e","$L1f","$L20"],"$L21"]}],"p":"$@22","v":null,"s":"$10"}}]]
+16:[["children",{"s":{"n":"id","t":"d","k":"g-022","s":[]},"h":96,"d":{"r":["$","$1","c",{"children":[null,["$","$L8",null,{"parallelRouterKey":"children","template":["$","$Lb",null,{}]}]]}],"p":"$@17","v":"$13","s":"$10"},"c":"$Q18"}]]
+14:[["children",{"s":"view","h":96,"d":{"r":["$","$1","c",{"children":[null,["$","$L8",null,{"parallelRouterKey":"children","template":["$","$Lb",null,{}]}]]}],"p":"$@15","v":"$13","s":"$10"},"c":"$Q16"}]]
+11:[["children",{"s":"guide","h":96,"d":{"r":["$","$1","c",{"children":[null,["$","$L8",null,{"parallelRouterKey":"children","template":["$","$Lb",null,{}]}]]}],"p":"$@12","v":"$13","s":"$10"},"c":"$Q14"}]]
+0:{"t":{"t":{"s":"","h":80,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/stellas-demo/_next/static/chunks/1-g1bichyt2uf.css","precedence":"next"}],["$","link","1",{"rel":"stylesheet","href":"/stellas-demo/_next/static/chunks/03acn5kbx3blz.css","precedence":"next"}],["$","script","script-0",{"src":"/stellas-demo/_next/static/chunks/1g8jaq9wa7wue.js","async":true}],["$","script","script-1",{"src":"/stellas-demo/_next/static/chunks/27njq8u5spadv.js","async":true}],["$","script","script-2",{"src":"/stellas-demo/_next/static/chunks/35r1xkpwdrz8i.js","async":true}],["$","script","script-3",{"src":"/stellas-demo/_next/static/chunks/1x7_trhj2fodn.js","async":true}]],["$","html",null,{"lang":"ru","data-brand":"stellas","children":["$","body",null,{"children":[["$","$L6",null,{}],["$","$L7",null,{"children":["$","$L8",null,{"parallelRouterKey":"children","error":"$a","errorStyles":[],"errorScripts":[["$","script","script-0",{"src":"/stellas-demo/_next/static/chunks/3zs1iga1tih_5.js","async":true}]],"template":["$","$Lb",null,{}],"notFound":[["$","div",null,{"className":"relative flex min-h-dvh flex-col items-center justify-center gap-16 px-16 py-24","children":[["$","div",null,{"aria-hidden":true,"className":"fixed inset-0 -z-10 bg-(image:--gradient-app)"}],["$","main",null,{"className":"flex w-full max-w-(--grid-narrow) flex-col gap-16","children":[["$","div",null,{"className":"flex flex-wrap items-center justify-between gap-12","children":[["$","span",null,{"className":"flex items-center gap-12","children":[["$","span",null,{"aria-hidden":true,"className":"flex size-[30px] shrink-0 items-center justify-center rounded-sm bg-accent text-small-strong text-on-accent","children":"S"}],["$","span",null,{"className":"text-body-strong","children":"Stellas"}]]}],null,["$","$Lc",null,{}]]}],["$","section",null,{"className":"flex min-w-0 flex-col gap-12 rounded-lg p-20 md:p-24 bg-surface shadow-[inset_0_0_0_1px_var(--border-card)]","children":[["$","div",null,{"className":"flex flex-col gap-8","children":["$undefined",["$","h1",null,{"className":"text-h1","children":"Такой страницы нет"}],false,["$","p",null,{"className":"card-description text-body text-secondary","children":"Возможно, ссылка устарела."}]]}],["$","$Ld",null,{"href":"/plan","className":"inline-flex h-[46px] items-center justify-center gap-8 rounded-button text-center text-body-strong transition-[color,background-color,scale] active:scale-[0.97] btn-primary bg-accent px-20 text-on-accent hover:bg-accent-hover w-full","children":["$undefined","К плану"]}]]}]]}]]}],[]]}]}],["$","$Le",null,{}]]}]}]]}],"p":"$@f","v":null,"s":"$10"},"c":"$Q11"},"h":{"r":["$","$1","h",{"children":[null,["$","$L24",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1, viewport-fit=cover"}]]}],["$","$L26",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$27",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Как задавать вопросы, A1 · Stellas"}],["$","meta","1",{"name":"description","content":"Как задавать вопросы: разбор темы уровня A1 с примерами и проверкой. Немецкий для русскоязычных."}],["$","meta","2",{"name":"robots","content":"noindex, nofollow"}],["$","link","3",{"rel":"canonical","href":"https://stellasdeutsch-dev.github.io/stellas-demo/guide/view/g-022/"}],["$","link","4",{"rel":"alternate","hrefLang":"ru","href":"https://stellasdeutsch-dev.github.io/stellas-demo/guide/view/g-022/"}],["$","link","5",{"rel":"alternate","hrefLang":"en","href":"https://stellasdeutsch-dev.github.io/stellas-demo/en/guide/view/g-022/"}],["$","meta","6",{"property":"og:title","content":"Как задавать вопросы, A1 · Stellas"}],["$","meta","7",{"property":"og:description","content":"Как задавать вопросы: разбор темы уровня A1 с примерами и проверкой. Немецкий для русскоязычных."}],["$","meta","8",{"property":"og:url","content":"https://stellasdeutsch-dev.github.io/stellas-demo/guide/view/g-022/"}],["$","meta","9",{"property":"og:image","content":"https://stellasdeutsch-dev.github.io/stellas-demo/og.png"}],["$","meta","10",{"property":"og:image:width","content":"1200"}],["$","meta","11",{"property":"og:image:height","content":"630"}],["$","meta","12",{"property":"og:image:alt","content":"Stellas"}],["$","meta","13",{"name":"twitter:card","content":"summary_large_image"}],"$L28","$L29","$L2a","$L2b","$L2c","$L2d","$L2e","$L2f","$L30"]}]}],null]}],null]}],"p":"$@31","v":null,"s":"$10"}},"a":"$@32","u":"$@33","b":"8p57OcIkbXGe4EULoAElq"}
+34:I[26441,["$2","$3","$4","$5"],"OutletBoundary"]
+36:I[5634,["$2","$3","$4","$5"],"IconMark"]
+1e:["$","script","script-0",{"src":"/stellas-demo/_next/static/chunks/0ze9xb2t81h2h.js","async":true}]
+1f:["$","script","script-1",{"src":"/stellas-demo/_next/static/chunks/3umu__pzp3e0y.js","async":true}]
+20:["$","script","script-2",{"src":"/stellas-demo/_next/static/chunks/2zx9it8hm3949.js","async":true}]
+21:["$","$L34",null,{"children":["$","$27",null,{"name":"Next.MetadataOutlet","children":"$@35"}]}]
+28:["$","meta","14",{"name":"twitter:title","content":"Как задавать вопросы, A1 · Stellas"}]
+29:["$","meta","15",{"name":"twitter:description","content":"Как задавать вопросы: разбор темы уровня A1 с примерами и проверкой. Немецкий для русскоязычных."}]
+2a:["$","meta","16",{"name":"twitter:image","content":"https://stellasdeutsch-dev.github.io/stellas-demo/og.png"}]
+2b:["$","meta","17",{"name":"twitter:image:alt","content":"Stellas"}]
+2c:["$","meta","18",{"name":"twitter:image:width","content":"1200"}]
+2d:["$","meta","19",{"name":"twitter:image:height","content":"630"}]
+2e:["$","link","20",{"rel":"icon","href":"/stellas-demo/icon.svg"}]
+2f:["$","link","21",{"rel":"apple-touch-icon","href":"/stellas-demo/apple-touch-icon.png"}]
+30:["$","$L36","22",{}]
+10:300
+35:null
+33:true
+10:C
+32:0
+17:"$undefined"
+15:"$undefined"
+12:"$undefined"
+f:"$undefined"
+31:"$undefined"
 22:"$undefined"

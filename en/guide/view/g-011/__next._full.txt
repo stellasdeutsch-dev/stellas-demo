@@ -1,0 +1,166 @@
+1:"$Sreact.fragment"
+2:"/stellas-demo/en/_next/static/chunks/092e1s40qh5wb.js"
+3:"/stellas-demo/en/_next/static/chunks/0qyrt3k3lc37q.js"
+4:"/stellas-demo/en/_next/static/chunks/0nt-bliao0qqa.js"
+5:"/stellas-demo/en/_next/static/chunks/42z1qy6sgwff-.js"
+6:I[32818,["$2","$3","$4","$5"],"TimeTracker"]
+7:I[47168,["$2","$3","$4","$5"],"LiveProvider"]
+8:I[77511,["$2","$3","$4","$5"],"default"]
+9:"/stellas-demo/en/_next/static/chunks/3zs1iga1tih_5.js"
+a:I[58298,["$2","$3","$4","$5","$9"],"default"]
+b:I[82787,["$2","$3","$4","$5"],"default"]
+c:I[68546,["$2","$3","$4","$5"],"LanguageSwitch"]
+d:I[64482,["$2","$3","$4","$5"],""]
+e:I[45844,["$2","$3","$4","$5"],"SiteSearch"]
+15:I[26441,["$2","$3","$4","$5"],"OutletBoundary"]
+16:"$Sreact.suspense"
+18:"ViewportBoundary"
+19:I[26441,["$2","$3","$4","$5"],"$18"]
+1b:"MetadataBoundary"
+1c:I[26441,["$2","$3","$4","$5"],"$1b"]
+1e:"/stellas-demo/en/_next/static/chunks/2jng3-8iq9ftp.js"
+1f:I[63491,["$2","$3","$4","$5","$1e"],"default"]
+:HL["/stellas-demo/en/_next/static/chunks/1-g1bichyt2uf.css","style"]
+:HL["/stellas-demo/en/_next/static/chunks/03acn5kbx3blz.css","style"]
+:HC["/",""]
+10:X
+13:[["children",{"s":"__PAGE__","h":512,"d":{"r":["$","$1","c",{"children":["$L14",[["$","script","script-0",{"src":"/stellas-demo/en/_next/static/chunks/0ze9xb2t81h2h.js","async":true,"nonce":"$undefined"}],["$","script","script-1",{"src":"/stellas-demo/en/_next/static/chunks/3umu__pzp3e0y.js","async":true,"nonce":"$undefined"}],["$","script","script-2",{"src":"/stellas-demo/en/_next/static/chunks/2zx9it8hm3949.js","async":true,"nonce":"$undefined"}]],["$","$L15",null,{"children":["$","$16",null,{"name":"Next.MetadataOutlet","children":"$@17"}]}]]}],"p":false,"v":null}}]]
+12:[["children",{"s":{"n":"id","t":"d","k":"g-011","s":[]},"h":512,"d":{"r":["$","$1","c",{"children":[null,["$","$L8",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$Lb",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":"$10"},"c":"$Q13"}]]
+11:[["children",{"s":"view","h":512,"d":{"r":["$","$1","c",{"children":[null,["$","$L8",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$Lb",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":"$10"},"c":"$Q12"}]]
+f:[["children",{"s":"guide","h":512,"d":{"r":["$","$1","c",{"children":[null,["$","$L8",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$Lb",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":"$10"},"c":"$Q11"}]]
+0:{"P":null,"c":["","guide","view","g-011",""],"q":"","i":false,"t":{"t":{"s":"","h":528,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/stellas-demo/en/_next/static/chunks/1-g1bichyt2uf.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","link","1",{"rel":"stylesheet","href":"/stellas-demo/en/_next/static/chunks/03acn5kbx3blz.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","script","script-0",{"src":"/stellas-demo/en/_next/static/chunks/092e1s40qh5wb.js","async":true,"nonce":"$undefined"}],["$","script","script-1",{"src":"/stellas-demo/en/_next/static/chunks/0qyrt3k3lc37q.js","async":true,"nonce":"$undefined"}],["$","script","script-2",{"src":"/stellas-demo/en/_next/static/chunks/0nt-bliao0qqa.js","async":true,"nonce":"$undefined"}],["$","script","script-3",{"src":"/stellas-demo/en/_next/static/chunks/42z1qy6sgwff-.js","async":true,"nonce":"$undefined"}]],["$","html",null,{"lang":"en","data-brand":"stellas","children":["$","body",null,{"children":[["$","$L6",null,{}],["$","$L7",null,{"children":["$","$L8",null,{"parallelRouterKey":"children","error":"$a","errorStyles":[],"errorScripts":[["$","script","script-0",{"src":"/stellas-demo/en/_next/static/chunks/3zs1iga1tih_5.js","async":true,"nonce":"$undefined"}]],"template":["$","$Lb",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[["$","div",null,{"className":"relative flex min-h-dvh flex-col items-center justify-center gap-16 px-16 py-24","children":[["$","div",null,{"aria-hidden":true,"className":"fixed inset-0 -z-10 bg-(image:--gradient-app)"}],["$","main",null,{"className":"flex w-full max-w-(--grid-narrow) flex-col gap-16","children":[["$","div",null,{"className":"flex flex-wrap items-center justify-between gap-12","children":[["$","span",null,{"className":"flex items-center gap-12","children":[["$","span",null,{"aria-hidden":true,"className":"flex size-[30px] shrink-0 items-center justify-center rounded-sm bg-accent text-small-strong text-on-accent","children":"S"}],["$","span",null,{"className":"text-body-strong","children":"Stellas"}]]}],null,["$","$Lc",null,{}]]}],["$","section",null,{"className":"flex min-w-0 flex-col gap-12 rounded-lg p-20 md:p-24 bg-surface shadow-[inset_0_0_0_1px_var(--border-card)]","children":[["$","div",null,{"className":"flex flex-col gap-8","children":["$undefined",["$","h1",null,{"className":"text-h1","children":"This page doesn't exist"}],false,["$","p",null,{"className":"card-description text-body text-secondary","children":"The link may be out of date."}]]}],["$","$Ld",null,{"href":"/plan","className":"inline-flex h-[46px] items-center justify-center gap-8 rounded-button text-center text-body-strong transition-[color,background-color,scale] active:scale-[0.97] btn-primary bg-accent px-20 text-on-accent hover:bg-accent-hover w-full","children":["$undefined","Go to plan"]}]]}]]}]]}],[]],"forbidden":"$undefined","unauthorized":"$undefined"}]}],["$","$Le",null,{}]]}]}]]}],"p":false,"v":null},"c":"$Qf"},"h":{"r":["$","$1","h",{"children":[null,["$","$L19",null,{"children":"$L1a"}],["$","$L1c",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$16",null,{"name":"Next.Metadata","children":"$L1d"}]}],null]}],null]}],"p":false,"v":null}},"m":"$undefined","G":["$1f",[["$","link","0",{"rel":"stylesheet","href":"/stellas-demo/en/_next/static/chunks/1-g1bichyt2uf.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","link","1",{"rel":"stylesheet","href":"/stellas-demo/en/_next/static/chunks/03acn5kbx3blz.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]]],"S":true,"r":"$undefined","s":"$undefined","a":"$undefined","l":"$undefined","p":"$undefined","d":"$undefined","b":"wVJhSi5Di4kosqU4i5sw4"}
+20:"/stellas-demo/en/_next/static/chunks/0ze9xb2t81h2h.js"
+21:"/stellas-demo/en/_next/static/chunks/3umu__pzp3e0y.js"
+22:"/stellas-demo/en/_next/static/chunks/2zx9it8hm3949.js"
+23:I[343,["$2","$3","$4","$5","$20","$21","$22"],"GuideView"]
+10:C
+24:T1812,<div class="guide-media"><a href="https://gemini.google.com/share/4995f1990408" target="_blank" rel="noopener noreferrer">Walkthrough in a Gemini chat (in Russian)</a></div>
+
+<p>If German <b>der</b>, <b>die</b>, <b>das</b>, <b>den</b>, <b>dem</b>, <b>des</b> look like spells from Harry Potter to you, you're not alone. Don't panic: here's a simple guide that puts everything in its place.</p>
+<p><b>Why do articles matter?</b></p>
+<p>In German, the article shows:</p>
+<ul>
+<li>The gender of the noun.</li>
+<li>The number (singular or plural).</li>
+<li>The case.</li>
+</ul>
+<p>Without articles you get something like “I see dog in garden.” Sounds odd, right?</p>
+<hr>
+<h2><b>A little theory: 4 types of articles</b></h2>
+<ol>
+<li><b>Definite</b> (der, die, das). Used when the thing is known or comes up again.</li>
+<li><b>Indefinite</b> (ein, eine). Works when you mention something for the first time.</li>
+<li><b>Negative</b> (kein, keine). For negating nouns.</li>
+<li><b>Zero article</b>. When you just don't need one (when you're addressing someone, for example).</li>
+</ol>
+<hr>
+<h3><b>The definite article: when to use it?</b></h3>
+<h3>1. Second mention.</h3>
+<p><i>Ich sehe einen Hund. Der Hund ist groß.</i></p>
+<h3>(I see a dog. The dog is big.)</h3>
+<p>2. With masculine, feminine and plural country names.</p>
+<p><i>Die Schweiz ist wunderschön.</i></p>
+<p>(Switzerland is beautiful.)</p>
+<h3>3. With relative clauses:</h3>
+<p><i>Das Buch, das ich gestern gelesen habe, war interessant.</i></p>
+<p>(The book I read yesterday was interesting.)</p>
+<h3>4. With ordinal numbers.</h3>
+<p><i>Der erste Platz geht an dich!</i></p>
+<p>(First place goes to you!)</p>
+<h3>5. With dates:</h3>
+<p><i>Der 3. Oktober ist ein Feiertag.</i></p>
+<p>(October 3 is a public holiday.)</p>
+<hr>
+<h3><b>Article table by case</b></h3>
+<div class="guide-table" tabindex="0" role="region" aria-label="Table"><table> <tr> <td> <b>Gender</b> </td> <td> <b>Nominativ</b> </td> <td> <b>Akkusativ</b> </td> <td> <b>Dativ</b> </td> <td> <b>Genitiv</b> </td> </tr> <tr> <td> Masculine (<b>m</b>) </td> <td> der </td> <td> den </td> <td> dem </td> <td> des </td> </tr> <tr> <td> Neuter (<b>n</b>) </td> <td> das </td> <td> das </td> <td> dem </td> <td> des </td> </tr> <tr> <td> Feminine (<b>f</b>) </td> <td> die </td> <td> die </td> <td> der </td> <td> der </td> </tr> <tr> <td> Plural (<b>pl</b>) </td> <td> die </td> <td> die </td> <td> den </td> <td> der </td> </tr> </table></div>
+
+<hr>
+<h3><b>Case by case</b></h3>
+<h3><b>1. Nominativ (Who? What?)</b></h3>
+<p>Used for the subject. It's simple:</p>
+<ul>
+<li><b>der</b> (masculine), <b>das</b> (neuter), <b>die</b> (feminine and plural).</li>
+</ul>
+<p>Example:</p>
+<p><i>Der Hund spielt.</i></p>
+<p>(The dog is playing.)</p>
+<h3><b>2. Akkusativ (Whom? What?)</b></h3>
+<p>Same as Nominativ, except for the masculine: it changes to <b>den</b>.</p>
+<p>Example:</p>
+<p><i>Ich sehe den Hund.</i></p>
+<p>(I see the dog.)</p>
+<h3><b>3. Dativ (To whom? To what?)</b></h3>
+<p>Masculine and neuter: <b>dem</b>, feminine: <b>der</b>, plural: <b>den</b> (and the noun adds the ending -n).</p>
+<p>Example:</p>
+<p><i>Ich helfe dem Hund.</i></p>
+<p>(I'm helping the dog.)</p>
+<p><i>Ich spreche mit den Kindern.</i></p>
+<p>(I'm talking to the children.)</p>
+<h3><b>4. Genitiv (Whose? Of what?)</b></h3>
+<p>Masculine and neuter take des, and the noun adds the ending <b>-es</b> or -s. Feminine and plural take <b>der</b>.</p>
+<p>Example:</p>
+<p><i>Das Spiel des Hundes ist lustig.</i></p>
+<p>(The dog's game is funny.)</p>
+<hr>
+<h3><b>Life hacks for remembering</b></h3>
+<p>1. <b>The magic der triangle</b></p>
+<p>If you're lost, just picture a triangle: <b>der</b> shows up in every case except Akkusativ.</p>
+<p>2. <b>Focus on the masculine</b></p>
+<p>It's the only one that changes in Akkusativ (<b>der → den</b>).</p>
+<p>3. <b>Dativ plural</b></p>
+<p>Don't forget <b>den</b> and the ending <b>-n</b> on the noun:</p>
+<p><i>Ich gebe den Kindern ein Geschenk.</i></p>
+<p>(I'm giving the children a present.)</p>
+<hr>
+<h2>Video</h2>
+<div class="guide-media"><a href="https://www.youtube.com/watch?v=RvnE4s6eJFY" target="_blank" rel="noopener noreferrer">Watch the video on YouTube (in Russian)</a></div>
+
+<h2>Exercises (both sites are in Russian)</h2>
+<div class="guide-media"><a href="https://www.de-online.ru/index/igra_quot_der_die_das_quot/0-781" target="_blank" rel="noopener noreferrer">de-online.ru</a></div>
+
+<div class="guide-media"><a href="https://a1c2deutschonline.com/uprazhnenya-po-nemeckomu/vyberite-pravilnyy-artikl-der-die-das" target="_blank" rel="noopener noreferrer">a1c2deutschonline.com</a></div>
+
+<h3>Exercise: choose the right definite article</h3>
+<ol>
+<li>___ Mann liest ein Buch.</li>
+<li>Ich sehe ___ Hund im Garten.</li>
+<li>Wir helfen ___ Frau mit den Einkäufen.</li>
+<li>Das ist das Spiel ___ Kindes.</li>
+<li>___ Kinder spielen draußen.</li>
+<li>Ich gebe ___ Lehrer das Buch.</li>
+<li>Heute ist ___ 3. Oktober.</li>
+<li>Ich kenne ___ Stadt gut.</li>
+</ol>
+<hr>
+<h3>Answers and explanations</h3><details><summary>Show answers</summary>
+<ol>
+<li><b>Der Mann</b>: masculine, subject (Nominativ).<p>
+<i>Explanation:</i> Subject in Nominativ, masculine → der.
+</p></li>
+<li><b>den Hund</b>: masculine, Akkusativ (whom/what).<p>
+<i>Explanation:</i> Direct object, the masculine changes to den.
+</p></li>
+<li><b>der Frau</b>: feminine, Dativ (to whom).<p>
+<i>Explanation:</i> helfen takes Dativ, and in Dativ the feminine is der.
+</p></li>
+<li><b>des Kindes</b>: neuter, Genitiv (whose).<p>
+<i>Explanation:</i> Masculine and neuter in Genitiv → des + the ending -es.
+</p></li>
+<li><b>Die Kinder</b>: plural, Nominativ.<p>
+<i>Explanation:</i> Plural subject → die.
+</p></li>
+<li><b>dem Lehrer</b>: masculine, Dativ (to whom).<p>
+<i>Explanation:</i> Dativ for masculine and neuter → dem.
+</p></li>
+<li><b>der 3. Oktober</b>: masculine, Nominativ.<p>
+<i>Explanation:</i> Dates with an ordinal number are masculine → der.
+</p></li>
+<li><b>die Stadt</b>: feminine, Akkusativ (whom/what).<p>
+<i>Explanation:</i> Direct object. The feminine doesn't change in Akkusativ → die.
+</p></li>
+</ol>
+</details>14:["$","$L23",null,{"id":"g-011","guide":{"title":"Definite articles","kind":"grammar","level":"A1","meta":"Weeks 3–4","html":"$24","materials":[]},"next":{"title":"The indefinite article","href":"/guide/view/g-012"}}]
+1a:[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1, viewport-fit=cover"}]]
+25:I[5634,["$2","$3","$4","$5"],"IconMark"]
+17:null
+1d:[["$","title","0",{"children":"Definite articles, A1 · Stellas"}],["$","meta","1",{"name":"description","content":"Definite articles: a level A1 topic explained with examples and a quiz. German for English speakers."}],["$","meta","2",{"name":"robots","content":"noindex, nofollow"}],["$","link","3",{"rel":"canonical","href":"https://stellasdeutsch-dev.github.io/stellas-demo/en/guide/view/g-011/"}],["$","link","4",{"rel":"alternate","hrefLang":"ru","href":"https://stellasdeutsch-dev.github.io/stellas-demo/guide/view/g-011/"}],["$","link","5",{"rel":"alternate","hrefLang":"en","href":"https://stellasdeutsch-dev.github.io/stellas-demo/en/guide/view/g-011/"}],["$","meta","6",{"property":"og:title","content":"Definite articles, A1 · Stellas"}],["$","meta","7",{"property":"og:description","content":"Definite articles: a level A1 topic explained with examples and a quiz. German for English speakers."}],["$","meta","8",{"property":"og:url","content":"https://stellasdeutsch-dev.github.io/stellas-demo/en/guide/view/g-011/"}],["$","meta","9",{"property":"og:image","content":"https://stellasdeutsch-dev.github.io/stellas-demo/en/og.png"}],["$","meta","10",{"property":"og:image:width","content":"1200"}],["$","meta","11",{"property":"og:image:height","content":"630"}],["$","meta","12",{"property":"og:image:alt","content":"Stellas"}],["$","meta","13",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","14",{"name":"twitter:title","content":"Definite articles, A1 · Stellas"}],["$","meta","15",{"name":"twitter:description","content":"Definite articles: a level A1 topic explained with examples and a quiz. German for English speakers."}],["$","meta","16",{"name":"twitter:image","content":"https://stellasdeutsch-dev.github.io/stellas-demo/en/og.png"}],["$","meta","17",{"name":"twitter:image:alt","content":"Stellas"}],["$","meta","18",{"name":"twitter:image:width","content":"1200"}],["$","meta","19",{"name":"twitter:image:height","content":"630"}],["$","link","20",{"rel":"icon","href":"/stellas-demo/en/icon.svg"}],["$","link","21",{"rel":"apple-touch-icon","href":"/stellas-demo/en/apple-touch-icon.png"}],["$","$L25","22",{}]]

@@ -1,0 +1,185 @@
+1:"$Sreact.fragment"
+2:"/stellas-demo/en/_next/static/chunks/092e1s40qh5wb.js"
+3:"/stellas-demo/en/_next/static/chunks/0qyrt3k3lc37q.js"
+4:"/stellas-demo/en/_next/static/chunks/0nt-bliao0qqa.js"
+5:"/stellas-demo/en/_next/static/chunks/42z1qy6sgwff-.js"
+6:I[32818,["$2","$3","$4","$5"],"TimeTracker"]
+7:I[47168,["$2","$3","$4","$5"],"LiveProvider"]
+8:I[77511,["$2","$3","$4","$5"],"default"]
+9:"/stellas-demo/en/_next/static/chunks/3zs1iga1tih_5.js"
+a:I[58298,["$2","$3","$4","$5","$9"],"default"]
+b:I[82787,["$2","$3","$4","$5"],"default"]
+c:I[68546,["$2","$3","$4","$5"],"LanguageSwitch"]
+d:I[64482,["$2","$3","$4","$5"],""]
+e:I[45844,["$2","$3","$4","$5"],"SiteSearch"]
+19:"/stellas-demo/en/_next/static/chunks/0ze9xb2t81h2h.js"
+1a:"/stellas-demo/en/_next/static/chunks/3umu__pzp3e0y.js"
+1b:"/stellas-demo/en/_next/static/chunks/2zx9it8hm3949.js"
+1c:I[343,["$2","$3","$4","$5","$19","$1a","$1b"],"GuideView"]
+23:"ViewportBoundary"
+24:I[26441,["$2","$3","$4","$5"],"$23"]
+25:"MetadataBoundary"
+26:I[26441,["$2","$3","$4","$5"],"$25"]
+27:"$Sreact.suspense"
+:HL["/stellas-demo/en/_next/static/chunks/1-g1bichyt2uf.css","style"]
+:HL["/stellas-demo/en/_next/static/chunks/03acn5kbx3blz.css","style"]
+10:X
+13:X
+13:C
+1d:T2127,<div class="guide-media"><a href="https://gemini.google.com/share/3f0c688a1283" target="_blank" rel="noopener noreferrer">Walkthrough in a Gemini chat (in Russian)</a></div>
+
+<p>German conjunctions (Konjunktionen) link parts of a sentence and show the logical connection between them. They can be coordinating (they don't change the word order) or subordinating (they change it by sending the verb to the end of the subordinate clause). In this guide we'll go through the main conjunctions, how they're used and the rules for building sentences.</p>
+<hr>
+<h2><b>1. Coordinating conjunctions (they don't change the word order)</b></h2>
+<p>Coordinating conjunctions join equal parts of a sentence. After them the standard word order stays, with the predicate (the verb) in second place.</p>
+<h3><b>ADUSO, the magic acronym</b></h3>
+<p>The acronym <b>ADUSO</b> helps you remember the main coordinating conjunctions:</p>
+<ul>
+<li><b>A</b>: aber (but)</li>
+<li><b>D</b>: denn (because)</li>
+<li><b>U</b>: und (and)</li>
+<li><b>S</b>: sondern (but rather)</li>
+<li><b>O</b>: oder (or)</li>
+</ul>
+<p><b>Examples:</b></p>
+<ul>
+<li><b>Es ist dunkel, aber wir machen kein Licht an.</b> It's dark, but we're not turning on a light.</li>
+<li><b>Ich gehe nicht spazieren, denn ich bin krank.</b> I'm not going for a walk because I'm sick.</li>
+<li><b>Die Sonne scheint und die Vögel singen.</b> The sun is shining and the birds are singing.</li>
+<li><b>Nicht er, sondern sie hat dieses Auto gekauft.</b> It wasn't him but her who bought this car.</li>
+<li><b>Kommst du mit oder willst du mit deinem Vater fahren?</b> Are you coming along, or do you want to go with your father?</li>
+</ul>
+<p><b>Important:</b> After these conjunctions the word order can be standard or inverted. The main thing is that the verb is always in second place!</p>
+<hr>
+<h2><b>2. Subordinating conjunctions (they change the word order)</b></h2>
+<p>Subordinating conjunctions introduce subordinate clauses (Nebensatz) and change the word order: the predicate (the verb) moves to the end.</p>
+<h3><b>The conjunction dass (that)</b></h3>
+<p>The conjunction <b>dass</b> is used to build complex sentences with a dependent part.</p>
+<p><b>Examples:</b></p>
+<ul>
+<li><b>Ich weiß, dass er heute aus London kommt.</b> I know that he's coming from London today.</li>
+<li><b>Er meint, dass dieser Film sehr interessant ist.</b> He thinks that this movie is very interesting.</li>
+<li><b>Ich glaube, dass du mehr Wasser trinken solltest.</b> I think that you should drink more water.</li>
+</ul>
+<p><b>If the sentence has an auxiliary or modal verb, that one goes to the very end:</b></p>
+<ul>
+<li><b>Sie haben erzählt, dass sie im Juli ihre Oma besucht haben.</b> They said that they visited their grandma in July.</li>
+</ul>
+<hr>
+<h2><b>3. Conjunctions of cause and effect</b></h2>
+<h3><b>Conjunctions of cause (warum?)</b></h3>
+<div class="guide-table" tabindex="0" role="region" aria-label="Table"><table> <tr> <td> Conjunction </td> <td> Type </td> <td> What's special </td> </tr> <tr> <td> <b>weil</b> </td> <td> subordinating </td> <td> Verb at the end of the subordinate clause </td> </tr> <tr> <td> <b>da</b> </td> <td> subordinating </td> <td> Usually opens the sentence, the reason is obvious </td> </tr> <tr> <td> <b>denn</b> </td> <td> coordinating </td> <td> Verb in 2nd place </td> </tr> </table></div>
+
+<p><b>Examples:</b></p>
+<ul>
+<li><b>Ich gehe heute nicht zur Arbeit, weil ich krank bin.</b> I'm not going to work today because I'm sick.</li>
+<li><b>Da es kalt ist, mache ich das Fenster zu.</b> Since it's cold, I'm closing the window.</li>
+<li><b>Ich komme nicht, denn ich habe viel Arbeit.</b> I'm not coming because I have a lot of work.</li>
+</ul>
+<p><b>Weil and da send the verb to the end! Denn keeps the word order.</b></p>
+<hr>
+<h3><b>Conjunctions of effect (what happens next?)</b></h3>
+<div class="guide-table" tabindex="0" role="region" aria-label="Table"><table> <tr> <td> Conjunction </td> <td> Translation </td> </tr> <tr> <td> <b>deshalb</b> </td> <td> that's why </td> </tr> <tr> <td> <b>deswegen</b> </td> <td> that's why </td> </tr> <tr> <td> <b>darum</b> </td> <td> that's why </td> </tr> <tr> <td> <b>daher</b> </td> <td> that's why </td> </tr> <tr> <td> <b>also</b> </td> <td> so </td> </tr> <tr> <td> <b>folglich</b> </td> <td> consequently </td> </tr> <tr> <td> <b>somit</b> </td> <td> thus </td> </tr> <tr> <td> <b>sodass</b> </td> <td> so that (sends the verb to the end) </td> </tr> </table></div>
+
+<p><b>Examples:</b></p>
+<ul>
+<li><b>Ich bin krank, deshalb bleibe ich zu Hause.</b> I'm sick, so I'm staying home.</li>
+<li><b>Es regnet, deswegen nehme ich einen Regenschirm mit.</b> It's raining, so I'm taking an umbrella.</li>
+<li><b>Der Zug hatte Verspätung, infolgedessen kamen wir später an.</b> The train was delayed; as a result, we arrived later.</li>
+</ul>
+<p><b>Right after deshalb, deswegen, darum, daher comes the verb, in second place!</b></p>
+<hr>
+<h2><b>4. Cause or effect: what's the difference?</b></h2>
+<p>Compare the examples:</p>
+<ul>
+<li><b>Ich bleibe zu Hause, weil es regnet.</b> I'm staying home because it's raining. (<b>cause</b>)</li>
+<li><b>Es regnet, deshalb bleibe ich zu Hause.</b> It's raining, so I'm staying home. (<b>effect</b>)</li>
+</ul>
+<p><b>The rule:</b></p>
+<ul>
+<li>If the conjunction introduces the cause → use <b>weil / da</b>.</li>
+<li>If the conjunction introduces the effect → use <b>deshalb / darum / deswegen</b>.</li>
+</ul>
+<hr>
+<h2><b>5. Summary</b></h2>
+<p><b>ADUSO: conjunctions that do NOT change the word order (aber, denn, und, sondern, oder).</b><br> <b>DASS sends the verb to the end.</b><br> <b>Weil and da give a cause. So does denn, but it's the exception: it doesn't change the word order.</b><br> <b>Deshalb, deswegen, darum give an effect, and the verb comes after them in 2nd place.</b></p>
+<p>Now you can use German conjunctions with confidence!</p>
+<h3>Video</h3>
+<div class="guide-media"><a href="https://www.youtube.com/watch?v=V1JF9PH-csM" target="_blank" rel="noopener noreferrer">Watch the video on YouTube (in Russian)</a></div>
+
+<h3>Exercise: join the sentences with the right conjunctions</h3>
+<p>Choose the right conjunction (<b>ADUSO, dass, weil, da, denn, deshalb, deswegen, darum, trotzdem, damit</b>) and make one sentence.</p>
+<ol>
+<li>Ich bin müde. Ich gehe trotzdem zur Arbeit. (Concession: in spite of it)</li>
+<li>Er hat Hunger. Er kauft ein Sandwich. (Cause, verb at the end)</li>
+<li>Ich weiß. Du hast heute Geburtstag. (Subordinating conjunction)</li>
+<li>Sie trinkt Kaffee. Sie liest die Zeitung. (Coordinating conjunction)</li>
+<li>Wir bleiben zu Hause. Es regnet draußen. (Effect)</li>
+<li>Du musst lernen. Du willst die Prüfung bestehen. (Purpose)</li>
+<li>Ich kann nicht kommen. Ich habe viel Arbeit. (Cause, verb stays in second place)</li>
+</ol>
+<hr>
+<h3>Answers with explanations</h3><details><summary>Show answers</summary>
+<ol>
+<li><b>Ich bin müde, trotzdem gehe ich zur Arbeit.</b><ul>
+<li><i>Explanation:</i> The connector <b>trotzdem</b> expresses concession: it happens in spite of the first part. Inverted word order follows → the predicate is in second place.</li>
+</ul>
+</li>
+<li><b>Er kauft ein Sandwich, weil er Hunger hat.</b><ul>
+<li><i>Explanation:</i> The subordinating conjunction <b>weil</b> gives the cause → the verb goes to the end of the subordinate clause.</li>
+</ul>
+</li>
+<li><b>Ich weiß, dass du heute Geburtstag hast.</b><ul>
+<li><i>Explanation:</i> The subordinating conjunction <b>dass</b> introduces a dependent clause → the verb goes to the end.</li>
+</ul>
+</li>
+<li><b>Sie trinkt Kaffee und liest die Zeitung.</b><ul>
+<li><i>Explanation:</i> The coordinating conjunction <b>und</b> joins two equal actions → the word order doesn't change.</li>
+</ul>
+</li>
+<li><b>Es regnet, deshalb bleiben wir zu Hause.</b><ul>
+<li><i>Explanation:</i> The connector <b>deshalb</b> introduces an effect → inverted word order follows, with the predicate right after it.</li>
+</ul>
+</li>
+<li><b>Du musst lernen, damit du die Prüfung bestehst.</b><ul>
+<li><i>Explanation:</i> The subordinating conjunction <b>damit</b> expresses purpose → the verb goes to the end of the subordinate clause.</li>
+</ul>
+</li>
+<li><b>Ich kann nicht kommen, denn ich habe viel Arbeit.</b><ul>
+<li><i>Explanation:</i> The coordinating conjunction <b>denn</b> → a cause, the standard word order stays, and the verb remains in second place.</li>
+</ul>
+</li>
+</ol>
+</details>18:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[["$","$L1c",null,{"id":"g-050","guide":{"title":"Conjunctions: more of them","kind":"grammar","level":"A2","meta":"Weeks 19–21","html":"$1d","materials":[]},"next":{"title":"Word order in complex sentences","href":"/guide/view/g-051"}}],["$L1e","$L1f","$L20"],"$L21"]}],"p":"$@22","v":null,"s":"$10"}}]]
+16:[["children",{"s":{"n":"id","t":"d","k":"g-050","s":[]},"h":96,"d":{"r":["$","$1","c",{"children":[null,["$","$L8",null,{"parallelRouterKey":"children","template":["$","$Lb",null,{}]}]]}],"p":"$@17","v":"$13","s":"$10"},"c":"$Q18"}]]
+14:[["children",{"s":"view","h":96,"d":{"r":["$","$1","c",{"children":[null,["$","$L8",null,{"parallelRouterKey":"children","template":["$","$Lb",null,{}]}]]}],"p":"$@15","v":"$13","s":"$10"},"c":"$Q16"}]]
+11:[["children",{"s":"guide","h":96,"d":{"r":["$","$1","c",{"children":[null,["$","$L8",null,{"parallelRouterKey":"children","template":["$","$Lb",null,{}]}]]}],"p":"$@12","v":"$13","s":"$10"},"c":"$Q14"}]]
+0:{"t":{"t":{"s":"","h":80,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/stellas-demo/en/_next/static/chunks/1-g1bichyt2uf.css","precedence":"next"}],["$","link","1",{"rel":"stylesheet","href":"/stellas-demo/en/_next/static/chunks/03acn5kbx3blz.css","precedence":"next"}],["$","script","script-0",{"src":"/stellas-demo/en/_next/static/chunks/092e1s40qh5wb.js","async":true}],["$","script","script-1",{"src":"/stellas-demo/en/_next/static/chunks/0qyrt3k3lc37q.js","async":true}],["$","script","script-2",{"src":"/stellas-demo/en/_next/static/chunks/0nt-bliao0qqa.js","async":true}],["$","script","script-3",{"src":"/stellas-demo/en/_next/static/chunks/42z1qy6sgwff-.js","async":true}]],["$","html",null,{"lang":"en","data-brand":"stellas","children":["$","body",null,{"children":[["$","$L6",null,{}],["$","$L7",null,{"children":["$","$L8",null,{"parallelRouterKey":"children","error":"$a","errorStyles":[],"errorScripts":[["$","script","script-0",{"src":"/stellas-demo/en/_next/static/chunks/3zs1iga1tih_5.js","async":true}]],"template":["$","$Lb",null,{}],"notFound":[["$","div",null,{"className":"relative flex min-h-dvh flex-col items-center justify-center gap-16 px-16 py-24","children":[["$","div",null,{"aria-hidden":true,"className":"fixed inset-0 -z-10 bg-(image:--gradient-app)"}],["$","main",null,{"className":"flex w-full max-w-(--grid-narrow) flex-col gap-16","children":[["$","div",null,{"className":"flex flex-wrap items-center justify-between gap-12","children":[["$","span",null,{"className":"flex items-center gap-12","children":[["$","span",null,{"aria-hidden":true,"className":"flex size-[30px] shrink-0 items-center justify-center rounded-sm bg-accent text-small-strong text-on-accent","children":"S"}],["$","span",null,{"className":"text-body-strong","children":"Stellas"}]]}],null,["$","$Lc",null,{}]]}],["$","section",null,{"className":"flex min-w-0 flex-col gap-12 rounded-lg p-20 md:p-24 bg-surface shadow-[inset_0_0_0_1px_var(--border-card)]","children":[["$","div",null,{"className":"flex flex-col gap-8","children":["$undefined",["$","h1",null,{"className":"text-h1","children":"This page doesn't exist"}],false,["$","p",null,{"className":"card-description text-body text-secondary","children":"The link may be out of date."}]]}],["$","$Ld",null,{"href":"/plan","className":"inline-flex h-[46px] items-center justify-center gap-8 rounded-button text-center text-body-strong transition-[color,background-color,scale] active:scale-[0.97] btn-primary bg-accent px-20 text-on-accent hover:bg-accent-hover w-full","children":["$undefined","Go to plan"]}]]}]]}]]}],[]]}]}],["$","$Le",null,{}]]}]}]]}],"p":"$@f","v":null,"s":"$10"},"c":"$Q11"},"h":{"r":["$","$1","h",{"children":[null,["$","$L24",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1, viewport-fit=cover"}]]}],["$","$L26",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$27",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Conjunctions: more of them, A2 · Stellas"}],["$","meta","1",{"name":"description","content":"Conjunctions: more of them: a level A2 topic explained with examples and a quiz. German for English speakers."}],["$","meta","2",{"name":"robots","content":"noindex, nofollow"}],["$","link","3",{"rel":"canonical","href":"https://stellasdeutsch-dev.github.io/stellas-demo/en/guide/view/g-050/"}],["$","link","4",{"rel":"alternate","hrefLang":"ru","href":"https://stellasdeutsch-dev.github.io/stellas-demo/guide/view/g-050/"}],["$","link","5",{"rel":"alternate","hrefLang":"en","href":"https://stellasdeutsch-dev.github.io/stellas-demo/en/guide/view/g-050/"}],["$","meta","6",{"property":"og:title","content":"Conjunctions: more of them, A2 · Stellas"}],["$","meta","7",{"property":"og:description","content":"Conjunctions: more of them: a level A2 topic explained with examples and a quiz. German for English speakers."}],["$","meta","8",{"property":"og:url","content":"https://stellasdeutsch-dev.github.io/stellas-demo/en/guide/view/g-050/"}],["$","meta","9",{"property":"og:image","content":"https://stellasdeutsch-dev.github.io/stellas-demo/en/og.png"}],["$","meta","10",{"property":"og:image:width","content":"1200"}],["$","meta","11",{"property":"og:image:height","content":"630"}],"$L28","$L29","$L2a","$L2b","$L2c","$L2d","$L2e","$L2f","$L30","$L31","$L32"]}]}],null]}],null]}],"p":"$@33","v":null,"s":"$10"}},"a":"$@34","u":"$@35","b":"wVJhSi5Di4kosqU4i5sw4"}
+36:I[26441,["$2","$3","$4","$5"],"OutletBoundary"]
+38:I[5634,["$2","$3","$4","$5"],"IconMark"]
+1e:["$","script","script-0",{"src":"/stellas-demo/en/_next/static/chunks/0ze9xb2t81h2h.js","async":true}]
+1f:["$","script","script-1",{"src":"/stellas-demo/en/_next/static/chunks/3umu__pzp3e0y.js","async":true}]
+20:["$","script","script-2",{"src":"/stellas-demo/en/_next/static/chunks/2zx9it8hm3949.js","async":true}]
+21:["$","$L36",null,{"children":["$","$27",null,{"name":"Next.MetadataOutlet","children":"$@37"}]}]
+28:["$","meta","12",{"property":"og:image:alt","content":"Stellas"}]
+29:["$","meta","13",{"name":"twitter:card","content":"summary_large_image"}]
+2a:["$","meta","14",{"name":"twitter:title","content":"Conjunctions: more of them, A2 · Stellas"}]
+2b:["$","meta","15",{"name":"twitter:description","content":"Conjunctions: more of them: a level A2 topic explained with examples and a quiz. German for English speakers."}]
+2c:["$","meta","16",{"name":"twitter:image","content":"https://stellasdeutsch-dev.github.io/stellas-demo/en/og.png"}]
+2d:["$","meta","17",{"name":"twitter:image:alt","content":"Stellas"}]
+2e:["$","meta","18",{"name":"twitter:image:width","content":"1200"}]
+2f:["$","meta","19",{"name":"twitter:image:height","content":"630"}]
+30:["$","link","20",{"rel":"icon","href":"/stellas-demo/en/icon.svg"}]
+31:["$","link","21",{"rel":"apple-touch-icon","href":"/stellas-demo/en/apple-touch-icon.png"}]
+32:["$","$L38","22",{}]
+10:300
+37:null
+35:true
+10:C
+34:0
+17:"$undefined"
+15:"$undefined"
+12:"$undefined"
+f:"$undefined"
+33:"$undefined"
+22:"$undefined"

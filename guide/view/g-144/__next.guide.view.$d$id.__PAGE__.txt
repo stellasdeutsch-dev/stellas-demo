@@ -1,31 +1,32 @@
 1:"$Sreact.fragment"
-2:"/stellas-demo/_next/static/chunks/009buemm985f7.js"
-3:"/stellas-demo/_next/static/chunks/1wogn5k0n_chw.js"
-4:"/stellas-demo/_next/static/chunks/3bho5og-je0rk.js"
-5:"/stellas-demo/_next/static/chunks/0kupinq3zyggs.js"
+2:"/stellas-demo/_next/static/chunks/1g8jaq9wa7wue.js"
+3:"/stellas-demo/_next/static/chunks/27njq8u5spadv.js"
+4:"/stellas-demo/_next/static/chunks/35r1xkpwdrz8i.js"
+5:"/stellas-demo/_next/static/chunks/1x7_trhj2fodn.js"
 6:I[32818,["$2","$3","$4","$5"],"TimeTracker"]
 7:I[47168,["$2","$3","$4","$5"],"LiveProvider"]
 8:I[77511,["$2","$3","$4","$5"],"default"]
 9:"/stellas-demo/_next/static/chunks/3zs1iga1tih_5.js"
 a:I[58298,["$2","$3","$4","$5","$9"],"default"]
 b:I[82787,["$2","$3","$4","$5"],"default"]
-c:I[64482,["$2","$3","$4","$5"],""]
-d:I[45844,["$2","$3","$4","$5"],"SiteSearch"]
-18:"/stellas-demo/_next/static/chunks/3le6brafj52v6.js"
-19:"/stellas-demo/_next/static/chunks/0fw9jbqk9x4lr.js"
-1a:"/stellas-demo/_next/static/chunks/2_-62zhylf8_r.js"
-1b:I[343,["$2","$3","$4","$5","$18","$19","$1a"],"GuideView"]
+c:I[68546,["$2","$3","$4","$5"],"LanguageSwitch"]
+d:I[64482,["$2","$3","$4","$5"],""]
+e:I[45844,["$2","$3","$4","$5"],"SiteSearch"]
+19:"/stellas-demo/_next/static/chunks/0ze9xb2t81h2h.js"
+1a:"/stellas-demo/_next/static/chunks/3umu__pzp3e0y.js"
+1b:"/stellas-demo/_next/static/chunks/2zx9it8hm3949.js"
+1c:I[343,["$2","$3","$4","$5","$19","$1a","$1b"],"GuideView"]
 23:"ViewportBoundary"
 24:I[26441,["$2","$3","$4","$5"],"$23"]
 25:"MetadataBoundary"
 26:I[26441,["$2","$3","$4","$5"],"$25"]
 27:"$Sreact.suspense"
 :HL["/stellas-demo/_next/static/chunks/1-g1bichyt2uf.css","style"]
-:HL["/stellas-demo/_next/static/chunks/1qijfe8r30mhs.css","style"]
-f:X
-12:X
-12:C
-1c:T1ffc,<div class="guide-media"><a href="https://gemini.google.com/share/77a2818d79b0" target="_blank" rel="noopener noreferrer">Разбор в чате Gemini</a></div>
+:HL["/stellas-demo/_next/static/chunks/03acn5kbx3blz.css","style"]
+10:X
+13:X
+13:C
+1d:T1ffc,<div class="guide-media"><a href="https://gemini.google.com/share/77a2818d79b0" target="_blank" rel="noopener noreferrer">Разбор в чате Gemini</a></div>
 
 <h2>Verbindungsadverbien - магия, которая связывает твой текст</h2>
 <blockquote>
@@ -252,259 +253,36 @@ f:X
 <li>Ich kann nicht teilnehmen. Ich habe heute <b>nämlich</b> einen Arzttermin. <i>(ведь у меня приём)</i></li>
 <li>Wir haben Kaffee getrunken. <b>Danach</b> sind wir ins Kino gegangen. <i>(после этого)</i></li>
 </ol>
-</details>1d:T1a7b,<div class="guide-media"><a href="https://gemini.google.com/share/77a2818d79b0" target="_blank" rel="noopener noreferrer">Walkthrough in a Gemini chat (in Russian)</a></div>
-
-<h2>Verbindungsadverbien: the magic that holds your text together</h2>
-<blockquote>
-
-<p>Want to write essays like a native speaker?</p>
-<p>Then stop using “and” and “but” at every turn.</p>
-<p>The real magic is in the <b>Verbindungsadverbien</b>.</p>
-</blockquote>
-
-<hr>
-<h3>What are they?</h3>
-<p><b>Verbindungsadverbien</b> are <b>linking adverbs</b>. They:</p>
-<ul>
-<li>connect sentences;</li>
-<li>show the logic between them (reason, result, contrast, addition and so on);</li>
-<li>usually take <b>first place</b> in the sentence, so the verb comes right after them in second place (they're full parts of the sentence, not conjunctions like <i>weil</i>).</li>
-</ul>
-<p><b>Example:</b></p>
-<p>Er hat viel gelernt. <b>Trotzdem</b> hat er die Prüfung nicht bestanden.</p>
-<p>→ <i>He studied a lot. Even so, he didn't pass the exam.</i></p>
-<hr>
-<h3>How does it work?</h3>
-<p>The pattern:</p>
-<blockquote>
-<p>Sentence 1. Verbindungsadverb + verb + ...</p>
-</blockquote>
-<p><b>Adverb → in 1st place → verb right after it, in 2nd</b></p>
-<hr>
-<h3>Categories and examples:</h3>
-<h3>Contrast (Kontrast)</h3>
-<div class="guide-table" tabindex="0" role="region" aria-label="Table"><table>
-<thead>
-<tr>
-<th>German</th>
-<th>Translation</th>
-</tr>
-</thead>
-<tbody><tr>
-<td><b>jedoch</b></td>
-<td>however</td>
-</tr>
-<tr>
-<td><b>trotzdem</b></td>
-<td>even so</td>
-</tr>
-<tr>
-<td><b>dennoch</b></td>
-<td>nevertheless</td>
-</tr>
-<tr>
-<td><b>allerdings</b></td>
-<td>though, mind you</td>
-</tr>
-</tbody></table></div>
-<p><b>Example:</b></p>
-<p>Ich war müde. <b>Dennoch</b> ging ich ins Fitnessstudio.</p>
-<p>→ <i>I was tired. Nevertheless, I went to the gym.</i></p>
-<hr>
-<h3>Result (Folge)</h3>
-<div class="guide-table" tabindex="0" role="region" aria-label="Table"><table>
-<thead>
-<tr>
-<th>German</th>
-<th>Translation</th>
-</tr>
-</thead>
-<tbody><tr>
-<td><b>deshalb</b></td>
-<td>therefore</td>
-</tr>
-<tr>
-<td><b>darum</b></td>
-<td>for that reason</td>
-</tr>
-<tr>
-<td><b>deswegen</b></td>
-<td>because of that</td>
-</tr>
-<tr>
-<td><b>infolgedessen</b></td>
-<td>as a result of that</td>
-</tr>
-<tr>
-<td><b>demnach</b></td>
-<td>accordingly, thus</td>
-</tr>
-</tbody></table></div>
-<p><b>Example:</b></p>
-<p>Er ist krank. <b>Deshalb</b> bleibt er zu Hause.</p>
-<p>→ <i>He's sick. Therefore he's staying home.</i></p>
-<hr>
-<h3>Adding information (Ergänzung)</h3>
-<div class="guide-table" tabindex="0" role="region" aria-label="Table"><table>
-<thead>
-<tr>
-<th>German</th>
-<th>Translation</th>
-</tr>
-</thead>
-<tbody><tr>
-<td><b>außerdem</b></td>
-<td>besides</td>
-</tr>
-<tr>
-<td><b>ferner</b></td>
-<td>furthermore</td>
-</tr>
-<tr>
-<td><b>zudem</b></td>
-<td>in addition</td>
-</tr>
-<tr>
-<td><b>überdies</b></td>
-<td>moreover</td>
-</tr>
-</tbody></table></div>
-<p><b>Example:</b></p>
-<p>Sie ist intelligent. <b>Außerdem</b> spricht sie drei Sprachen.</p>
-<p>→ <i>She's smart. Besides, she speaks three languages.</i></p>
-<hr>
-<h3>Reason (Begründung)</h3>
-<div class="guide-table" tabindex="0" role="region" aria-label="Table"><table>
-<thead>
-<tr>
-<th>German</th>
-<th>Translation</th>
-</tr>
-</thead>
-<tbody><tr>
-<td><b>nämlich</b></td>
-<td>you see (gives the reason)</td>
-</tr>
-<tr>
-<td><b>deswegen</b></td>
-<td>because of that</td>
-</tr>
-<tr>
-<td><b>daher</b></td>
-<td>therefore</td>
-</tr>
-</tbody></table></div>
-<p><b>Example:</b></p>
-<p>Ich kann nicht kommen. Ich bin <b>nämlich</b> krank.</p>
-<p>→ <i>I can't come. I'm sick, you see.</i></p>
-<hr>
-<h3>Time (Zeit)</h3>
-<div class="guide-table" tabindex="0" role="region" aria-label="Table"><table>
-<thead>
-<tr>
-<th>German</th>
-<th>Translation</th>
-</tr>
-</thead>
-<tbody><tr>
-<td><b>danach</b></td>
-<td>after that</td>
-</tr>
-<tr>
-<td><b>dann</b></td>
-<td>then</td>
-</tr>
-<tr>
-<td><b>zuvor</b></td>
-<td>before that</td>
-</tr>
-<tr>
-<td><b>anschließend</b></td>
-<td>right afterwards</td>
-</tr>
-<tr>
-<td><b>inzwischen</b></td>
-<td>meanwhile</td>
-</tr>
-</tbody></table></div>
-<p><b>Example:</b></p>
-<p>Wir haben gegessen. <b>Danach</b> sind wir spazieren gegangen.</p>
-<p>→ <i>We ate. After that we went for a walk.</i></p>
-<hr>
-<h3>Put it to use</h3>
-<p>Compare:</p>
-<p><i>Ich war krank. Ich ging zur Arbeit.</i></p>
-<p><i>Ich war krank. </i><i><b>Trotzdem</b></i><i> ging ich zur Arbeit.</i></p>
-<p>See the difference? Now it's <b>connected</b>, <b>logical</b> and <b>natural</b>.</p>
-<hr>
-<h3>Tips and tricks</h3>
-<p>Put the <b>Verbindungsadverb</b> in 1st place and the verb in 2nd (only nämlich never goes first)</p>
-<p>These adverbs work <b>as a link between two Hauptsätze</b></p>
-<p>They're common <b>in formal and written German (B2–C1 level!)</b></p>
-<hr>
-<h3>The exam formula:</h3>
-<blockquote>
-<p>[Hauptsatz]. Verbindungsadverb + Verb + ...</p>
-</blockquote>
-<p><i>Sie war sehr müde. Trotzdem machte sie die Präsentation fertig.</i></p>
-<hr>
-<h3>The top 5 Verbindungsadverbien that will save you:</h3>
-<ol>
-<li><b>trotzdem</b> when you want to say “in spite of that”</li>
-<li><b>deshalb</b>: the all-purpose “therefore”</li>
-<li><b>außerdem</b>: “and another thing...”</li>
-<li><b>nämlich</b>: “you see”, for giving the reason</li>
-<li><b>danach</b> to put a story in order</li>
-</ol>
-<h3>Video</h3>
-<div class="guide-media"><a href="https://youtu.be/v4Ob1LPmwMU?si=KeB8moIvE2c-Lxlw" target="_blank" rel="noopener noreferrer">Watch the video on YouTube</a></div>
-
-<h3>Exercise</h3>
-<p><b>Task:</b> Connect the sentences with the right <b>Verbindungsadverb</b> from the list:</p>
-<p>(<b>trotzdem, deshalb, außerdem, nämlich, danach</b>)</p>
-<p>Watch the word order: the adverb goes first and the verb right after it. Only nämlich goes in the middle, after the verb.</p>
-<ol>
-<li>Es hat den ganzen Tag geregnet. Wir gingen spazieren.</li>
-<li>Er hat fleißig gelernt. Er hat die Prüfung bestanden.</li>
-<li>Sie ist sehr sportlich. Sie kann gut schwimmen.</li>
-<li>Ich kann nicht teilnehmen. Ich habe heute einen Arzttermin.</li>
-<li>Wir haben Kaffee getrunken. Wir sind ins Kino gegangen.</li>
-</ol>
-<hr>
-<h3>Answers</h3><details><summary>Show answers</summary>
-<ol>
-<li>Es hat den ganzen Tag geregnet. <b>Trotzdem</b> gingen wir spazieren. <i>(in spite of the rain)</i></li>
-<li>Er hat fleißig gelernt. <b>Deshalb</b> hat er die Prüfung bestanden. <i>(that's why he passed)</i></li>
-<li>Sie ist sehr sportlich. <b>Außerdem</b> kann sie gut schwimmen. <i>(besides)</i></li>
-<li>Ich kann nicht teilnehmen. Ich habe heute <b>nämlich</b> einen Arzttermin. <i>(I have an appointment, you see)</i></li>
-<li>Wir haben Kaffee getrunken. <b>Danach</b> sind wir ins Kino gegangen. <i>(after that)</i></li>
-</ol>
-</details>17:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[["$","$L1b",null,{"id":"g-144","guide":{"title":"Verbindungsadverbien: соединительные наречия","kind":"grammar","level":"C1","html":"$1c","materials":[],"meta":"Недели 55–59","en":{"title":"Verbindungsadverbien: linking adverbs","html":"$1d"}},"next":{"title":"Уточняющие соединительные наречия","href":"/guide/view/g-145"}}],["$L1e","$L1f","$L20"],"$L21"]}],"p":"$@22","v":null,"s":"$f"}}]]
-15:[["children",{"s":{"n":"id","t":"d","k":"g-144","s":[]},"h":96,"d":{"r":["$","$1","c",{"children":[null,["$","$L8",null,{"parallelRouterKey":"children","template":["$","$Lb",null,{}]}]]}],"p":"$@16","v":"$12","s":"$f"},"c":"$Q17"}]]
-13:[["children",{"s":"view","h":96,"d":{"r":["$","$1","c",{"children":[null,["$","$L8",null,{"parallelRouterKey":"children","template":["$","$Lb",null,{}]}]]}],"p":"$@14","v":"$12","s":"$f"},"c":"$Q15"}]]
-10:[["children",{"s":"guide","h":96,"d":{"r":["$","$1","c",{"children":[null,["$","$L8",null,{"parallelRouterKey":"children","template":["$","$Lb",null,{}]}]]}],"p":"$@11","v":"$12","s":"$f"},"c":"$Q13"}]]
-0:{"t":{"t":{"s":"","h":80,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/stellas-demo/_next/static/chunks/1-g1bichyt2uf.css","precedence":"next"}],["$","link","1",{"rel":"stylesheet","href":"/stellas-demo/_next/static/chunks/1qijfe8r30mhs.css","precedence":"next"}],["$","script","script-0",{"src":"/stellas-demo/_next/static/chunks/009buemm985f7.js","async":true}],["$","script","script-1",{"src":"/stellas-demo/_next/static/chunks/1wogn5k0n_chw.js","async":true}],["$","script","script-2",{"src":"/stellas-demo/_next/static/chunks/3bho5og-je0rk.js","async":true}],["$","script","script-3",{"src":"/stellas-demo/_next/static/chunks/0kupinq3zyggs.js","async":true}]],["$","html",null,{"lang":"ru","data-brand":"stellas","children":["$","body",null,{"children":[["$","$L6",null,{}],["$","$L7",null,{"children":["$","$L8",null,{"parallelRouterKey":"children","error":"$a","errorStyles":[],"errorScripts":[["$","script","script-0",{"src":"/stellas-demo/_next/static/chunks/3zs1iga1tih_5.js","async":true}]],"template":["$","$Lb",null,{}],"notFound":[["$","div",null,{"className":"relative flex min-h-dvh flex-col items-center justify-center gap-16 px-16 py-24","children":[["$","div",null,{"aria-hidden":true,"className":"fixed inset-0 -z-10 bg-(image:--gradient-app)"}],["$","main",null,{"className":"flex w-full max-w-(--grid-narrow) flex-col gap-16","children":[["$","div",null,{"className":"flex flex-wrap items-center justify-between gap-12","children":[["$","span",null,{"className":"flex items-center gap-12","children":[["$","span",null,{"aria-hidden":true,"className":"flex size-[30px] shrink-0 items-center justify-center rounded-sm bg-accent text-small-strong text-on-accent","children":"S"}],["$","span",null,{"className":"text-body-strong","children":"Stellas"}]]}],null]}],["$","section",null,{"className":"flex min-w-0 flex-col gap-12 rounded-lg p-20 md:p-24 bg-surface shadow-[inset_0_0_0_1px_var(--border-card)]","children":[["$","div",null,{"className":"flex flex-col gap-8","children":["$undefined",["$","h1",null,{"className":"text-h1","children":"Такой страницы нет"}],false,["$","p",null,{"className":"card-description text-body text-secondary","children":"Возможно, ссылка устарела."}]]}],["$","$Lc",null,{"href":"/plan","className":"inline-flex h-[46px] items-center justify-center gap-8 rounded-button text-center text-body-strong transition-[color,background-color,scale] active:scale-[0.97] btn-primary bg-accent px-20 text-on-accent hover:bg-accent-hover w-full","children":["$undefined","К плану"]}]]}]]}]]}],[]]}]}],["$","$Ld",null,{}]]}]}]]}],"p":"$@e","v":null,"s":"$f"},"c":"$Q10"},"h":{"r":["$","$1","h",{"children":[null,["$","$L24",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1, viewport-fit=cover"}]]}],["$","$L26",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$27",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Verbindungsadverbien: соединительные наречия, C1 · Stellas"}],["$","meta","1",{"name":"description","content":"Verbindungsadverbien: соединительные наречия: разбор темы уровня C1 с примерами и проверкой. Немецкий для русскоязычных."}],["$","meta","2",{"name":"robots","content":"noindex, nofollow"}],["$","link","3",{"rel":"canonical","href":"https://stellasdeutsch-dev.github.io/stellas-demo/guide/view/g-144/"}],["$","meta","4",{"property":"og:title","content":"Verbindungsadverbien: соединительные наречия, C1 · Stellas"}],["$","meta","5",{"property":"og:description","content":"Verbindungsadverbien: соединительные наречия: разбор темы уровня C1 с примерами и проверкой. Немецкий для русскоязычных."}],["$","meta","6",{"property":"og:url","content":"https://stellasdeutsch-dev.github.io/stellas-demo/guide/view/g-144/"}],["$","meta","7",{"property":"og:image","content":"https://stellasdeutsch-dev.github.io/stellas-demo/og.png"}],["$","meta","8",{"property":"og:image:width","content":"1200"}],["$","meta","9",{"property":"og:image:height","content":"630"}],["$","meta","10",{"property":"og:image:alt","content":"Stellas"}],["$","meta","11",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","12",{"name":"twitter:title","content":"Verbindungsadverbien: соединительные наречия, C1 · Stellas"}],["$","meta","13",{"name":"twitter:description","content":"Verbindungsadverbien: соединительные наречия: разбор темы уровня C1 с примерами и проверкой. Немецкий для русскоязычных."}],"$L28","$L29","$L2a","$L2b","$L2c","$L2d","$L2e"]}]}],null]}],null]}],"p":"$@2f","v":null,"s":"$f"}},"a":"$@30","u":"$@31","b":"Y1rfTOqDI5VDSEKsdzLRI"}
-32:I[26441,["$2","$3","$4","$5"],"OutletBoundary"]
-34:I[5634,["$2","$3","$4","$5"],"IconMark"]
-1e:["$","script","script-0",{"src":"/stellas-demo/_next/static/chunks/3le6brafj52v6.js","async":true}]
-1f:["$","script","script-1",{"src":"/stellas-demo/_next/static/chunks/0fw9jbqk9x4lr.js","async":true}]
-20:["$","script","script-2",{"src":"/stellas-demo/_next/static/chunks/2_-62zhylf8_r.js","async":true}]
-21:["$","$L32",null,{"children":["$","$27",null,{"name":"Next.MetadataOutlet","children":"$@33"}]}]
-28:["$","meta","14",{"name":"twitter:image","content":"https://stellasdeutsch-dev.github.io/stellas-demo/og.png"}]
-29:["$","meta","15",{"name":"twitter:image:alt","content":"Stellas"}]
-2a:["$","meta","16",{"name":"twitter:image:width","content":"1200"}]
-2b:["$","meta","17",{"name":"twitter:image:height","content":"630"}]
-2c:["$","link","18",{"rel":"icon","href":"/stellas-demo/icon.svg"}]
-2d:["$","link","19",{"rel":"apple-touch-icon","href":"/stellas-demo/apple-touch-icon.png"}]
-2e:["$","$L34","20",{}]
-f:300
-33:null
-31:true
-f:C
-30:0
-16:"$undefined"
-14:"$undefined"
-11:"$undefined"
-e:"$undefined"
-2f:"$undefined"
+</details>18:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[["$","$L1c",null,{"id":"g-144","guide":{"title":"Verbindungsadverbien: соединительные наречия","kind":"grammar","level":"C1","html":"$1d","materials":[],"meta":"Недели 55–59"},"next":{"title":"Уточняющие соединительные наречия","href":"/guide/view/g-145"}}],["$L1e","$L1f","$L20"],"$L21"]}],"p":"$@22","v":null,"s":"$10"}}]]
+16:[["children",{"s":{"n":"id","t":"d","k":"g-144","s":[]},"h":96,"d":{"r":["$","$1","c",{"children":[null,["$","$L8",null,{"parallelRouterKey":"children","template":["$","$Lb",null,{}]}]]}],"p":"$@17","v":"$13","s":"$10"},"c":"$Q18"}]]
+14:[["children",{"s":"view","h":96,"d":{"r":["$","$1","c",{"children":[null,["$","$L8",null,{"parallelRouterKey":"children","template":["$","$Lb",null,{}]}]]}],"p":"$@15","v":"$13","s":"$10"},"c":"$Q16"}]]
+11:[["children",{"s":"guide","h":96,"d":{"r":["$","$1","c",{"children":[null,["$","$L8",null,{"parallelRouterKey":"children","template":["$","$Lb",null,{}]}]]}],"p":"$@12","v":"$13","s":"$10"},"c":"$Q14"}]]
+0:{"t":{"t":{"s":"","h":80,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/stellas-demo/_next/static/chunks/1-g1bichyt2uf.css","precedence":"next"}],["$","link","1",{"rel":"stylesheet","href":"/stellas-demo/_next/static/chunks/03acn5kbx3blz.css","precedence":"next"}],["$","script","script-0",{"src":"/stellas-demo/_next/static/chunks/1g8jaq9wa7wue.js","async":true}],["$","script","script-1",{"src":"/stellas-demo/_next/static/chunks/27njq8u5spadv.js","async":true}],["$","script","script-2",{"src":"/stellas-demo/_next/static/chunks/35r1xkpwdrz8i.js","async":true}],["$","script","script-3",{"src":"/stellas-demo/_next/static/chunks/1x7_trhj2fodn.js","async":true}]],["$","html",null,{"lang":"ru","data-brand":"stellas","children":["$","body",null,{"children":[["$","$L6",null,{}],["$","$L7",null,{"children":["$","$L8",null,{"parallelRouterKey":"children","error":"$a","errorStyles":[],"errorScripts":[["$","script","script-0",{"src":"/stellas-demo/_next/static/chunks/3zs1iga1tih_5.js","async":true}]],"template":["$","$Lb",null,{}],"notFound":[["$","div",null,{"className":"relative flex min-h-dvh flex-col items-center justify-center gap-16 px-16 py-24","children":[["$","div",null,{"aria-hidden":true,"className":"fixed inset-0 -z-10 bg-(image:--gradient-app)"}],["$","main",null,{"className":"flex w-full max-w-(--grid-narrow) flex-col gap-16","children":[["$","div",null,{"className":"flex flex-wrap items-center justify-between gap-12","children":[["$","span",null,{"className":"flex items-center gap-12","children":[["$","span",null,{"aria-hidden":true,"className":"flex size-[30px] shrink-0 items-center justify-center rounded-sm bg-accent text-small-strong text-on-accent","children":"S"}],["$","span",null,{"className":"text-body-strong","children":"Stellas"}]]}],null,["$","$Lc",null,{}]]}],["$","section",null,{"className":"flex min-w-0 flex-col gap-12 rounded-lg p-20 md:p-24 bg-surface shadow-[inset_0_0_0_1px_var(--border-card)]","children":[["$","div",null,{"className":"flex flex-col gap-8","children":["$undefined",["$","h1",null,{"className":"text-h1","children":"Такой страницы нет"}],false,["$","p",null,{"className":"card-description text-body text-secondary","children":"Возможно, ссылка устарела."}]]}],["$","$Ld",null,{"href":"/plan","className":"inline-flex h-[46px] items-center justify-center gap-8 rounded-button text-center text-body-strong transition-[color,background-color,scale] active:scale-[0.97] btn-primary bg-accent px-20 text-on-accent hover:bg-accent-hover w-full","children":["$undefined","К плану"]}]]}]]}]]}],[]]}]}],["$","$Le",null,{}]]}]}]]}],"p":"$@f","v":null,"s":"$10"},"c":"$Q11"},"h":{"r":["$","$1","h",{"children":[null,["$","$L24",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1, viewport-fit=cover"}]]}],["$","$L26",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$27",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Verbindungsadverbien: соединительные наречия, C1 · Stellas"}],["$","meta","1",{"name":"description","content":"Verbindungsadverbien: соединительные наречия: разбор темы уровня C1 с примерами и проверкой. Немецкий для русскоязычных."}],["$","meta","2",{"name":"robots","content":"noindex, nofollow"}],["$","link","3",{"rel":"canonical","href":"https://stellasdeutsch-dev.github.io/stellas-demo/guide/view/g-144/"}],["$","link","4",{"rel":"alternate","hrefLang":"ru","href":"https://stellasdeutsch-dev.github.io/stellas-demo/guide/view/g-144/"}],["$","link","5",{"rel":"alternate","hrefLang":"en","href":"https://stellasdeutsch-dev.github.io/stellas-demo/en/guide/view/g-144/"}],["$","meta","6",{"property":"og:title","content":"Verbindungsadverbien: соединительные наречия, C1 · Stellas"}],["$","meta","7",{"property":"og:description","content":"Verbindungsadverbien: соединительные наречия: разбор темы уровня C1 с примерами и проверкой. Немецкий для русскоязычных."}],["$","meta","8",{"property":"og:url","content":"https://stellasdeutsch-dev.github.io/stellas-demo/guide/view/g-144/"}],["$","meta","9",{"property":"og:image","content":"https://stellasdeutsch-dev.github.io/stellas-demo/og.png"}],["$","meta","10",{"property":"og:image:width","content":"1200"}],["$","meta","11",{"property":"og:image:height","content":"630"}],"$L28","$L29","$L2a","$L2b","$L2c","$L2d","$L2e","$L2f","$L30","$L31","$L32"]}]}],null]}],null]}],"p":"$@33","v":null,"s":"$10"}},"a":"$@34","u":"$@35","b":"8p57OcIkbXGe4EULoAElq"}
+36:I[26441,["$2","$3","$4","$5"],"OutletBoundary"]
+38:I[5634,["$2","$3","$4","$5"],"IconMark"]
+1e:["$","script","script-0",{"src":"/stellas-demo/_next/static/chunks/0ze9xb2t81h2h.js","async":true}]
+1f:["$","script","script-1",{"src":"/stellas-demo/_next/static/chunks/3umu__pzp3e0y.js","async":true}]
+20:["$","script","script-2",{"src":"/stellas-demo/_next/static/chunks/2zx9it8hm3949.js","async":true}]
+21:["$","$L36",null,{"children":["$","$27",null,{"name":"Next.MetadataOutlet","children":"$@37"}]}]
+28:["$","meta","12",{"property":"og:image:alt","content":"Stellas"}]
+29:["$","meta","13",{"name":"twitter:card","content":"summary_large_image"}]
+2a:["$","meta","14",{"name":"twitter:title","content":"Verbindungsadverbien: соединительные наречия, C1 · Stellas"}]
+2b:["$","meta","15",{"name":"twitter:description","content":"Verbindungsadverbien: соединительные наречия: разбор темы уровня C1 с примерами и проверкой. Немецкий для русскоязычных."}]
+2c:["$","meta","16",{"name":"twitter:image","content":"https://stellasdeutsch-dev.github.io/stellas-demo/og.png"}]
+2d:["$","meta","17",{"name":"twitter:image:alt","content":"Stellas"}]
+2e:["$","meta","18",{"name":"twitter:image:width","content":"1200"}]
+2f:["$","meta","19",{"name":"twitter:image:height","content":"630"}]
+30:["$","link","20",{"rel":"icon","href":"/stellas-demo/icon.svg"}]
+31:["$","link","21",{"rel":"apple-touch-icon","href":"/stellas-demo/apple-touch-icon.png"}]
+32:["$","$L38","22",{}]
+10:300
+37:null
+35:true
+10:C
+34:0
+17:"$undefined"
+15:"$undefined"
+12:"$undefined"
+f:"$undefined"
+33:"$undefined"
 22:"$undefined"

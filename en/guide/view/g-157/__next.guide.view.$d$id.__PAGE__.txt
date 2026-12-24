@@ -1,0 +1,233 @@
+1:"$Sreact.fragment"
+2:"/stellas-demo/en/_next/static/chunks/092e1s40qh5wb.js"
+3:"/stellas-demo/en/_next/static/chunks/0qyrt3k3lc37q.js"
+4:"/stellas-demo/en/_next/static/chunks/0nt-bliao0qqa.js"
+5:"/stellas-demo/en/_next/static/chunks/42z1qy6sgwff-.js"
+6:I[32818,["$2","$3","$4","$5"],"TimeTracker"]
+7:I[47168,["$2","$3","$4","$5"],"LiveProvider"]
+8:I[77511,["$2","$3","$4","$5"],"default"]
+9:"/stellas-demo/en/_next/static/chunks/3zs1iga1tih_5.js"
+a:I[58298,["$2","$3","$4","$5","$9"],"default"]
+b:I[82787,["$2","$3","$4","$5"],"default"]
+c:I[68546,["$2","$3","$4","$5"],"LanguageSwitch"]
+d:I[64482,["$2","$3","$4","$5"],""]
+e:I[45844,["$2","$3","$4","$5"],"SiteSearch"]
+19:"/stellas-demo/en/_next/static/chunks/0ze9xb2t81h2h.js"
+1a:"/stellas-demo/en/_next/static/chunks/3umu__pzp3e0y.js"
+1b:"/stellas-demo/en/_next/static/chunks/2zx9it8hm3949.js"
+1c:I[343,["$2","$3","$4","$5","$19","$1a","$1b"],"GuideView"]
+23:"ViewportBoundary"
+24:I[26441,["$2","$3","$4","$5"],"$23"]
+25:"MetadataBoundary"
+26:I[26441,["$2","$3","$4","$5"],"$25"]
+27:"$Sreact.suspense"
+:HL["/stellas-demo/en/_next/static/chunks/1-g1bichyt2uf.css","style"]
+:HL["/stellas-demo/en/_next/static/chunks/03acn5kbx3blz.css","style"]
+10:X
+13:X
+13:C
+1d:T1744,<h2>Indirekte Rede: Fragen und Imperativ</h2>
+<h2>how to pass on someone's words and sound smarter than the original</h2>
+<blockquote>
+
+<p>You want to say that somebody said something,</p>
+<p>but you don't want to just quote them.</p>
+<p>That's where <b>reported speech</b> comes in:</p>
+<p><b>„Sie fragte, ob...“</b>,</p>
+<p><b>„Er sagte, ich solle...“</b></p>
+<p>And now you're not just talking: you're passing on information at C1 level.</p>
+</blockquote>
+
+<hr>
+<h2>What is indirekte Rede?</h2>
+<p>Reported speech <b>retells</b> what was said without quoting it directly.</p>
+<div class="guide-table" tabindex="0" role="region" aria-label="Table"><table>
+<thead>
+<tr>
+<th>Direct speech</th>
+<th>Reported speech</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>„Kommst du morgen?“</td>
+<td>Sie fragte, <b>ob</b> ich morgen käme.</td>
+</tr>
+<tr>
+<td>„Lies das Buch!“</td>
+<td>Der Lehrer sagte, ich <b>solle</b> das Buch lesen.</td>
+</tr>
+</tbody></table></div>
+<hr>
+<h2>1. Indirekte Fragen</h2>
+<p>To pass on a <b>question</b> you need:</p>
+<ul>
+<li>a verb of asking (fragen, wissen wollen, sich erkundigen…)</li>
+<li>a linking word (ob, wann, warum, wie, wo...)</li>
+<li>subordinate clause word order (the verb goes to the end)</li>
+<li>usually <b>Konjunktiv I</b>, or II where I looks just like the Indikativ (ich komme → ich käme)</li>
+</ul>
+<h3>Ja/Nein-Fragen → mit <b>ob</b></h3>
+<p><b>Example:</b></p>
+<p>„Kommst du morgen?“</p>
+<p>→ Sie fragte, <b>ob ich morgen käme.</b></p>
+<hr>
+<h3>W-Fragen → mit Fragewort</h3>
+<p><b>Example:</b></p>
+<p>„Warum bist du müde?“</p>
+<p>→ Er wollte wissen, <b>warum ich müde sei.</b></p>
+<p>„Wann beginnt der Kurs?“</p>
+<p>→ Sie fragte, <b>wann der Kurs beginne.</b></p>
+<hr>
+<h2>The pattern:</h2>
+<blockquote>
+<p>Verb + , ob / wann / warum... + Subjekt + Rest + Verb (am Ende)</p>
+</blockquote>
+<p><b>Verbs it often goes with:</b></p>
+<div class="guide-table" tabindex="0" role="region" aria-label="Table"><table>
+<thead>
+<tr>
+<th>Verb</th>
+<th>Translation</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>fragen</td>
+<td>to ask</td>
+</tr>
+<tr>
+<td>wissen wollen</td>
+<td>to want to know</td>
+</tr>
+<tr>
+<td>sich erkundigen</td>
+<td>to inquire</td>
+</tr>
+<tr>
+<td>sich interessieren, wie</td>
+<td>to be interested in how</td>
+</tr>
+</tbody></table></div>
+<hr>
+<h2>2. Indirekter Imperativ</h2>
+<p>In reported speech a command is expressed with:</p>
+<ul>
+<li><b>sollen</b>: a neutral request</li>
+<li><b>mögen</b>: a polite request</li>
+<li><b>müssen</b>: an urgent demand</li>
+<li><b>nicht sollen / nicht dürfen</b>: a prohibition</li>
+</ul>
+<h3>Direct speech:</h3>
+<p>„Rufen Sie mich an!“</p>
+<p>→ Er bat mich, <b>ich solle ihn anrufen.</b></p>
+<hr>
+<h3>Formula:</h3>
+<blockquote>
+<p>Er sagte / meinte / forderte, ich solle / müsse / dürfe …</p>
+</blockquote>
+<hr>
+<h3>Examples:</h3>
+<div class="guide-table" tabindex="0" role="region" aria-label="Table"><table>
+<thead>
+<tr>
+<th>Direct speech</th>
+<th>Reported speech</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>„Schicken Sie die Bewerbung!“</td>
+<td>Sie sagte, <b>ich solle die Bewerbung schicken.</b></td>
+</tr>
+<tr>
+<td>„Lesen Sie die Studienordnung.“</td>
+<td>Sie riet mir, <b>ich möge die Studienordnung lesen.</b></td>
+</tr>
+<tr>
+<td>„Kommen Sie pünktlich!“</td>
+<td>Sie forderte, <b>ich müsse pünktlich kommen.</b></td>
+</tr>
+<tr>
+<td>„Lassen Sie sich nicht entmutigen!“</td>
+<td>Sie sagte, <b>ich solle mich nicht entmutigen lassen.</b></td>
+</tr>
+</tbody></table></div>
+<hr>
+<h2>What else should you know?</h2>
+<ul>
+<li>Written German prefers Konjunktiv I</li>
+<li>In conversation you can use the Indikativ if it's clear that you're reporting someone's words</li>
+<li>Change the person to fit the new speaker (du → ich, mich → ihn), but keep the time and the context</li>
+</ul>
+<hr>
+<h2>Hacks:</h2>
+<ul>
+<li>A question without a question word → <b>ob</b></li>
+<li>End of the sentence = verb</li>
+<li>Command → <b>sollen/müssen/mögen</b> in Konjunktiv I</li>
+<li>Don't forget: <b>no question word order</b> in an indirect question</li>
+</ul>
+<h3>Video</h3>
+<div class="guide-media"><a href="https://youtu.be/fSntdA-DThI?si=ohMSxIFwBZtaktIM" target="_blank" rel="noopener noreferrer">Watch the video on YouTube</a></div>
+
+<h3><b>Exercise: Passing on someone's words</b></h3>
+<p>Imagine you're sitting in a café, listening to the next table. Your job: retell what you hear in reported speech.</p>
+<p><b>Task:</b> Turn these phrases from direct into reported speech. Don't forget to use <b>Konjunktiv I</b>.</p>
+<ol>
+<li>“Wann kommt der Zug an?” one man asked.</li>
+<li>“Lassen Sie die Tür offen!” another requested.</li>
+<li>“Warum bist du nicht zur Party gekommen?” a third wanted to know.</li>
+<li>“Können Sie mir bitte helfen?” a young woman asked him.</li>
+</ol>
+<hr>
+<h3><b>Correct answers and explanations</b></h3><details><summary>Show answers</summary>
+<ol>
+<li><b>Er fragte, wann der Zug ankomme.</b><ul>
+<li><b>Explanation:</b> This is a <b>W-Frage</b> (a question with a question word), so we keep that word (<b>wann</b>). The verb (<b>ankomme</b>) goes to the end of the sentence.</li>
+</ul>
+</li>
+<li><b>Er bat, ich solle die Tür offen lassen.</b><ul>
+<li><b>Explanation:</b> This is an <b>Imperativ</b> (a command), so we use the modal verb <b>sollen</b> in <b>Konjunktiv I</b> to pass on the request.</li>
+</ul>
+</li>
+<li><b>Er wollte wissen, warum ich nicht zur Party gekommen sei.</b><ul>
+<li><b>Explanation:</b> Another <b>W-Frage</b> (<b>warum</b>). The conjugated verb (<b>sei</b>) goes to the end. We use <b>wissen wollen</b> for “wanted to know”.</li>
+</ul>
+</li>
+<li><b>Sie fragte, ob er ihr helfen könne.</b><ul>
+<li><b>Explanation:</b> This is a <b>Ja/Nein-Frage</b> (a question you can answer with “yes” or “no”), so we use the conjunction <b>ob</b>. The verb (<b>könne</b>) goes to the end of the sentence.</li>
+</ul>
+</li>
+</ol>
+</details>18:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[["$","$L1c",null,{"id":"g-157","guide":{"title":"Reported speech: questions and commands","kind":"grammar","level":"C1","meta":"Weeks 60–66","html":"$1d","materials":[]},"next":{"title":"Reporting speech with prepositions and wie","href":"/guide/view/g-158"}}],["$L1e","$L1f","$L20"],"$L21"]}],"p":"$@22","v":null,"s":"$10"}}]]
+16:[["children",{"s":{"n":"id","t":"d","k":"g-157","s":[]},"h":96,"d":{"r":["$","$1","c",{"children":[null,["$","$L8",null,{"parallelRouterKey":"children","template":["$","$Lb",null,{}]}]]}],"p":"$@17","v":"$13","s":"$10"},"c":"$Q18"}]]
+14:[["children",{"s":"view","h":96,"d":{"r":["$","$1","c",{"children":[null,["$","$L8",null,{"parallelRouterKey":"children","template":["$","$Lb",null,{}]}]]}],"p":"$@15","v":"$13","s":"$10"},"c":"$Q16"}]]
+11:[["children",{"s":"guide","h":96,"d":{"r":["$","$1","c",{"children":[null,["$","$L8",null,{"parallelRouterKey":"children","template":["$","$Lb",null,{}]}]]}],"p":"$@12","v":"$13","s":"$10"},"c":"$Q14"}]]
+0:{"t":{"t":{"s":"","h":80,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/stellas-demo/en/_next/static/chunks/1-g1bichyt2uf.css","precedence":"next"}],["$","link","1",{"rel":"stylesheet","href":"/stellas-demo/en/_next/static/chunks/03acn5kbx3blz.css","precedence":"next"}],["$","script","script-0",{"src":"/stellas-demo/en/_next/static/chunks/092e1s40qh5wb.js","async":true}],["$","script","script-1",{"src":"/stellas-demo/en/_next/static/chunks/0qyrt3k3lc37q.js","async":true}],["$","script","script-2",{"src":"/stellas-demo/en/_next/static/chunks/0nt-bliao0qqa.js","async":true}],["$","script","script-3",{"src":"/stellas-demo/en/_next/static/chunks/42z1qy6sgwff-.js","async":true}]],["$","html",null,{"lang":"en","data-brand":"stellas","children":["$","body",null,{"children":[["$","$L6",null,{}],["$","$L7",null,{"children":["$","$L8",null,{"parallelRouterKey":"children","error":"$a","errorStyles":[],"errorScripts":[["$","script","script-0",{"src":"/stellas-demo/en/_next/static/chunks/3zs1iga1tih_5.js","async":true}]],"template":["$","$Lb",null,{}],"notFound":[["$","div",null,{"className":"relative flex min-h-dvh flex-col items-center justify-center gap-16 px-16 py-24","children":[["$","div",null,{"aria-hidden":true,"className":"fixed inset-0 -z-10 bg-(image:--gradient-app)"}],["$","main",null,{"className":"flex w-full max-w-(--grid-narrow) flex-col gap-16","children":[["$","div",null,{"className":"flex flex-wrap items-center justify-between gap-12","children":[["$","span",null,{"className":"flex items-center gap-12","children":[["$","span",null,{"aria-hidden":true,"className":"flex size-[30px] shrink-0 items-center justify-center rounded-sm bg-accent text-small-strong text-on-accent","children":"S"}],["$","span",null,{"className":"text-body-strong","children":"Stellas"}]]}],null,["$","$Lc",null,{}]]}],["$","section",null,{"className":"flex min-w-0 flex-col gap-12 rounded-lg p-20 md:p-24 bg-surface shadow-[inset_0_0_0_1px_var(--border-card)]","children":[["$","div",null,{"className":"flex flex-col gap-8","children":["$undefined",["$","h1",null,{"className":"text-h1","children":"This page doesn't exist"}],false,["$","p",null,{"className":"card-description text-body text-secondary","children":"The link may be out of date."}]]}],["$","$Ld",null,{"href":"/plan","className":"inline-flex h-[46px] items-center justify-center gap-8 rounded-button text-center text-body-strong transition-[color,background-color,scale] active:scale-[0.97] btn-primary bg-accent px-20 text-on-accent hover:bg-accent-hover w-full","children":["$undefined","Go to plan"]}]]}]]}]]}],[]]}]}],["$","$Le",null,{}]]}]}]]}],"p":"$@f","v":null,"s":"$10"},"c":"$Q11"},"h":{"r":["$","$1","h",{"children":[null,["$","$L24",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1, viewport-fit=cover"}]]}],["$","$L26",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$27",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Reported speech: questions and commands, C1 · Stellas"}],["$","meta","1",{"name":"description","content":"Reported speech: questions and commands: a level C1 topic explained with examples and a quiz. German for English speakers."}],["$","meta","2",{"name":"robots","content":"noindex, nofollow"}],["$","link","3",{"rel":"canonical","href":"https://stellasdeutsch-dev.github.io/stellas-demo/en/guide/view/g-157/"}],["$","link","4",{"rel":"alternate","hrefLang":"ru","href":"https://stellasdeutsch-dev.github.io/stellas-demo/guide/view/g-157/"}],["$","link","5",{"rel":"alternate","hrefLang":"en","href":"https://stellasdeutsch-dev.github.io/stellas-demo/en/guide/view/g-157/"}],["$","meta","6",{"property":"og:title","content":"Reported speech: questions and commands, C1 · Stellas"}],["$","meta","7",{"property":"og:description","content":"Reported speech: questions and commands: a level C1 topic explained with examples and a quiz. German for English speakers."}],["$","meta","8",{"property":"og:url","content":"https://stellasdeutsch-dev.github.io/stellas-demo/en/guide/view/g-157/"}],["$","meta","9",{"property":"og:image","content":"https://stellasdeutsch-dev.github.io/stellas-demo/en/og.png"}],["$","meta","10",{"property":"og:image:width","content":"1200"}],"$L28","$L29","$L2a","$L2b","$L2c","$L2d","$L2e","$L2f","$L30","$L31","$L32","$L33"]}]}],null]}],null]}],"p":"$@34","v":null,"s":"$10"}},"a":"$@35","u":"$@36","b":"wVJhSi5Di4kosqU4i5sw4"}
+37:I[26441,["$2","$3","$4","$5"],"OutletBoundary"]
+39:I[5634,["$2","$3","$4","$5"],"IconMark"]
+1e:["$","script","script-0",{"src":"/stellas-demo/en/_next/static/chunks/0ze9xb2t81h2h.js","async":true}]
+1f:["$","script","script-1",{"src":"/stellas-demo/en/_next/static/chunks/3umu__pzp3e0y.js","async":true}]
+20:["$","script","script-2",{"src":"/stellas-demo/en/_next/static/chunks/2zx9it8hm3949.js","async":true}]
+21:["$","$L37",null,{"children":["$","$27",null,{"name":"Next.MetadataOutlet","children":"$@38"}]}]
+28:["$","meta","11",{"property":"og:image:height","content":"630"}]
+29:["$","meta","12",{"property":"og:image:alt","content":"Stellas"}]
+2a:["$","meta","13",{"name":"twitter:card","content":"summary_large_image"}]
+2b:["$","meta","14",{"name":"twitter:title","content":"Reported speech: questions and commands, C1 · Stellas"}]
+2c:["$","meta","15",{"name":"twitter:description","content":"Reported speech: questions and commands: a level C1 topic explained with examples and a quiz. German for English speakers."}]
+2d:["$","meta","16",{"name":"twitter:image","content":"https://stellasdeutsch-dev.github.io/stellas-demo/en/og.png"}]
+2e:["$","meta","17",{"name":"twitter:image:alt","content":"Stellas"}]
+2f:["$","meta","18",{"name":"twitter:image:width","content":"1200"}]
+30:["$","meta","19",{"name":"twitter:image:height","content":"630"}]
+31:["$","link","20",{"rel":"icon","href":"/stellas-demo/en/icon.svg"}]
+32:["$","link","21",{"rel":"apple-touch-icon","href":"/stellas-demo/en/apple-touch-icon.png"}]
+33:["$","$L39","22",{}]
+10:300
+38:null
+36:true
+10:C
+35:0
+17:"$undefined"
+15:"$undefined"
+12:"$undefined"
+f:"$undefined"
+34:"$undefined"
+22:"$undefined"

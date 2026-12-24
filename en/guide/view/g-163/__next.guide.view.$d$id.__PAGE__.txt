@@ -1,0 +1,460 @@
+1:"$Sreact.fragment"
+2:"/stellas-demo/en/_next/static/chunks/092e1s40qh5wb.js"
+3:"/stellas-demo/en/_next/static/chunks/0qyrt3k3lc37q.js"
+4:"/stellas-demo/en/_next/static/chunks/0nt-bliao0qqa.js"
+5:"/stellas-demo/en/_next/static/chunks/42z1qy6sgwff-.js"
+6:I[32818,["$2","$3","$4","$5"],"TimeTracker"]
+7:I[47168,["$2","$3","$4","$5"],"LiveProvider"]
+8:I[77511,["$2","$3","$4","$5"],"default"]
+9:"/stellas-demo/en/_next/static/chunks/3zs1iga1tih_5.js"
+a:I[58298,["$2","$3","$4","$5","$9"],"default"]
+b:I[82787,["$2","$3","$4","$5"],"default"]
+c:I[68546,["$2","$3","$4","$5"],"LanguageSwitch"]
+d:I[64482,["$2","$3","$4","$5"],""]
+e:I[45844,["$2","$3","$4","$5"],"SiteSearch"]
+19:"/stellas-demo/en/_next/static/chunks/0ze9xb2t81h2h.js"
+1a:"/stellas-demo/en/_next/static/chunks/3umu__pzp3e0y.js"
+1b:"/stellas-demo/en/_next/static/chunks/2zx9it8hm3949.js"
+1c:I[343,["$2","$3","$4","$5","$19","$1a","$1b"],"GuideView"]
+23:"ViewportBoundary"
+24:I[26441,["$2","$3","$4","$5"],"$23"]
+25:"MetadataBoundary"
+26:I[26441,["$2","$3","$4","$5"],"$25"]
+27:"$Sreact.suspense"
+:HL["/stellas-demo/en/_next/static/chunks/1-g1bichyt2uf.css","style"]
+:HL["/stellas-demo/en/_next/static/chunks/03acn5kbx3blz.css","style"]
+10:X
+13:X
+13:C
+1d:T2ba0,<div class="guide-media"><a href="https://gemini.google.com/share/40fe8857df09" target="_blank" rel="noopener noreferrer">Walkthrough in a Gemini chat (in Russian)</a></div>
+
+<h2>Partizipialsätze: tables for writing shorter and smarter</h2>
+<h3>Quick summary</h3>
+<div class="guide-table" tabindex="0" role="region" aria-label="Table"><table>
+<thead>
+<tr>
+<th>Form</th>
+<th>Meaning</th>
+<th>Time/aspect</th>
+<th>Active or passive?</th>
+<th>Example (DE)</th>
+<th>Translation</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Partizip I (P1)</td>
+<td>simultaneity, manner</td>
+<td>at the same time as the main action</td>
+<td>active</td>
+<td><b>Telefonierend</b> fuhr er weiter.</td>
+<td>He drove on, <b>talking on the phone</b>.</td>
+</tr>
+<tr>
+<td>Partizip II (P2)</td>
+<td>anteriority, result</td>
+<td>before the main action / outcome</td>
+<td>usually passive (or a verb with sein)</td>
+<td><b>Erschöpft</b> legte er sich hin.</td>
+<td><b>Exhausted</b>, he lay down.</td>
+</tr>
+</tbody></table></div>
+<hr>
+<h3>What gets replaced (subordinate clauses → Partizip)</h3>
+<div class="guide-table" tabindex="0" role="region" aria-label="Table"><table>
+<thead>
+<tr>
+<th>Subordinate clause</th>
+<th>Connection</th>
+<th>Best choice</th>
+<th>Template</th>
+<th>Example (DE)</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>während, indem</td>
+<td>simultaneity/manner</td>
+<td><b>P1</b></td>
+<td><b>[P1],</b> + main action</td>
+<td><b>Langsam sprechend,</b> gewann er das Publikum.</td>
+</tr>
+<tr>
+<td>nachdem/als (Prät.)</td>
+<td>anteriority</td>
+<td><b>P2</b></td>
+<td><b>[P2],</b> + main action</td>
+<td><b>In Berlin angekommen,</b> begann sie zu arbeiten.</td>
+</tr>
+<tr>
+<td>weil/da</td>
+<td>reason</td>
+<td><b>P1/P2</b> + reason marker</td>
+<td><b>Krank,</b> blieb er zu Hause. / <b>Von Fieber geschüttelt,</b> …</td>
+<td></td>
+</tr>
+<tr>
+<td>obwohl</td>
+<td>concession</td>
+<td><b>P2</b> + concession marker</td>
+<td><b>[P2],</b> <b>trotzdem/dennoch</b> …</td>
+<td><b>Durchnässt,</b> gingen sie <b>trotzdem</b> spazieren.</td>
+</tr>
+<tr>
+<td>wenn/falls</td>
+<td>condition</td>
+<td><b>P2/P1</b> frame</td>
+<td><b>Richtig eingesetzt,</b> …</td>
+<td><b>Richtig ausgewertet,</b> ergeben die Daten Einsichten.</td>
+</tr>
+<tr>
+<td>indem</td>
+<td>means/instrument</td>
+<td><b>P1</b></td>
+<td><b>[P1],</b> …</td>
+<td><b>Schnell handelnd,</b> verhinderte sie den Fehler.</td>
+</tr>
+</tbody></table></div>
+<hr>
+<h3>How to build the form</h3>
+<div class="guide-table" tabindex="0" role="region" aria-label="Table"><table>
+<thead>
+<tr>
+<th>Form</th>
+<th>Rule</th>
+<th>What it takes with it</th>
+<th>Typical adjectives/prepositions nearby</th>
+<th>Example</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>P1</td>
+<td>Infinitiv + <b>-d</b></td>
+<td>keeps the verb's objects</td>
+<td>leise, schnell, bewusst</td>
+<td><b>Die Zahlen prüfend</b> erklärte sie die Strategie.</td>
+</tr>
+<tr>
+<td>P2</td>
+<td>Partizip II</td>
+<td>additions often come with <b>von/mit/in/unter</b></td>
+<td>von Kritik, unter Druck, mit Blick auf</td>
+<td><b>Von Experten geprüft,</b> ist das Verfahren zugelassen.</td>
+</tr>
+</tbody></table></div>
+<hr>
+<h3>Position and punctuation</h3>
+<div class="guide-table" tabindex="0" role="region" aria-label="Table"><table>
+<thead>
+<tr>
+<th>Position of the phrase</th>
+<th>Commas</th>
+<th>Nuance</th>
+<th>Example</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>At the start</td>
+<td>optional (usually none after a single word)</td>
+<td>strong emphasis</td>
+<td><b>Gut vorbereitet,</b> bestand sie die Prüfung.</td>
+</tr>
+<tr>
+<td>In the middle</td>
+<td>on both sides</td>
+<td>added detail</td>
+<td>Die Studie, <b>kürzlich veröffentlicht,</b> sorgte für Debatten.</td>
+</tr>
+<tr>
+<td>At the end</td>
+<td>yes</td>
+<td>a finishing touch</td>
+<td>Er verließ den Raum, <b>schweigend</b>.</td>
+</tr>
+</tbody></table></div>
+<hr>
+<h3>Meaning markers (they make the connection obvious)</h3>
+<div class="guide-table" tabindex="0" role="region" aria-label="Table"><table>
+<thead>
+<tr>
+<th>Function</th>
+<th>Markers</th>
+<th>Construction</th>
+<th>Example</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Reason</td>
+<td>daher, deshalb, aus…, wegen</td>
+<td><b>[P1/P2],</b> <b>daher</b> … / <b>Aus Zeitmangel, [P2]</b> …</td>
+<td><b>Krank, daher</b> zu Hause geblieben. / <b>Aus Zeitmangel,</b> improvisierend, …</td>
+</tr>
+<tr>
+<td>Concession</td>
+<td>trotzdem, dennoch, gleichwohl</td>
+<td><b>[P2], trotzdem</b> …</td>
+<td><b>Erschöpft, trotzdem</b> weitergearbeitet.</td>
+</tr>
+<tr>
+<td>Condition</td>
+<td>bei, im Falle, vorausgesetzt</td>
+<td><b>Bei [Subst.], [P2]</b> …</td>
+<td><b>Bei begrenztem Budget</b> priorisieren wir.</td>
+</tr>
+<tr>
+<td>Manner</td>
+<td>durch, mittels, ohne</td>
+<td><b>[P1]</b>, <b>ohne</b> … / <b>mittels</b> …</td>
+<td><b>Langsam sprechend,</b> <b>ohne</b> zu drängen, überzeugte er sie.</td>
+</tr>
+<tr>
+<td>Time</td>
+<td>zunächst, anschließend, zuvor</td>
+<td><b>Zuvor [P2],</b> …</td>
+<td><b>Zuvor unterschrieben,</b> trat der Vertrag in Kraft.</td>
+</tr>
+</tbody></table></div>
+<hr>
+<h3>Typical newspaper clichés</h3>
+<div class="guide-table" tabindex="0" role="region" aria-label="Table"><table>
+<thead>
+<tr>
+<th>Template</th>
+<th>Meaning</th>
+<th>Where it fits</th>
+<th>Example</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><b>Mit + Subst. im P2</b></td>
+<td>background/accompaniment</td>
+<td>news stories, reports</td>
+<td><b>Mit verschärften Regeln</b> trat die Verordnung in Kraft.</td>
+</tr>
+<tr>
+<td><b>Von + Dativ + P2</b></td>
+<td>the doer in the passive</td>
+<td>science, bureaucracy</td>
+<td><b>Von Experten bestätigt,</b> gilt das Verfahren als sicher.</td>
+</tr>
+<tr>
+<td><b>Adj + P2</b></td>
+<td>evaluation + result</td>
+<td>analysis</td>
+<td><b>Sorgfältig vorbereitet,</b> verlief die Sitzung ruhig.</td>
+</tr>
+</tbody></table></div>
+<hr>
+<h3>Attributive constructions (instead of a relative clause)</h3>
+<div class="guide-table" tabindex="0" role="region" aria-label="Table"><table>
+<thead>
+<tr>
+<th>Position</th>
+<th>Structure</th>
+<th>Matching relative clause</th>
+<th>Example</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Before the noun</td>
+<td><b>[Partizip + Ergänzungen] + N</b></td>
+<td>…, <b>der/die/das …</b></td>
+<td>die <b>gestern veröffentlichte</b> Studie</td>
+</tr>
+<tr>
+<td>After the noun</td>
+<td><b>N, [Partizip + Ergänzungen],</b></td>
+<td>…, <b>die …</b></td>
+<td>Die Mitarbeiter, <b>kürzlich entlassen,</b> …</td>
+</tr>
+<tr>
+<td>Lots of details</td>
+<td>better <b>after</b> the noun</td>
+<td>easier to read</td>
+<td>Die Option, <b>international geprüft und breit diskutiert,</b> …</td>
+</tr>
+</tbody></table></div>
+<hr>
+<h3>Check the subject (so nothing dangles)</h3>
+<div class="guide-table" tabindex="0" role="region" aria-label="Table"><table>
+<thead>
+<tr>
+<th>Situation</th>
+<th>Partizip possible?</th>
+<th>Why</th>
+<th>Fix</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Shared subject</td>
+<td>yes</td>
+<td>they match</td>
+<td><b>Müde</b> arbeitete <b>er</b> weiter.</td>
+</tr>
+<tr>
+<td>Different subjects</td>
+<td>no</td>
+<td>a dangling participle, just like in English</td>
+<td>Better a subordinate clause: <i>Während </i><i><b>es</b></i><i> regnete, gingen </i><i><b>sie</b></i> …</td>
+</tr>
+</tbody></table></div>
+<hr>
+<h3>Mistakes and how to fix them</h3>
+<div class="guide-table" tabindex="0" role="region" aria-label="Table"><table>
+<thead>
+<tr>
+<th>Mistake</th>
+<th>Why it's bad</th>
+<th>Fix it</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Unclear connection</td>
+<td>the logic gets lost</td>
+<td>add a marker: <b>daher/trotzdem/bei</b></td>
+</tr>
+<tr>
+<td>Overload of 3+ phrases</td>
+<td>hard to read</td>
+<td>split it into 2 sentences</td>
+</tr>
+<tr>
+<td>Wrong form (P1 vs P2)</td>
+<td>the timing gets confused</td>
+<td>“at the same time” = <b>P1</b>, “before that” = <b>P2</b></td>
+</tr>
+<tr>
+<td>No commas around a long phrase</td>
+<td>the reader can't see where it ends</td>
+<td>set the phrase off with commas</td>
+</tr>
+</tbody></table></div>
+<hr>
+<h3>Templates for quick copying</h3>
+<div class="guide-table" tabindex="0" role="region" aria-label="Table"><table>
+<thead>
+<tr>
+<th>Situation</th>
+<th>Template</th>
+<th>Example</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Simultaneity</td>
+<td><b>[P1],</b> + main action</td>
+<td><b>Lächelnd</b> begrüßte sie das Team.</td>
+</tr>
+<tr>
+<td>Anteriority</td>
+<td><b>[P2],</b> + main action</td>
+<td><b>Abgelehnt,</b> stellte sie einen neuen Antrag.</td>
+</tr>
+<tr>
+<td>Reason</td>
+<td><b>Aus/Bei/ Wegen [Subst.], [P1/P2],</b> …</td>
+<td><b>Bei Zeitdruck,</b> <b>sorgfältig planend,</b> …</td>
+</tr>
+<tr>
+<td>Concession</td>
+<td><b>[P2], trotzdem/dennoch</b> …</td>
+<td><b>Durchnässt, dennoch</b> pünktlich.</td>
+</tr>
+<tr>
+<td>Condition</td>
+<td><b>Richtig/Mehrfach [P2],</b> …</td>
+<td><b>Richtig eingesetzt,</b> wirkt die Methode sofort.</td>
+</tr>
+<tr>
+<td>Means</td>
+<td><b>[P1]</b>, <b>ohne</b> …</td>
+<td><b>Langsam erklärend, ohne</b> zu vereinfachen, …</td>
+</tr>
+</tbody></table></div>
+<hr>
+<h3>A few quick hacks</h3>
+<div class="guide-table" tabindex="0" role="region" aria-label="Table"><table>
+<thead>
+<tr>
+<th>Goal</th>
+<th>Technique</th>
+<th>Example</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Make the reason clear</td>
+<td>add <b>daher/deshalb</b></td>
+<td><b>Gut vorbereitet, deshalb</b> souverän.</td>
+</tr>
+<tr>
+<td>Sound less absolute</td>
+<td>framing markers: <b>bei, unter, mit Blick auf</b></td>
+<td><b>Unter Zeitdruck</b> entschieden sie sich für Plan B.</td>
+</tr>
+<tr>
+<td>Shrink a long subordinate clause</td>
+<td>move the details next to the Partizip</td>
+<td><b>Im Ausland arbeitend,</b> sammelte sie Erfahrung.</td>
+</tr>
+</tbody></table></div>
+<h3>Video</h3>
+<div class="guide-media"><a href="https://youtu.be/3oiWy0RuIdY?si=myWSWuvagLYlDGSb" target="_blank" rel="noopener noreferrer">Watch the video on YouTube</a></div>
+
+<h3>Exercise: Replace the subordinate clauses with Partizipialkonstruktionen</h3>
+<p>Rewrite each sentence with <b>Partizip I</b> or <b>Partizip II</b> and keep the meaning.</p>
+<ol>
+<li>Während er die Präsentation hielt, he was smiling.</li>
+<li>Nachdem sie zu Hause angekommen war, she mailed the document.</li>
+<li>Weil er krank war, he stayed home.</li>
+<li>Obwohl es regnete, they went for a walk anyway.</li>
+<li>Wenn die Daten richtig ausgewertet werden, they provide useful insights.</li>
+</ol>
+<hr>
+<h3>Answers and explanations</h3><details><summary>Show answers</summary>
+<ol>
+<li><b>Die Präsentation haltend,</b> lächelte er.<p>
+Simultaneity → Partizip I.
+</p></li>
+<li><b>Zu Hause angekommen,</b> schickte sie das Dokument per Post.<p>
+Anteriority → Partizip II. This works because ankommen forms its Perfekt with sein. With gegessen or unterschrieben, keep the subordinate clause.
+</p></li>
+<li><b>Krank,</b> blieb er zu Hause.<p>
+Reason → a short form with just an adjective: “krank” isn't a participle, but it works the same way.
+</p></li>
+<li><b>Durchnässt,</b> gingen sie trotzdem spazieren.<p>
+Concession → Partizip II + the marker “trotzdem”. The rain itself can't become a participle, so we describe the people: soaked.
+</p></li>
+<li><b>Richtig ausgewertet,</b> ergeben die Daten nützliche Einsichten.<p>
+Condition → Partizip II as a frame.
+</p></li>
+</ol>
+</details>18:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[["$","$L1c",null,{"id":"g-163","guide":{"title":"Partizipialsätze: participle clauses","kind":"grammar","level":"C1","meta":"Weeks 67–70","html":"$1d","materials":[]},"next":{"title":"Aufforderungssätze: telling people to do things","href":"/guide/view/g-164"}}],["$L1e","$L1f","$L20"],"$L21"]}],"p":"$@22","v":null,"s":"$10"}}]]
+16:[["children",{"s":{"n":"id","t":"d","k":"g-163","s":[]},"h":96,"d":{"r":["$","$1","c",{"children":[null,["$","$L8",null,{"parallelRouterKey":"children","template":["$","$Lb",null,{}]}]]}],"p":"$@17","v":"$13","s":"$10"},"c":"$Q18"}]]
+14:[["children",{"s":"view","h":96,"d":{"r":["$","$1","c",{"children":[null,["$","$L8",null,{"parallelRouterKey":"children","template":["$","$Lb",null,{}]}]]}],"p":"$@15","v":"$13","s":"$10"},"c":"$Q16"}]]
+11:[["children",{"s":"guide","h":96,"d":{"r":["$","$1","c",{"children":[null,["$","$L8",null,{"parallelRouterKey":"children","template":["$","$Lb",null,{}]}]]}],"p":"$@12","v":"$13","s":"$10"},"c":"$Q14"}]]
+0:{"t":{"t":{"s":"","h":80,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/stellas-demo/en/_next/static/chunks/1-g1bichyt2uf.css","precedence":"next"}],["$","link","1",{"rel":"stylesheet","href":"/stellas-demo/en/_next/static/chunks/03acn5kbx3blz.css","precedence":"next"}],["$","script","script-0",{"src":"/stellas-demo/en/_next/static/chunks/092e1s40qh5wb.js","async":true}],["$","script","script-1",{"src":"/stellas-demo/en/_next/static/chunks/0qyrt3k3lc37q.js","async":true}],["$","script","script-2",{"src":"/stellas-demo/en/_next/static/chunks/0nt-bliao0qqa.js","async":true}],["$","script","script-3",{"src":"/stellas-demo/en/_next/static/chunks/42z1qy6sgwff-.js","async":true}]],["$","html",null,{"lang":"en","data-brand":"stellas","children":["$","body",null,{"children":[["$","$L6",null,{}],["$","$L7",null,{"children":["$","$L8",null,{"parallelRouterKey":"children","error":"$a","errorStyles":[],"errorScripts":[["$","script","script-0",{"src":"/stellas-demo/en/_next/static/chunks/3zs1iga1tih_5.js","async":true}]],"template":["$","$Lb",null,{}],"notFound":[["$","div",null,{"className":"relative flex min-h-dvh flex-col items-center justify-center gap-16 px-16 py-24","children":[["$","div",null,{"aria-hidden":true,"className":"fixed inset-0 -z-10 bg-(image:--gradient-app)"}],["$","main",null,{"className":"flex w-full max-w-(--grid-narrow) flex-col gap-16","children":[["$","div",null,{"className":"flex flex-wrap items-center justify-between gap-12","children":[["$","span",null,{"className":"flex items-center gap-12","children":[["$","span",null,{"aria-hidden":true,"className":"flex size-[30px] shrink-0 items-center justify-center rounded-sm bg-accent text-small-strong text-on-accent","children":"S"}],["$","span",null,{"className":"text-body-strong","children":"Stellas"}]]}],null,["$","$Lc",null,{}]]}],["$","section",null,{"className":"flex min-w-0 flex-col gap-12 rounded-lg p-20 md:p-24 bg-surface shadow-[inset_0_0_0_1px_var(--border-card)]","children":[["$","div",null,{"className":"flex flex-col gap-8","children":["$undefined",["$","h1",null,{"className":"text-h1","children":"This page doesn't exist"}],false,["$","p",null,{"className":"card-description text-body text-secondary","children":"The link may be out of date."}]]}],["$","$Ld",null,{"href":"/plan","className":"inline-flex h-[46px] items-center justify-center gap-8 rounded-button text-center text-body-strong transition-[color,background-color,scale] active:scale-[0.97] btn-primary bg-accent px-20 text-on-accent hover:bg-accent-hover w-full","children":["$undefined","Go to plan"]}]]}]]}]]}],[]]}]}],["$","$Le",null,{}]]}]}]]}],"p":"$@f","v":null,"s":"$10"},"c":"$Q11"},"h":{"r":["$","$1","h",{"children":[null,["$","$L24",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1, viewport-fit=cover"}]]}],["$","$L26",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$27",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Partizipialsätze: participle clauses, C1 · Stellas"}],["$","meta","1",{"name":"description","content":"Partizipialsätze: participle clauses: a level C1 topic explained with examples and a quiz. German for English speakers."}],["$","meta","2",{"name":"robots","content":"noindex, nofollow"}],["$","link","3",{"rel":"canonical","href":"https://stellasdeutsch-dev.github.io/stellas-demo/en/guide/view/g-163/"}],["$","link","4",{"rel":"alternate","hrefLang":"ru","href":"https://stellasdeutsch-dev.github.io/stellas-demo/guide/view/g-163/"}],["$","link","5",{"rel":"alternate","hrefLang":"en","href":"https://stellasdeutsch-dev.github.io/stellas-demo/en/guide/view/g-163/"}],["$","meta","6",{"property":"og:title","content":"Partizipialsätze: participle clauses, C1 · Stellas"}],["$","meta","7",{"property":"og:description","content":"Partizipialsätze: participle clauses: a level C1 topic explained with examples and a quiz. German for English speakers."}],["$","meta","8",{"property":"og:url","content":"https://stellasdeutsch-dev.github.io/stellas-demo/en/guide/view/g-163/"}],["$","meta","9",{"property":"og:image","content":"https://stellasdeutsch-dev.github.io/stellas-demo/en/og.png"}],["$","meta","10",{"property":"og:image:width","content":"1200"}],["$","meta","11",{"property":"og:image:height","content":"630"}],"$L28","$L29","$L2a","$L2b","$L2c","$L2d","$L2e","$L2f","$L30","$L31","$L32"]}]}],null]}],null]}],"p":"$@33","v":null,"s":"$10"}},"a":"$@34","u":"$@35","b":"wVJhSi5Di4kosqU4i5sw4"}
+36:I[26441,["$2","$3","$4","$5"],"OutletBoundary"]
+38:I[5634,["$2","$3","$4","$5"],"IconMark"]
+1e:["$","script","script-0",{"src":"/stellas-demo/en/_next/static/chunks/0ze9xb2t81h2h.js","async":true}]
+1f:["$","script","script-1",{"src":"/stellas-demo/en/_next/static/chunks/3umu__pzp3e0y.js","async":true}]
+20:["$","script","script-2",{"src":"/stellas-demo/en/_next/static/chunks/2zx9it8hm3949.js","async":true}]
+21:["$","$L36",null,{"children":["$","$27",null,{"name":"Next.MetadataOutlet","children":"$@37"}]}]
+28:["$","meta","12",{"property":"og:image:alt","content":"Stellas"}]
+29:["$","meta","13",{"name":"twitter:card","content":"summary_large_image"}]
+2a:["$","meta","14",{"name":"twitter:title","content":"Partizipialsätze: participle clauses, C1 · Stellas"}]
+2b:["$","meta","15",{"name":"twitter:description","content":"Partizipialsätze: participle clauses: a level C1 topic explained with examples and a quiz. German for English speakers."}]
+2c:["$","meta","16",{"name":"twitter:image","content":"https://stellasdeutsch-dev.github.io/stellas-demo/en/og.png"}]
+2d:["$","meta","17",{"name":"twitter:image:alt","content":"Stellas"}]
+2e:["$","meta","18",{"name":"twitter:image:width","content":"1200"}]
+2f:["$","meta","19",{"name":"twitter:image:height","content":"630"}]
+30:["$","link","20",{"rel":"icon","href":"/stellas-demo/en/icon.svg"}]
+31:["$","link","21",{"rel":"apple-touch-icon","href":"/stellas-demo/en/apple-touch-icon.png"}]
+32:["$","$L38","22",{}]
+10:300
+37:null
+35:true
+10:C
+34:0
+17:"$undefined"
+15:"$undefined"
+12:"$undefined"
+f:"$undefined"
+33:"$undefined"
+22:"$undefined"

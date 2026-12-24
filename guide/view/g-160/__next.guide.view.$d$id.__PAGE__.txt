@@ -1,31 +1,32 @@
 1:"$Sreact.fragment"
-2:"/stellas-demo/_next/static/chunks/009buemm985f7.js"
-3:"/stellas-demo/_next/static/chunks/1wogn5k0n_chw.js"
-4:"/stellas-demo/_next/static/chunks/3bho5og-je0rk.js"
-5:"/stellas-demo/_next/static/chunks/0kupinq3zyggs.js"
+2:"/stellas-demo/_next/static/chunks/1g8jaq9wa7wue.js"
+3:"/stellas-demo/_next/static/chunks/27njq8u5spadv.js"
+4:"/stellas-demo/_next/static/chunks/35r1xkpwdrz8i.js"
+5:"/stellas-demo/_next/static/chunks/1x7_trhj2fodn.js"
 6:I[32818,["$2","$3","$4","$5"],"TimeTracker"]
 7:I[47168,["$2","$3","$4","$5"],"LiveProvider"]
 8:I[77511,["$2","$3","$4","$5"],"default"]
 9:"/stellas-demo/_next/static/chunks/3zs1iga1tih_5.js"
 a:I[58298,["$2","$3","$4","$5","$9"],"default"]
 b:I[82787,["$2","$3","$4","$5"],"default"]
-c:I[64482,["$2","$3","$4","$5"],""]
-d:I[45844,["$2","$3","$4","$5"],"SiteSearch"]
-18:"/stellas-demo/_next/static/chunks/3le6brafj52v6.js"
-19:"/stellas-demo/_next/static/chunks/0fw9jbqk9x4lr.js"
-1a:"/stellas-demo/_next/static/chunks/2_-62zhylf8_r.js"
-1b:I[343,["$2","$3","$4","$5","$18","$19","$1a"],"GuideView"]
+c:I[68546,["$2","$3","$4","$5"],"LanguageSwitch"]
+d:I[64482,["$2","$3","$4","$5"],""]
+e:I[45844,["$2","$3","$4","$5"],"SiteSearch"]
+19:"/stellas-demo/_next/static/chunks/0ze9xb2t81h2h.js"
+1a:"/stellas-demo/_next/static/chunks/3umu__pzp3e0y.js"
+1b:"/stellas-demo/_next/static/chunks/2zx9it8hm3949.js"
+1c:I[343,["$2","$3","$4","$5","$19","$1a","$1b"],"GuideView"]
 23:"ViewportBoundary"
 24:I[26441,["$2","$3","$4","$5"],"$23"]
 25:"MetadataBoundary"
 26:I[26441,["$2","$3","$4","$5"],"$25"]
 27:"$Sreact.suspense"
 :HL["/stellas-demo/_next/static/chunks/1-g1bichyt2uf.css","style"]
-:HL["/stellas-demo/_next/static/chunks/1qijfe8r30mhs.css","style"]
-f:X
-12:X
-12:C
-1c:T49f6,<h2>Temporale Zusammenhänge - Временные связи</h2><div class="guide-media"><a href="https://gemini.google.com/share/83568f5aabd0" target="_blank" rel="noopener noreferrer">Разбор в чате Gemini</a></div>
+:HL["/stellas-demo/_next/static/chunks/03acn5kbx3blz.css","style"]
+10:X
+13:X
+13:C
+1d:T49f6,<h2>Temporale Zusammenhänge - Временные связи</h2><div class="guide-media"><a href="https://gemini.google.com/share/83568f5aabd0" target="_blank" rel="noopener noreferrer">Разбор в чате Gemini</a></div>
 
 <h2>Как сказать “когда”, “пока” и “после того, как” по-немецки</h2>
 <p><b>Temporale Zusammenhänge</b> - связываем события во времени</p>
@@ -471,477 +472,36 @@ f:X
 <li><b>darum</b> или <b>also</b>, оба подходят в разговорной речи: <i>Wir haben die letzte Bahn verpasst, darum mussten wir zu Fuß nach Hause gehen.</i></li>
 <li><b>so … dass</b> - для усиления: <i>Das Wetter war so schlecht, dass wir das Picknick abgesagt haben.</i></li>
 </ol>
-</details>1d:T3d12,<h2>Temporale Zusammenhänge: time</h2><div class="guide-media"><a href="https://gemini.google.com/share/83568f5aabd0" target="_blank" rel="noopener noreferrer">Walkthrough in a Gemini chat (in Russian)</a></div>
-
-<h2>How to say “when”, “while” and “after” in German</h2>
-<p><b>Temporale Zusammenhänge</b>: linking events in time</p>
-<hr>
-<p>In German, time connections answer the questions:</p>
-<blockquote>
-<p>Wann? Seit wann? Wie lange? Bis wann? (When? Since when? How long? Until when?)</p>
-</blockquote>
-<hr>
-<h2>1. The main weapon: time conjunctions</h2>
-<div class="guide-table" tabindex="0" role="region" aria-label="Table"><table>
-<thead>
-<tr>
-<th>Conjunction</th>
-<th>Translation</th>
-<th>Word order</th>
-<th>Example</th>
-</tr>
-</thead>
-<tbody><tr>
-<td><b>als</b></td>
-<td>when (once in the past)</td>
-<td>verb at the end</td>
-<td><b>Als</b> ich 2010 in Berlin war, habe ich viele Museen besucht.</td>
-</tr>
-<tr>
-<td><b>wenn</b></td>
-<td>when, whenever, if (repeated action, present/future)</td>
-<td>verb at the end</td>
-<td><b>Wenn</b> es regnet, bleiben wir zu Hause.</td>
-</tr>
-<tr>
-<td><b>wann</b></td>
-<td>when (question)</td>
-<td>direct/indirect question</td>
-<td>Weißt du, <b>wann</b> er kommt?</td>
-</tr>
-<tr>
-<td><b>bevor</b></td>
-<td>before</td>
-<td>verb at the end</td>
-<td><b>Bevor</b> wir essen, waschen wir uns die Hände.</td>
-</tr>
-<tr>
-<td><b>nachdem</b></td>
-<td>after</td>
-<td>verb at the end</td>
-<td><b>Nachdem</b> er gegessen hatte, ging er spazieren.</td>
-</tr>
-<tr>
-<td><b>seit / seitdem</b></td>
-<td>ever since</td>
-<td>verb at the end</td>
-<td><b>Seitdem</b> ich hier wohne, kenne ich viele Leute.</td>
-</tr>
-<tr>
-<td><b>bis</b></td>
-<td>until</td>
-<td>verb at the end</td>
-<td>Warte, <b>bis</b> ich zurückkomme.</td>
-</tr>
-<tr>
-<td><b>während</b></td>
-<td>while</td>
-<td>verb at the end</td>
-<td><b>Während</b> er kochte, las sie ein Buch.</td>
-</tr>
-<tr>
-<td><b>sobald</b></td>
-<td>as soon as</td>
-<td>verb at the end</td>
-<td>Ruf mich an, <b>sobald</b> du zu Hause bist.</td>
-</tr>
-</tbody></table></div>
-<hr>
-<h2>2. Präpositionen für Zeitangaben</h2>
-<div class="guide-table" tabindex="0" role="region" aria-label="Table"><table>
-<thead>
-<tr>
-<th>Präposition</th>
-<th>Translation</th>
-<th>Example</th>
-</tr>
-</thead>
-<tbody><tr>
-<td><b>vor + Dativ</b></td>
-<td>… ago</td>
-<td>Ich war vor einem Jahr in Wien.</td>
-</tr>
-<tr>
-<td><b>in + Dativ</b></td>
-<td>in</td>
-<td>Wir sehen uns in zwei Wochen.</td>
-</tr>
-<tr>
-<td><b>seit + Dativ</b></td>
-<td>since, for</td>
-<td>Er lebt seit 2015 in München.</td>
-</tr>
-<tr>
-<td><b>ab + Dativ</b></td>
-<td>from … on</td>
-<td>Ab morgen gilt der neue Fahrplan.</td>
-</tr>
-<tr>
-<td><b>bis + Akk</b></td>
-<td>until</td>
-<td>Ich bleibe bis nächste Woche.</td>
-</tr>
-</tbody></table></div>
-<p>Präpositionen = always followed by a <b>Nomen</b>, never by a whole clause.</p>
-<hr>
-<h2>3. Kompakte Nebensätze mit Partizip</h2>
-<div class="guide-table" tabindex="0" role="region" aria-label="Table"><table>
-<thead>
-<tr>
-<th>Construction</th>
-<th>Example</th>
-</tr>
-</thead>
-<tbody><tr>
-<td><b>Beim + Infinitiv</b></td>
-<td>Beim Essen hörte er Musik. While eating, he listened to music.</td>
-</tr>
-<tr>
-<td><b>Nach + Infinitiv</b></td>
-<td>Nach dem Essen ging er spazieren. After the meal he went for a walk.</td>
-</tr>
-<tr>
-<td><b>Vor + Infinitiv</b></td>
-<td>Vor dem Schlafengehen liest er. Before going to bed, he reads.</td>
-</tr>
-</tbody></table></div>
-<hr>
-<h2>Formulas</h2>
-<ol>
-<li><b>[Temporalsatz zuerst] + , + [Hauptsatz]</b><blockquote>
-<p>Nachdem er die Prüfung bestanden hatte, feierte er mit Freunden.</p>
-</blockquote>
-</li>
-<li><b>[Hauptsatz] + [Temporalsatz]</b><blockquote>
-<p>Er feierte mit Freunden, nachdem er die Prüfung bestanden hatte.</p>
-</blockquote>
-</li>
-<li><b>Präposition + Nomen</b> to keep it compact<blockquote>
-<p>Nach der Arbeit gehe ich ins Fitnessstudio.</p>
-</blockquote>
-</li>
-</ol>
-<h3>Video</h3>
-<div class="guide-media"><a href="https://youtu.be/T6LW_m_cAvU?si=odo4F0eUdUWp9JQl" target="_blank" rel="noopener noreferrer">Watch the video on YouTube</a></div>
-
-<h3>Exercise: Pick the right time conjunction or preposition</h3>
-<p>Fill in the right word from the list: <b>als, wenn, nachdem, bevor, seit, bis, während, vor, nach, in</b>.</p>
-<p>Look at the context and the time of the action.</p>
-<ol>
-<li>______ ich in Wien war, habe ich viele Museen besucht.</li>
-<li>Wir treffen uns, ______ wir ins Kino gehen.</li>
-<li>Ich warte hier, ______ du zurückkommst.</li>
-<li>______ dem Essen gehen wir spazieren.</li>
-<li>Er rief mich an, ______ er angekommen war.</li>
-<li>Ich habe sie nicht gesehen, ______ sie nach Berlin gezogen ist.</li>
-<li>______ dem Frühstück liest er die Zeitung.</li>
-<li>Wir sehen uns ______ zwei Wochen.</li>
-<li>______ er kochte, telefonierte er mit seiner Mutter.</li>
-<li>Ich war in Rom ______ drei Jahren.</li>
-</ol>
-<hr>
-<h3>Answers and explanations</h3><details><summary>Show answers</summary>
-<ol>
-<li><b>Als</b>: a one-time event in the past: <i>Als ich in Wien war…</i></li>
-<li><b>bevor</b>: the action happens before another one: <i>…bevor wir ins Kino gehen.</i></li>
-<li><b>bis</b>: “until”: <i>Ich warte hier, bis du zurückkommst.</i></li>
-<li><b>Nach</b>: a preposition with a noun: <i>Nach dem Essen…</i></li>
-<li><b>nachdem</b>: one action after another: <i>…nachdem er angekommen war.</i></li>
-<li><b>seit</b>: “since”: <i>…seit sie nach Berlin gezogen ist.</i></li>
-<li><b>Vor</b>: “before” + Dativ (“nach” would be correct too): <i>Vor dem Frühstück…</i></li>
-<li><b>in</b>: “in”, counting from now: <i>…in zwei Wochen.</i></li>
-<li><b>während</b>: two things at the same time: <i>Während er kochte…</i></li>
-<li><b>vor</b>: “…ago”: <i>…vor drei Jahren.</i></li>
-</ol>
-</details><hr><h2>Finale Zusammenhänge: purpose</h2><div class="guide-media"><a href="https://gemini.google.com/share/9ef62f495ca2" target="_blank" rel="noopener noreferrer">Walkthrough in a Gemini chat (in Russian)</a></div>
-
-<h2>How to say <i>“what for?”</i> in German</h2>
-<p><b>Finale Zusammenhänge</b>: expressing <b>the purpose of an action</b></p>
-<hr>
-<p>German <b>Finalsätze</b> answer the question <b>Wozu? / Zu welchem Zweck?</b> (<i>What for? For what purpose?</i>) and come in different constructions, from conversational to academic.</p>
-<hr>
-<h2>1. The conjunction <b>damit</b></h2>
-<p>Works with any subject, and it's a must when <b>the subjects are different</b> in the main and the subordinate clause.</p>
-<blockquote>
-
-<p>Ich lerne Deutsch, damit ich in Deutschland studieren kann.</p>
-<p>I'm learning German so that I can study in Germany.</p>
-</blockquote>
-
-<p>After <b>damit</b> the verb goes to the end, as in any Nebensatz.</p>
-<hr>
-<h2>2. <b>um… zu</b> + Infinitiv</h2>
-<p>When <b>the subject is the same</b> in both parts of the sentence.</p>
-<blockquote>
-
-<p>Ich lerne Deutsch, um in Deutschland zu studieren.</p>
-<p>I'm learning German to study in Germany.</p>
-</blockquote>
-
-<p>The construction is compact, but <b>the doer must always be the same</b>.</p>
-<hr>
-<h2>3. Formal constructions: <b>zwecks + Genitiv</b></h2>
-<p>Official written German: notices, contracts, reports.</p>
-<blockquote>
-
-<p>Zwecks weiterer Informationen wenden Sie sich bitte an das Büro.</p>
-<p>For further information, please contact the office.</p>
-</blockquote>
-
-<hr>
-<h2>4. Conversational option: <b>für + Akk</b></h2>
-<p>Used in everyday speech when we say “for something”.</p>
-<blockquote>
-
-<p>Ich spare Geld für eine Reise nach Spanien.</p>
-<p>I'm saving money for a trip to Spain.</p>
-</blockquote>
-
-<p>The difference: with <b>für</b> the purpose is a thing, with <b>damit / um… zu</b> it's an action.</p>
-<hr>
-<h2>5. Constructions with <b>auf dass</b></h2>
-<p>Old-fashioned and solemn, but you'll still find it in literature and religious texts.</p>
-<blockquote>
-<p>Er kämpfte, auf dass seine Familie in Frieden leben möge.</p>
-</blockquote>
-<hr>
-<h2>6. Purpose with <b>zu + Nomen</b></h2>
-<p>Common in business and academic German:</p>
-<blockquote>
-
-<p>Er traf sich mit dem Team zur Besprechung des Projekts.</p>
-<p>He met with the team to discuss the project.</p>
-</blockquote>
-
-<hr>
-<h3>A mini formula for purpose:</h3>
-<pre><code>[Main clause] + damit / um… zu / zwecks / für / zu + Nomen </code></pre>
-<hr>
-<h3>Remember</h3>
-<ul>
-<li><b>damit</b>: different subjects (the same one is possible too).</li>
-<li><b>um… zu</b>: the same subject.</li>
-<li><b>zwecks / zu + Nomen</b>: formal.</li>
-<li><b>für + Akk</b>: conversational and simple.</li>
-</ul>
-<h3>Video</h3>
-<div class="guide-media"><a href="https://youtu.be/u36SxFGEfrQ?si=6A44uprq4Ng32GX8" target="_blank" rel="noopener noreferrer">Watch the video on YouTube</a></div>
-
-<h3>Exercise: Fill in the right purpose construction</h3>
-<p>Choose from the list: <b>damit, um … zu, für, zwecks, zu + Nomen</b>. Use each one once.</p>
-<p>Check whether both parts of the sentence have the same subject, and think about the style.</p>
-<ol>
-<li>Ich mache eine Pause, _______ meine Augen sich erholen.</li>
-<li>Sie lernt Spanisch, _______ in Madrid zu studieren.</li>
-<li>Wir treffen uns morgen _______ einer Besprechung.</li>
-<li>Er kauft Blumen _______ seine Mutter.</li>
-<li>_______ weiterer Informationen besuchen Sie bitte unsere Website.</li>
-</ol>
-<hr>
-<h3>Answers and explanations</h3><details><summary>Show answers</summary>
-<ol>
-<li><b>damit</b>: different subjects (<i>ich</i> / <i>meine Augen</i>): <i>Ich mache eine Pause, damit meine Augen sich erholen.</i></li>
-<li><b>um … zu</b>: the same subject (<i>sie</i>): <i>Sie lernt Spanisch, um in Madrid zu studieren.</i></li>
-<li><b>zu + Nomen</b>: neutral to formal: <i>Wir treffen uns morgen zu einer Besprechung.</i></li>
-<li><b>für</b>: the purpose is a person or a thing: <i>Er kauft Blumen für seine Mutter.</i></li>
-<li><b>zwecks</b>: official: <i>Zwecks weiterer Informationen besuchen Sie bitte unsere Website.</i></li>
-</ol>
-</details><hr><h2>Konsekutive Zusammenhänge: result</h2><div class="guide-media"><a href="https://gemini.google.com/share/5bcd14f4fd83" target="_blank" rel="noopener noreferrer">Walkthrough in a Gemini chat (in Russian)</a></div>
-
-<h2>How to say “that's why”, “as a result” and “so… that…” in German</h2>
-<p><b>Konsekutive Zusammenhänge</b>: showing <b>a result or a consequence</b></p>
-<hr>
-<p>In German these constructions answer the question:</p>
-<blockquote>
-<p>Was ist die Folge? (What's the result? What came of it?)</p>
-</blockquote>
-<hr>
-<h3>1. The main characters: linking words</h3>
-<div class="guide-table" tabindex="0" role="region" aria-label="Table"><table>
-<thead>
-<tr>
-<th>Linker / conjunction</th>
-<th>Translation</th>
-<th>Position in the sentence</th>
-<th>Example</th>
-</tr>
-</thead>
-<tbody><tr>
-<td><b>deshalb</b></td>
-<td>therefore</td>
-<td>place 1 (inversion)</td>
-<td>Er war krank, <b>deshalb</b> blieb er zu Hause.</td>
-</tr>
-<tr>
-<td><b>darum</b></td>
-<td>that's why</td>
-<td>place 1 (inversion)</td>
-<td>Ich habe Hunger, <b>darum</b> esse ich jetzt.</td>
-</tr>
-<tr>
-<td><b>daher</b></td>
-<td>hence, for that reason</td>
-<td>place 1 (inversion)</td>
-<td>Es regnete, <b>daher</b> fiel das Spiel aus.</td>
-</tr>
-<tr>
-<td><b>folglich</b></td>
-<td>consequently</td>
-<td>formal, place 1</td>
-<td>Die Firma hat schlecht gewirtschaftet, <b>folglich</b> musste sie schließen.</td>
-</tr>
-<tr>
-<td><b>also</b></td>
-<td>so (it does not mean “also”!)</td>
-<td>conversational, place 1</td>
-<td>Es ist spät, <b>also</b> gehen wir.</td>
-</tr>
-</tbody></table></div>
-<p><b>deshalb / darum / daher</b> are interchangeable, but on a writing exam take turns with them so that your text doesn't sound monotonous.</p>
-<hr>
-<h3>2. The construction <b>so…dass</b>: “so… that…”</h3>
-<div class="guide-table" tabindex="0" role="region" aria-label="Table"><table>
-<thead>
-<tr>
-<th>Format</th>
-<th>Example</th>
-</tr>
-</thead>
-<tbody><tr>
-<td><b>so + Adj/Adv + dass</b></td>
-<td>Es war <b>so</b> kalt, <b>dass</b> das Wasser gefror. It was so cold that the water froze.</td>
-</tr>
-<tr>
-<td><b>so + viel/wenig + dass</b></td>
-<td>Er hatte <b>so viel</b> Arbeit, <b>dass</b> er nicht kommen konnte.</td>
-</tr>
-</tbody></table></div>
-<p>Here <b>dass</b> sends the verb to the end, as in any Nebensatz.</p>
-<hr>
-<h3>3. Intensiv + Folge</h3>
-<p>You can also show a result with intensifiers:</p>
-<blockquote>
-
-<p>Der Lärm war dermaßen laut, dass niemand schlafen konnte.</p>
-<p>The noise was so loud that nobody could sleep.</p>
-</blockquote>
-
-<div class="guide-table" tabindex="0" role="region" aria-label="Table"><table>
-<thead>
-<tr>
-<th>Intensifier</th>
-<th>Translation</th>
-</tr>
-</thead>
-<tbody><tr>
-<td>so</td>
-<td>so</td>
-</tr>
-<tr>
-<td>dermaßen</td>
-<td>so, so incredibly</td>
-</tr>
-<tr>
-<td>derart</td>
-<td>so, to such an extent</td>
-</tr>
-<tr>
-<td>zu</td>
-<td>too (negative; goes with als dass or um … zu, not with dass)</td>
-</tr>
-</tbody></table></div>
-<hr>
-<h3>4. The conversational “reaction” link</h3>
-<p>In everyday speech people often tack on short result markers:</p>
-<div class="guide-table" tabindex="0" role="region" aria-label="Table"><table>
-<thead>
-<tr>
-<th>Conversational</th>
-<th>Example</th>
-</tr>
-</thead>
-<tbody><tr>
-<td>und deshalb</td>
-<td>Ich war müde, <b>und deshalb</b> bin ich nicht gekommen.</td>
-</tr>
-<tr>
-<td>und so</td>
-<td>Wir hatten kein Auto, <b>und so</b> mussten wir zu Fuß gehen.</td>
-</tr>
-<tr>
-<td>also</td>
-<td>Er hat abgesagt, <b>also</b> treffen wir uns morgen.</td>
-</tr>
-</tbody></table></div>
-<hr>
-<h3>Mini cheat sheet on style</h3>
-<div class="guide-table" tabindex="0" role="region" aria-label="Table"><table>
-<thead>
-<tr>
-<th>Style</th>
-<th>What to use</th>
-</tr>
-</thead>
-<tbody><tr>
-<td>Conversational</td>
-<td>also, und so, darum</td>
-</tr>
-<tr>
-<td>Neutral</td>
-<td>deshalb, daher</td>
-</tr>
-<tr>
-<td>Formal / C1+</td>
-<td>folglich, sodass, dermaßen…dass</td>
-</tr>
-</tbody></table></div>
-<h3>Video</h3>
-<div class="guide-media"><a href="https://youtu.be/jrp65ZzxoI4?si=Y2JyfDEeNyvbxtL7" target="_blank" rel="noopener noreferrer">Watch the video on YouTube</a></div>
-
-<h3>Exercise: Pick the right construction for the result</h3>
-<p>Fill in the blanks. Choose from the list: <b>deshalb, darum, daher, folglich, also, so … dass</b>.</p>
-<ol>
-<li>Es hat den ganzen Tag geregnet, ______ konnten wir nicht spazieren gehen.</li>
-<li>Er hatte viel Arbeit, ______ er keine Zeit für Urlaub hatte.</li>
-<li>Die Firma hat die Investoren verloren, ______ musste sie Insolvenz anmelden.</li>
-<li>Wir haben die letzte Bahn verpasst, ______ mussten wir zu Fuß nach Hause gehen.</li>
-<li>Das Wetter war ______ schlecht, ______ wir das Picknick abgesagt haben.</li>
-</ol>
-<hr>
-<h3>Answers and explanations</h3><details><summary>Show answers</summary>
-<ol>
-<li><b>deshalb</b>: a neutral link for a result: <i>Es hat den ganzen Tag geregnet, deshalb konnten wir nicht spazieren gehen.</i></li>
-<li><b>so … dass</b>: the “so… that…” construction, with “so” moving in front of “viel” (without moving it, “sodass” fits the blank): <i>Er hatte so viel Arbeit, dass er keine Zeit für Urlaub hatte.</i></li>
-<li><b>folglich</b>: a formal “consequently”: <i>Die Firma hat die Investoren verloren, folglich musste sie Insolvenz anmelden.</i></li>
-<li><b>darum</b> or <b>also</b>, both work in conversation: <i>Wir haben die letzte Bahn verpasst, darum mussten wir zu Fuß nach Hause gehen.</i></li>
-<li><b>so … dass</b>: for emphasis: <i>Das Wetter war so schlecht, dass wir das Picknick abgesagt haben.</i></li>
-</ol>
-</details>17:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[["$","$L1b",null,{"id":"g-160","guide":{"title":"Temporale, Finale, Konsekutive Zusammenhänge","kind":"grammar","level":"C1","html":"$1c","materials":[],"meta":"Недели 60–66","en":{"title":"Time, purpose, consequence","html":"$1d"}},"next":{"title":"Modale Zusammenhänge и Vergleiche","href":"/guide/view/g-161"}}],["$L1e","$L1f","$L20"],"$L21"]}],"p":"$@22","v":null,"s":"$f"}}]]
-15:[["children",{"s":{"n":"id","t":"d","k":"g-160","s":[]},"h":96,"d":{"r":["$","$1","c",{"children":[null,["$","$L8",null,{"parallelRouterKey":"children","template":["$","$Lb",null,{}]}]]}],"p":"$@16","v":"$12","s":"$f"},"c":"$Q17"}]]
-13:[["children",{"s":"view","h":96,"d":{"r":["$","$1","c",{"children":[null,["$","$L8",null,{"parallelRouterKey":"children","template":["$","$Lb",null,{}]}]]}],"p":"$@14","v":"$12","s":"$f"},"c":"$Q15"}]]
-10:[["children",{"s":"guide","h":96,"d":{"r":["$","$1","c",{"children":[null,["$","$L8",null,{"parallelRouterKey":"children","template":["$","$Lb",null,{}]}]]}],"p":"$@11","v":"$12","s":"$f"},"c":"$Q13"}]]
-0:{"t":{"t":{"s":"","h":80,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/stellas-demo/_next/static/chunks/1-g1bichyt2uf.css","precedence":"next"}],["$","link","1",{"rel":"stylesheet","href":"/stellas-demo/_next/static/chunks/1qijfe8r30mhs.css","precedence":"next"}],["$","script","script-0",{"src":"/stellas-demo/_next/static/chunks/009buemm985f7.js","async":true}],["$","script","script-1",{"src":"/stellas-demo/_next/static/chunks/1wogn5k0n_chw.js","async":true}],["$","script","script-2",{"src":"/stellas-demo/_next/static/chunks/3bho5og-je0rk.js","async":true}],["$","script","script-3",{"src":"/stellas-demo/_next/static/chunks/0kupinq3zyggs.js","async":true}]],["$","html",null,{"lang":"ru","data-brand":"stellas","children":["$","body",null,{"children":[["$","$L6",null,{}],["$","$L7",null,{"children":["$","$L8",null,{"parallelRouterKey":"children","error":"$a","errorStyles":[],"errorScripts":[["$","script","script-0",{"src":"/stellas-demo/_next/static/chunks/3zs1iga1tih_5.js","async":true}]],"template":["$","$Lb",null,{}],"notFound":[["$","div",null,{"className":"relative flex min-h-dvh flex-col items-center justify-center gap-16 px-16 py-24","children":[["$","div",null,{"aria-hidden":true,"className":"fixed inset-0 -z-10 bg-(image:--gradient-app)"}],["$","main",null,{"className":"flex w-full max-w-(--grid-narrow) flex-col gap-16","children":[["$","div",null,{"className":"flex flex-wrap items-center justify-between gap-12","children":[["$","span",null,{"className":"flex items-center gap-12","children":[["$","span",null,{"aria-hidden":true,"className":"flex size-[30px] shrink-0 items-center justify-center rounded-sm bg-accent text-small-strong text-on-accent","children":"S"}],["$","span",null,{"className":"text-body-strong","children":"Stellas"}]]}],null]}],["$","section",null,{"className":"flex min-w-0 flex-col gap-12 rounded-lg p-20 md:p-24 bg-surface shadow-[inset_0_0_0_1px_var(--border-card)]","children":[["$","div",null,{"className":"flex flex-col gap-8","children":["$undefined",["$","h1",null,{"className":"text-h1","children":"Такой страницы нет"}],false,["$","p",null,{"className":"card-description text-body text-secondary","children":"Возможно, ссылка устарела."}]]}],["$","$Lc",null,{"href":"/plan","className":"inline-flex h-[46px] items-center justify-center gap-8 rounded-button text-center text-body-strong transition-[color,background-color,scale] active:scale-[0.97] btn-primary bg-accent px-20 text-on-accent hover:bg-accent-hover w-full","children":["$undefined","К плану"]}]]}]]}]]}],[]]}]}],["$","$Ld",null,{}]]}]}]]}],"p":"$@e","v":null,"s":"$f"},"c":"$Q10"},"h":{"r":["$","$1","h",{"children":[null,["$","$L24",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1, viewport-fit=cover"}]]}],["$","$L26",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$27",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Temporale, Finale, Konsekutive Zusammenhänge, C1 · Stellas"}],["$","meta","1",{"name":"description","content":"Temporale, Finale, Konsekutive Zusammenhänge: разбор темы уровня C1 с примерами и проверкой. Немецкий для русскоязычных."}],["$","meta","2",{"name":"robots","content":"noindex, nofollow"}],["$","link","3",{"rel":"canonical","href":"https://stellasdeutsch-dev.github.io/stellas-demo/guide/view/g-160/"}],["$","meta","4",{"property":"og:title","content":"Temporale, Finale, Konsekutive Zusammenhänge, C1 · Stellas"}],["$","meta","5",{"property":"og:description","content":"Temporale, Finale, Konsekutive Zusammenhänge: разбор темы уровня C1 с примерами и проверкой. Немецкий для русскоязычных."}],["$","meta","6",{"property":"og:url","content":"https://stellasdeutsch-dev.github.io/stellas-demo/guide/view/g-160/"}],["$","meta","7",{"property":"og:image","content":"https://stellasdeutsch-dev.github.io/stellas-demo/og.png"}],["$","meta","8",{"property":"og:image:width","content":"1200"}],["$","meta","9",{"property":"og:image:height","content":"630"}],["$","meta","10",{"property":"og:image:alt","content":"Stellas"}],["$","meta","11",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","12",{"name":"twitter:title","content":"Temporale, Finale, Konsekutive Zusammenhänge, C1 · Stellas"}],["$","meta","13",{"name":"twitter:description","content":"Temporale, Finale, Konsekutive Zusammenhänge: разбор темы уровня C1 с примерами и проверкой. Немецкий для русскоязычных."}],"$L28","$L29","$L2a","$L2b","$L2c","$L2d","$L2e"]}]}],null]}],null]}],"p":"$@2f","v":null,"s":"$f"}},"a":"$@30","u":"$@31","b":"Y1rfTOqDI5VDSEKsdzLRI"}
-32:I[26441,["$2","$3","$4","$5"],"OutletBoundary"]
-34:I[5634,["$2","$3","$4","$5"],"IconMark"]
-1e:["$","script","script-0",{"src":"/stellas-demo/_next/static/chunks/3le6brafj52v6.js","async":true}]
-1f:["$","script","script-1",{"src":"/stellas-demo/_next/static/chunks/0fw9jbqk9x4lr.js","async":true}]
-20:["$","script","script-2",{"src":"/stellas-demo/_next/static/chunks/2_-62zhylf8_r.js","async":true}]
-21:["$","$L32",null,{"children":["$","$27",null,{"name":"Next.MetadataOutlet","children":"$@33"}]}]
-28:["$","meta","14",{"name":"twitter:image","content":"https://stellasdeutsch-dev.github.io/stellas-demo/og.png"}]
-29:["$","meta","15",{"name":"twitter:image:alt","content":"Stellas"}]
-2a:["$","meta","16",{"name":"twitter:image:width","content":"1200"}]
-2b:["$","meta","17",{"name":"twitter:image:height","content":"630"}]
-2c:["$","link","18",{"rel":"icon","href":"/stellas-demo/icon.svg"}]
-2d:["$","link","19",{"rel":"apple-touch-icon","href":"/stellas-demo/apple-touch-icon.png"}]
-2e:["$","$L34","20",{}]
-f:300
-33:null
-31:true
-f:C
-30:0
-16:"$undefined"
-14:"$undefined"
-11:"$undefined"
-e:"$undefined"
-2f:"$undefined"
+</details>18:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[["$","$L1c",null,{"id":"g-160","guide":{"title":"Temporale, Finale, Konsekutive Zusammenhänge","kind":"grammar","level":"C1","html":"$1d","materials":[],"meta":"Недели 60–66"},"next":{"title":"Modale Zusammenhänge и Vergleiche","href":"/guide/view/g-161"}}],["$L1e","$L1f","$L20"],"$L21"]}],"p":"$@22","v":null,"s":"$10"}}]]
+16:[["children",{"s":{"n":"id","t":"d","k":"g-160","s":[]},"h":96,"d":{"r":["$","$1","c",{"children":[null,["$","$L8",null,{"parallelRouterKey":"children","template":["$","$Lb",null,{}]}]]}],"p":"$@17","v":"$13","s":"$10"},"c":"$Q18"}]]
+14:[["children",{"s":"view","h":96,"d":{"r":["$","$1","c",{"children":[null,["$","$L8",null,{"parallelRouterKey":"children","template":["$","$Lb",null,{}]}]]}],"p":"$@15","v":"$13","s":"$10"},"c":"$Q16"}]]
+11:[["children",{"s":"guide","h":96,"d":{"r":["$","$1","c",{"children":[null,["$","$L8",null,{"parallelRouterKey":"children","template":["$","$Lb",null,{}]}]]}],"p":"$@12","v":"$13","s":"$10"},"c":"$Q14"}]]
+0:{"t":{"t":{"s":"","h":80,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/stellas-demo/_next/static/chunks/1-g1bichyt2uf.css","precedence":"next"}],["$","link","1",{"rel":"stylesheet","href":"/stellas-demo/_next/static/chunks/03acn5kbx3blz.css","precedence":"next"}],["$","script","script-0",{"src":"/stellas-demo/_next/static/chunks/1g8jaq9wa7wue.js","async":true}],["$","script","script-1",{"src":"/stellas-demo/_next/static/chunks/27njq8u5spadv.js","async":true}],["$","script","script-2",{"src":"/stellas-demo/_next/static/chunks/35r1xkpwdrz8i.js","async":true}],["$","script","script-3",{"src":"/stellas-demo/_next/static/chunks/1x7_trhj2fodn.js","async":true}]],["$","html",null,{"lang":"ru","data-brand":"stellas","children":["$","body",null,{"children":[["$","$L6",null,{}],["$","$L7",null,{"children":["$","$L8",null,{"parallelRouterKey":"children","error":"$a","errorStyles":[],"errorScripts":[["$","script","script-0",{"src":"/stellas-demo/_next/static/chunks/3zs1iga1tih_5.js","async":true}]],"template":["$","$Lb",null,{}],"notFound":[["$","div",null,{"className":"relative flex min-h-dvh flex-col items-center justify-center gap-16 px-16 py-24","children":[["$","div",null,{"aria-hidden":true,"className":"fixed inset-0 -z-10 bg-(image:--gradient-app)"}],["$","main",null,{"className":"flex w-full max-w-(--grid-narrow) flex-col gap-16","children":[["$","div",null,{"className":"flex flex-wrap items-center justify-between gap-12","children":[["$","span",null,{"className":"flex items-center gap-12","children":[["$","span",null,{"aria-hidden":true,"className":"flex size-[30px] shrink-0 items-center justify-center rounded-sm bg-accent text-small-strong text-on-accent","children":"S"}],["$","span",null,{"className":"text-body-strong","children":"Stellas"}]]}],null,["$","$Lc",null,{}]]}],["$","section",null,{"className":"flex min-w-0 flex-col gap-12 rounded-lg p-20 md:p-24 bg-surface shadow-[inset_0_0_0_1px_var(--border-card)]","children":[["$","div",null,{"className":"flex flex-col gap-8","children":["$undefined",["$","h1",null,{"className":"text-h1","children":"Такой страницы нет"}],false,["$","p",null,{"className":"card-description text-body text-secondary","children":"Возможно, ссылка устарела."}]]}],["$","$Ld",null,{"href":"/plan","className":"inline-flex h-[46px] items-center justify-center gap-8 rounded-button text-center text-body-strong transition-[color,background-color,scale] active:scale-[0.97] btn-primary bg-accent px-20 text-on-accent hover:bg-accent-hover w-full","children":["$undefined","К плану"]}]]}]]}]]}],[]]}]}],["$","$Le",null,{}]]}]}]]}],"p":"$@f","v":null,"s":"$10"},"c":"$Q11"},"h":{"r":["$","$1","h",{"children":[null,["$","$L24",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1, viewport-fit=cover"}]]}],["$","$L26",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$27",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Temporale, Finale, Konsekutive Zusammenhänge, C1 · Stellas"}],["$","meta","1",{"name":"description","content":"Temporale, Finale, Konsekutive Zusammenhänge: разбор темы уровня C1 с примерами и проверкой. Немецкий для русскоязычных."}],["$","meta","2",{"name":"robots","content":"noindex, nofollow"}],["$","link","3",{"rel":"canonical","href":"https://stellasdeutsch-dev.github.io/stellas-demo/guide/view/g-160/"}],["$","link","4",{"rel":"alternate","hrefLang":"ru","href":"https://stellasdeutsch-dev.github.io/stellas-demo/guide/view/g-160/"}],["$","link","5",{"rel":"alternate","hrefLang":"en","href":"https://stellasdeutsch-dev.github.io/stellas-demo/en/guide/view/g-160/"}],["$","meta","6",{"property":"og:title","content":"Temporale, Finale, Konsekutive Zusammenhänge, C1 · Stellas"}],["$","meta","7",{"property":"og:description","content":"Temporale, Finale, Konsekutive Zusammenhänge: разбор темы уровня C1 с примерами и проверкой. Немецкий для русскоязычных."}],["$","meta","8",{"property":"og:url","content":"https://stellasdeutsch-dev.github.io/stellas-demo/guide/view/g-160/"}],["$","meta","9",{"property":"og:image","content":"https://stellasdeutsch-dev.github.io/stellas-demo/og.png"}],["$","meta","10",{"property":"og:image:width","content":"1200"}],["$","meta","11",{"property":"og:image:height","content":"630"}],"$L28","$L29","$L2a","$L2b","$L2c","$L2d","$L2e","$L2f","$L30","$L31","$L32"]}]}],null]}],null]}],"p":"$@33","v":null,"s":"$10"}},"a":"$@34","u":"$@35","b":"8p57OcIkbXGe4EULoAElq"}
+36:I[26441,["$2","$3","$4","$5"],"OutletBoundary"]
+38:I[5634,["$2","$3","$4","$5"],"IconMark"]
+1e:["$","script","script-0",{"src":"/stellas-demo/_next/static/chunks/0ze9xb2t81h2h.js","async":true}]
+1f:["$","script","script-1",{"src":"/stellas-demo/_next/static/chunks/3umu__pzp3e0y.js","async":true}]
+20:["$","script","script-2",{"src":"/stellas-demo/_next/static/chunks/2zx9it8hm3949.js","async":true}]
+21:["$","$L36",null,{"children":["$","$27",null,{"name":"Next.MetadataOutlet","children":"$@37"}]}]
+28:["$","meta","12",{"property":"og:image:alt","content":"Stellas"}]
+29:["$","meta","13",{"name":"twitter:card","content":"summary_large_image"}]
+2a:["$","meta","14",{"name":"twitter:title","content":"Temporale, Finale, Konsekutive Zusammenhänge, C1 · Stellas"}]
+2b:["$","meta","15",{"name":"twitter:description","content":"Temporale, Finale, Konsekutive Zusammenhänge: разбор темы уровня C1 с примерами и проверкой. Немецкий для русскоязычных."}]
+2c:["$","meta","16",{"name":"twitter:image","content":"https://stellasdeutsch-dev.github.io/stellas-demo/og.png"}]
+2d:["$","meta","17",{"name":"twitter:image:alt","content":"Stellas"}]
+2e:["$","meta","18",{"name":"twitter:image:width","content":"1200"}]
+2f:["$","meta","19",{"name":"twitter:image:height","content":"630"}]
+30:["$","link","20",{"rel":"icon","href":"/stellas-demo/icon.svg"}]
+31:["$","link","21",{"rel":"apple-touch-icon","href":"/stellas-demo/apple-touch-icon.png"}]
+32:["$","$L38","22",{}]
+10:300
+37:null
+35:true
+10:C
+34:0
+17:"$undefined"
+15:"$undefined"
+12:"$undefined"
+f:"$undefined"
+33:"$undefined"
 22:"$undefined"

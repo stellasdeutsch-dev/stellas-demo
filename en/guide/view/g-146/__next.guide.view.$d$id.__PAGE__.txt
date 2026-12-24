@@ -1,0 +1,186 @@
+1:"$Sreact.fragment"
+2:"/stellas-demo/en/_next/static/chunks/092e1s40qh5wb.js"
+3:"/stellas-demo/en/_next/static/chunks/0qyrt3k3lc37q.js"
+4:"/stellas-demo/en/_next/static/chunks/0nt-bliao0qqa.js"
+5:"/stellas-demo/en/_next/static/chunks/42z1qy6sgwff-.js"
+6:I[32818,["$2","$3","$4","$5"],"TimeTracker"]
+7:I[47168,["$2","$3","$4","$5"],"LiveProvider"]
+8:I[77511,["$2","$3","$4","$5"],"default"]
+9:"/stellas-demo/en/_next/static/chunks/3zs1iga1tih_5.js"
+a:I[58298,["$2","$3","$4","$5","$9"],"default"]
+b:I[82787,["$2","$3","$4","$5"],"default"]
+c:I[68546,["$2","$3","$4","$5"],"LanguageSwitch"]
+d:I[64482,["$2","$3","$4","$5"],""]
+e:I[45844,["$2","$3","$4","$5"],"SiteSearch"]
+19:"/stellas-demo/en/_next/static/chunks/0ze9xb2t81h2h.js"
+1a:"/stellas-demo/en/_next/static/chunks/3umu__pzp3e0y.js"
+1b:"/stellas-demo/en/_next/static/chunks/2zx9it8hm3949.js"
+1c:I[343,["$2","$3","$4","$5","$19","$1a","$1b"],"GuideView"]
+23:"ViewportBoundary"
+24:I[26441,["$2","$3","$4","$5"],"$23"]
+25:"MetadataBoundary"
+26:I[26441,["$2","$3","$4","$5"],"$25"]
+27:"$Sreact.suspense"
+:HL["/stellas-demo/en/_next/static/chunks/1-g1bichyt2uf.css","style"]
+:HL["/stellas-demo/en/_next/static/chunks/03acn5kbx3blz.css","style"]
+10:X
+13:X
+13:C
+1d:T1267,<div class="guide-media"><a href="https://gemini.google.com/share/4a3941d7e3c2" target="_blank" rel="noopener noreferrer">Walkthrough in a Gemini chat (in Russian)</a></div>
+
+<hr>
+<h2>Modalpartikeln: the secret spices of spoken German</h2>
+<blockquote>
+
+<p>Boring German:</p>
+<p>Ich weiß das.</p>
+<p>Real German:</p>
+<p>Ich weiß <b>ja</b>.</p>
+<p>Feel the difference? That's the magic of <b>modal particles</b>.</p>
+</blockquote>
+
+<hr>
+<h3>What are Modalpartikeln?</h3>
+<p>They're <b>little words</b> that:</p>
+<ul>
+<li>can't be translated word for word</li>
+<li>don't change anything in the grammar</li>
+<li>but make you sound alive, natural and “German”</li>
+<li>convey <b>mood</b>, <b>attitude</b>, <b>subtext</b></li>
+</ul>
+<hr>
+<h3>The main rule</h3>
+<p>Modal particles <b>can't be translated word for word</b></p>
+<p>They're <b>optional</b>, but without them you sound like a textbook</p>
+<hr>
+<h3>How do they work?</h3>
+<p><b>They usually sit in the middle of the sentence</b>, after the conjugated verb and the pronouns, right before the important new information.</p>
+<p><b>Example:</b></p>
+<p>Du <b>kannst ja</b> später kommen.</p>
+<p>→ <i>You can come later, you know.</i> (gentle, with a hint of “but you know that yourself”)</p>
+<hr>
+<h3>The TOP 7 modal particles you need to know</h3>
+<h3>1. <b>ja</b>: you know / after all</h3>
+<p>Conveys: something obvious, a reminder</p>
+<p><b>Example:</b></p>
+<p>Das ist <b>ja</b> klar!</p>
+<p>→ <i>Well, that's obvious!</i></p>
+<hr>
+<h3>2. <b>doch</b>: come on / but</h3>
+<p>Conveys: contrast, disagreement, surprise, or a nudge</p>
+<p><b>Example:</b></p>
+<p>Komm <b>doch</b> mit!</p>
+<p>→ <i>Come on, join us!</i></p>
+<hr>
+<h3>3. <b>mal</b>: just / for a sec / keeps it casual</h3>
+<p>Conveys: a softer request, friendliness</p>
+<p><b>Example:</b></p>
+<p>Gib mir <b>mal</b> das Buch.</p>
+<p>→ <i>Hand me that book, would you?</i></p>
+<hr>
+<h3>4. <b>eben / halt</b>: that's how it is / nothing you can do</h3>
+<p>Conveys: resignation, accepting a fact</p>
+<p><b>Example:</b></p>
+<p>So ist das <b>halt</b>.</p>
+<p>→ <i>That's just the way it is.</i></p>
+<hr>
+<h3>5. <b>wohl</b>: probably / I guess</h3>
+<p>Conveys: uncertainty, an assumption</p>
+<p><b>Example:</b></p>
+<p>Sie kommt <b>wohl</b> später.</p>
+<p>→ <i>She'll probably come later.</i></p>
+<hr>
+<h3>6. <b>schon</b>: don't worry / it'll be fine</h3>
+<p>Conveys: confidence, reassurance</p>
+<p><b>Example:</b></p>
+<p>Das wird <b>schon</b> klappen.</p>
+<p>→ <i>It'll work out, don't worry.</i></p>
+<hr>
+<h3>7. <b>nur</b>: just / don't you dare</h3>
+<p>Conveys: emphasis, a warning, a threat (depending on the context)</p>
+<p><b>Example:</b></p>
+<p>Tu das <b>nur</b> nicht!</p>
+<p>→ <i>Just don't do it!</i></p>
+<hr>
+<h3>With and without a particle</h3>
+<div class="guide-table" tabindex="0" role="region" aria-label="Table"><table>
+<thead>
+<tr>
+<th>Without a particle</th>
+<th>With a particle</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Mach das! (<i>Do it!</i>)</td>
+<td>Mach <b>doch</b> mal! (<i>Oh, go on, do it!</i>)</td>
+</tr>
+<tr>
+<td>Komm rein. (<i>Come in.</i>)</td>
+<td>Komm <b>doch</b> <b>mal</b> rein! (<i>Come on in, why don't you!</i>)</td>
+</tr>
+</tbody></table></div>
+<hr>
+<h3>Mini hacks:</h3>
+<ul>
+<li>Want to <b>sound nice</b>? Add <b>mal</b></li>
+<li>Want to <b>complain gently</b>? Add <b>doch</b></li>
+<li>Want to <b>show that this is no news to anyone</b>? Add <b>ja</b></li>
+<li>Want to <b>make peace with your fate</b>? <b>halt eben</b> is all you need</li>
+</ul>
+<h3>Video</h3>
+<div class="guide-media"><a href="https://youtu.be/XOmGu-sJxEc?si=XzBx645svORwZpQF" target="_blank" rel="noopener noreferrer">Watch the video on YouTube</a></div>
+
+<h2>Exercise</h2>
+<p><b>Task:</b> Fill in the right <b>Modalpartikel</b> from the list (<b>ja, doch, mal, halt, wohl, schon, nur</b>) so that the sentence sounds like natural German. Use each one once.</p>
+<ol>
+<li>Das ist ___ klar! <i>(Well, that's obvious!)</i></li>
+<li>Komm ___ mit! <i>(Come on, join us!)</i></li>
+<li>Gib mir ___ das Buch. <i>(Hand me that book, would you?)</i></li>
+<li>So ist das ___. <i>(That's just the way it is.)</i></li>
+<li>Sie kommt ___ später. <i>(She'll probably come later.)</i></li>
+<li>Das wird ___ klappen. <i>(It'll work out, don't worry.)</i></li>
+<li>Tu das ___ nicht! <i>(Just don't do it!)</i></li>
+</ol>
+<hr>
+<h2>Answers</h2><details><summary>Show answers</summary>
+<ol>
+<li><b>ja</b> <i>(obviously)</i></li>
+<li><b>doch</b> <i>(come on)</i></li>
+<li><b>mal</b> <i>(would you?)</i></li>
+<li><b>halt</b> <i>(that's how it is)</i></li>
+<li><b>wohl</b> <i>(probably)</i></li>
+<li><b>schon</b> <i>(don't worry)</i></li>
+<li><b>nur</b> <i>(just don't)</i></li>
+</ol>
+</details>18:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[["$","$L1c",null,{"id":"g-146","guide":{"title":"Modalpartikeln","kind":"grammar","level":"C1","meta":"Weeks 55–59","html":"$1d","materials":[]},"next":{"title":"Verb prefixes","href":"/guide/view/g-147"}}],["$L1e","$L1f","$L20"],"$L21"]}],"p":"$@22","v":null,"s":"$10"}}]]
+16:[["children",{"s":{"n":"id","t":"d","k":"g-146","s":[]},"h":96,"d":{"r":["$","$1","c",{"children":[null,["$","$L8",null,{"parallelRouterKey":"children","template":["$","$Lb",null,{}]}]]}],"p":"$@17","v":"$13","s":"$10"},"c":"$Q18"}]]
+14:[["children",{"s":"view","h":96,"d":{"r":["$","$1","c",{"children":[null,["$","$L8",null,{"parallelRouterKey":"children","template":["$","$Lb",null,{}]}]]}],"p":"$@15","v":"$13","s":"$10"},"c":"$Q16"}]]
+11:[["children",{"s":"guide","h":96,"d":{"r":["$","$1","c",{"children":[null,["$","$L8",null,{"parallelRouterKey":"children","template":["$","$Lb",null,{}]}]]}],"p":"$@12","v":"$13","s":"$10"},"c":"$Q14"}]]
+0:{"t":{"t":{"s":"","h":80,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/stellas-demo/en/_next/static/chunks/1-g1bichyt2uf.css","precedence":"next"}],["$","link","1",{"rel":"stylesheet","href":"/stellas-demo/en/_next/static/chunks/03acn5kbx3blz.css","precedence":"next"}],["$","script","script-0",{"src":"/stellas-demo/en/_next/static/chunks/092e1s40qh5wb.js","async":true}],["$","script","script-1",{"src":"/stellas-demo/en/_next/static/chunks/0qyrt3k3lc37q.js","async":true}],["$","script","script-2",{"src":"/stellas-demo/en/_next/static/chunks/0nt-bliao0qqa.js","async":true}],["$","script","script-3",{"src":"/stellas-demo/en/_next/static/chunks/42z1qy6sgwff-.js","async":true}]],["$","html",null,{"lang":"en","data-brand":"stellas","children":["$","body",null,{"children":[["$","$L6",null,{}],["$","$L7",null,{"children":["$","$L8",null,{"parallelRouterKey":"children","error":"$a","errorStyles":[],"errorScripts":[["$","script","script-0",{"src":"/stellas-demo/en/_next/static/chunks/3zs1iga1tih_5.js","async":true}]],"template":["$","$Lb",null,{}],"notFound":[["$","div",null,{"className":"relative flex min-h-dvh flex-col items-center justify-center gap-16 px-16 py-24","children":[["$","div",null,{"aria-hidden":true,"className":"fixed inset-0 -z-10 bg-(image:--gradient-app)"}],["$","main",null,{"className":"flex w-full max-w-(--grid-narrow) flex-col gap-16","children":[["$","div",null,{"className":"flex flex-wrap items-center justify-between gap-12","children":[["$","span",null,{"className":"flex items-center gap-12","children":[["$","span",null,{"aria-hidden":true,"className":"flex size-[30px] shrink-0 items-center justify-center rounded-sm bg-accent text-small-strong text-on-accent","children":"S"}],["$","span",null,{"className":"text-body-strong","children":"Stellas"}]]}],null,["$","$Lc",null,{}]]}],["$","section",null,{"className":"flex min-w-0 flex-col gap-12 rounded-lg p-20 md:p-24 bg-surface shadow-[inset_0_0_0_1px_var(--border-card)]","children":[["$","div",null,{"className":"flex flex-col gap-8","children":["$undefined",["$","h1",null,{"className":"text-h1","children":"This page doesn't exist"}],false,["$","p",null,{"className":"card-description text-body text-secondary","children":"The link may be out of date."}]]}],["$","$Ld",null,{"href":"/plan","className":"inline-flex h-[46px] items-center justify-center gap-8 rounded-button text-center text-body-strong transition-[color,background-color,scale] active:scale-[0.97] btn-primary bg-accent px-20 text-on-accent hover:bg-accent-hover w-full","children":["$undefined","Go to plan"]}]]}]]}]]}],[]]}]}],["$","$Le",null,{}]]}]}]]}],"p":"$@f","v":null,"s":"$10"},"c":"$Q11"},"h":{"r":["$","$1","h",{"children":[null,["$","$L24",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1, viewport-fit=cover"}]]}],["$","$L26",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$27",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Modalpartikeln, C1 · Stellas"}],["$","meta","1",{"name":"description","content":"Modalpartikeln: a level C1 topic explained with examples and a quiz. German for English speakers."}],["$","meta","2",{"name":"robots","content":"noindex, nofollow"}],["$","link","3",{"rel":"canonical","href":"https://stellasdeutsch-dev.github.io/stellas-demo/en/guide/view/g-146/"}],["$","link","4",{"rel":"alternate","hrefLang":"ru","href":"https://stellasdeutsch-dev.github.io/stellas-demo/guide/view/g-146/"}],["$","link","5",{"rel":"alternate","hrefLang":"en","href":"https://stellasdeutsch-dev.github.io/stellas-demo/en/guide/view/g-146/"}],["$","meta","6",{"property":"og:title","content":"Modalpartikeln, C1 · Stellas"}],["$","meta","7",{"property":"og:description","content":"Modalpartikeln: a level C1 topic explained with examples and a quiz. German for English speakers."}],["$","meta","8",{"property":"og:url","content":"https://stellasdeutsch-dev.github.io/stellas-demo/en/guide/view/g-146/"}],["$","meta","9",{"property":"og:image","content":"https://stellasdeutsch-dev.github.io/stellas-demo/en/og.png"}],["$","meta","10",{"property":"og:image:width","content":"1200"}],["$","meta","11",{"property":"og:image:height","content":"630"}],["$","meta","12",{"property":"og:image:alt","content":"Stellas"}],"$L28","$L29","$L2a","$L2b","$L2c","$L2d","$L2e","$L2f","$L30","$L31"]}]}],null]}],null]}],"p":"$@32","v":null,"s":"$10"}},"a":"$@33","u":"$@34","b":"wVJhSi5Di4kosqU4i5sw4"}
+35:I[26441,["$2","$3","$4","$5"],"OutletBoundary"]
+37:I[5634,["$2","$3","$4","$5"],"IconMark"]
+1e:["$","script","script-0",{"src":"/stellas-demo/en/_next/static/chunks/0ze9xb2t81h2h.js","async":true}]
+1f:["$","script","script-1",{"src":"/stellas-demo/en/_next/static/chunks/3umu__pzp3e0y.js","async":true}]
+20:["$","script","script-2",{"src":"/stellas-demo/en/_next/static/chunks/2zx9it8hm3949.js","async":true}]
+21:["$","$L35",null,{"children":["$","$27",null,{"name":"Next.MetadataOutlet","children":"$@36"}]}]
+28:["$","meta","13",{"name":"twitter:card","content":"summary_large_image"}]
+29:["$","meta","14",{"name":"twitter:title","content":"Modalpartikeln, C1 · Stellas"}]
+2a:["$","meta","15",{"name":"twitter:description","content":"Modalpartikeln: a level C1 topic explained with examples and a quiz. German for English speakers."}]
+2b:["$","meta","16",{"name":"twitter:image","content":"https://stellasdeutsch-dev.github.io/stellas-demo/en/og.png"}]
+2c:["$","meta","17",{"name":"twitter:image:alt","content":"Stellas"}]
+2d:["$","meta","18",{"name":"twitter:image:width","content":"1200"}]
+2e:["$","meta","19",{"name":"twitter:image:height","content":"630"}]
+2f:["$","link","20",{"rel":"icon","href":"/stellas-demo/en/icon.svg"}]
+30:["$","link","21",{"rel":"apple-touch-icon","href":"/stellas-demo/en/apple-touch-icon.png"}]
+31:["$","$L37","22",{}]
+10:300
+36:null
+34:true
+10:C
+33:0
+17:"$undefined"
+15:"$undefined"
+12:"$undefined"
+f:"$undefined"
+32:"$undefined"
+22:"$undefined"

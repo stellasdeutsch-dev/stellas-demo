@@ -1,31 +1,32 @@
 1:"$Sreact.fragment"
-2:"/stellas-demo/_next/static/chunks/009buemm985f7.js"
-3:"/stellas-demo/_next/static/chunks/1wogn5k0n_chw.js"
-4:"/stellas-demo/_next/static/chunks/3bho5og-je0rk.js"
-5:"/stellas-demo/_next/static/chunks/0kupinq3zyggs.js"
+2:"/stellas-demo/_next/static/chunks/1g8jaq9wa7wue.js"
+3:"/stellas-demo/_next/static/chunks/27njq8u5spadv.js"
+4:"/stellas-demo/_next/static/chunks/35r1xkpwdrz8i.js"
+5:"/stellas-demo/_next/static/chunks/1x7_trhj2fodn.js"
 6:I[32818,["$2","$3","$4","$5"],"TimeTracker"]
 7:I[47168,["$2","$3","$4","$5"],"LiveProvider"]
 8:I[77511,["$2","$3","$4","$5"],"default"]
 9:"/stellas-demo/_next/static/chunks/3zs1iga1tih_5.js"
 a:I[58298,["$2","$3","$4","$5","$9"],"default"]
 b:I[82787,["$2","$3","$4","$5"],"default"]
-c:I[64482,["$2","$3","$4","$5"],""]
-d:I[45844,["$2","$3","$4","$5"],"SiteSearch"]
-18:"/stellas-demo/_next/static/chunks/3le6brafj52v6.js"
-19:"/stellas-demo/_next/static/chunks/0fw9jbqk9x4lr.js"
-1a:"/stellas-demo/_next/static/chunks/2_-62zhylf8_r.js"
-1b:I[343,["$2","$3","$4","$5","$18","$19","$1a"],"GuideView"]
+c:I[68546,["$2","$3","$4","$5"],"LanguageSwitch"]
+d:I[64482,["$2","$3","$4","$5"],""]
+e:I[45844,["$2","$3","$4","$5"],"SiteSearch"]
+19:"/stellas-demo/_next/static/chunks/0ze9xb2t81h2h.js"
+1a:"/stellas-demo/_next/static/chunks/3umu__pzp3e0y.js"
+1b:"/stellas-demo/_next/static/chunks/2zx9it8hm3949.js"
+1c:I[343,["$2","$3","$4","$5","$19","$1a","$1b"],"GuideView"]
 23:"ViewportBoundary"
 24:I[26441,["$2","$3","$4","$5"],"$23"]
 25:"MetadataBoundary"
 26:I[26441,["$2","$3","$4","$5"],"$25"]
 27:"$Sreact.suspense"
 :HL["/stellas-demo/_next/static/chunks/1-g1bichyt2uf.css","style"]
-:HL["/stellas-demo/_next/static/chunks/1qijfe8r30mhs.css","style"]
-f:X
-12:X
-12:C
-1c:T160a,<div class="guide-media"><a href="https://gemini.google.com/share/780c29a33ca1" target="_blank" rel="noopener noreferrer">Разбор в чате Gemini</a></div>
+:HL["/stellas-demo/_next/static/chunks/03acn5kbx3blz.css","style"]
+10:X
+13:X
+13:C
+1d:T160a,<div class="guide-media"><a href="https://gemini.google.com/share/780c29a33ca1" target="_blank" rel="noopener noreferrer">Разбор в чате Gemini</a></div>
 
 <h2>Как по-немецки сказать “Сделай это!”</h2>
 <p><b>Aufforderungssätze</b> - побуждаем, приказываем, предлагаем</p>
@@ -166,174 +167,36 @@ f:X
 “sollen” - мягкое обязательство или рекомендация.
 </p></li>
 </ol>
-</details>1d:T1133,<div class="guide-media"><a href="https://gemini.google.com/share/780c29a33ca1" target="_blank" rel="noopener noreferrer">Walkthrough in a Gemini chat (in Russian)</a></div>
-
-<h2>How to say “Do it!” in German</h2>
-<p><b>Aufforderungssätze</b>: nudging, ordering, suggesting</p>
-<hr>
-<p>German has several ways to tell someone that they <b>should do something</b>: from gentle advice to a strict order. You'll meet them in conversation, in official instructions and on the exam when you have to make a request or give a command.</p>
-<hr>
-<h3>1. <b>Imperativ</b>: the classic</h3>
-<div class="guide-table" tabindex="0" role="region" aria-label="Table"><table>
-<thead>
-<tr>
-<th>Person</th>
-<th>Formula</th>
-<th>Example</th>
-</tr>
-</thead>
-<tbody><tr>
-<td><b>du</b></td>
-<td>Stamm + !</td>
-<td><b>Komm!</b> Come!</td>
-</tr>
-<tr>
-<td><b>ihr</b></td>
-<td>Stamm + t</td>
-<td><b>Kommt!</b> Come! (to several people)</td>
-</tr>
-<tr>
-<td><b>Sie</b></td>
-<td>Infinitiv + Sie</td>
-<td><b>Kommen Sie bitte!</b> Please come! (formal)</td>
-</tr>
-<tr>
-<td><b>wir</b></td>
-<td>Infinitiv + wir</td>
-<td><b>Gehen wir!</b> Let's go!</td>
-</tr>
-</tbody></table></div>
-<p>Germans often add <b>bitte</b> to make it more polite: <i>Komm bitte!</i></p>
-<hr>
-<h3>2. <b>Lass(en) + Infinitiv</b>: “Let's…” / “Let him…”</h3>
-<ul>
-<li><b>Lass uns gehen!</b> Let's go!</li>
-<li><b>Lass ihn schlafen!</b> Let him sleep!</li>
-<li><b>Lasst uns anfangen!</b> Let's get started! (to several people)</li>
-</ul>
-<p>The top choice for a friendly “let's”.</p>
-<hr>
-<h3>3. <b>Sollen</b> as a request</h3>
-<ul>
-<li><b>Du sollst jetzt ins Bett gehen.</b> You're supposed to go to bed now.</li>
-<li><b>Ihr sollt pünktlich sein.</b> You're all supposed to be on time.</li>
-</ul>
-<p>A soft order or a recommendation.</p>
-<hr>
-<h3>4. <b>Müssen</b>: a firm demand</h3>
-<ul>
-<li><b>Du musst sofort kommen!</b> You have to come immediately!</li>
-<li><b>Sie müssen hier unterschreiben.</b> You need to sign here.</li>
-</ul>
-<hr>
-<h3>5. <b>Infinitivsatz als Aufforderung</b> (official)</h3>
-<p>Common in instructions, public notices and exam tasks.</p>
-<ul>
-<li><b>Nicht rauchen!</b> No smoking!</li>
-<li><b>Vor Gebrauch schütteln!</b> Shake before use!</li>
-</ul>
-<hr>
-<h3>Table: from soft to strict</h3>
-<div class="guide-table" tabindex="0" role="region" aria-label="Table"><table>
-<thead>
-<tr>
-<th>Strength</th>
-<th>Construction</th>
-<th>Example</th>
-</tr>
-</thead>
-<tbody><tr>
-<td>Soft</td>
-<td>Lass uns…</td>
-<td>Lass uns morgen treffen!</td>
-</tr>
-<tr>
-<td>Polite</td>
-<td>Imperativ + bitte</td>
-<td>Kommen Sie bitte herein!</td>
-</tr>
-<tr>
-<td>Neutral</td>
-<td>Imperativ</td>
-<td>Mach die Tür zu!</td>
-</tr>
-<tr>
-<td>Strict</td>
-<td>Müssen</td>
-<td>Du musst das sofort erledigen!</td>
-</tr>
-<tr>
-<td>Formal</td>
-<td>Infinitivsatz</td>
-<td>Tür geschlossen halten!</td>
-</tr>
-</tbody></table></div>
-<hr>
-<h3>In real life</h3>
-<ul>
-<li>“Sit down, please” → <i>Setz dich bitte.</i></li>
-<li>“Let's discuss this” → <i>Lasst uns das besprechen.</i></li>
-<li>“You have to try this” → <i>Du musst das probieren.</i></li>
-<li>“Don't touch!” → <i>Nicht anfassen!</i></li>
-</ul>
-<h3>Video</h3>
-<div class="guide-media"><a href="https://youtu.be/KZOXXTZw4l4?si=Zrn6SWa8Rbrfw5Gw" target="_blank" rel="noopener noreferrer">Watch the video on YouTube</a></div>
-
-<h3>Exercise: Pick the right way to say it</h3>
-<p>Fill in the right form (Imperativ, Lass…, Sollen, Müssen, Infinitivsatz) in each sentence. Think about the situation and how strict it should sound.</p>
-<ol>
-<li>(polite) ___ Sie bitte hier!</li>
-<li>(to a friend) ___ uns heute ins Kino gehen!</li>
-<li>(strict) Du ___ sofort den Arzt rufen!</li>
-<li>(instruction) Vor dem Essen Hände ___!</li>
-<li>(soft order) Ihr ___ pünktlich sein.</li>
-</ol>
-<hr>
-<h3>Answers and explanations</h3><details><summary>Show answers</summary>
-<ol>
-<li><b>Warten Sie bitte</b> hier!<p>
-<i>Imperativ + bitte</i>: a polite way to address someone with “Sie”.
-</p></li>
-<li><b>Lass</b> uns heute ins Kino gehen!<p>
-“Lass uns…” is a friendly “let's”.
-</p></li>
-<li><b>musst</b> sofort den Arzt rufen!<p>
-“müssen” is a firm demand.
-</p></li>
-<li><b>Hände waschen!</b><p>
-The infinitive is the style of instructions.
-</p></li>
-<li><b>sollt</b> pünktlich sein.<p>
-“sollen” is a soft obligation or a recommendation.
-</p></li>
-</ol>
-</details>17:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[["$","$L1b",null,{"id":"g-164","guide":{"title":"Aufforderungssätze: побудительные предложения","kind":"grammar","level":"C1","html":"$1c","materials":[],"meta":"Недели 67–70","en":{"title":"Aufforderungssätze: telling people to do things","html":"$1d"}},"next":{"title":"Субстантивация инфинитивных и придаточных предложений","href":"/guide/view/g-165"}}],["$L1e","$L1f","$L20"],"$L21"]}],"p":"$@22","v":null,"s":"$f"}}]]
-15:[["children",{"s":{"n":"id","t":"d","k":"g-164","s":[]},"h":96,"d":{"r":["$","$1","c",{"children":[null,["$","$L8",null,{"parallelRouterKey":"children","template":["$","$Lb",null,{}]}]]}],"p":"$@16","v":"$12","s":"$f"},"c":"$Q17"}]]
-13:[["children",{"s":"view","h":96,"d":{"r":["$","$1","c",{"children":[null,["$","$L8",null,{"parallelRouterKey":"children","template":["$","$Lb",null,{}]}]]}],"p":"$@14","v":"$12","s":"$f"},"c":"$Q15"}]]
-10:[["children",{"s":"guide","h":96,"d":{"r":["$","$1","c",{"children":[null,["$","$L8",null,{"parallelRouterKey":"children","template":["$","$Lb",null,{}]}]]}],"p":"$@11","v":"$12","s":"$f"},"c":"$Q13"}]]
-0:{"t":{"t":{"s":"","h":80,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/stellas-demo/_next/static/chunks/1-g1bichyt2uf.css","precedence":"next"}],["$","link","1",{"rel":"stylesheet","href":"/stellas-demo/_next/static/chunks/1qijfe8r30mhs.css","precedence":"next"}],["$","script","script-0",{"src":"/stellas-demo/_next/static/chunks/009buemm985f7.js","async":true}],["$","script","script-1",{"src":"/stellas-demo/_next/static/chunks/1wogn5k0n_chw.js","async":true}],["$","script","script-2",{"src":"/stellas-demo/_next/static/chunks/3bho5og-je0rk.js","async":true}],["$","script","script-3",{"src":"/stellas-demo/_next/static/chunks/0kupinq3zyggs.js","async":true}]],["$","html",null,{"lang":"ru","data-brand":"stellas","children":["$","body",null,{"children":[["$","$L6",null,{}],["$","$L7",null,{"children":["$","$L8",null,{"parallelRouterKey":"children","error":"$a","errorStyles":[],"errorScripts":[["$","script","script-0",{"src":"/stellas-demo/_next/static/chunks/3zs1iga1tih_5.js","async":true}]],"template":["$","$Lb",null,{}],"notFound":[["$","div",null,{"className":"relative flex min-h-dvh flex-col items-center justify-center gap-16 px-16 py-24","children":[["$","div",null,{"aria-hidden":true,"className":"fixed inset-0 -z-10 bg-(image:--gradient-app)"}],["$","main",null,{"className":"flex w-full max-w-(--grid-narrow) flex-col gap-16","children":[["$","div",null,{"className":"flex flex-wrap items-center justify-between gap-12","children":[["$","span",null,{"className":"flex items-center gap-12","children":[["$","span",null,{"aria-hidden":true,"className":"flex size-[30px] shrink-0 items-center justify-center rounded-sm bg-accent text-small-strong text-on-accent","children":"S"}],["$","span",null,{"className":"text-body-strong","children":"Stellas"}]]}],null]}],["$","section",null,{"className":"flex min-w-0 flex-col gap-12 rounded-lg p-20 md:p-24 bg-surface shadow-[inset_0_0_0_1px_var(--border-card)]","children":[["$","div",null,{"className":"flex flex-col gap-8","children":["$undefined",["$","h1",null,{"className":"text-h1","children":"Такой страницы нет"}],false,["$","p",null,{"className":"card-description text-body text-secondary","children":"Возможно, ссылка устарела."}]]}],["$","$Lc",null,{"href":"/plan","className":"inline-flex h-[46px] items-center justify-center gap-8 rounded-button text-center text-body-strong transition-[color,background-color,scale] active:scale-[0.97] btn-primary bg-accent px-20 text-on-accent hover:bg-accent-hover w-full","children":["$undefined","К плану"]}]]}]]}]]}],[]]}]}],["$","$Ld",null,{}]]}]}]]}],"p":"$@e","v":null,"s":"$f"},"c":"$Q10"},"h":{"r":["$","$1","h",{"children":[null,["$","$L24",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1, viewport-fit=cover"}]]}],["$","$L26",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$27",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Aufforderungssätze: побудительные предложения, C1 · Stellas"}],["$","meta","1",{"name":"description","content":"Aufforderungssätze: побудительные предложения: разбор темы уровня C1 с примерами и проверкой. Немецкий для русскоязычных."}],["$","meta","2",{"name":"robots","content":"noindex, nofollow"}],["$","link","3",{"rel":"canonical","href":"https://stellasdeutsch-dev.github.io/stellas-demo/guide/view/g-164/"}],["$","meta","4",{"property":"og:title","content":"Aufforderungssätze: побудительные предложения, C1 · Stellas"}],["$","meta","5",{"property":"og:description","content":"Aufforderungssätze: побудительные предложения: разбор темы уровня C1 с примерами и проверкой. Немецкий для русскоязычных."}],["$","meta","6",{"property":"og:url","content":"https://stellasdeutsch-dev.github.io/stellas-demo/guide/view/g-164/"}],["$","meta","7",{"property":"og:image","content":"https://stellasdeutsch-dev.github.io/stellas-demo/og.png"}],["$","meta","8",{"property":"og:image:width","content":"1200"}],["$","meta","9",{"property":"og:image:height","content":"630"}],["$","meta","10",{"property":"og:image:alt","content":"Stellas"}],["$","meta","11",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","12",{"name":"twitter:title","content":"Aufforderungssätze: побудительные предложения, C1 · Stellas"}],"$L28","$L29","$L2a","$L2b","$L2c","$L2d","$L2e","$L2f"]}]}],null]}],null]}],"p":"$@30","v":null,"s":"$f"}},"a":"$@31","u":"$@32","b":"Y1rfTOqDI5VDSEKsdzLRI"}
-33:I[26441,["$2","$3","$4","$5"],"OutletBoundary"]
-35:I[5634,["$2","$3","$4","$5"],"IconMark"]
-1e:["$","script","script-0",{"src":"/stellas-demo/_next/static/chunks/3le6brafj52v6.js","async":true}]
-1f:["$","script","script-1",{"src":"/stellas-demo/_next/static/chunks/0fw9jbqk9x4lr.js","async":true}]
-20:["$","script","script-2",{"src":"/stellas-demo/_next/static/chunks/2_-62zhylf8_r.js","async":true}]
-21:["$","$L33",null,{"children":["$","$27",null,{"name":"Next.MetadataOutlet","children":"$@34"}]}]
-28:["$","meta","13",{"name":"twitter:description","content":"Aufforderungssätze: побудительные предложения: разбор темы уровня C1 с примерами и проверкой. Немецкий для русскоязычных."}]
-29:["$","meta","14",{"name":"twitter:image","content":"https://stellasdeutsch-dev.github.io/stellas-demo/og.png"}]
-2a:["$","meta","15",{"name":"twitter:image:alt","content":"Stellas"}]
-2b:["$","meta","16",{"name":"twitter:image:width","content":"1200"}]
-2c:["$","meta","17",{"name":"twitter:image:height","content":"630"}]
-2d:["$","link","18",{"rel":"icon","href":"/stellas-demo/icon.svg"}]
-2e:["$","link","19",{"rel":"apple-touch-icon","href":"/stellas-demo/apple-touch-icon.png"}]
-2f:["$","$L35","20",{}]
-f:300
-34:null
-32:true
-f:C
-31:0
-16:"$undefined"
-14:"$undefined"
-11:"$undefined"
-e:"$undefined"
-30:"$undefined"
+</details>18:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[["$","$L1c",null,{"id":"g-164","guide":{"title":"Aufforderungssätze: побудительные предложения","kind":"grammar","level":"C1","html":"$1d","materials":[],"meta":"Недели 67–70"},"next":{"title":"Субстантивация инфинитивных и придаточных предложений","href":"/guide/view/g-165"}}],["$L1e","$L1f","$L20"],"$L21"]}],"p":"$@22","v":null,"s":"$10"}}]]
+16:[["children",{"s":{"n":"id","t":"d","k":"g-164","s":[]},"h":96,"d":{"r":["$","$1","c",{"children":[null,["$","$L8",null,{"parallelRouterKey":"children","template":["$","$Lb",null,{}]}]]}],"p":"$@17","v":"$13","s":"$10"},"c":"$Q18"}]]
+14:[["children",{"s":"view","h":96,"d":{"r":["$","$1","c",{"children":[null,["$","$L8",null,{"parallelRouterKey":"children","template":["$","$Lb",null,{}]}]]}],"p":"$@15","v":"$13","s":"$10"},"c":"$Q16"}]]
+11:[["children",{"s":"guide","h":96,"d":{"r":["$","$1","c",{"children":[null,["$","$L8",null,{"parallelRouterKey":"children","template":["$","$Lb",null,{}]}]]}],"p":"$@12","v":"$13","s":"$10"},"c":"$Q14"}]]
+0:{"t":{"t":{"s":"","h":80,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/stellas-demo/_next/static/chunks/1-g1bichyt2uf.css","precedence":"next"}],["$","link","1",{"rel":"stylesheet","href":"/stellas-demo/_next/static/chunks/03acn5kbx3blz.css","precedence":"next"}],["$","script","script-0",{"src":"/stellas-demo/_next/static/chunks/1g8jaq9wa7wue.js","async":true}],["$","script","script-1",{"src":"/stellas-demo/_next/static/chunks/27njq8u5spadv.js","async":true}],["$","script","script-2",{"src":"/stellas-demo/_next/static/chunks/35r1xkpwdrz8i.js","async":true}],["$","script","script-3",{"src":"/stellas-demo/_next/static/chunks/1x7_trhj2fodn.js","async":true}]],["$","html",null,{"lang":"ru","data-brand":"stellas","children":["$","body",null,{"children":[["$","$L6",null,{}],["$","$L7",null,{"children":["$","$L8",null,{"parallelRouterKey":"children","error":"$a","errorStyles":[],"errorScripts":[["$","script","script-0",{"src":"/stellas-demo/_next/static/chunks/3zs1iga1tih_5.js","async":true}]],"template":["$","$Lb",null,{}],"notFound":[["$","div",null,{"className":"relative flex min-h-dvh flex-col items-center justify-center gap-16 px-16 py-24","children":[["$","div",null,{"aria-hidden":true,"className":"fixed inset-0 -z-10 bg-(image:--gradient-app)"}],["$","main",null,{"className":"flex w-full max-w-(--grid-narrow) flex-col gap-16","children":[["$","div",null,{"className":"flex flex-wrap items-center justify-between gap-12","children":[["$","span",null,{"className":"flex items-center gap-12","children":[["$","span",null,{"aria-hidden":true,"className":"flex size-[30px] shrink-0 items-center justify-center rounded-sm bg-accent text-small-strong text-on-accent","children":"S"}],["$","span",null,{"className":"text-body-strong","children":"Stellas"}]]}],null,["$","$Lc",null,{}]]}],["$","section",null,{"className":"flex min-w-0 flex-col gap-12 rounded-lg p-20 md:p-24 bg-surface shadow-[inset_0_0_0_1px_var(--border-card)]","children":[["$","div",null,{"className":"flex flex-col gap-8","children":["$undefined",["$","h1",null,{"className":"text-h1","children":"Такой страницы нет"}],false,["$","p",null,{"className":"card-description text-body text-secondary","children":"Возможно, ссылка устарела."}]]}],["$","$Ld",null,{"href":"/plan","className":"inline-flex h-[46px] items-center justify-center gap-8 rounded-button text-center text-body-strong transition-[color,background-color,scale] active:scale-[0.97] btn-primary bg-accent px-20 text-on-accent hover:bg-accent-hover w-full","children":["$undefined","К плану"]}]]}]]}]]}],[]]}]}],["$","$Le",null,{}]]}]}]]}],"p":"$@f","v":null,"s":"$10"},"c":"$Q11"},"h":{"r":["$","$1","h",{"children":[null,["$","$L24",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1, viewport-fit=cover"}]]}],["$","$L26",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$27",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Aufforderungssätze: побудительные предложения, C1 · Stellas"}],["$","meta","1",{"name":"description","content":"Aufforderungssätze: побудительные предложения: разбор темы уровня C1 с примерами и проверкой. Немецкий для русскоязычных."}],["$","meta","2",{"name":"robots","content":"noindex, nofollow"}],["$","link","3",{"rel":"canonical","href":"https://stellasdeutsch-dev.github.io/stellas-demo/guide/view/g-164/"}],["$","link","4",{"rel":"alternate","hrefLang":"ru","href":"https://stellasdeutsch-dev.github.io/stellas-demo/guide/view/g-164/"}],["$","link","5",{"rel":"alternate","hrefLang":"en","href":"https://stellasdeutsch-dev.github.io/stellas-demo/en/guide/view/g-164/"}],["$","meta","6",{"property":"og:title","content":"Aufforderungssätze: побудительные предложения, C1 · Stellas"}],["$","meta","7",{"property":"og:description","content":"Aufforderungssätze: побудительные предложения: разбор темы уровня C1 с примерами и проверкой. Немецкий для русскоязычных."}],["$","meta","8",{"property":"og:url","content":"https://stellasdeutsch-dev.github.io/stellas-demo/guide/view/g-164/"}],["$","meta","9",{"property":"og:image","content":"https://stellasdeutsch-dev.github.io/stellas-demo/og.png"}],["$","meta","10",{"property":"og:image:width","content":"1200"}],["$","meta","11",{"property":"og:image:height","content":"630"}],"$L28","$L29","$L2a","$L2b","$L2c","$L2d","$L2e","$L2f","$L30","$L31","$L32"]}]}],null]}],null]}],"p":"$@33","v":null,"s":"$10"}},"a":"$@34","u":"$@35","b":"8p57OcIkbXGe4EULoAElq"}
+36:I[26441,["$2","$3","$4","$5"],"OutletBoundary"]
+38:I[5634,["$2","$3","$4","$5"],"IconMark"]
+1e:["$","script","script-0",{"src":"/stellas-demo/_next/static/chunks/0ze9xb2t81h2h.js","async":true}]
+1f:["$","script","script-1",{"src":"/stellas-demo/_next/static/chunks/3umu__pzp3e0y.js","async":true}]
+20:["$","script","script-2",{"src":"/stellas-demo/_next/static/chunks/2zx9it8hm3949.js","async":true}]
+21:["$","$L36",null,{"children":["$","$27",null,{"name":"Next.MetadataOutlet","children":"$@37"}]}]
+28:["$","meta","12",{"property":"og:image:alt","content":"Stellas"}]
+29:["$","meta","13",{"name":"twitter:card","content":"summary_large_image"}]
+2a:["$","meta","14",{"name":"twitter:title","content":"Aufforderungssätze: побудительные предложения, C1 · Stellas"}]
+2b:["$","meta","15",{"name":"twitter:description","content":"Aufforderungssätze: побудительные предложения: разбор темы уровня C1 с примерами и проверкой. Немецкий для русскоязычных."}]
+2c:["$","meta","16",{"name":"twitter:image","content":"https://stellasdeutsch-dev.github.io/stellas-demo/og.png"}]
+2d:["$","meta","17",{"name":"twitter:image:alt","content":"Stellas"}]
+2e:["$","meta","18",{"name":"twitter:image:width","content":"1200"}]
+2f:["$","meta","19",{"name":"twitter:image:height","content":"630"}]
+30:["$","link","20",{"rel":"icon","href":"/stellas-demo/icon.svg"}]
+31:["$","link","21",{"rel":"apple-touch-icon","href":"/stellas-demo/apple-touch-icon.png"}]
+32:["$","$L38","22",{}]
+10:300
+37:null
+35:true
+10:C
+34:0
+17:"$undefined"
+15:"$undefined"
+12:"$undefined"
+f:"$undefined"
+33:"$undefined"
 22:"$undefined"

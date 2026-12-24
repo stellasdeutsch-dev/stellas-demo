@@ -1,0 +1,224 @@
+1:"$Sreact.fragment"
+2:"/stellas-demo/en/_next/static/chunks/092e1s40qh5wb.js"
+3:"/stellas-demo/en/_next/static/chunks/0qyrt3k3lc37q.js"
+4:"/stellas-demo/en/_next/static/chunks/0nt-bliao0qqa.js"
+5:"/stellas-demo/en/_next/static/chunks/42z1qy6sgwff-.js"
+6:I[32818,["$2","$3","$4","$5"],"TimeTracker"]
+7:I[47168,["$2","$3","$4","$5"],"LiveProvider"]
+8:I[77511,["$2","$3","$4","$5"],"default"]
+9:"/stellas-demo/en/_next/static/chunks/3zs1iga1tih_5.js"
+a:I[58298,["$2","$3","$4","$5","$9"],"default"]
+b:I[82787,["$2","$3","$4","$5"],"default"]
+c:I[68546,["$2","$3","$4","$5"],"LanguageSwitch"]
+d:I[64482,["$2","$3","$4","$5"],""]
+e:I[45844,["$2","$3","$4","$5"],"SiteSearch"]
+15:I[26441,["$2","$3","$4","$5"],"OutletBoundary"]
+16:"$Sreact.suspense"
+18:"ViewportBoundary"
+19:I[26441,["$2","$3","$4","$5"],"$18"]
+1b:"MetadataBoundary"
+1c:I[26441,["$2","$3","$4","$5"],"$1b"]
+1e:"/stellas-demo/en/_next/static/chunks/2jng3-8iq9ftp.js"
+1f:I[63491,["$2","$3","$4","$5","$1e"],"default"]
+:HL["/stellas-demo/en/_next/static/chunks/1-g1bichyt2uf.css","style"]
+:HL["/stellas-demo/en/_next/static/chunks/03acn5kbx3blz.css","style"]
+:HC["/",""]
+10:X
+13:[["children",{"s":"__PAGE__","h":512,"d":{"r":["$","$1","c",{"children":["$L14",[["$","script","script-0",{"src":"/stellas-demo/en/_next/static/chunks/0ze9xb2t81h2h.js","async":true,"nonce":"$undefined"}],["$","script","script-1",{"src":"/stellas-demo/en/_next/static/chunks/3umu__pzp3e0y.js","async":true,"nonce":"$undefined"}],["$","script","script-2",{"src":"/stellas-demo/en/_next/static/chunks/2zx9it8hm3949.js","async":true,"nonce":"$undefined"}]],["$","$L15",null,{"children":["$","$16",null,{"name":"Next.MetadataOutlet","children":"$@17"}]}]]}],"p":false,"v":null}}]]
+12:[["children",{"s":{"n":"id","t":"d","k":"g-140","s":[]},"h":512,"d":{"r":["$","$1","c",{"children":[null,["$","$L8",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$Lb",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":"$10"},"c":"$Q13"}]]
+11:[["children",{"s":"view","h":512,"d":{"r":["$","$1","c",{"children":[null,["$","$L8",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$Lb",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":"$10"},"c":"$Q12"}]]
+f:[["children",{"s":"guide","h":512,"d":{"r":["$","$1","c",{"children":[null,["$","$L8",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$Lb",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":"$10"},"c":"$Q11"}]]
+0:{"P":null,"c":["","guide","view","g-140",""],"q":"","i":false,"t":{"t":{"s":"","h":528,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/stellas-demo/en/_next/static/chunks/1-g1bichyt2uf.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","link","1",{"rel":"stylesheet","href":"/stellas-demo/en/_next/static/chunks/03acn5kbx3blz.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","script","script-0",{"src":"/stellas-demo/en/_next/static/chunks/092e1s40qh5wb.js","async":true,"nonce":"$undefined"}],["$","script","script-1",{"src":"/stellas-demo/en/_next/static/chunks/0qyrt3k3lc37q.js","async":true,"nonce":"$undefined"}],["$","script","script-2",{"src":"/stellas-demo/en/_next/static/chunks/0nt-bliao0qqa.js","async":true,"nonce":"$undefined"}],["$","script","script-3",{"src":"/stellas-demo/en/_next/static/chunks/42z1qy6sgwff-.js","async":true,"nonce":"$undefined"}]],["$","html",null,{"lang":"en","data-brand":"stellas","children":["$","body",null,{"children":[["$","$L6",null,{}],["$","$L7",null,{"children":["$","$L8",null,{"parallelRouterKey":"children","error":"$a","errorStyles":[],"errorScripts":[["$","script","script-0",{"src":"/stellas-demo/en/_next/static/chunks/3zs1iga1tih_5.js","async":true,"nonce":"$undefined"}]],"template":["$","$Lb",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[["$","div",null,{"className":"relative flex min-h-dvh flex-col items-center justify-center gap-16 px-16 py-24","children":[["$","div",null,{"aria-hidden":true,"className":"fixed inset-0 -z-10 bg-(image:--gradient-app)"}],["$","main",null,{"className":"flex w-full max-w-(--grid-narrow) flex-col gap-16","children":[["$","div",null,{"className":"flex flex-wrap items-center justify-between gap-12","children":[["$","span",null,{"className":"flex items-center gap-12","children":[["$","span",null,{"aria-hidden":true,"className":"flex size-[30px] shrink-0 items-center justify-center rounded-sm bg-accent text-small-strong text-on-accent","children":"S"}],["$","span",null,{"className":"text-body-strong","children":"Stellas"}]]}],null,["$","$Lc",null,{}]]}],["$","section",null,{"className":"flex min-w-0 flex-col gap-12 rounded-lg p-20 md:p-24 bg-surface shadow-[inset_0_0_0_1px_var(--border-card)]","children":[["$","div",null,{"className":"flex flex-col gap-8","children":["$undefined",["$","h1",null,{"className":"text-h1","children":"This page doesn't exist"}],false,["$","p",null,{"className":"card-description text-body text-secondary","children":"The link may be out of date."}]]}],["$","$Ld",null,{"href":"/plan","className":"inline-flex h-[46px] items-center justify-center gap-8 rounded-button text-center text-body-strong transition-[color,background-color,scale] active:scale-[0.97] btn-primary bg-accent px-20 text-on-accent hover:bg-accent-hover w-full","children":["$undefined","Go to plan"]}]]}]]}]]}],[]],"forbidden":"$undefined","unauthorized":"$undefined"}]}],["$","$Le",null,{}]]}]}]]}],"p":false,"v":null},"c":"$Qf"},"h":{"r":["$","$1","h",{"children":[null,["$","$L19",null,{"children":"$L1a"}],["$","$L1c",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$16",null,{"name":"Next.Metadata","children":"$L1d"}]}],null]}],null]}],"p":false,"v":null}},"m":"$undefined","G":["$1f",[["$","link","0",{"rel":"stylesheet","href":"/stellas-demo/en/_next/static/chunks/1-g1bichyt2uf.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","link","1",{"rel":"stylesheet","href":"/stellas-demo/en/_next/static/chunks/03acn5kbx3blz.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]]],"S":true,"r":"$undefined","s":"$undefined","a":"$undefined","l":"$undefined","p":"$undefined","d":"$undefined","b":"wVJhSi5Di4kosqU4i5sw4"}
+20:"/stellas-demo/en/_next/static/chunks/0ze9xb2t81h2h.js"
+21:"/stellas-demo/en/_next/static/chunks/3umu__pzp3e0y.js"
+22:"/stellas-demo/en/_next/static/chunks/2zx9it8hm3949.js"
+23:I[343,["$2","$3","$4","$5","$20","$21","$22"],"GuideView"]
+10:C
+24:T1ad6,<div class="guide-media"><a href="https://gemini.google.com/share/70580e9173cd" target="_blank" rel="noopener noreferrer">Walkthrough in a Gemini chat (in Russian)</a></div>
+
+<p>You already know that some adjectives happily stand on their own:</p>
+<blockquote>
+
+<p>Das Haus ist alt.</p>
+<p>Der Kaffee ist heiß.</p>
+</blockquote>
+
+<p>But there's <b>a special breed of adjectives</b>: they <i>don't go anywhere without a preposition</i>.</p>
+<p>They're like twins, always with a companion: <b>abhängig von</b>, <b>interessiert an</b>, <b>stolz auf</b> and so on.</p>
+<p>Forget the preposition and the meaning falls apart.</p>
+<hr>
+<h2><b>1. Why this matters</b></h2>
+<p>In conversation these pairs give you <b>a clear meaning</b> and <b>natural-sounding German</b>.</p>
+<p><i>„Ich bin interessiert.“</i> is okay, more or less, but a native speaker will say:</p>
+<blockquote>
+
+<p>„Ich bin interessiert an neuen Technologien.“</p>
+<p>And that sounds <b>like German</b>, not like homework.</p>
+</blockquote>
+
+<hr>
+<h3><b>2. Mini table: always together</b></h3>
+<div class="guide-table" tabindex="0" role="region" aria-label="Table"><table>
+<thead>
+<tr>
+<th>Adjective + Präp.</th>
+<th>Case</th>
+<th>Example</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><b>abhängig von</b></td>
+<td>Dat</td>
+<td>Ich bin vom Wetter abhängig.</td>
+</tr>
+<tr>
+<td><b>stolz auf</b></td>
+<td>Akk</td>
+<td>Wir sind stolz auf dich.</td>
+</tr>
+<tr>
+<td><b>interessiert an</b></td>
+<td>Dat</td>
+<td>Er ist an Sprachen interessiert.</td>
+</tr>
+<tr>
+<td><b>bereit zu</b></td>
+<td>Dat</td>
+<td>Sie ist zu allem bereit.</td>
+</tr>
+<tr>
+<td><b>bekannt für</b></td>
+<td>Akk</td>
+<td>Berlin ist bekannt für Currywurst.</td>
+</tr>
+<tr>
+<td><b>zufrieden mit</b></td>
+<td>Dat</td>
+<td>Ich bin mit dem Ergebnis zufrieden.</td>
+</tr>
+</tbody></table></div>
+<p><b>Remember:</b> the preposition is fixed, and the case depends on the preposition. English has pairs like this too (proud of, interested in), just with different prepositions.</p>
+<hr>
+<h3><b>3. How to practice</b></h3>
+<ul>
+<li>Take a list (see below).</li>
+<li>Pick 5 of them.</li>
+<li>Make up <b>personal sentences</b> about yourself.</li>
+<li>Say them out loud 10 times.</li>
+</ul>
+<p>Example:</p>
+<blockquote>
+
+<p>„Ich bin abhängig von gutem Kaffee.“</p>
+<p>„Ich bin <b>stolz auf</b> meinen kleinen Garten.“</p>
+</blockquote>
+
+<hr>
+<h2><b>Participles (Partizipien) with prepositions</b></h2>
+<p>Participles are verbs dressed up as adjectives. There are two kinds:</p>
+<ul>
+<li><b>Partizip I</b> (laufend, singend): the action is in progress.</li>
+<li><b>Partizip II</b> (gelaufen, gesungen): the action is finished.</li>
+</ul>
+<hr>
+<h3><b>4. Partizip I with prepositions</b></h3>
+<p>You use it when something is happening <b>right now</b> or <b>alongside</b> something else.</p>
+<blockquote>
+
+<p>Der lachende Mann trinkt Kaffee. (The laughing man is drinking coffee.)</p>
+<p><b>Die an einer Lösung arbeitende Gruppe</b> findet schnell Ideen.</p>
+</blockquote>
+
+<p>Together with prepositions:</p>
+<blockquote>
+
+<p>Der an einer Lösung arbeitende Mann hat viel Erfahrung.</p>
+<p><i>(The man working on a solution has a lot of experience.)</i></p>
+</blockquote>
+
+<hr>
+<h3><b>5. Partizip II with prepositions</b></h3>
+<p>Here the action is already done. It often describes a result or a state.</p>
+<blockquote>
+
+<p>Die geschlossene Tür blockiert den Weg.</p>
+<p><b>Der von allen bewunderte Schauspieler</b> kommt aus Wien.</p>
+<p><b>Die in Deutschland geborene Schriftstellerin</b> lebt jetzt in Paris.</p>
+</blockquote>
+
+<hr>
+<h3><b>6. Partizipialkonstruktionen</b></h3>
+<p>German loves to pack whole sentences into one compact parcel in front of the noun.</p>
+<p>The longer the construction, the smarter it sounds.</p>
+<blockquote>
+
+<p>Der vor einem Jahr eröffnete Laden boomt.</p>
+<p><i>(The store that opened a year ago is booming.)</i></p>
+</blockquote>
+
+<blockquote>
+
+<p>Die seit Wochen auf das Ergebnis wartenden Studenten werden langsam ungeduldig.</p>
+<p><i>(The students, who have been waiting for the result for weeks, are slowly getting impatient.)</i></p>
+</blockquote>
+
+<p>In everyday speech you can use a <b>Relativsatz</b> instead:</p>
+<blockquote>
+<p>Die Studenten, die seit Wochen auf das Ergebnis warten, …</p>
+</blockquote>
+<hr>
+<h3>Video</h3>
+<div class="guide-media"><a href="https://youtu.be/hSiBwCUvyls?si=L2G6W0aFYwCadiqS" target="_blank" rel="noopener noreferrer">Watch the video on YouTube (in Russian)</a></div>
+
+<h3>Exercise: Complete the sentences with the right preposition and put the noun in brackets into the right case.</h3>
+<ol>
+<li>Wir sind sehr stolz <b>____</b> <b>(unsere Mannschaft)</b>.</li>
+<li>Er ist nicht mehr <b>____</b> <b>(seine Eltern)</b> abhängig.</li>
+<li>Ich bin <b>____</b> <b>(das Ergebnis)</b> zufrieden.</li>
+<li>Bist du <b>____</b> <b>(diese Aufgabe)</b> bereit?</li>
+<li>Sie ist <b>____</b> <b>(die deutsche Sprache)</b> interessiert.</li>
+<li>Die Stadt ist <b>____</b> <b>(ihr Nachtleben)</b> bekannt.</li>
+<li>Die an <b>____</b> <b>(diese Arbeit)</b> gewöhnte Person macht es schneller.</li>
+<li>Wir sind <b>____</b> <b>(dich)</b> sehr dankbar.</li>
+</ol>
+<hr>
+<h3>Answers and explanations</h3><details><summary>Show answers</summary>
+<ol>
+<li><b>auf unsere Mannschaft</b><ul>
+<li><b>Explanation:</b> The adjective <b>stolz</b> always goes with the preposition <b>auf</b>, which takes the Akkusativ here.</li>
+</ul>
+</li>
+<li><b>von seinen Eltern</b><ul>
+<li><b>Explanation:</b> The adjective <b>abhängig</b> always goes with the preposition <b>von</b>, which takes the Dativ.</li>
+</ul>
+</li>
+<li><b>mit dem Ergebnis</b><ul>
+<li><b>Explanation:</b> The adjective <b>zufrieden</b> always goes with the preposition <b>mit</b>, which takes the Dativ.</li>
+</ul>
+</li>
+<li><b>zu dieser Aufgabe</b><ul>
+<li><b>Explanation:</b> The adjective <b>bereit</b> goes with the preposition <b>zu</b>, which takes the Dativ.</li>
+</ul>
+</li>
+<li><b>an der deutschen Sprache</b><ul>
+<li><b>Explanation:</b> The adjective <b>interessiert</b> always goes with the preposition <b>an</b>, which takes the Dativ here.</li>
+</ul>
+</li>
+<li><b>für ihr Nachtleben</b><ul>
+<li><b>Explanation:</b> The adjective <b>bekannt</b> in the sense of “known for something” always goes with the preposition <b>für</b>, which takes the Akkusativ.</li>
+</ul>
+</li>
+<li><b>an diese Arbeit</b><ul>
+<li><b>Explanation:</b> The participle <b>gewöhnt</b> (used to something) goes with the preposition <b>an</b>, which takes the Akkusativ here. Don't mix it up with gewohnt, which takes a plain Akkusativ: diese Arbeit gewohnt.</li>
+</ul>
+</li>
+<li><b>für dich</b><ul>
+<li><b>Explanation:</b> The adjective <b>dankbar</b> goes with the preposition <b>für</b> + Akkusativ: grateful to have you. If you're thanking the person, use the plain Dativ: Wir sind dir dankbar.</li>
+</ul>
+</li>
+</ol>
+</details>14:["$","$L23",null,{"id":"g-140","guide":{"title":"Adjectives and participles with prepositions","kind":"grammar","level":"C1","meta":"Weeks 50–54","html":"$24","materials":[]},"next":{"title":"Extended participles before a noun","href":"/guide/view/g-141"}}]
+1a:[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1, viewport-fit=cover"}]]
+25:I[5634,["$2","$3","$4","$5"],"IconMark"]
+17:null
+1d:[["$","title","0",{"children":"Adjectives and participles with prepositions, C1 · Stellas"}],["$","meta","1",{"name":"description","content":"Adjectives and participles with prepositions: a level C1 topic explained with examples and a quiz. German for English speakers."}],["$","meta","2",{"name":"robots","content":"noindex, nofollow"}],["$","link","3",{"rel":"canonical","href":"https://stellasdeutsch-dev.github.io/stellas-demo/en/guide/view/g-140/"}],["$","link","4",{"rel":"alternate","hrefLang":"ru","href":"https://stellasdeutsch-dev.github.io/stellas-demo/guide/view/g-140/"}],["$","link","5",{"rel":"alternate","hrefLang":"en","href":"https://stellasdeutsch-dev.github.io/stellas-demo/en/guide/view/g-140/"}],["$","meta","6",{"property":"og:title","content":"Adjectives and participles with prepositions, C1 · Stellas"}],["$","meta","7",{"property":"og:description","content":"Adjectives and participles with prepositions: a level C1 topic explained with examples and a quiz. German for English speakers."}],["$","meta","8",{"property":"og:url","content":"https://stellasdeutsch-dev.github.io/stellas-demo/en/guide/view/g-140/"}],["$","meta","9",{"property":"og:image","content":"https://stellasdeutsch-dev.github.io/stellas-demo/en/og.png"}],["$","meta","10",{"property":"og:image:width","content":"1200"}],["$","meta","11",{"property":"og:image:height","content":"630"}],["$","meta","12",{"property":"og:image:alt","content":"Stellas"}],["$","meta","13",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","14",{"name":"twitter:title","content":"Adjectives and participles with prepositions, C1 · Stellas"}],["$","meta","15",{"name":"twitter:description","content":"Adjectives and participles with prepositions: a level C1 topic explained with examples and a quiz. German for English speakers."}],["$","meta","16",{"name":"twitter:image","content":"https://stellasdeutsch-dev.github.io/stellas-demo/en/og.png"}],["$","meta","17",{"name":"twitter:image:alt","content":"Stellas"}],["$","meta","18",{"name":"twitter:image:width","content":"1200"}],["$","meta","19",{"name":"twitter:image:height","content":"630"}],["$","link","20",{"rel":"icon","href":"/stellas-demo/en/icon.svg"}],["$","link","21",{"rel":"apple-touch-icon","href":"/stellas-demo/en/apple-touch-icon.png"}],["$","$L25","22",{}]]

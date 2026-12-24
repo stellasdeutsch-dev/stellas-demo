@@ -1,31 +1,32 @@
 1:"$Sreact.fragment"
-2:"/stellas-demo/_next/static/chunks/009buemm985f7.js"
-3:"/stellas-demo/_next/static/chunks/1wogn5k0n_chw.js"
-4:"/stellas-demo/_next/static/chunks/3bho5og-je0rk.js"
-5:"/stellas-demo/_next/static/chunks/0kupinq3zyggs.js"
+2:"/stellas-demo/_next/static/chunks/1g8jaq9wa7wue.js"
+3:"/stellas-demo/_next/static/chunks/27njq8u5spadv.js"
+4:"/stellas-demo/_next/static/chunks/35r1xkpwdrz8i.js"
+5:"/stellas-demo/_next/static/chunks/1x7_trhj2fodn.js"
 6:I[32818,["$2","$3","$4","$5"],"TimeTracker"]
 7:I[47168,["$2","$3","$4","$5"],"LiveProvider"]
 8:I[77511,["$2","$3","$4","$5"],"default"]
 9:"/stellas-demo/_next/static/chunks/3zs1iga1tih_5.js"
 a:I[58298,["$2","$3","$4","$5","$9"],"default"]
 b:I[82787,["$2","$3","$4","$5"],"default"]
-c:I[64482,["$2","$3","$4","$5"],""]
-d:I[45844,["$2","$3","$4","$5"],"SiteSearch"]
-18:"/stellas-demo/_next/static/chunks/3le6brafj52v6.js"
-19:"/stellas-demo/_next/static/chunks/0fw9jbqk9x4lr.js"
-1a:"/stellas-demo/_next/static/chunks/2_-62zhylf8_r.js"
-1b:I[343,["$2","$3","$4","$5","$18","$19","$1a"],"GuideView"]
+c:I[68546,["$2","$3","$4","$5"],"LanguageSwitch"]
+d:I[64482,["$2","$3","$4","$5"],""]
+e:I[45844,["$2","$3","$4","$5"],"SiteSearch"]
+19:"/stellas-demo/_next/static/chunks/0ze9xb2t81h2h.js"
+1a:"/stellas-demo/_next/static/chunks/3umu__pzp3e0y.js"
+1b:"/stellas-demo/_next/static/chunks/2zx9it8hm3949.js"
+1c:I[343,["$2","$3","$4","$5","$19","$1a","$1b"],"GuideView"]
 23:"ViewportBoundary"
 24:I[26441,["$2","$3","$4","$5"],"$23"]
 25:"MetadataBoundary"
 26:I[26441,["$2","$3","$4","$5"],"$25"]
 27:"$Sreact.suspense"
 :HL["/stellas-demo/_next/static/chunks/1-g1bichyt2uf.css","style"]
-:HL["/stellas-demo/_next/static/chunks/1qijfe8r30mhs.css","style"]
-f:X
-12:X
-12:C
-1c:T7091,<h2>Предлоги времени</h2><div class="guide-media"><a href="https://gemini.google.com/share/94ac9578eedc" target="_blank" rel="noopener noreferrer">Разбор в чате Gemini</a></div>
+:HL["/stellas-demo/_next/static/chunks/03acn5kbx3blz.css","style"]
+10:X
+13:X
+13:C
+1d:T7091,<h2>Предлоги времени</h2><div class="guide-media"><a href="https://gemini.google.com/share/94ac9578eedc" target="_blank" rel="noopener noreferrer">Разбор в чате Gemini</a></div>
 
 <p>Предлоги времени, или <b>temporale Präpositionen</b>, помогают уточнить, <b>когда</b> происходит действие, и отвечают на вопросы:</p>
 <ul>
@@ -523,530 +524,35 @@ f:X
 <li><b>anstatt</b> – вместо: “вместо того, чтобы работать в офисе”.</li>
 <li><b>außer</b> – кроме: “кроме Лизы”.</li>
 </ol>
-</details>1d:T55e8,<h2>Prepositions of time</h2><div class="guide-media"><a href="https://gemini.google.com/share/94ac9578eedc" target="_blank" rel="noopener noreferrer">Walkthrough in a Gemini chat (in Russian)</a></div>
-
-<p>Prepositions of time, or <b>temporale Präpositionen</b>, help you say exactly <b>when</b> something happens. They answer these questions:</p>
-<ul>
-<li><b>Wann?</b> When?</li>
-<li><b>Um wie viel Uhr?</b> At what time?</li>
-<li><b>Wie lange?</b> How long?</li>
-<li><b>Bis wann?</b> Until when?</li>
-<li><b>Seit wann?</b> Since when?</li>
-<li><b>Von … bis?</b> From when to when?</li>
-</ul>
-<p>You use these prepositions in two situations:</p>
-<ol>
-<li><b>To give a specific time</b></li>
-<li><b>To mark a stretch of time</b></li>
-</ol>
-<blockquote>
-
-<p>Important:</p>
-<p>Prepositions of time aren't just grammar, they're the key to describing events precisely. If you want to speak and write German with confidence, you need to tell their meanings apart and pick the right case!</p>
-</blockquote>
-
-<hr>
-<h2>Prepositions of time and their cases</h2>
-<p>The table below shows the main prepositions of time, the questions they answer, the case they take, their meaning and examples.</p>
-<div class="guide-table" tabindex="0" role="region" aria-label="Table"><table> <tr> <td> <b>Preposition</b> </td> <td> <b>Question</b> </td> <td> <b>Case</b> </td> <td> <b>Meaning/time</b> </td> <td> <b>Example</b> </td> </tr> <tr> <td> <b>für (for)</b> </td> <td> Für wie lange? For how long? </td> <td> Akkusativ </td> <td> Future time, duration </td> <td> <i>Für wie lange fahren Sie in den Urlaub?</i> How long are you going on vacation for? <i>Für 2 Wochen.</i> For two weeks. </td> </tr> <tr> <td> <b>gegen (around, about)</b> </td> <td> Wann? When? </td> <td> Akkusativ </td> <td> Imprecise, estimated time, approximate time of day </td> <td> <i>Hol mich nach der Uni gegen 20 Uhr ab.</i> Pick me up after class at around 8 p.m. </td> </tr> <tr> <td> <b>um (at, around)</b> </td> <td> Wann? / Um wie viel Uhr? When? / At what time? </td> <td> Akkusativ </td> <td> Exact clock time (with a year it means “around”: um 1900) </td> <td> <i>Ich werde nach dem Frühstück um 6:00 Uhr zur Arbeit gehen.</i> I'll leave for work at 6:00, after breakfast. </td> </tr> <tr> <td> <b>über (over)</b> </td> <td> Wann? Over what period of time? </td> <td> Akkusativ </td> <td> Duration, period </td> <td> <i>Über das Wochenende lerne ich für die Staatsprüfungen an der Uni.</i> Over the weekend I'm studying for the state exams at the university. </td> </tr> <tr> <td> <b>am (on, in)</b> </td> <td> Wann? When? </td> <td> Dativ </td> <td> A specific date, day or time (part of the day, weekday, weekend) </td> <td> <i>Am 16. Juni werden wir mit der Familie ins Theater gehen.</i> On June 16 we're going to the theater with the family. </td> </tr> <tr> <td> <b>bei (during, when…)</b> </td> <td> Wann? When? </td> <td> Dativ </td> <td> Two things at the same time </td> <td> <i>Bei Krankheit fühlt sich eine Person schrecklich.</i> When you're sick, you feel awful. </td> </tr> <tr> <td> <b>bis (until)</b> </td> <td> Bis wann? Until when? </td> <td> Akkusativ </td> <td> End point in time </td> <td> <i>Bis August werde ich im Büro arbeiten und dann einen neuen Job bekommen.</i> I'll work at the office until August and then get a new job. </td> </tr> <tr> <td> <b>in (in)</b> </td> <td> Wann? When? </td> <td> Dativ </td> <td> A specific period (week, month, season, year) </td> <td> <i>Im September hat meine Mutter Geburtstag.</i> My mother's birthday is in September. </td> </tr> <tr> <td> <b>nach (after)</b> </td> <td> Wann? When? </td> <td> Dativ </td> <td> One action follows another </td> <td> <i>Nach einem Spaziergang im Park gingen wir zu meiner Großmutter zum Tee.</i> After a walk in the park, we went to my grandmother's for tea. </td> </tr> <tr> <td> <b>seit (since, for)</b> </td> <td> Seit wann? Since when? </td> <td> Dativ </td> <td> An action that started in the past and is still going on </td> <td> <i>Seit gestern habe ich nichts mehr gegessen.</i> I haven't eaten anything since yesterday. </td> </tr> <tr> <td> <b>von … bis (from … to)</b> </td> <td> Von wann bis wann? From when to when? </td> <td> Dativ </td> <td> The start and the end of an action </td> <td> <i>Von September bis Mai habe ich eine schwierige Studienzeit.</i> From September to May I have a tough time at college. </td> </tr> <tr> <td> <b>vor (before)</b> </td> <td> Wann? When? </td> <td> Dativ </td> <td> One action follows another </td> <td> <i>Vor dem Essen sollten Sie sich die Hände waschen.</i> You should wash your hands before eating. </td> </tr> <tr> <td> <b>zwischen (between)</b> </td> <td> Wann? When? </td> <td> Dativ </td> <td> The start and end points of an action </td> <td> <i>Zwischen dem 1. Juli und dem 1. August vergeht die Zeit sehr schnell.</i> Between July 1 and August 1, time goes by very fast. </td> </tr> <tr> <td> <b>außerhalb (outside)</b> </td> <td> Wann? When? </td> <td> Genitiv </td> <td> A specific period (outside working hours, for example) </td> <td> <i>Außerhalb der Bürozeiten nehme ich mir Zeit für Kinder.</i> Outside office hours, I make time for the kids. </td> </tr> <tr> <td> <b>innerhalb / innerhalb von</b> </td> <td> Wann? When? </td> <td> Genitiv / von + Dativ </td> <td> A specific period </td> <td> <i>Ich muss meine Abschlussarbeit innerhalb von 4 Monaten schreiben.</i> I have to write my thesis within 4 months. </td> </tr> <tr> <td> <b>während (during)</b> </td> <td> Wann? When? </td> <td> Genitiv </td> <td> A specific period </td> <td> <i>Während der Arbeitszeit schalte ich mein Telefon aus.</i> I turn my phone off during working hours. </td> </tr> </table></div>
-
-<hr>
-<h3>Summary and tips</h3>
-<ul>
-<li><b>Work out the type of time:</b><p>
-If you mean a <b>specific moment</b> or a <b>date</b>, use prepositions like <b>am</b>, <b>um</b> or <b>in</b>. If you're describing a <b>duration</b> or a <b>period</b>, go for <b>für</b>, <b>über</b>, <b>seit</b>, <b>von … bis</b> and so on.
-</p></li>
-<li><b>Choosing the case:</b><p>
-Watch which case you need:
-</p>
-
-<ul>
-<li><b>Akkusativ</b>: for clock time, or an action that looks to the future.</li>
-<li><b>Dativ</b>: for a date or a specific period.</li>
-<li><b>Genitiv</b>: mostly in more formal speech.</li>
-</ul>
-</li>
-<li><b>Practice:</b><p>
-The examples in the table will help it stick. Try making up your own sentences by asking yourself questions (Wann? Wie lange? Bis wann?).
-</p></li>
-</ul>
-<hr>
-<h3>Conclusion</h3>
-<p>Prepositions of time are an essential tool for expressing time precisely in German. Once you know which prepositions answer which questions and which cases they take, what you say gets clearer and better structured.</p>
-<blockquote>
-
-<p>Tip:</p>
-<p>To make it stick, try writing short stories about your everyday life with these prepositions. And don't forget: practice is the secret to learning a language!</p>
-</blockquote>
-
-<h3>Video</h3>
-<div class="guide-media"><a href="https://www.youtube.com/watch?v=ntOuJl9gohQ" target="_blank" rel="noopener noreferrer">Watch the video on YouTube (in Russian)</a></div>
-
-<h3>Exercises (talkpal.ai is in Russian)</h3>
-<div class="guide-media"><a href="https://talkpal.ai/ru/grammar_exercises/prapositionen-%D1%83%D0%BF%D1%80%D0%B0%D0%B6%D0%BD%D0%B5%D0%BD%D0%B8%D1%8F-%D0%B4%D0%BB%D1%8F-%D0%BD%D0%B5%D0%BC%D0%B5%D1%86%D0%BA%D0%BE%D0%B9-%D0%B3%D1%80%D0%B0%D0%BC%D0%BC%D0%B0%D1%82%D0%B8%D0%BA/" target="_blank" rel="noopener noreferrer">talkpal.ai</a></div>
-
-<div class="guide-media"><a href="https://quizlet.com/ch/850281470/%D0%9F%D1%80%D0%B8%D0%BC%D0%B5%D1%80%D1%8B-%D0%A3%D1%80%D0%BE%D0%BA-%D0%BD%D0%B5%D0%BC%D0%B5%D1%86%D0%BA%D0%BE%D0%B3%D0%BE-%D1%8F%D0%B7%D1%8B%D0%BA%D0%B0-23-%D0%9F%D1%80%D0%B5%D0%B4%D0%BB%D0%BE%D0%B3%D0%B8-%D0%B2%D1%80%D0%B5%D0%BC%D0%B5%D0%BD%D0%B8-%D0%B2-%D0%BD%D0%B5%D0%BC%D0%B5%D1%86%D0%BA%D0%BE%D0%BC-%D1%8F%D0%B7%D1%8B%D0%BA%D0%B5-flash-cards/" target="_blank" rel="noopener noreferrer">quizlet.com</a></div>
-
-<div class="guide-media"><a href="https://www.hablar2.com/vocabulary-0/exercise.php?language=deurus&amp;amp;nombre_ej=preposiciones-de-tiempo-0" target="_blank" rel="noopener noreferrer">hablar2.com</a></div><hr><h2>Prepositions of place</h2><div class="guide-media"><a href="https://gemini.google.com/share/d8139adb452d" target="_blank" rel="noopener noreferrer">Walkthrough in a Gemini chat (in Russian)</a></div>
-
-<p>German prepositions of place help you say <b>where</b> a person or thing is, and also <b>which way it's moving</b>. They answer these questions:</p>
-<ul>
-<li><b>Wo?</b> Where?</li>
-<li><b>Wohin?</b> Where to?</li>
-<li><b>Woher?</b> Where from?</li>
-</ul>
-<blockquote>
-
-<p>Tip:</p>
-<p>Before you pick a preposition, ask the main word a question (“where?” or “where to?”, for example). That tells you which preposition fits best.</p>
-</blockquote>
-
-<hr>
-<h2>The main German prepositions of place</h2>
-<p>Here's a list of common prepositions of place with examples:</p>
-<ul>
-<li><b>in</b>: <i>in, into</i></li>
-</ul>
-<blockquote>
-
-<p>  Das Fahrrad steht in der Garage.</p>
-<p>  The bike is in the garage.</p>
-</blockquote>
-
-<ul>
-<li><b>an</b>: <i>on, at</i></li>
-</ul>
-<blockquote>
-
-<p>  Ich hänge das Bild an die Wand.</p>
-<p>  I'm hanging the picture on the wall.</p>
-</blockquote>
-
-<ul>
-<li><b>ab</b>: <i>from</i></li>
-</ul>
-<blockquote>
-
-<p>  Der Zug fährt ab Düsseldorf weiter.</p>
-<p>  The train continues from Düsseldorf.</p>
-</blockquote>
-
-<ul>
-<li><b>auf</b>: <i>on</i></li>
-</ul>
-<blockquote>
-
-<p>  Ich sitze auf dem Stuhl.</p>
-<p>  I'm sitting on the chair.</p>
-</blockquote>
-
-<ul>
-<li><b>vor</b>: <i>in front of</i></li>
-</ul>
-<blockquote>
-
-<p>  Ich stehe vor dem Schrank.</p>
-<p>  I'm standing in front of the wardrobe.</p>
-</blockquote>
-
-<ul>
-<li><b>hinter</b>: <i>behind</i></li>
-</ul>
-<blockquote>
-
-<p>  Das Mädchen steht hinter dem Tisch.</p>
-<p>  The girl is standing behind the table.</p>
-</blockquote>
-
-<ul>
-<li><b>über</b>: <i>above</i></li>
-</ul>
-<blockquote>
-
-<p>  Das Regal hängt über dem Bett.</p>
-<p>  The shelf hangs above the bed.</p>
-</blockquote>
-
-<ul>
-<li><b>unter</b>: <i>under</i></li>
-</ul>
-<blockquote>
-
-<p>  Ich lege den Stift unter das Notizbuch.</p>
-<p>  I'm putting the pen under the notebook.</p>
-</blockquote>
-
-<ul>
-<li><b>neben</b>: <i>next to</i></li>
-</ul>
-<blockquote>
-
-<p>  Das Sofa steht neben dem Bett.</p>
-<p>  The sofa is next to the bed.</p>
-</blockquote>
-
-<ul>
-<li><b>nach</b>: <i>to (direction)</i></li>
-</ul>
-<blockquote>
-
-<p>  Ich fahre am Samstag nach Deutschland.</p>
-<p>  I'm going to Germany on Saturday.</p>
-</blockquote>
-
-<ul>
-<li><b>zwischen</b>: <i>between</i></li>
-</ul>
-<blockquote>
-
-<p>  Die Äpfel liegen zwischen den Tellern.</p>
-<p>  The apples are between the plates.</p>
-</blockquote>
-
-<blockquote>
-
-<p>Important:</p>
-<p>Use <b>Akkusativ</b> when you're about to put something in a certain place (you're answering “where to?”). If the thing is already there (you're answering “where?”), use <b>Dativ</b>. This doesn't apply to ab and nach: they always take Dativ.</p>
-</blockquote>
-
-<hr>
-<h2>Prepositions of place in detail</h2>
-<p>Let's take a closer look at a few key prepositions, so you know exactly how and when to use them.</p>
-<h3>1. The preposition <b>AN</b>: at, on (a vertical surface)</h3>
-<ul>
-<li><b>Dativ (Where?):</b></li>
-</ul>
-<blockquote>
-
-<p>  Das Bild hängt an der Wand.</p>
-<p>  The picture is hanging on the wall.</p>
-</blockquote>
-
-<ul>
-<li><b>Akkusativ (Where to?):</b></li>
-</ul>
-<blockquote>
-
-<p>  Ich hänge das Bild an die Wand.</p>
-<p>  I'm hanging the picture on the wall.</p>
-</blockquote>
-
-<h3>2. The preposition <b>AUF</b>: on (a horizontal surface)</h3>
-<ul>
-<li><b>Dativ (Where?):</b></li>
-</ul>
-<blockquote>
-
-<p>  Das Buch liegt auf dem Tisch.</p>
-<p>  The book is on the table.</p>
-</blockquote>
-
-<ul>
-<li><b>Akkusativ (Where to?):</b></li>
-</ul>
-<blockquote>
-
-<p>  Ich lege das Buch auf den Tisch.</p>
-<p>  I'm putting the book on the table.</p>
-</blockquote>
-
-<h3>3. The preposition <b>NEBEN</b>: next to</h3>
-<ul>
-<li><b>Dativ (Where?):</b></li>
-</ul>
-<blockquote>
-
-<p>  Der Koffer steht neben dem Schrank.</p>
-<p>  The suitcase is next to the wardrobe.</p>
-</blockquote>
-
-<ul>
-<li><b>Akkusativ (Where to?):</b></li>
-</ul>
-<blockquote>
-
-<p>  Ich stelle den Koffer neben den Schrank.</p>
-<p>  I'm putting the suitcase next to the wardrobe.</p>
-</blockquote>
-
-<h3>4. The preposition <b>VOR</b>: in front of</h3>
-<ul>
-<li><b>Dativ (Where?):</b></li>
-</ul>
-<blockquote>
-
-<p>  Der Sessel steht vor dem Sofa.</p>
-<p>  The armchair is in front of the sofa.</p>
-</blockquote>
-
-<ul>
-<li><b>Akkusativ (Where to?):</b></li>
-</ul>
-<blockquote>
-
-<p>  Ich stelle den Sessel vor das Sofa.</p>
-<p>  I'm putting the armchair in front of the sofa.</p>
-</blockquote>
-
-<h3>5. The preposition <b>HINTER</b>: behind</h3>
-<ul>
-<li><b>Dativ (Where?):</b></li>
-</ul>
-<blockquote>
-
-<p>  Die Tasche steht hinter dem Schrank.</p>
-<p>  The bag is behind the wardrobe.</p>
-</blockquote>
-
-<ul>
-<li><b>Akkusativ (Where to?):</b></li>
-</ul>
-<blockquote>
-
-<p>  Ich stelle die Tasche hinter den Schrank.</p>
-<p>  I'm putting the bag behind the wardrobe.</p>
-</blockquote>
-
-<h3>6. The preposition <b>ZWISCHEN</b>: between</h3>
-<ul>
-<li><b>Dativ (Where?):</b></li>
-</ul>
-<blockquote>
-
-<p>  Der Tisch steht zwischen dem Sessel und dem Sofa.</p>
-<p>  The table is between the armchair and the sofa.</p>
-</blockquote>
-
-<ul>
-<li><b>Akkusativ (Where to?):</b></li>
-</ul>
-<blockquote>
-
-<p>  Ich stelle den Tisch zwischen den Sessel und das Sofa.</p>
-<p>  I'm putting the table between the armchair and the sofa.</p>
-</blockquote>
-
-<h3>7. The preposition <b>ÜBER</b>: above, over</h3>
-<ul>
-<li><b>Dativ (Where?):</b></li>
-</ul>
-<blockquote>
-
-<p>  Die Lampe hängt über dem Tisch.</p>
-<p>  The lamp is hanging above the table.</p>
-</blockquote>
-
-<ul>
-<li><b>Akkusativ (Where to?):</b></li>
-</ul>
-<blockquote>
-
-<p>  Ich hänge die Lampe über den Tisch.</p>
-<p>  I'm hanging the lamp above the table.</p>
-</blockquote>
-
-<h3>8. The preposition <b>UNTER</b>: under</h3>
-<ul>
-<li><b>Dativ (Where?):</b></li>
-</ul>
-<blockquote>
-
-<p>  Meine Schuhe stehen unter dem Bett.</p>
-<p>  My shoes are under the bed.</p>
-</blockquote>
-
-<ul>
-<li><b>Akkusativ (Where to?):</b></li>
-</ul>
-<blockquote>
-
-<p>  Ich stelle meine Schuhe unter das Bett.</p>
-<p>  I'm putting my shoes under the bed.</p>
-</blockquote>
-
-<h3>9. The preposition <b>IN</b>: in, into</h3>
-<ul>
-<li><b>Dativ (Where?):</b></li>
-</ul>
-<blockquote>
-
-<p>  Meine Schlüssel liegen in der Tasche.</p>
-<p>  My keys are in the bag.</p>
-</blockquote>
-
-<ul>
-<li><b>Akkusativ (Where to?):</b></li>
-</ul>
-<blockquote>
-
-<p>  Ich lege meine Schlüssel in die Tasche.</p>
-<p>  I'm putting my keys in the bag.</p>
-</blockquote>
-
-<hr>
-<h2>Summary and tips</h2>
-<ul>
-<li><b>Choosing the case:</b><p>
-Use <b>Akkusativ</b> if the action has a direction (where to?), and <b>Dativ</b> if you mean a location (where?).
-</p></li>
-<li><b>Before you use one:</b><p>
-Always ask the main word a question to see which preposition fits best.
-</p></li>
-<li><b>Practice:</b><p>
-Use the examples above to make it stick, and don't forget to practice building sentences of your own!
-</p></li>
-</ul>
-<hr>
-<h2>Rhymes that make it easy</h2>
-<p>To remember which prepositions take the dative and which take the accusative, use these rhymes:</p>
-<ul>
-<li><b>For the dative:</b><blockquote>
-<p>Mit, nach, aus, zu, von and bei: Dativ's always standing by!</p>
-</blockquote>
-</li>
-<li><b>For the accusative:</b><blockquote>
-<p>Bis, durch, gegen, ohne, um, für: Akkusativ lives right here!</p>
-</blockquote>
-</li>
-</ul>
-<hr>
-<p><b>Bottom line:</b></p>
-<p>German prepositions of place are an important tool for building clear, precise sentences. Once you know how to pick the preposition and the case, you can speak German easily and with confidence.</p>
-<h3>Prepositions of place</h3>
-<div class="guide-media"><a href="https://www.youtube.com/watch?v=vBVHNdo25LI" target="_blank" rel="noopener noreferrer">Watch the video on YouTube (in Russian)</a></div>
-
-<h3>Exercise</h3>
-<div class="guide-media"><a href="https://speakasap.com/de/grammar/predlogi-mesta/?srsltid=AfmBOoovTKFpK0po5X-JLzlTSglCJGv1GGR2V63XgT9O0USiPhyxUFrn" target="_blank" rel="noopener noreferrer">speakasap.com</a></div><hr><h2>Prepositions of reason</h2><div class="guide-media"><a href="https://gemini.google.com/share/29eb34b296a6" target="_blank" rel="noopener noreferrer">Walkthrough in a Gemini chat (in Russian)</a></div>
-
-<p>Prepositions of reason show the purpose or the cause of an action. They answer the questions <b>Warum? (Why?)</b> and <b>Wozu? (What for?)</b>. Let's go through the most common ones and how to use them.</p>
-<hr>
-<h2><b>The main prepositions of reason</b></h2>
-<h3><b>1. anlässlich (+ Gen): on the occasion of</b></h3>
-<p><b>Example:</b></p>
-<ul>
-<li><i>Wir geben ein Fest anlässlich seiner Rückkehr.</i><br>(We're throwing a party to celebrate his return.)</li>
-</ul>
-<h3><b>2. durch (+ Akk): through, by means of</b></h3>
-<p><b>Example:</b></p>
-<ul>
-<li><i>Durch tiefes Atmen kann man sich beruhigen.</i><br>(You can calm down by breathing deeply.)</li>
-</ul>
-<h3><b>3. aufgrund (+ Gen): because of, due to</b></h3>
-<p><b>Example:</b></p>
-<ul>
-<li><i>Aufgrund einer Krankheit kam er nicht.</i><br>(He didn't come because of an illness.)</li>
-</ul>
-<h3><b>4. dank (+ Gen): thanks to</b></h3>
-<p><b>Example:</b></p>
-<ul>
-<li><i>Dank meiner Eltern geht es mir gut.</i><br>(Thanks to my parents, I'm doing well.)</li>
-</ul>
-<h3><b>5. trotz (+ Gen): despite</b></h3>
-<p><b>Example:</b></p>
-<ul>
-<li><i>Trotz seiner Müdigkeit hat er 10 Stunden gearbeitet.</i><br>(Despite being tired, he worked for 10 hours.)</li>
-</ul>
-<h3><b>6. ungeachtet (+ Gen): regardless of</b></h3>
-<p><b>Example:</b></p>
-<ul>
-<li><i>Ungeachtet der Warnungen betrat er das verbotene Gebiet.</i><br>(Regardless of the warnings, he entered the restricted area.)</li>
-</ul>
-<h3><b>7. wegen (+ Gen): because of</b></h3>
-<p><b>Example:</b></p>
-<ul>
-<li><i>Wegen des Unwetters haben wir das Picknick verschoben.</i><br>(We postponed the picnic because of the storm.)</li>
-</ul>
-<h3><b>8. zufolge (+ Dat, after the noun): according to</b></h3>
-<p><b>Example:</b></p>
-<ul>
-<li><i>Der Statistik zufolge hat sich die Lage verschlechtert.</i><br>(According to the statistics, the situation has gotten worse.)</li>
-</ul>
-<hr>
-<h3><b>More prepositions around cause and effect</b></h3>
-<h3><b>9. anstatt (+ Gen/Inf.): instead of</b></h3>
-<p>Used when one action or thing replaces another.<br><b>Example:</b></p>
-<ul>
-<li><i>Sie hat Tee anstatt Kaffee getrunken.</i><br>(She drank tea instead of coffee.)</li>
-<li><i>Er ging ins Kino, anstatt zur Arbeit zu gehen.</i><br>(He went to the movies instead of going to work.)</li>
-</ul>
-<h3><b>10. außer (+ Dat): except, apart from</b></h3>
-<p>Used to point out an exception to the rule.<br><b>Example:</b></p>
-<ul>
-<li><i>Alle außer Peter waren auf der Party.</i><br>(Everyone except Peter was at the party.)</li>
-<li><i>Außer Tom und Maria hat niemand das Buch gelesen.</i><br>(Apart from Tom and Maria, no one has read the book.)</li>
-</ul>
-<hr>
-<h3><b>Prepositions in context</b></h3>
-<p><b>Example:</b></p>
-<blockquote>
-<p>Selbst während des Regens gehe ich gerne spazieren, wegen der frischen Luft und der Entspannung, die ich dabei finde. Anstatt zu Hause zu bleiben, trotz des Wetters, ziehe ich meine Regenjacke an und gehe in den Park. Außer mir sind nur wenige Leute unterwegs, aber das stört mich nicht. Ich genieße die Ruhe und die grüne Umgebung. Der Spaziergang hilft mir, den Stress des Alltags zu vergessen und neue Energie zu tanken.</p>
-</blockquote>
-<hr>
-<h3><b>Conclusion</b></h3>
-<p>German prepositions of reason help you say exactly <b>why</b> something happened. Important to remember:</p>
-<ul>
-<li><b>Prepositions with Genitiv:</b> anlässlich, aufgrund, dank, trotz, ungeachtet, wegen.</li>
-<li><b>Prepositions with Akkusativ:</b> durch.</li>
-<li><b>Prepositions with Dat/Gen/Inf:</b> außer and zufolge (Dat), anstatt (Gen or Inf).</li>
-</ul>
-<h3>Video</h3>
-<div class="guide-media"><a href="https://youtu.be/gMyOZpIS2gs?si=c0GZdvMf3MrgO_Id" target="_blank" rel="noopener noreferrer">Watch the video on YouTube (in Russian)</a></div>
-
-<h3><b>Exercise: fill in the right preposition of reason</b></h3>
-<p>Choose from the list: <b>anlässlich, durch, aufgrund, dank, trotz, ungeachtet, wegen, zufolge, anstatt, außer</b></p>
-<hr>
-<ol>
-<li>Wir feiern ein großes Fest ___ ihres Geburtstags.</li>
-<li>___ des starken Regens wurde das Konzert abgesagt.</li>
-<li>Er konnte die Prüfung nicht bestehen ___ mangelnder Vorbereitung.</li>
-<li>___ deiner Hilfe habe ich die Aufgabe schnell geschafft.</li>
-<li>___ seiner Erkältung ging er nicht zur Arbeit.</li>
-<li>Sie arbeitete weiter ___ ihrer Müdigkeit.</li>
-<li>___ der Warnungen fuhr er mit dem Auto zu schnell.</li>
-<li>Die Polizei fand den Täter ___ eine genaue Spurensuche.</li>
-<li>___ im Büro zu arbeiten, blieb er heute zu Hause.</li>
-<li>Alle waren auf der Party, ___ Lisa.</li>
-</ol>
-<hr>
-<h3><b>Answers and explanations</b></h3><details><summary>Show answers</summary>
-<ol>
-<li><b>anlässlich</b>: on the occasion of: “on the occasion of her birthday.”</li>
-<li><b>wegen</b>: because of: “because of the heavy rain.” Not durch: it would need Akkusativ, durch den starken Regen.</li>
-<li><b>aufgrund</b>: due to: “due to a lack of preparation.”</li>
-<li><b>dank</b>: thanks to: “thanks to your help.”</li>
-<li><b>wegen</b>: because of: “because of his cold.”</li>
-<li><b>trotz</b>: despite: “despite her tiredness.”</li>
-<li><b>ungeachtet</b>: regardless of: “regardless of the warnings.”</li>
-<li><b>durch</b>: through: “through a careful search for clues.”</li>
-<li><b>anstatt</b>: instead of: “instead of working at the office.”</li>
-<li><b>außer</b>: except: “except Lisa.”</li>
-</ol>
-</details>17:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[["$","$L1b",null,{"id":"g-094","guide":{"title":"Предлоги: времени, места, причины","kind":"grammar","level":"B1","html":"$1c","materials":[],"meta":"Недели 16–18","en":{"title":"Prepositions: time, place, reason","html":"$1d"}},"next":{"title":"Числительные","href":"/guide/view/g-095"}}],["$L1e","$L1f","$L20"],"$L21"]}],"p":"$@22","v":null,"s":"$f"}}]]
-15:[["children",{"s":{"n":"id","t":"d","k":"g-094","s":[]},"h":96,"d":{"r":["$","$1","c",{"children":[null,["$","$L8",null,{"parallelRouterKey":"children","template":["$","$Lb",null,{}]}]]}],"p":"$@16","v":"$12","s":"$f"},"c":"$Q17"}]]
-13:[["children",{"s":"view","h":96,"d":{"r":["$","$1","c",{"children":[null,["$","$L8",null,{"parallelRouterKey":"children","template":["$","$Lb",null,{}]}]]}],"p":"$@14","v":"$12","s":"$f"},"c":"$Q15"}]]
-10:[["children",{"s":"guide","h":96,"d":{"r":["$","$1","c",{"children":[null,["$","$L8",null,{"parallelRouterKey":"children","template":["$","$Lb",null,{}]}]]}],"p":"$@11","v":"$12","s":"$f"},"c":"$Q13"}]]
-0:{"t":{"t":{"s":"","h":80,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/stellas-demo/_next/static/chunks/1-g1bichyt2uf.css","precedence":"next"}],["$","link","1",{"rel":"stylesheet","href":"/stellas-demo/_next/static/chunks/1qijfe8r30mhs.css","precedence":"next"}],["$","script","script-0",{"src":"/stellas-demo/_next/static/chunks/009buemm985f7.js","async":true}],["$","script","script-1",{"src":"/stellas-demo/_next/static/chunks/1wogn5k0n_chw.js","async":true}],["$","script","script-2",{"src":"/stellas-demo/_next/static/chunks/3bho5og-je0rk.js","async":true}],["$","script","script-3",{"src":"/stellas-demo/_next/static/chunks/0kupinq3zyggs.js","async":true}]],["$","html",null,{"lang":"ru","data-brand":"stellas","children":["$","body",null,{"children":[["$","$L6",null,{}],["$","$L7",null,{"children":["$","$L8",null,{"parallelRouterKey":"children","error":"$a","errorStyles":[],"errorScripts":[["$","script","script-0",{"src":"/stellas-demo/_next/static/chunks/3zs1iga1tih_5.js","async":true}]],"template":["$","$Lb",null,{}],"notFound":[["$","div",null,{"className":"relative flex min-h-dvh flex-col items-center justify-center gap-16 px-16 py-24","children":[["$","div",null,{"aria-hidden":true,"className":"fixed inset-0 -z-10 bg-(image:--gradient-app)"}],["$","main",null,{"className":"flex w-full max-w-(--grid-narrow) flex-col gap-16","children":[["$","div",null,{"className":"flex flex-wrap items-center justify-between gap-12","children":[["$","span",null,{"className":"flex items-center gap-12","children":[["$","span",null,{"aria-hidden":true,"className":"flex size-[30px] shrink-0 items-center justify-center rounded-sm bg-accent text-small-strong text-on-accent","children":"S"}],["$","span",null,{"className":"text-body-strong","children":"Stellas"}]]}],null]}],["$","section",null,{"className":"flex min-w-0 flex-col gap-12 rounded-lg p-20 md:p-24 bg-surface shadow-[inset_0_0_0_1px_var(--border-card)]","children":[["$","div",null,{"className":"flex flex-col gap-8","children":["$undefined",["$","h1",null,{"className":"text-h1","children":"Такой страницы нет"}],false,["$","p",null,{"className":"card-description text-body text-secondary","children":"Возможно, ссылка устарела."}]]}],["$","$Lc",null,{"href":"/plan","className":"inline-flex h-[46px] items-center justify-center gap-8 rounded-button text-center text-body-strong transition-[color,background-color,scale] active:scale-[0.97] btn-primary bg-accent px-20 text-on-accent hover:bg-accent-hover w-full","children":["$undefined","К плану"]}]]}]]}]]}],[]]}]}],["$","$Ld",null,{}]]}]}]]}],"p":"$@e","v":null,"s":"$f"},"c":"$Q10"},"h":{"r":["$","$1","h",{"children":[null,["$","$L24",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1, viewport-fit=cover"}]]}],["$","$L26",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$27",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Предлоги: времени, места, причины, B1 · Stellas"}],["$","meta","1",{"name":"description","content":"Предлоги: времени, места, причины: разбор темы уровня B1 с примерами и проверкой. Немецкий для русскоязычных."}],["$","meta","2",{"name":"robots","content":"noindex, nofollow"}],["$","link","3",{"rel":"canonical","href":"https://stellasdeutsch-dev.github.io/stellas-demo/guide/view/g-094/"}],["$","meta","4",{"property":"og:title","content":"Предлоги: времени, места, причины, B1 · Stellas"}],["$","meta","5",{"property":"og:description","content":"Предлоги: времени, места, причины: разбор темы уровня B1 с примерами и проверкой. Немецкий для русскоязычных."}],["$","meta","6",{"property":"og:url","content":"https://stellasdeutsch-dev.github.io/stellas-demo/guide/view/g-094/"}],["$","meta","7",{"property":"og:image","content":"https://stellasdeutsch-dev.github.io/stellas-demo/og.png"}],["$","meta","8",{"property":"og:image:width","content":"1200"}],["$","meta","9",{"property":"og:image:height","content":"630"}],["$","meta","10",{"property":"og:image:alt","content":"Stellas"}],["$","meta","11",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","12",{"name":"twitter:title","content":"Предлоги: времени, места, причины, B1 · Stellas"}],["$","meta","13",{"name":"twitter:description","content":"Предлоги: времени, места, причины: разбор темы уровня B1 с примерами и проверкой. Немецкий для русскоязычных."}],"$L28","$L29","$L2a","$L2b","$L2c","$L2d","$L2e"]}]}],null]}],null]}],"p":"$@2f","v":null,"s":"$f"}},"a":"$@30","u":"$@31","b":"Y1rfTOqDI5VDSEKsdzLRI"}
-32:I[26441,["$2","$3","$4","$5"],"OutletBoundary"]
-34:I[5634,["$2","$3","$4","$5"],"IconMark"]
-1e:["$","script","script-0",{"src":"/stellas-demo/_next/static/chunks/3le6brafj52v6.js","async":true}]
-1f:["$","script","script-1",{"src":"/stellas-demo/_next/static/chunks/0fw9jbqk9x4lr.js","async":true}]
-20:["$","script","script-2",{"src":"/stellas-demo/_next/static/chunks/2_-62zhylf8_r.js","async":true}]
-21:["$","$L32",null,{"children":["$","$27",null,{"name":"Next.MetadataOutlet","children":"$@33"}]}]
-28:["$","meta","14",{"name":"twitter:image","content":"https://stellasdeutsch-dev.github.io/stellas-demo/og.png"}]
-29:["$","meta","15",{"name":"twitter:image:alt","content":"Stellas"}]
-2a:["$","meta","16",{"name":"twitter:image:width","content":"1200"}]
-2b:["$","meta","17",{"name":"twitter:image:height","content":"630"}]
-2c:["$","link","18",{"rel":"icon","href":"/stellas-demo/icon.svg"}]
-2d:["$","link","19",{"rel":"apple-touch-icon","href":"/stellas-demo/apple-touch-icon.png"}]
-2e:["$","$L34","20",{}]
-f:300
-33:null
-31:true
-f:C
-30:0
-16:"$undefined"
-14:"$undefined"
-11:"$undefined"
-e:"$undefined"
-2f:"$undefined"
+</details>18:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[["$","$L1c",null,{"id":"g-094","guide":{"title":"Предлоги: времени, места, причины","kind":"grammar","level":"B1","html":"$1d","materials":[],"meta":"Недели 16–18"},"next":{"title":"Числительные","href":"/guide/view/g-095"}}],["$L1e","$L1f","$L20"],"$L21"]}],"p":"$@22","v":null,"s":"$10"}}]]
+16:[["children",{"s":{"n":"id","t":"d","k":"g-094","s":[]},"h":96,"d":{"r":["$","$1","c",{"children":[null,["$","$L8",null,{"parallelRouterKey":"children","template":["$","$Lb",null,{}]}]]}],"p":"$@17","v":"$13","s":"$10"},"c":"$Q18"}]]
+14:[["children",{"s":"view","h":96,"d":{"r":["$","$1","c",{"children":[null,["$","$L8",null,{"parallelRouterKey":"children","template":["$","$Lb",null,{}]}]]}],"p":"$@15","v":"$13","s":"$10"},"c":"$Q16"}]]
+11:[["children",{"s":"guide","h":96,"d":{"r":["$","$1","c",{"children":[null,["$","$L8",null,{"parallelRouterKey":"children","template":["$","$Lb",null,{}]}]]}],"p":"$@12","v":"$13","s":"$10"},"c":"$Q14"}]]
+0:{"t":{"t":{"s":"","h":80,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/stellas-demo/_next/static/chunks/1-g1bichyt2uf.css","precedence":"next"}],["$","link","1",{"rel":"stylesheet","href":"/stellas-demo/_next/static/chunks/03acn5kbx3blz.css","precedence":"next"}],["$","script","script-0",{"src":"/stellas-demo/_next/static/chunks/1g8jaq9wa7wue.js","async":true}],["$","script","script-1",{"src":"/stellas-demo/_next/static/chunks/27njq8u5spadv.js","async":true}],["$","script","script-2",{"src":"/stellas-demo/_next/static/chunks/35r1xkpwdrz8i.js","async":true}],["$","script","script-3",{"src":"/stellas-demo/_next/static/chunks/1x7_trhj2fodn.js","async":true}]],["$","html",null,{"lang":"ru","data-brand":"stellas","children":["$","body",null,{"children":[["$","$L6",null,{}],["$","$L7",null,{"children":["$","$L8",null,{"parallelRouterKey":"children","error":"$a","errorStyles":[],"errorScripts":[["$","script","script-0",{"src":"/stellas-demo/_next/static/chunks/3zs1iga1tih_5.js","async":true}]],"template":["$","$Lb",null,{}],"notFound":[["$","div",null,{"className":"relative flex min-h-dvh flex-col items-center justify-center gap-16 px-16 py-24","children":[["$","div",null,{"aria-hidden":true,"className":"fixed inset-0 -z-10 bg-(image:--gradient-app)"}],["$","main",null,{"className":"flex w-full max-w-(--grid-narrow) flex-col gap-16","children":[["$","div",null,{"className":"flex flex-wrap items-center justify-between gap-12","children":[["$","span",null,{"className":"flex items-center gap-12","children":[["$","span",null,{"aria-hidden":true,"className":"flex size-[30px] shrink-0 items-center justify-center rounded-sm bg-accent text-small-strong text-on-accent","children":"S"}],["$","span",null,{"className":"text-body-strong","children":"Stellas"}]]}],null,["$","$Lc",null,{}]]}],["$","section",null,{"className":"flex min-w-0 flex-col gap-12 rounded-lg p-20 md:p-24 bg-surface shadow-[inset_0_0_0_1px_var(--border-card)]","children":[["$","div",null,{"className":"flex flex-col gap-8","children":["$undefined",["$","h1",null,{"className":"text-h1","children":"Такой страницы нет"}],false,["$","p",null,{"className":"card-description text-body text-secondary","children":"Возможно, ссылка устарела."}]]}],["$","$Ld",null,{"href":"/plan","className":"inline-flex h-[46px] items-center justify-center gap-8 rounded-button text-center text-body-strong transition-[color,background-color,scale] active:scale-[0.97] btn-primary bg-accent px-20 text-on-accent hover:bg-accent-hover w-full","children":["$undefined","К плану"]}]]}]]}]]}],[]]}]}],["$","$Le",null,{}]]}]}]]}],"p":"$@f","v":null,"s":"$10"},"c":"$Q11"},"h":{"r":["$","$1","h",{"children":[null,["$","$L24",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1, viewport-fit=cover"}]]}],["$","$L26",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$27",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Предлоги: времени, места, причины, B1 · Stellas"}],["$","meta","1",{"name":"description","content":"Предлоги: времени, места, причины: разбор темы уровня B1 с примерами и проверкой. Немецкий для русскоязычных."}],["$","meta","2",{"name":"robots","content":"noindex, nofollow"}],["$","link","3",{"rel":"canonical","href":"https://stellasdeutsch-dev.github.io/stellas-demo/guide/view/g-094/"}],["$","link","4",{"rel":"alternate","hrefLang":"ru","href":"https://stellasdeutsch-dev.github.io/stellas-demo/guide/view/g-094/"}],["$","link","5",{"rel":"alternate","hrefLang":"en","href":"https://stellasdeutsch-dev.github.io/stellas-demo/en/guide/view/g-094/"}],["$","meta","6",{"property":"og:title","content":"Предлоги: времени, места, причины, B1 · Stellas"}],["$","meta","7",{"property":"og:description","content":"Предлоги: времени, места, причины: разбор темы уровня B1 с примерами и проверкой. Немецкий для русскоязычных."}],["$","meta","8",{"property":"og:url","content":"https://stellasdeutsch-dev.github.io/stellas-demo/guide/view/g-094/"}],["$","meta","9",{"property":"og:image","content":"https://stellasdeutsch-dev.github.io/stellas-demo/og.png"}],["$","meta","10",{"property":"og:image:width","content":"1200"}],["$","meta","11",{"property":"og:image:height","content":"630"}],["$","meta","12",{"property":"og:image:alt","content":"Stellas"}],"$L28","$L29","$L2a","$L2b","$L2c","$L2d","$L2e","$L2f","$L30","$L31"]}]}],null]}],null]}],"p":"$@32","v":null,"s":"$10"}},"a":"$@33","u":"$@34","b":"8p57OcIkbXGe4EULoAElq"}
+35:I[26441,["$2","$3","$4","$5"],"OutletBoundary"]
+37:I[5634,["$2","$3","$4","$5"],"IconMark"]
+1e:["$","script","script-0",{"src":"/stellas-demo/_next/static/chunks/0ze9xb2t81h2h.js","async":true}]
+1f:["$","script","script-1",{"src":"/stellas-demo/_next/static/chunks/3umu__pzp3e0y.js","async":true}]
+20:["$","script","script-2",{"src":"/stellas-demo/_next/static/chunks/2zx9it8hm3949.js","async":true}]
+21:["$","$L35",null,{"children":["$","$27",null,{"name":"Next.MetadataOutlet","children":"$@36"}]}]
+28:["$","meta","13",{"name":"twitter:card","content":"summary_large_image"}]
+29:["$","meta","14",{"name":"twitter:title","content":"Предлоги: времени, места, причины, B1 · Stellas"}]
+2a:["$","meta","15",{"name":"twitter:description","content":"Предлоги: времени, места, причины: разбор темы уровня B1 с примерами и проверкой. Немецкий для русскоязычных."}]
+2b:["$","meta","16",{"name":"twitter:image","content":"https://stellasdeutsch-dev.github.io/stellas-demo/og.png"}]
+2c:["$","meta","17",{"name":"twitter:image:alt","content":"Stellas"}]
+2d:["$","meta","18",{"name":"twitter:image:width","content":"1200"}]
+2e:["$","meta","19",{"name":"twitter:image:height","content":"630"}]
+2f:["$","link","20",{"rel":"icon","href":"/stellas-demo/icon.svg"}]
+30:["$","link","21",{"rel":"apple-touch-icon","href":"/stellas-demo/apple-touch-icon.png"}]
+31:["$","$L37","22",{}]
+10:300
+36:null
+34:true
+10:C
+33:0
+17:"$undefined"
+15:"$undefined"
+12:"$undefined"
+f:"$undefined"
+32:"$undefined"
 22:"$undefined"

@@ -1,0 +1,299 @@
+1:"$Sreact.fragment"
+2:"/stellas-demo/en/_next/static/chunks/092e1s40qh5wb.js"
+3:"/stellas-demo/en/_next/static/chunks/0qyrt3k3lc37q.js"
+4:"/stellas-demo/en/_next/static/chunks/0nt-bliao0qqa.js"
+5:"/stellas-demo/en/_next/static/chunks/42z1qy6sgwff-.js"
+6:I[32818,["$2","$3","$4","$5"],"TimeTracker"]
+7:I[47168,["$2","$3","$4","$5"],"LiveProvider"]
+8:I[77511,["$2","$3","$4","$5"],"default"]
+9:"/stellas-demo/en/_next/static/chunks/3zs1iga1tih_5.js"
+a:I[58298,["$2","$3","$4","$5","$9"],"default"]
+b:I[82787,["$2","$3","$4","$5"],"default"]
+c:I[68546,["$2","$3","$4","$5"],"LanguageSwitch"]
+d:I[64482,["$2","$3","$4","$5"],""]
+e:I[45844,["$2","$3","$4","$5"],"SiteSearch"]
+15:I[26441,["$2","$3","$4","$5"],"OutletBoundary"]
+16:"$Sreact.suspense"
+18:"ViewportBoundary"
+19:I[26441,["$2","$3","$4","$5"],"$18"]
+1b:"MetadataBoundary"
+1c:I[26441,["$2","$3","$4","$5"],"$1b"]
+1e:"/stellas-demo/en/_next/static/chunks/2jng3-8iq9ftp.js"
+1f:I[63491,["$2","$3","$4","$5","$1e"],"default"]
+:HL["/stellas-demo/en/_next/static/chunks/1-g1bichyt2uf.css","style"]
+:HL["/stellas-demo/en/_next/static/chunks/03acn5kbx3blz.css","style"]
+:HC["/",""]
+10:X
+13:[["children",{"s":"__PAGE__","h":512,"d":{"r":["$","$1","c",{"children":["$L14",[["$","script","script-0",{"src":"/stellas-demo/en/_next/static/chunks/0ze9xb2t81h2h.js","async":true,"nonce":"$undefined"}],["$","script","script-1",{"src":"/stellas-demo/en/_next/static/chunks/3umu__pzp3e0y.js","async":true,"nonce":"$undefined"}],["$","script","script-2",{"src":"/stellas-demo/en/_next/static/chunks/2zx9it8hm3949.js","async":true,"nonce":"$undefined"}]],["$","$L15",null,{"children":["$","$16",null,{"name":"Next.MetadataOutlet","children":"$@17"}]}]]}],"p":false,"v":null}}]]
+12:[["children",{"s":{"n":"id","t":"d","k":"g-152","s":[]},"h":512,"d":{"r":["$","$1","c",{"children":[null,["$","$L8",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$Lb",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":"$10"},"c":"$Q13"}]]
+11:[["children",{"s":"view","h":512,"d":{"r":["$","$1","c",{"children":[null,["$","$L8",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$Lb",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":"$10"},"c":"$Q12"}]]
+f:[["children",{"s":"guide","h":512,"d":{"r":["$","$1","c",{"children":[null,["$","$L8",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$Lb",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":"$10"},"c":"$Q11"}]]
+0:{"P":null,"c":["","guide","view","g-152",""],"q":"","i":false,"t":{"t":{"s":"","h":528,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/stellas-demo/en/_next/static/chunks/1-g1bichyt2uf.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","link","1",{"rel":"stylesheet","href":"/stellas-demo/en/_next/static/chunks/03acn5kbx3blz.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","script","script-0",{"src":"/stellas-demo/en/_next/static/chunks/092e1s40qh5wb.js","async":true,"nonce":"$undefined"}],["$","script","script-1",{"src":"/stellas-demo/en/_next/static/chunks/0qyrt3k3lc37q.js","async":true,"nonce":"$undefined"}],["$","script","script-2",{"src":"/stellas-demo/en/_next/static/chunks/0nt-bliao0qqa.js","async":true,"nonce":"$undefined"}],["$","script","script-3",{"src":"/stellas-demo/en/_next/static/chunks/42z1qy6sgwff-.js","async":true,"nonce":"$undefined"}]],["$","html",null,{"lang":"en","data-brand":"stellas","children":["$","body",null,{"children":[["$","$L6",null,{}],["$","$L7",null,{"children":["$","$L8",null,{"parallelRouterKey":"children","error":"$a","errorStyles":[],"errorScripts":[["$","script","script-0",{"src":"/stellas-demo/en/_next/static/chunks/3zs1iga1tih_5.js","async":true,"nonce":"$undefined"}]],"template":["$","$Lb",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[["$","div",null,{"className":"relative flex min-h-dvh flex-col items-center justify-center gap-16 px-16 py-24","children":[["$","div",null,{"aria-hidden":true,"className":"fixed inset-0 -z-10 bg-(image:--gradient-app)"}],["$","main",null,{"className":"flex w-full max-w-(--grid-narrow) flex-col gap-16","children":[["$","div",null,{"className":"flex flex-wrap items-center justify-between gap-12","children":[["$","span",null,{"className":"flex items-center gap-12","children":[["$","span",null,{"aria-hidden":true,"className":"flex size-[30px] shrink-0 items-center justify-center rounded-sm bg-accent text-small-strong text-on-accent","children":"S"}],["$","span",null,{"className":"text-body-strong","children":"Stellas"}]]}],null,["$","$Lc",null,{}]]}],["$","section",null,{"className":"flex min-w-0 flex-col gap-12 rounded-lg p-20 md:p-24 bg-surface shadow-[inset_0_0_0_1px_var(--border-card)]","children":[["$","div",null,{"className":"flex flex-col gap-8","children":["$undefined",["$","h1",null,{"className":"text-h1","children":"This page doesn't exist"}],false,["$","p",null,{"className":"card-description text-body text-secondary","children":"The link may be out of date."}]]}],["$","$Ld",null,{"href":"/plan","className":"inline-flex h-[46px] items-center justify-center gap-8 rounded-button text-center text-body-strong transition-[color,background-color,scale] active:scale-[0.97] btn-primary bg-accent px-20 text-on-accent hover:bg-accent-hover w-full","children":["$undefined","Go to plan"]}]]}]]}]]}],[]],"forbidden":"$undefined","unauthorized":"$undefined"}]}],["$","$Le",null,{}]]}]}]]}],"p":false,"v":null},"c":"$Qf"},"h":{"r":["$","$1","h",{"children":[null,["$","$L19",null,{"children":"$L1a"}],["$","$L1c",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$16",null,{"name":"Next.Metadata","children":"$L1d"}]}],null]}],null]}],"p":false,"v":null}},"m":"$undefined","G":["$1f",[["$","link","0",{"rel":"stylesheet","href":"/stellas-demo/en/_next/static/chunks/1-g1bichyt2uf.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","link","1",{"rel":"stylesheet","href":"/stellas-demo/en/_next/static/chunks/03acn5kbx3blz.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]]],"S":true,"r":"$undefined","s":"$undefined","a":"$undefined","l":"$undefined","p":"$undefined","d":"$undefined","b":"wVJhSi5Di4kosqU4i5sw4"}
+20:"/stellas-demo/en/_next/static/chunks/0ze9xb2t81h2h.js"
+21:"/stellas-demo/en/_next/static/chunks/3umu__pzp3e0y.js"
+22:"/stellas-demo/en/_next/static/chunks/2zx9it8hm3949.js"
+23:I[343,["$2","$3","$4","$5","$20","$21","$22"],"GuideView"]
+10:C
+24:T1928,<div class="guide-media"><a href="https://gemini.google.com/share/4c7411900a75" target="_blank" rel="noopener noreferrer">Walkthrough in a Gemini chat (in Russian)</a></div>
+
+<hr>
+<h2>How to build a “serious” noun out of a verb or an adjective</h2>
+<p><b>The suffixes -(a)tion, -ie, -ität, -ur, -tum, -ium</b> in German</p>
+<hr>
+<p>German, like English, has a bit of magic: take a word, add a suffix, and you get a noun that sounds as if you'd just walked out of a session of parliament.</p>
+<hr>
+<h3>1. <b>(a)tion</b></h3>
+<p><b>Meaning:</b> process, action, result</p>
+<p>It came from Latin by way of French. Often made from verbs in -ieren.</p>
+<div class="guide-table" tabindex="0" role="region" aria-label="Table"><table>
+<thead>
+<tr>
+<th>Nomen</th>
+<th>Translation</th>
+<th>Formed from</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Organisation</td>
+<td>organization</td>
+<td>organisieren</td>
+</tr>
+<tr>
+<td>Diskussion</td>
+<td>discussion</td>
+<td>diskutieren</td>
+</tr>
+<tr>
+<td>Dekoration</td>
+<td>decoration</td>
+<td>dekorieren</td>
+</tr>
+<tr>
+<td>Produktion</td>
+<td>production</td>
+<td>produzieren</td>
+</tr>
+</tbody></table></div>
+<p>Hack: if a verb ends in <b>-ieren</b>, there's very often a noun in <b>-tion</b> (or -sion).</p>
+<hr>
+<h3>2. <b>ie</b></h3>
+<p><b>Meaning:</b> an abstract concept, a science, a field of knowledge</p>
+<p>Greek and Latin roots, often by way of French.</p>
+<div class="guide-table" tabindex="0" role="region" aria-label="Table"><table>
+<thead>
+<tr>
+<th>Nomen</th>
+<th>Translation</th>
+<th>Formed from</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Energie</td>
+<td>energy</td>
+<td>-</td>
+</tr>
+<tr>
+<td>Demokratie</td>
+<td>democracy</td>
+<td>-</td>
+</tr>
+<tr>
+<td>Biologie</td>
+<td>biology</td>
+<td>-</td>
+</tr>
+<tr>
+<td>Strategie</td>
+<td>strategy</td>
+<td>-</td>
+</tr>
+</tbody></table></div>
+<p>In all these words the stress falls on the final -ie, pronounced as a long “ee”.</p>
+<hr>
+<h3>3. <b>ität</b></h3>
+<p><b>Meaning:</b> a property, a quality</p>
+<p>Works like the English “-ity”.</p>
+<div class="guide-table" tabindex="0" role="region" aria-label="Table"><table>
+<thead>
+<tr>
+<th>Nomen</th>
+<th>Translation</th>
+<th>Formed from</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Aktivität</td>
+<td>activity</td>
+<td>aktiv</td>
+</tr>
+<tr>
+<td>Priorität</td>
+<td>priority</td>
+<td>prioritär</td>
+</tr>
+<tr>
+<td>Stabilität</td>
+<td>stability</td>
+<td>stabil</td>
+</tr>
+<tr>
+<td>Kreativität</td>
+<td>creativity</td>
+<td>kreativ</td>
+</tr>
+</tbody></table></div>
+<p>A teacher's favorite word: <i>Ihre Aktivität im Unterricht ist sehr wichtig!</i></p>
+<hr>
+<h3>4. <b>ur</b></h3>
+<p><b>Meaning:</b> the result of an action, an abstraction or a phenomenon</p>
+<p>Of Latin origin, often related to a verb.</p>
+<div class="guide-table" tabindex="0" role="region" aria-label="Table"><table>
+<thead>
+<tr>
+<th>Nomen</th>
+<th>Translation</th>
+<th>Formed from</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Kultur</td>
+<td>culture</td>
+<td>-</td>
+</tr>
+<tr>
+<td>Struktur</td>
+<td>structure</td>
+<td>strukturieren</td>
+</tr>
+<tr>
+<td>Natur</td>
+<td>nature</td>
+<td>-</td>
+</tr>
+<tr>
+<td>Zensur</td>
+<td>censorship</td>
+<td>zensieren</td>
+</tr>
+</tbody></table></div>
+<p>Some are everyday words (Natur, Kultur), others sound official (Zensur).</p>
+<hr>
+<h3>5. <b>tum</b></h3>
+<p><b>Meaning:</b> a state, a sphere, a domain, power</p>
+<p>A purely Germanic suffix, like the English “-dom” (kingdom).</p>
+<div class="guide-table" tabindex="0" role="region" aria-label="Table"><table>
+<thead>
+<tr>
+<th>Nomen</th>
+<th>Translation</th>
+<th>Example in context</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Eigentum</td>
+<td>property</td>
+<td>Eigentum erwerben</td>
+</tr>
+<tr>
+<td>Reichtum</td>
+<td>wealth</td>
+<td>großen Reichtum haben</td>
+</tr>
+<tr>
+<td>Christentum</td>
+<td>Christianity</td>
+<td>-</td>
+</tr>
+<tr>
+<td>Altertum</td>
+<td>antiquity</td>
+<td>-</td>
+</tr>
+</tbody></table></div>
+<p>Common in historical and legal texts.</p>
+<hr>
+<h3>6. <b>ium</b></h3>
+<p><b>Meaning:</b> a place, an institution, a chemical element, an abstract concept</p>
+<p>Of Latin origin.</p>
+<div class="guide-table" tabindex="0" role="region" aria-label="Table"><table>
+<thead>
+<tr>
+<th>Nomen</th>
+<th>Translation</th>
+<th>Example in context</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Studium</td>
+<td>college studies</td>
+<td>Studium abschließen</td>
+</tr>
+<tr>
+<td>Gymnasium</td>
+<td>college-prep high school</td>
+<td>-</td>
+</tr>
+<tr>
+<td>Ministerium</td>
+<td>ministry</td>
+<td>-</td>
+</tr>
+<tr>
+<td>Aluminium</td>
+<td>aluminum</td>
+<td>-</td>
+</tr>
+</tbody></table></div>
+<p>You'll see it all the time in science and official names.</p>
+<hr>
+<h3>How to remember them</h3>
+<ul>
+<li><b>(a)tion</b> → process (<i>Organisation, Produktion</i>)</li>
+<li><b>ie</b> → science / abstraction (<i>Biologie, Strategie</i>)</li>
+<li><b>ität</b> → quality (<i>Aktivität, Kreativität</i>)</li>
+<li><b>ur</b> → result / structure (<i>Kultur, Natur</i>)</li>
+<li><b>tum</b> → state / sphere (<i>Reichtum, Eigentum</i>)</li>
+<li><b>ium</b> → place / element (<i>Studium, Ministerium</i>)</li>
+</ul>
+<hr>
+<h3>The formula:</h3>
+<p><b>Word stem (Verb / Adjektiv / Nomen) + suffix = a “serious” noun</b></p>
+<p><i>organisieren + tion = Organisation</i></p>
+<p><i>kreativ + ität = Kreativität</i></p>
+<p><i>strukturieren + ur = Struktur</i></p>
+<h3>Video</h3>
+<div class="guide-media"><a href="https://youtu.be/k-9IIDon0pY?si=KJOf1bxq8k7mBu1c" target="_blank" rel="noopener noreferrer">Watch the video on YouTube</a></div>
+
+<h3>Exercise</h3>
+<p>Form nouns with the right suffix.</p>
+<ol>
+<li>organisieren → die …</li>
+<li>stabil → die …</li>
+<li>reich → der …</li>
+<li>studieren → das …</li>
+<li>biologisch → die …</li>
+</ol>
+<hr>
+<h3>Answers + explanations</h3><details><summary>Show answers</summary>
+<ol>
+<li><b>die Organisation</b><p>
+A verb in <b>-ieren</b> very often gives you a noun in <b>-tion</b>.
+</p></li>
+<li><b>die Stabilität</b><p>
+Adjective + <b>-ität</b> = a quality or property.
+</p></li>
+<li><b>der Reichtum</b><p>
+The adjective <b>reich</b> + <b>-tum</b> = a state, “wealth”. Most -tum nouns are das, but this one is der.
+</p></li>
+<li><b>das Studium</b><p>
+The verb <b>studieren</b> → <b>Studium</b>, the process or field of study.
+</p></li>
+<li><b>die Biologie</b><p>
+The adjective <b>biologisch</b> has the same root as the name of the science, which takes the suffix <b>-ie</b>.
+</p></li>
+</ol>
+</details>14:["$","$L23",null,{"id":"g-152","guide":{"title":"Noun suffixes -tion, -ie, -ität, -ur, -tum, -ium","kind":"grammar","level":"C1","meta":"Weeks 55–59","html":"$24","materials":[]},"next":{"title":"Comparison in ads and everyday speech","href":"/guide/view/g-153"}}]
+1a:[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1, viewport-fit=cover"}]]
+25:I[5634,["$2","$3","$4","$5"],"IconMark"]
+17:null
+1d:[["$","title","0",{"children":"Noun suffixes -tion, -ie, -ität, -ur, -tum, -ium, C1 · Stellas"}],["$","meta","1",{"name":"description","content":"Noun suffixes -tion, -ie, -ität, -ur, -tum, -ium: a level C1 topic explained with examples and a quiz. German for English speakers."}],["$","meta","2",{"name":"robots","content":"noindex, nofollow"}],["$","link","3",{"rel":"canonical","href":"https://stellasdeutsch-dev.github.io/stellas-demo/en/guide/view/g-152/"}],["$","link","4",{"rel":"alternate","hrefLang":"ru","href":"https://stellasdeutsch-dev.github.io/stellas-demo/guide/view/g-152/"}],["$","link","5",{"rel":"alternate","hrefLang":"en","href":"https://stellasdeutsch-dev.github.io/stellas-demo/en/guide/view/g-152/"}],["$","meta","6",{"property":"og:title","content":"Noun suffixes -tion, -ie, -ität, -ur, -tum, -ium, C1 · Stellas"}],["$","meta","7",{"property":"og:description","content":"Noun suffixes -tion, -ie, -ität, -ur, -tum, -ium: a level C1 topic explained with examples and a quiz. German for English speakers."}],["$","meta","8",{"property":"og:url","content":"https://stellasdeutsch-dev.github.io/stellas-demo/en/guide/view/g-152/"}],["$","meta","9",{"property":"og:image","content":"https://stellasdeutsch-dev.github.io/stellas-demo/en/og.png"}],["$","meta","10",{"property":"og:image:width","content":"1200"}],["$","meta","11",{"property":"og:image:height","content":"630"}],["$","meta","12",{"property":"og:image:alt","content":"Stellas"}],["$","meta","13",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","14",{"name":"twitter:title","content":"Noun suffixes -tion, -ie, -ität, -ur, -tum, -ium, C1 · Stellas"}],["$","meta","15",{"name":"twitter:description","content":"Noun suffixes -tion, -ie, -ität, -ur, -tum, -ium: a level C1 topic explained with examples and a quiz. German for English speakers."}],["$","meta","16",{"name":"twitter:image","content":"https://stellasdeutsch-dev.github.io/stellas-demo/en/og.png"}],["$","meta","17",{"name":"twitter:image:alt","content":"Stellas"}],["$","meta","18",{"name":"twitter:image:width","content":"1200"}],["$","meta","19",{"name":"twitter:image:height","content":"630"}],["$","link","20",{"rel":"icon","href":"/stellas-demo/en/icon.svg"}],["$","link","21",{"rel":"apple-touch-icon","href":"/stellas-demo/en/apple-touch-icon.png"}],["$","$L25","22",{}]]

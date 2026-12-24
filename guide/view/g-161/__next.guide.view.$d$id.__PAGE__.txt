@@ -1,31 +1,32 @@
 1:"$Sreact.fragment"
-2:"/stellas-demo/_next/static/chunks/009buemm985f7.js"
-3:"/stellas-demo/_next/static/chunks/1wogn5k0n_chw.js"
-4:"/stellas-demo/_next/static/chunks/3bho5og-je0rk.js"
-5:"/stellas-demo/_next/static/chunks/0kupinq3zyggs.js"
+2:"/stellas-demo/_next/static/chunks/1g8jaq9wa7wue.js"
+3:"/stellas-demo/_next/static/chunks/27njq8u5spadv.js"
+4:"/stellas-demo/_next/static/chunks/35r1xkpwdrz8i.js"
+5:"/stellas-demo/_next/static/chunks/1x7_trhj2fodn.js"
 6:I[32818,["$2","$3","$4","$5"],"TimeTracker"]
 7:I[47168,["$2","$3","$4","$5"],"LiveProvider"]
 8:I[77511,["$2","$3","$4","$5"],"default"]
 9:"/stellas-demo/_next/static/chunks/3zs1iga1tih_5.js"
 a:I[58298,["$2","$3","$4","$5","$9"],"default"]
 b:I[82787,["$2","$3","$4","$5"],"default"]
-c:I[64482,["$2","$3","$4","$5"],""]
-d:I[45844,["$2","$3","$4","$5"],"SiteSearch"]
-18:"/stellas-demo/_next/static/chunks/3le6brafj52v6.js"
-19:"/stellas-demo/_next/static/chunks/0fw9jbqk9x4lr.js"
-1a:"/stellas-demo/_next/static/chunks/2_-62zhylf8_r.js"
-1b:I[343,["$2","$3","$4","$5","$18","$19","$1a"],"GuideView"]
+c:I[68546,["$2","$3","$4","$5"],"LanguageSwitch"]
+d:I[64482,["$2","$3","$4","$5"],""]
+e:I[45844,["$2","$3","$4","$5"],"SiteSearch"]
+19:"/stellas-demo/_next/static/chunks/0ze9xb2t81h2h.js"
+1a:"/stellas-demo/_next/static/chunks/3umu__pzp3e0y.js"
+1b:"/stellas-demo/_next/static/chunks/2zx9it8hm3949.js"
+1c:I[343,["$2","$3","$4","$5","$19","$1a","$1b"],"GuideView"]
 23:"ViewportBoundary"
 24:I[26441,["$2","$3","$4","$5"],"$23"]
 25:"MetadataBoundary"
 26:I[26441,["$2","$3","$4","$5"],"$25"]
 27:"$Sreact.suspense"
 :HL["/stellas-demo/_next/static/chunks/1-g1bichyt2uf.css","style"]
-:HL["/stellas-demo/_next/static/chunks/1qijfe8r30mhs.css","style"]
-f:X
-12:X
-12:C
-1c:T3233,<h2>Modale Zusammenhänge - Образ действия</h2><div class="guide-media"><a href="https://gemini.google.com/share/828db2b1fd8a" target="_blank" rel="noopener noreferrer">Разбор в чате Gemini</a></div>
+:HL["/stellas-demo/_next/static/chunks/03acn5kbx3blz.css","style"]
+10:X
+13:X
+13:C
+1d:T3233,<h2>Modale Zusammenhänge - Образ действия</h2><div class="guide-media"><a href="https://gemini.google.com/share/828db2b1fd8a" target="_blank" rel="noopener noreferrer">Разбор в чате Gemini</a></div>
 
 <h2>Как сказать <i>“как?”</i> по-немецки</h2>
 <p><b>Modale Zusammenhänge</b> - выражаем <b>образ действия</b></p>
@@ -306,313 +307,35 @@ Die Daten sind \_\_\_\_\_\_ vollständig \_\_\_\_\_\_ nötig.
 <li><b>eindeutiger als</b></li>
 <li><b>Superlativ (атрибутивно)</b> - <i>den zuverlässig</i><i><b>sten</b></i><i> Anbieter</i></li>
 <li><b>nicht so … wie</b> - <i>nicht so vollständig wie nötig</i></li>
-</ol>1d:T29bf,<h2>Modale Zusammenhänge: manner</h2><div class="guide-media"><a href="https://gemini.google.com/share/828db2b1fd8a" target="_blank" rel="noopener noreferrer">Walkthrough in a Gemini chat (in Russian)</a></div>
-
-<h2>How to say <i>“how”</i> in German</h2>
-<p><b>Modale Zusammenhänge</b>: expressing <b>the manner of an action</b></p>
-<hr>
-<p>“Modal” here has nothing to do with verbs like <i>können</i> and <i>müssen</i>. It's about <b>HOW</b> something happens: calmly or in a panic, with effort or with ease, step by step or all at once.</p>
-<p>It answers the question <b>Wie?</b> (<i>How? In what way?</i>), and there are several ways to express it.</p>
-<hr>
-<h2>1. Adverbs (Adverbien)</h2>
-<p><b>The most direct way</b>: just drop an adverb into the sentence.</p>
-<blockquote>
-
-<p>Er arbeitet schnell. He works fast.</p>
-<p>Sie lächelt <b>freundlich</b>. She smiles in a friendly way.</p>
-</blockquote>
-
-<p>A German adverb <b>never changes</b>, no matter who or what it refers to.</p>
-<hr>
-<h2>2. Prepositional phrases (Präpositionalphrasen)</h2>
-<p>Here the manner is expressed with a preposition + a noun.</p>
-<div class="guide-table" tabindex="0" role="region" aria-label="Table"><table>
-<thead>
-<tr>
-<th>Construction</th>
-<th>Translation</th>
-<th>Example</th>
-</tr>
-</thead>
-<tbody><tr>
-<td><b>mit + Dativ</b></td>
-<td>with (something / in some manner)</td>
-<td>Er schrieb den Brief <b>mit großer Sorgfalt</b>. He wrote the letter with great care.</td>
-</tr>
-<tr>
-<td><b>ohne + Akk</b></td>
-<td>without</td>
-<td>Sie fuhr <b>ohne Eile</b>. She drove without hurrying.</td>
-</tr>
-<tr>
-<td><b>auf + Akk</b></td>
-<td>in a certain way</td>
-<td>Er reagierte <b>auf diese Weise</b>. He reacted in this way.</td>
-</tr>
-</tbody></table></div>
-<hr>
-<h2>3. Constructions with <b>als</b> and <b>wie</b></h2>
-<p>Wie compares (like someone), als names a role (being someone):</p>
-<blockquote>
-
-<p>Er arbeitete wie ein Profi. He worked like a pro.</p>
-<p>Sie sprach <b>als Expertin</b>. She spoke as an expert.</p>
-</blockquote>
-
-<hr>
-<h2>4. Means with <b>durch + Akk</b></h2>
-<p>Common in formal German: the action is explained through a process.</p>
-<blockquote>
-
-<p>Durch hartes Training verbesserte er seine Leistung.</p>
-<p>Through hard training he improved his performance.</p>
-</blockquote>
-
-<hr>
-<h2>5. Nebensätze with <b>indem</b></h2>
-<p>The perfect way to show the <b>means or method</b>. English does it with “by” + -ing.</p>
-<blockquote>
-
-<p>Er löste das Problem, indem er einen neuen Plan entwickelte.</p>
-<p>He solved the problem by developing a new plan.</p>
-</blockquote>
-
-<p>On the C1 exam this is one of the favorite constructions for writing.</p>
-<hr>
-<h2>6. Partizipialkonstruktionen</h2>
-<p>A stylish, compact option for written German.</p>
-<blockquote>
-
-<p>Lächelnd betrat sie den Raum. Smiling, she entered the room.</p>
-<p><b>Mit dem Kopf nickend</b>, stimmte er zu. Nodding his head, he agreed.</p>
-</blockquote>
-
-<hr>
-<h3>A mini formula for manner:</h3>
-<pre><code>Verb + (Adverb / Präpositionalphrase / Vergleich / Nebensatz / Partizip)
-</code></pre>
-<hr>
-<h3>Remember</h3>
-<ul>
-<li><b>In conversation</b>: mostly adverbs and simple comparisons (<i>wie ein Profi</i>).</li>
-<li><b>In official texts</b>: constructions with <b>indem</b>, <b>durch + Akk</b>, participle phrases.</li>
-<li><b>On the C1 exam</b> a mix of simple and complex forms makes your German richer and your grade higher.</li>
-</ul>
-<h3>Video</h3>
-<div class="guide-media"><a href="https://youtu.be/MSvy2F7xmuM?si=H2pCHOSfaIWUMcFk" target="_blank" rel="noopener noreferrer">Watch the video on YouTube</a></div>
-
-<h3>Exercise: Find the manner and rewrite it</h3>
-<p>In each sentence the way the action is done is highlighted.</p>
-<p>Your task: rewrite the sentence, replacing the highlighted part with <b>another way</b> of expressing manner (adverb → preposition, preposition → comparison, comparison → indem and so on).</p>
-<hr>
-<ol>
-<li>Er erklärte den Plan <b>mit großer Geduld</b>. <i>(replace with an adverb)</i></li>
-<li>Sie fuhr <b>langsam</b> durch die Stadt. <i>(replace with a Vergleich with wie)</i></li>
-<li>Er gewann das Spiel <b>wie ein Profi</b>. <i>(replace with indem)</i></li>
-<li>Sie löste das Problem, <b>indem sie die Strategie änderte</b>. <i>(replace with durch + Akk)</i></li>
-<li><b>Lächelnd</b> begrüßte er die Gäste. <i>(replace with mit + Dativ)</i></li>
-</ol>
-<hr>
-<h3>Answers and explanations</h3><details><summary>Show answers</summary>
-<ol>
-<li>Er erklärte den Plan <b>geduldig</b>.<p>
-An adverb instead of a prepositional phrase.
-</p></li>
-<li>Sie fuhr <b>wie eine Schnecke</b> durch die Stadt.<p>
-A comparison with wie instead of an adverb.
-</p></li>
-<li>Er gewann das Spiel, <b>indem er konzentriert spielte</b>.<p>
-A Nebensatz with indem instead of a comparison.
-</p></li>
-<li>Sie löste das Problem <b>durch eine Änderung der Strategie</b>.<p>
-A prepositional phrase with the Akkusativ.
-</p></li>
-<li><b>Mit einem Lächeln</b> begrüßte er die Gäste.<p>
-A prepositional phrase with the Dativ instead of a Partizipialkonstruktion.
-</p></li>
-</ol>
-</details><hr><h2>Vergleiche: comparisons</h2><div class="guide-media"><a href="https://gemini.google.com/share/6bc4057215f3" target="_blank" rel="noopener noreferrer">Walkthrough in a Gemini chat (in Russian)</a></div>
-
-<h2>COMPARISONS IN GERMAN: quick, clear, B2–C1</h2>
-<p>Want to sound like a grown-up German? Learn to compare: equality, inequality, intensifiers, “je… desto”. Formulas, nuances and traps below. Let's go.</p>
-<hr>
-<h3>The basics: equality vs. inequality</h3>
-<p>
-<b>Equality:</b> <code>so + Adj/Adv + wie</code> / <code>genauso/ebenso + Adj + wie</code>
-
-<p><i>Das Ergebnis ist </i><i><b>so</b></i><i> klar </i><i><b>wie</b></i><i> erwartet.</i></p>
-</p>
-
-<p>
-<b>Inequality (soft):</b> <code>nicht so … wie</code>
-
-<p><i>Die Lösung ist </i><i><b>nicht so</b></i><i> elegant </i><i><b>wie</b></i><i> gedacht.</i></p>
-</p>
-
-<p>
-<b>Comparison (strict):</b> <code>Komparativ + als</code>
-
-<p><i>Die neue Methode ist </i><i><b>effizienter als</b></i><i> die alte.</i></p>
-</p>
-
-<hr>
-<h3>Degrees of comparison (the forms)</h3>
-<p><b>Komparativ:</b> <code>Adj + -er</code> → <i>schneller, tiefer, klarer</i></p>
-<p>
-<b>Superlativ (after the verb / as an adverb):</b> <code>am + -sten/-esten</code>
-
-<p><i>am schnellsten, am heißesten, am lautesten</i></p>
-</p>
-
-<p>
-<b>Superlativ (before a noun):</b> <code>der/die/das + Adj(-st-) + Endung</code>
-
-<p><i>der </i><i><b>schnellste</b></i><i> Weg, die </i><i><b>klarste</b></i><i> Struktur</i></p>
-</p>
-
-<blockquote>
-<p>Pronunciation: after stems in -d/-t/-s/-ß/-sch/-x/-z add -esten: laut → am lautesten, heiß → am heißesten, kurz → am kürzesten.</p>
-</blockquote>
-<hr>
-<h3>Irregular forms (must-know)</h3>
-<p>
- <b>gut → besser → am besten</b>
-</p>
-
-<p>
- <b>viel → mehr → am meisten</b> / <b>wenig → weniger → am wenigsten</b>
-</p>
-
-<p>
- <b>hoch → höher → am höchsten</b>
-</p>
-
-<p>
- <b>nah → näher → am nächsten</b>
-</p>
-
-<p>
- <b>groß → größer → am größten</b>
-</p>
-
-<p>
- <b>jung → jünger → am jüngsten</b>
-</p>
-
-<p>
- <b>kalt → kälter → am kältesten</b>
-</p>
-
-<p>
- <b>gern → lieber → am liebsten</b>
-</p>
-
-<blockquote>
-<p>-el/-er: the “e” drops out in the Komparativ: teuer → teurer, dunkel → dunkler.</p>
-</blockquote>
-<hr>
-<h3>Intensifiers for comparisons (they bring your German to life)</h3>
-<p>
-<b>viel/deutlich/weit/erheblich/um einiges</b> + Komparativ:
-
-<p><i>Das Modell ist </i><i><b>deutlich</b></i><i> stabiler.</i></p>
-</p>
-
-<p><b>noch</b> + Komparativ: <i>noch präziser</i></p>
-<p><b>immer + Komparativ</b> (more and more): <i>Es wird </i><i><b>immer</b></i><i> wärmer.</i></p>
-<p><b>bei weitem / mit Abstand</b> + Superlativ: <i><b>bei weitem</b></i><i> die beste Lösung.</i></p>
-<hr>
-<h3>The matching pair: je … desto/umso</h3>
-<p><b>Formula:</b> <code>Je + Komparativ, desto/umso + Komparativ</code></p>
-<p><i>Je </i><i><b>klarer</b></i><i> die Daten, desto/umso </i><i><b>sicherer</b></i><i> die Entscheidung.</i></p>
-<hr>
-<h3>Als or wie? Case and logic</h3>
-<p><b>wie</b>: equality, <b>als</b>: contrast.</p>
-<p><b>The case after als/wie</b> depends on the role of the word:</p>
-<p><i>Er ist größer als </i><i><b>ich</b></i><i> (Nominativ, compared with the subject “er”).</i></p>
-<p><i>Er unterstützt dich mehr als </i><i><b>mich</b></i><i> (Akkusativ, compared with the object “dich”).</i></p>
-<hr>
-<h3>Typical mistakes (and fixes)</h3>
-<p>✗ <i>so mehr wie</i> → ✓ <b>mehr als</b></p>
-<p>✗ <i>nicht so als</i> → ✓ <b>nicht so … wie</b></p>
-<p>no inversion after an adverb: <i>Trotzdem wir bleiben…</i> → <b>Trotzdem bleiben wir…</b></p>
-<p>mixed-up forms: <i>am bester</i> → <b>am besten</b></p>
-<hr>
-<h3>Video</h3>
-<div class="guide-media"><a href="https://youtu.be/f1fHAIuPSak" target="_blank" rel="noopener noreferrer">Watch the video on YouTube (in Russian)</a></div>
-
-<h3>Mini trainer (one format → complete it correctly)</h3>
-<p>Fill in the blanks with the right construction (<b>so…wie / nicht so…wie / Komparativ+als / am -sten / je…desto/umso</b>). In sentences 7 and 8, turn the adjective into a Komparativ.</p>
-<ol>
-<li>
-Die Lösung ist \_\_\_\_\_\_ elegant \_\_\_\_\_\_ gedacht. 
-</li>
-<li>
-Das neue Modell ist \_\_\_\_\_\_ (<b>deutlich</b>) stabiler \_\_\_\_\_\_ das alte. 
-</li>
-<li>
-\_\_\_\_\_\_ klarer die Vorgaben, \_\_\_\_\_\_ effizienter die Umsetzung. 
-</li>
-<li>
-Er arbeitet \_\_\_\_\_\_ (<b>bei weitem</b>) \_\_\_\_\_\_. 
-</li>
-<li>
-Unsere Hypothese ist \_\_\_\_\_\_ robust \_\_\_\_\_\_ erwartet. 
-</li>
-<li>
-Diese Option ist \_\_\_\_\_\_ sinnvoller \_\_\_\_\_\_ die Alternative. 
-</li>
-<li>
-Der Algorithmus läuft \_\_\_\_\_\_ schnell \_\_\_\_\_\_ gestern. 
-</li>
-<li>
-Das Ergebnis ist \_\_\_\_\_\_ eindeutig \_\_\_\_\_\_ die Vorversion. 
-</li>
-<li>
-Wir wählen den \_\_\_\_\_\_ zuverlässigen Anbieter. 
-</li>
-<li>
-Die Daten sind \_\_\_\_\_\_ vollständig \_\_\_\_\_\_ nötig. 
-</li>
-</ol>
-
-<ol>
-<li><b>nicht so … wie</b> - <i>nicht so elegant wie</i></li>
-<li><b>(deutlich) … als</b> - <i>deutlich stabiler als</i></li>
-<li><b>je … desto/umso</b> - <i>Je klarer …, desto/umso effizienter …</i></li>
-<li><b>bei weitem + Superlativ</b> - <i>bei weitem am besten</i></li>
-<li><b>so … wie</b> - <i>so robust wie</i></li>
-<li><b>… als</b> - <i>sinnvoller als</i></li>
-<li><b>Komparativ</b> - <i>schneller als</i></li>
-<li><b>eindeutiger als</b></li>
-<li><b>Superlativ (before a noun)</b>: <i>den zuverlässig</i><i><b>sten</b></i><i> Anbieter</i></li>
-<li><b>nicht so … wie</b> - <i>nicht so vollständig wie nötig</i></li>
-</ol>17:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[["$","$L1b",null,{"id":"g-161","guide":{"title":"Modale Zusammenhänge и Vergleiche","kind":"grammar","level":"C1","html":"$1c","materials":[],"meta":"Недели 60–66","en":{"title":"Manner and comparison","html":"$1d"}},"next":{"title":"Варианты порядка слов","href":"/guide/view/g-162"}}],["$L1e","$L1f","$L20"],"$L21"]}],"p":"$@22","v":null,"s":"$f"}}]]
-15:[["children",{"s":{"n":"id","t":"d","k":"g-161","s":[]},"h":96,"d":{"r":["$","$1","c",{"children":[null,["$","$L8",null,{"parallelRouterKey":"children","template":["$","$Lb",null,{}]}]]}],"p":"$@16","v":"$12","s":"$f"},"c":"$Q17"}]]
-13:[["children",{"s":"view","h":96,"d":{"r":["$","$1","c",{"children":[null,["$","$L8",null,{"parallelRouterKey":"children","template":["$","$Lb",null,{}]}]]}],"p":"$@14","v":"$12","s":"$f"},"c":"$Q15"}]]
-10:[["children",{"s":"guide","h":96,"d":{"r":["$","$1","c",{"children":[null,["$","$L8",null,{"parallelRouterKey":"children","template":["$","$Lb",null,{}]}]]}],"p":"$@11","v":"$12","s":"$f"},"c":"$Q13"}]]
-0:{"t":{"t":{"s":"","h":80,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/stellas-demo/_next/static/chunks/1-g1bichyt2uf.css","precedence":"next"}],["$","link","1",{"rel":"stylesheet","href":"/stellas-demo/_next/static/chunks/1qijfe8r30mhs.css","precedence":"next"}],["$","script","script-0",{"src":"/stellas-demo/_next/static/chunks/009buemm985f7.js","async":true}],["$","script","script-1",{"src":"/stellas-demo/_next/static/chunks/1wogn5k0n_chw.js","async":true}],["$","script","script-2",{"src":"/stellas-demo/_next/static/chunks/3bho5og-je0rk.js","async":true}],["$","script","script-3",{"src":"/stellas-demo/_next/static/chunks/0kupinq3zyggs.js","async":true}]],["$","html",null,{"lang":"ru","data-brand":"stellas","children":["$","body",null,{"children":[["$","$L6",null,{}],["$","$L7",null,{"children":["$","$L8",null,{"parallelRouterKey":"children","error":"$a","errorStyles":[],"errorScripts":[["$","script","script-0",{"src":"/stellas-demo/_next/static/chunks/3zs1iga1tih_5.js","async":true}]],"template":["$","$Lb",null,{}],"notFound":[["$","div",null,{"className":"relative flex min-h-dvh flex-col items-center justify-center gap-16 px-16 py-24","children":[["$","div",null,{"aria-hidden":true,"className":"fixed inset-0 -z-10 bg-(image:--gradient-app)"}],["$","main",null,{"className":"flex w-full max-w-(--grid-narrow) flex-col gap-16","children":[["$","div",null,{"className":"flex flex-wrap items-center justify-between gap-12","children":[["$","span",null,{"className":"flex items-center gap-12","children":[["$","span",null,{"aria-hidden":true,"className":"flex size-[30px] shrink-0 items-center justify-center rounded-sm bg-accent text-small-strong text-on-accent","children":"S"}],["$","span",null,{"className":"text-body-strong","children":"Stellas"}]]}],null]}],["$","section",null,{"className":"flex min-w-0 flex-col gap-12 rounded-lg p-20 md:p-24 bg-surface shadow-[inset_0_0_0_1px_var(--border-card)]","children":[["$","div",null,{"className":"flex flex-col gap-8","children":["$undefined",["$","h1",null,{"className":"text-h1","children":"Такой страницы нет"}],false,["$","p",null,{"className":"card-description text-body text-secondary","children":"Возможно, ссылка устарела."}]]}],["$","$Lc",null,{"href":"/plan","className":"inline-flex h-[46px] items-center justify-center gap-8 rounded-button text-center text-body-strong transition-[color,background-color,scale] active:scale-[0.97] btn-primary bg-accent px-20 text-on-accent hover:bg-accent-hover w-full","children":["$undefined","К плану"]}]]}]]}]]}],[]]}]}],["$","$Ld",null,{}]]}]}]]}],"p":"$@e","v":null,"s":"$f"},"c":"$Q10"},"h":{"r":["$","$1","h",{"children":[null,["$","$L24",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1, viewport-fit=cover"}]]}],["$","$L26",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$27",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Modale Zusammenhänge и Vergleiche, C1 · Stellas"}],["$","meta","1",{"name":"description","content":"Modale Zusammenhänge и Vergleiche: разбор темы уровня C1 с примерами и проверкой. Немецкий для русскоязычных."}],["$","meta","2",{"name":"robots","content":"noindex, nofollow"}],["$","link","3",{"rel":"canonical","href":"https://stellasdeutsch-dev.github.io/stellas-demo/guide/view/g-161/"}],["$","meta","4",{"property":"og:title","content":"Modale Zusammenhänge и Vergleiche, C1 · Stellas"}],["$","meta","5",{"property":"og:description","content":"Modale Zusammenhänge и Vergleiche: разбор темы уровня C1 с примерами и проверкой. Немецкий для русскоязычных."}],["$","meta","6",{"property":"og:url","content":"https://stellasdeutsch-dev.github.io/stellas-demo/guide/view/g-161/"}],["$","meta","7",{"property":"og:image","content":"https://stellasdeutsch-dev.github.io/stellas-demo/og.png"}],["$","meta","8",{"property":"og:image:width","content":"1200"}],["$","meta","9",{"property":"og:image:height","content":"630"}],["$","meta","10",{"property":"og:image:alt","content":"Stellas"}],["$","meta","11",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","12",{"name":"twitter:title","content":"Modale Zusammenhänge и Vergleiche, C1 · Stellas"}],["$","meta","13",{"name":"twitter:description","content":"Modale Zusammenhänge и Vergleiche: разбор темы уровня C1 с примерами и проверкой. Немецкий для русскоязычных."}],"$L28","$L29","$L2a","$L2b","$L2c","$L2d","$L2e"]}]}],null]}],null]}],"p":"$@2f","v":null,"s":"$f"}},"a":"$@30","u":"$@31","b":"Y1rfTOqDI5VDSEKsdzLRI"}
-32:I[26441,["$2","$3","$4","$5"],"OutletBoundary"]
-34:I[5634,["$2","$3","$4","$5"],"IconMark"]
-1e:["$","script","script-0",{"src":"/stellas-demo/_next/static/chunks/3le6brafj52v6.js","async":true}]
-1f:["$","script","script-1",{"src":"/stellas-demo/_next/static/chunks/0fw9jbqk9x4lr.js","async":true}]
-20:["$","script","script-2",{"src":"/stellas-demo/_next/static/chunks/2_-62zhylf8_r.js","async":true}]
-21:["$","$L32",null,{"children":["$","$27",null,{"name":"Next.MetadataOutlet","children":"$@33"}]}]
-28:["$","meta","14",{"name":"twitter:image","content":"https://stellasdeutsch-dev.github.io/stellas-demo/og.png"}]
-29:["$","meta","15",{"name":"twitter:image:alt","content":"Stellas"}]
-2a:["$","meta","16",{"name":"twitter:image:width","content":"1200"}]
-2b:["$","meta","17",{"name":"twitter:image:height","content":"630"}]
-2c:["$","link","18",{"rel":"icon","href":"/stellas-demo/icon.svg"}]
-2d:["$","link","19",{"rel":"apple-touch-icon","href":"/stellas-demo/apple-touch-icon.png"}]
-2e:["$","$L34","20",{}]
-f:300
-33:null
-31:true
-f:C
-30:0
-16:"$undefined"
-14:"$undefined"
-11:"$undefined"
-e:"$undefined"
-2f:"$undefined"
+</ol>18:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[["$","$L1c",null,{"id":"g-161","guide":{"title":"Modale Zusammenhänge и Vergleiche","kind":"grammar","level":"C1","html":"$1d","materials":[],"meta":"Недели 60–66"},"next":{"title":"Варианты порядка слов","href":"/guide/view/g-162"}}],["$L1e","$L1f","$L20"],"$L21"]}],"p":"$@22","v":null,"s":"$10"}}]]
+16:[["children",{"s":{"n":"id","t":"d","k":"g-161","s":[]},"h":96,"d":{"r":["$","$1","c",{"children":[null,["$","$L8",null,{"parallelRouterKey":"children","template":["$","$Lb",null,{}]}]]}],"p":"$@17","v":"$13","s":"$10"},"c":"$Q18"}]]
+14:[["children",{"s":"view","h":96,"d":{"r":["$","$1","c",{"children":[null,["$","$L8",null,{"parallelRouterKey":"children","template":["$","$Lb",null,{}]}]]}],"p":"$@15","v":"$13","s":"$10"},"c":"$Q16"}]]
+11:[["children",{"s":"guide","h":96,"d":{"r":["$","$1","c",{"children":[null,["$","$L8",null,{"parallelRouterKey":"children","template":["$","$Lb",null,{}]}]]}],"p":"$@12","v":"$13","s":"$10"},"c":"$Q14"}]]
+0:{"t":{"t":{"s":"","h":80,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/stellas-demo/_next/static/chunks/1-g1bichyt2uf.css","precedence":"next"}],["$","link","1",{"rel":"stylesheet","href":"/stellas-demo/_next/static/chunks/03acn5kbx3blz.css","precedence":"next"}],["$","script","script-0",{"src":"/stellas-demo/_next/static/chunks/1g8jaq9wa7wue.js","async":true}],["$","script","script-1",{"src":"/stellas-demo/_next/static/chunks/27njq8u5spadv.js","async":true}],["$","script","script-2",{"src":"/stellas-demo/_next/static/chunks/35r1xkpwdrz8i.js","async":true}],["$","script","script-3",{"src":"/stellas-demo/_next/static/chunks/1x7_trhj2fodn.js","async":true}]],["$","html",null,{"lang":"ru","data-brand":"stellas","children":["$","body",null,{"children":[["$","$L6",null,{}],["$","$L7",null,{"children":["$","$L8",null,{"parallelRouterKey":"children","error":"$a","errorStyles":[],"errorScripts":[["$","script","script-0",{"src":"/stellas-demo/_next/static/chunks/3zs1iga1tih_5.js","async":true}]],"template":["$","$Lb",null,{}],"notFound":[["$","div",null,{"className":"relative flex min-h-dvh flex-col items-center justify-center gap-16 px-16 py-24","children":[["$","div",null,{"aria-hidden":true,"className":"fixed inset-0 -z-10 bg-(image:--gradient-app)"}],["$","main",null,{"className":"flex w-full max-w-(--grid-narrow) flex-col gap-16","children":[["$","div",null,{"className":"flex flex-wrap items-center justify-between gap-12","children":[["$","span",null,{"className":"flex items-center gap-12","children":[["$","span",null,{"aria-hidden":true,"className":"flex size-[30px] shrink-0 items-center justify-center rounded-sm bg-accent text-small-strong text-on-accent","children":"S"}],["$","span",null,{"className":"text-body-strong","children":"Stellas"}]]}],null,["$","$Lc",null,{}]]}],["$","section",null,{"className":"flex min-w-0 flex-col gap-12 rounded-lg p-20 md:p-24 bg-surface shadow-[inset_0_0_0_1px_var(--border-card)]","children":[["$","div",null,{"className":"flex flex-col gap-8","children":["$undefined",["$","h1",null,{"className":"text-h1","children":"Такой страницы нет"}],false,["$","p",null,{"className":"card-description text-body text-secondary","children":"Возможно, ссылка устарела."}]]}],["$","$Ld",null,{"href":"/plan","className":"inline-flex h-[46px] items-center justify-center gap-8 rounded-button text-center text-body-strong transition-[color,background-color,scale] active:scale-[0.97] btn-primary bg-accent px-20 text-on-accent hover:bg-accent-hover w-full","children":["$undefined","К плану"]}]]}]]}]]}],[]]}]}],["$","$Le",null,{}]]}]}]]}],"p":"$@f","v":null,"s":"$10"},"c":"$Q11"},"h":{"r":["$","$1","h",{"children":[null,["$","$L24",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1, viewport-fit=cover"}]]}],["$","$L26",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$27",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Modale Zusammenhänge и Vergleiche, C1 · Stellas"}],["$","meta","1",{"name":"description","content":"Modale Zusammenhänge и Vergleiche: разбор темы уровня C1 с примерами и проверкой. Немецкий для русскоязычных."}],["$","meta","2",{"name":"robots","content":"noindex, nofollow"}],["$","link","3",{"rel":"canonical","href":"https://stellasdeutsch-dev.github.io/stellas-demo/guide/view/g-161/"}],["$","link","4",{"rel":"alternate","hrefLang":"ru","href":"https://stellasdeutsch-dev.github.io/stellas-demo/guide/view/g-161/"}],["$","link","5",{"rel":"alternate","hrefLang":"en","href":"https://stellasdeutsch-dev.github.io/stellas-demo/en/guide/view/g-161/"}],["$","meta","6",{"property":"og:title","content":"Modale Zusammenhänge и Vergleiche, C1 · Stellas"}],["$","meta","7",{"property":"og:description","content":"Modale Zusammenhänge и Vergleiche: разбор темы уровня C1 с примерами и проверкой. Немецкий для русскоязычных."}],["$","meta","8",{"property":"og:url","content":"https://stellasdeutsch-dev.github.io/stellas-demo/guide/view/g-161/"}],["$","meta","9",{"property":"og:image","content":"https://stellasdeutsch-dev.github.io/stellas-demo/og.png"}],["$","meta","10",{"property":"og:image:width","content":"1200"}],["$","meta","11",{"property":"og:image:height","content":"630"}],["$","meta","12",{"property":"og:image:alt","content":"Stellas"}],"$L28","$L29","$L2a","$L2b","$L2c","$L2d","$L2e","$L2f","$L30","$L31"]}]}],null]}],null]}],"p":"$@32","v":null,"s":"$10"}},"a":"$@33","u":"$@34","b":"8p57OcIkbXGe4EULoAElq"}
+35:I[26441,["$2","$3","$4","$5"],"OutletBoundary"]
+37:I[5634,["$2","$3","$4","$5"],"IconMark"]
+1e:["$","script","script-0",{"src":"/stellas-demo/_next/static/chunks/0ze9xb2t81h2h.js","async":true}]
+1f:["$","script","script-1",{"src":"/stellas-demo/_next/static/chunks/3umu__pzp3e0y.js","async":true}]
+20:["$","script","script-2",{"src":"/stellas-demo/_next/static/chunks/2zx9it8hm3949.js","async":true}]
+21:["$","$L35",null,{"children":["$","$27",null,{"name":"Next.MetadataOutlet","children":"$@36"}]}]
+28:["$","meta","13",{"name":"twitter:card","content":"summary_large_image"}]
+29:["$","meta","14",{"name":"twitter:title","content":"Modale Zusammenhänge и Vergleiche, C1 · Stellas"}]
+2a:["$","meta","15",{"name":"twitter:description","content":"Modale Zusammenhänge и Vergleiche: разбор темы уровня C1 с примерами и проверкой. Немецкий для русскоязычных."}]
+2b:["$","meta","16",{"name":"twitter:image","content":"https://stellasdeutsch-dev.github.io/stellas-demo/og.png"}]
+2c:["$","meta","17",{"name":"twitter:image:alt","content":"Stellas"}]
+2d:["$","meta","18",{"name":"twitter:image:width","content":"1200"}]
+2e:["$","meta","19",{"name":"twitter:image:height","content":"630"}]
+2f:["$","link","20",{"rel":"icon","href":"/stellas-demo/icon.svg"}]
+30:["$","link","21",{"rel":"apple-touch-icon","href":"/stellas-demo/apple-touch-icon.png"}]
+31:["$","$L37","22",{}]
+10:300
+36:null
+34:true
+10:C
+33:0
+17:"$undefined"
+15:"$undefined"
+12:"$undefined"
+f:"$undefined"
+32:"$undefined"
 22:"$undefined"

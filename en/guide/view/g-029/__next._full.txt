@@ -1,0 +1,159 @@
+1:"$Sreact.fragment"
+2:"/stellas-demo/en/_next/static/chunks/092e1s40qh5wb.js"
+3:"/stellas-demo/en/_next/static/chunks/0qyrt3k3lc37q.js"
+4:"/stellas-demo/en/_next/static/chunks/0nt-bliao0qqa.js"
+5:"/stellas-demo/en/_next/static/chunks/42z1qy6sgwff-.js"
+6:I[32818,["$2","$3","$4","$5"],"TimeTracker"]
+7:I[47168,["$2","$3","$4","$5"],"LiveProvider"]
+8:I[77511,["$2","$3","$4","$5"],"default"]
+9:"/stellas-demo/en/_next/static/chunks/3zs1iga1tih_5.js"
+a:I[58298,["$2","$3","$4","$5","$9"],"default"]
+b:I[82787,["$2","$3","$4","$5"],"default"]
+c:I[68546,["$2","$3","$4","$5"],"LanguageSwitch"]
+d:I[64482,["$2","$3","$4","$5"],""]
+e:I[45844,["$2","$3","$4","$5"],"SiteSearch"]
+15:I[26441,["$2","$3","$4","$5"],"OutletBoundary"]
+16:"$Sreact.suspense"
+18:"ViewportBoundary"
+19:I[26441,["$2","$3","$4","$5"],"$18"]
+1b:"MetadataBoundary"
+1c:I[26441,["$2","$3","$4","$5"],"$1b"]
+1e:"/stellas-demo/en/_next/static/chunks/2jng3-8iq9ftp.js"
+1f:I[63491,["$2","$3","$4","$5","$1e"],"default"]
+:HL["/stellas-demo/en/_next/static/chunks/1-g1bichyt2uf.css","style"]
+:HL["/stellas-demo/en/_next/static/chunks/03acn5kbx3blz.css","style"]
+:HC["/",""]
+10:X
+13:[["children",{"s":"__PAGE__","h":512,"d":{"r":["$","$1","c",{"children":["$L14",[["$","script","script-0",{"src":"/stellas-demo/en/_next/static/chunks/0ze9xb2t81h2h.js","async":true,"nonce":"$undefined"}],["$","script","script-1",{"src":"/stellas-demo/en/_next/static/chunks/3umu__pzp3e0y.js","async":true,"nonce":"$undefined"}],["$","script","script-2",{"src":"/stellas-demo/en/_next/static/chunks/2zx9it8hm3949.js","async":true,"nonce":"$undefined"}]],["$","$L15",null,{"children":["$","$16",null,{"name":"Next.MetadataOutlet","children":"$@17"}]}]]}],"p":false,"v":null}}]]
+12:[["children",{"s":{"n":"id","t":"d","k":"g-029","s":[]},"h":512,"d":{"r":["$","$1","c",{"children":[null,["$","$L8",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$Lb",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":"$10"},"c":"$Q13"}]]
+11:[["children",{"s":"view","h":512,"d":{"r":["$","$1","c",{"children":[null,["$","$L8",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$Lb",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":"$10"},"c":"$Q12"}]]
+f:[["children",{"s":"guide","h":512,"d":{"r":["$","$1","c",{"children":[null,["$","$L8",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$Lb",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":"$10"},"c":"$Q11"}]]
+0:{"P":null,"c":["","guide","view","g-029",""],"q":"","i":false,"t":{"t":{"s":"","h":528,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/stellas-demo/en/_next/static/chunks/1-g1bichyt2uf.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","link","1",{"rel":"stylesheet","href":"/stellas-demo/en/_next/static/chunks/03acn5kbx3blz.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","script","script-0",{"src":"/stellas-demo/en/_next/static/chunks/092e1s40qh5wb.js","async":true,"nonce":"$undefined"}],["$","script","script-1",{"src":"/stellas-demo/en/_next/static/chunks/0qyrt3k3lc37q.js","async":true,"nonce":"$undefined"}],["$","script","script-2",{"src":"/stellas-demo/en/_next/static/chunks/0nt-bliao0qqa.js","async":true,"nonce":"$undefined"}],["$","script","script-3",{"src":"/stellas-demo/en/_next/static/chunks/42z1qy6sgwff-.js","async":true,"nonce":"$undefined"}]],["$","html",null,{"lang":"en","data-brand":"stellas","children":["$","body",null,{"children":[["$","$L6",null,{}],["$","$L7",null,{"children":["$","$L8",null,{"parallelRouterKey":"children","error":"$a","errorStyles":[],"errorScripts":[["$","script","script-0",{"src":"/stellas-demo/en/_next/static/chunks/3zs1iga1tih_5.js","async":true,"nonce":"$undefined"}]],"template":["$","$Lb",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[["$","div",null,{"className":"relative flex min-h-dvh flex-col items-center justify-center gap-16 px-16 py-24","children":[["$","div",null,{"aria-hidden":true,"className":"fixed inset-0 -z-10 bg-(image:--gradient-app)"}],["$","main",null,{"className":"flex w-full max-w-(--grid-narrow) flex-col gap-16","children":[["$","div",null,{"className":"flex flex-wrap items-center justify-between gap-12","children":[["$","span",null,{"className":"flex items-center gap-12","children":[["$","span",null,{"aria-hidden":true,"className":"flex size-[30px] shrink-0 items-center justify-center rounded-sm bg-accent text-small-strong text-on-accent","children":"S"}],["$","span",null,{"className":"text-body-strong","children":"Stellas"}]]}],null,["$","$Lc",null,{}]]}],["$","section",null,{"className":"flex min-w-0 flex-col gap-12 rounded-lg p-20 md:p-24 bg-surface shadow-[inset_0_0_0_1px_var(--border-card)]","children":[["$","div",null,{"className":"flex flex-col gap-8","children":["$undefined",["$","h1",null,{"className":"text-h1","children":"This page doesn't exist"}],false,["$","p",null,{"className":"card-description text-body text-secondary","children":"The link may be out of date."}]]}],["$","$Ld",null,{"href":"/plan","className":"inline-flex h-[46px] items-center justify-center gap-8 rounded-button text-center text-body-strong transition-[color,background-color,scale] active:scale-[0.97] btn-primary bg-accent px-20 text-on-accent hover:bg-accent-hover w-full","children":["$undefined","Go to plan"]}]]}]]}]]}],[]],"forbidden":"$undefined","unauthorized":"$undefined"}]}],["$","$Le",null,{}]]}]}]]}],"p":false,"v":null},"c":"$Qf"},"h":{"r":["$","$1","h",{"children":[null,["$","$L19",null,{"children":"$L1a"}],["$","$L1c",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$16",null,{"name":"Next.Metadata","children":"$L1d"}]}],null]}],null]}],"p":false,"v":null}},"m":"$undefined","G":["$1f",[["$","link","0",{"rel":"stylesheet","href":"/stellas-demo/en/_next/static/chunks/1-g1bichyt2uf.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","link","1",{"rel":"stylesheet","href":"/stellas-demo/en/_next/static/chunks/03acn5kbx3blz.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]]],"S":true,"r":"$undefined","s":"$undefined","a":"$undefined","l":"$undefined","p":"$undefined","d":"$undefined","b":"wVJhSi5Di4kosqU4i5sw4"}
+20:"/stellas-demo/en/_next/static/chunks/0ze9xb2t81h2h.js"
+21:"/stellas-demo/en/_next/static/chunks/3umu__pzp3e0y.js"
+22:"/stellas-demo/en/_next/static/chunks/2zx9it8hm3949.js"
+23:I[343,["$2","$3","$4","$5","$20","$21","$22"],"GuideView"]
+10:C
+24:T24e4,<div class="guide-media"><a href="https://gemini.google.com/share/daf7d4f41b6b" target="_blank" rel="noopener noreferrer">Walkthrough in a Gemini chat (in Russian)</a></div>
+
+<p>Modal verbs are a special group of verbs that let the speaker express <b>an attitude toward the action</b>. They help you talk about permission, necessity, ability or desire.</p>
+<hr>
+<h2><b>1. Which modal verbs does German have?</b></h2>
+<p>German has just <b>7 modal verbs</b>:</p>
+<ul>
+<li><b>dürfen</b>: may, to be allowed to;</li>
+<li><b>können</b>: can, to be able to, to know how to;</li>
+<li><b>sollen</b>: should, to be supposed to (an order, a rule);</li>
+<li><b>müssen</b>: must, to have to;</li>
+<li><b>wollen</b>: to want to, to intend to;</li>
+<li><b>möchten</b>: would like (polite; strictly speaking, it's a form of mögen);</li>
+<li><b>mögen</b>: to like.</li>
+</ul>
+<h3><b>What modal verbs do</b></h3>
+<div class="guide-table" tabindex="0" role="region" aria-label="Table"><table> <tr> <td> Verb </td> <td> Meaning </td> <td> Examples </td> </tr> <tr> <td> <b>dürfen</b> </td> <td> Permission, prohibition </td> <td> <i>Ich darf ins Kino gehen.</i> (I'm allowed to go to the movies.) </td> </tr> <tr> <td> <b>können</b> </td> <td> Ability, possibility </td> <td> <i>Paul kann Gitarre spielen.</i> (Paul can play the guitar.) </td> </tr> <tr> <td> <b>sollen</b> </td> <td> Duty, order </td> <td> <i>Du sollst deine Hausaufgaben machen.</i> (You're supposed to do your homework.) </td> </tr> <tr> <td> <b>müssen</b> </td> <td> Necessity </td> <td> <i>Ich muss früh aufstehen.</i> (I have to get up early.) </td> </tr> <tr> <td> <b>wollen</b> </td> <td> Intention, desire </td> <td> <i>Ich will nach Hause gehen.</i> (I want to go home.) </td> </tr> <tr> <td> <b>möchten</b> </td> <td> Polite wish </td> <td> <i>Ich möchte einen Kaffee.</i> (I'd like a coffee.) </td> </tr> <tr> <td> <b>mögen</b> </td> <td> Liking, preference </td> <td> <i>Ich mag Pizza.</i> (I like pizza.) </td> </tr> </table></div>
+
+<hr>
+<h2><b>2. Conjugating modal verbs</b></h2>
+<p>Like other <b>irregular verbs</b>, modal verbs change their stem vowel in the <b>singular</b>. Also, their <b>1st and 3rd person forms are identical</b> in the <b>singular</b> (no ending, just like “I can, he can”).</p>
+<h3><b>Modal verbs in Präsens (present tense)</b></h3>
+<h3><b>dürfen</b> (may, to be allowed to)</h3>
+<div class="guide-table" tabindex="0" role="region" aria-label="Table"><table> <tr> <td> Person </td> <td> Form </td> </tr> <tr> <td> ich </td> <td> darf </td> </tr> <tr> <td> du </td> <td> darfst </td> </tr> <tr> <td> er/sie/es </td> <td> darf </td> </tr> <tr> <td> wir </td> <td> dürfen </td> </tr> <tr> <td> ihr </td> <td> dürft </td> </tr> <tr> <td> Sie/sie </td> <td> dürfen </td> </tr> </table></div>
+
+<h3><b>können</b> (can, to know how to)</h3>
+<div class="guide-table" tabindex="0" role="region" aria-label="Table"><table> <tr> <td> Person </td> <td> Form </td> </tr> <tr> <td> ich </td> <td> kann </td> </tr> <tr> <td> du </td> <td> kannst </td> </tr> <tr> <td> er/sie/es </td> <td> kann </td> </tr> <tr> <td> wir </td> <td> können </td> </tr> <tr> <td> ihr </td> <td> könnt </td> </tr> <tr> <td> Sie/sie </td> <td> können </td> </tr> </table></div>
+
+<h3><b>sollen</b> (to be supposed to)</h3>
+<div class="guide-table" tabindex="0" role="region" aria-label="Table"><table> <tr> <td> Person </td> <td> Form </td> </tr> <tr> <td> ich </td> <td> soll </td> </tr> <tr> <td> du </td> <td> sollst </td> </tr> <tr> <td> er/sie/es </td> <td> soll </td> </tr> <tr> <td> wir </td> <td> sollen </td> </tr> <tr> <td> ihr </td> <td> sollt </td> </tr> <tr> <td> Sie/sie </td> <td> sollen </td> </tr> </table></div>
+
+<h3><b>müssen</b> (must, to have to)</h3>
+<div class="guide-table" tabindex="0" role="region" aria-label="Table"><table> <tr> <td> Person </td> <td> Form </td> </tr> <tr> <td> ich </td> <td> muss </td> </tr> <tr> <td> du </td> <td> musst </td> </tr> <tr> <td> er/sie/es </td> <td> muss </td> </tr> <tr> <td> wir </td> <td> müssen </td> </tr> <tr> <td> ihr </td> <td> müsst </td> </tr> <tr> <td> Sie/sie </td> <td> müssen </td> </tr> </table></div>
+
+<h3><b>wollen</b> (to want to)</h3>
+<div class="guide-table" tabindex="0" role="region" aria-label="Table"><table> <tr> <td> Person </td> <td> Form </td> </tr> <tr> <td> ich </td> <td> will </td> </tr> <tr> <td> du </td> <td> willst </td> </tr> <tr> <td> er/sie/es </td> <td> will </td> </tr> <tr> <td> wir </td> <td> wollen </td> </tr> <tr> <td> ihr </td> <td> wollt </td> </tr> <tr> <td> Sie/sie </td> <td> wollen </td> </tr> </table></div>
+
+<h3><b>möchten</b> (would like)</h3>
+<div class="guide-table" tabindex="0" role="region" aria-label="Table"><table> <tr> <td> Person </td> <td> Form </td> </tr> <tr> <td> ich </td> <td> möchte </td> </tr> <tr> <td> du </td> <td> möchtest </td> </tr> <tr> <td> er/sie/es </td> <td> möchte </td> </tr> <tr> <td> wir </td> <td> möchten </td> </tr> <tr> <td> ihr </td> <td> möchtet </td> </tr> <tr> <td> Sie/sie </td> <td> möchten </td> </tr> </table></div>
+
+<h3><b>mögen</b> (to like)</h3>
+<div class="guide-table" tabindex="0" role="region" aria-label="Table"><table> <tr> <td> Person </td> <td> Form </td> </tr> <tr> <td> ich </td> <td> mag </td> </tr> <tr> <td> du </td> <td> magst </td> </tr> <tr> <td> er/sie/es </td> <td> mag </td> </tr> <tr> <td> wir </td> <td> mögen </td> </tr> <tr> <td> ihr </td> <td> mögt </td> </tr> <tr> <td> Sie/sie </td> <td> mögen </td> </tr> </table></div>
+
+<p><b>Important</b>: All modal verbs (except sollen and <b>möchten</b>) change their <b>stem vowel</b> in the singular.</p>
+<hr>
+<h2><b>3. How do you build sentences with modal verbs?</b></h2>
+<p><b>If the sentence has a modal verb, the second verb goes to the end as an infinitive.</b></p>
+<p><b>Examples:</b></p>
+<ul>
+<li><b>Ich kann Deutsch sprechen.</b> I can speak German.</li>
+<li><b>Wir dürfen hier parken.</b> We're allowed to park here.</li>
+<li><b>Sie will ins Kino gehen.</b> She wants to go to the movies.</li>
+<li><b>Er muss heute viel arbeiten.</b> He has to work a lot today.</li>
+</ul>
+<p><b>After möchten you'll often see just a noun:</b></p>
+<ul>
+<li><b>Ich möchte einen Kaffee.</b> I'd like a coffee.</li>
+<li><b>Möchtest du ein Stück Kuchen?</b> Would you like a piece of cake?</li>
+</ul>
+<p><b>The difference between wollen and möchten</b></p>
+<ul>
+<li><b>Ich will ein Auto kaufen.</b> I want to buy a car (determination, a clear intention).</li>
+<li><b>Ich möchte ein Auto kaufen.</b> I'd like to buy a car (more polite, less forceful).</li>
+</ul>
+<hr>
+<h2><b>4. Summary</b></h2>
+<p>German has <b>7 modal verbs</b>; they express permission, necessity, desire and ability.</p>
+<p><b>In the singular</b>, the <b>1st and 3rd person forms are identical</b>.</p>
+<p><b>With a modal verb, the second verb goes to the end of the sentence as an infinitive</b>.</p>
+<p><b>Möchten is the polite way to say wollen</b>.</p>
+<h3>Video</h3>
+<div class="guide-media"><a href="https://www.youtube.com/watch?v=4Tld1KNsf_E" target="_blank" rel="noopener noreferrer">Watch the video on YouTube (in Russian)</a></div>
+
+<h3>Exercises (talkpal.ai is in Russian)</h3>
+<div class="guide-media"><a href="https://talkpal.ai/ru/grammar_exercises/modalverben-%D1%83%D0%BF%D1%80%D0%B0%D0%B6%D0%BD%D0%B5%D0%BD%D0%B8%D1%8F-%D0%B4%D0%BB%D1%8F-%D0%BD%D0%B5%D0%BC%D0%B5%D1%86%D0%BA%D0%BE%D0%B9-%D0%B3%D1%80%D0%B0%D0%BC%D0%BC%D0%B0%D1%82%D0%B8%D0%BA/" target="_blank" rel="noopener noreferrer">talkpal.ai</a></div>
+
+<div class="guide-media"><a href="https://deutsch.lingolia.com/ru/grammatika/glagol/modalnye-glagoly/uprazhnenija" target="_blank" rel="noopener noreferrer">deutsch.lingolia.com</a></div>
+
+<h3>
+Exercise 
+</h3>
+
+<p>Fill in the right modal verb in the correct form</p>
+<ol>
+<li>Ich ________ heute ins Kino gehen. (want to)</li>
+<li>Wir ________ gut Deutsch sprechen. (can, know how to)</li>
+<li>Du ________ hier nicht rauchen. (not allowed to)</li>
+<li>Er ________ früh aufstehen. (has to)</li>
+<li>Ich ________ einen Kaffee. (would like)</li>
+</ol>
+<hr>
+<h3>Answers and explanations</h3><details><summary>Show answers</summary>
+<ol>
+<li><b>will</b> - <i>Ich will heute ins Kino gehen.</i><p>
+→ <i>wollen</i> expresses a firm wish or intention.
+</p></li>
+<li><b>können</b> - <i>Wir können gut Deutsch sprechen.</i><p>
+→ <i>können</i> shows ability, knowing how to do something.
+</p></li>
+<li><b>darfst</b> - <i>Du darfst hier nicht rauchen.</i><p>
+→ <i>dürfen + nicht</i> = “must not,” the action is forbidden. (muss nicht only means “doesn't have to.”)
+</p></li>
+<li><b>muss</b> - <i>Er muss früh aufstehen.</i><p>
+→ <i>müssen</i> means necessity, obligation.
+</p></li>
+<li><b>möchte</b> - <i>Ich möchte einen Kaffee.</i><p>
+→ <i>möchten</i> is the polite version of <i>wollen</i>, used for requests and wishes.
+</p></li>
+</ol>
+<hr>
+</details><h3>Breakdown</h3>
+<p>To keep it all straight, remember one simple rule:</p>
+<p><b>The modal verb is always in second place, the main verb at the end.</b></p>
+<p>Ich will schlafen. / Du kannst kommen.</p>
+<p><b>Want to sound natural? Play with your intonation.</b></p>
+<p><i>Ich will!</i> sounds determined.</p>
+<p><i>Ich möchte…</i> is soft, polite the German way.</p>
+<p>One more thing: if you're not sure which modal verb to use, start with <b>können</b>.</p>
+<p>Early on, it can stand in for half of German's constructions and you won't go wrong.</p>14:["$","$L23",null,{"id":"g-029","guide":{"title":"Modal verbs, second guide","kind":"grammar","level":"A1","meta":"Weeks 9–10","html":"$24","materials":[]},"next":{"title":"Dativ","href":"/guide/view/g-030"}}]
+1a:[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1, viewport-fit=cover"}]]
+25:I[5634,["$2","$3","$4","$5"],"IconMark"]
+17:null
+1d:[["$","title","0",{"children":"Modal verbs, second guide, A1 · Stellas"}],["$","meta","1",{"name":"description","content":"Modal verbs, second guide: a level A1 topic explained with examples and a quiz. German for English speakers."}],["$","meta","2",{"name":"robots","content":"noindex, nofollow"}],["$","link","3",{"rel":"canonical","href":"https://stellasdeutsch-dev.github.io/stellas-demo/en/guide/view/g-029/"}],["$","link","4",{"rel":"alternate","hrefLang":"ru","href":"https://stellasdeutsch-dev.github.io/stellas-demo/guide/view/g-029/"}],["$","link","5",{"rel":"alternate","hrefLang":"en","href":"https://stellasdeutsch-dev.github.io/stellas-demo/en/guide/view/g-029/"}],["$","meta","6",{"property":"og:title","content":"Modal verbs, second guide, A1 · Stellas"}],["$","meta","7",{"property":"og:description","content":"Modal verbs, second guide: a level A1 topic explained with examples and a quiz. German for English speakers."}],["$","meta","8",{"property":"og:url","content":"https://stellasdeutsch-dev.github.io/stellas-demo/en/guide/view/g-029/"}],["$","meta","9",{"property":"og:image","content":"https://stellasdeutsch-dev.github.io/stellas-demo/en/og.png"}],["$","meta","10",{"property":"og:image:width","content":"1200"}],["$","meta","11",{"property":"og:image:height","content":"630"}],["$","meta","12",{"property":"og:image:alt","content":"Stellas"}],["$","meta","13",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","14",{"name":"twitter:title","content":"Modal verbs, second guide, A1 · Stellas"}],["$","meta","15",{"name":"twitter:description","content":"Modal verbs, second guide: a level A1 topic explained with examples and a quiz. German for English speakers."}],["$","meta","16",{"name":"twitter:image","content":"https://stellasdeutsch-dev.github.io/stellas-demo/en/og.png"}],["$","meta","17",{"name":"twitter:image:alt","content":"Stellas"}],["$","meta","18",{"name":"twitter:image:width","content":"1200"}],["$","meta","19",{"name":"twitter:image:height","content":"630"}],["$","link","20",{"rel":"icon","href":"/stellas-demo/en/icon.svg"}],["$","link","21",{"rel":"apple-touch-icon","href":"/stellas-demo/en/apple-touch-icon.png"}],["$","$L25","22",{}]]

@@ -1,0 +1,487 @@
+1:"$Sreact.fragment"
+2:"/stellas-demo/en/_next/static/chunks/092e1s40qh5wb.js"
+3:"/stellas-demo/en/_next/static/chunks/0qyrt3k3lc37q.js"
+4:"/stellas-demo/en/_next/static/chunks/0nt-bliao0qqa.js"
+5:"/stellas-demo/en/_next/static/chunks/42z1qy6sgwff-.js"
+6:I[32818,["$2","$3","$4","$5"],"TimeTracker"]
+7:I[47168,["$2","$3","$4","$5"],"LiveProvider"]
+8:I[77511,["$2","$3","$4","$5"],"default"]
+9:"/stellas-demo/en/_next/static/chunks/3zs1iga1tih_5.js"
+a:I[58298,["$2","$3","$4","$5","$9"],"default"]
+b:I[82787,["$2","$3","$4","$5"],"default"]
+c:I[68546,["$2","$3","$4","$5"],"LanguageSwitch"]
+d:I[64482,["$2","$3","$4","$5"],""]
+e:I[45844,["$2","$3","$4","$5"],"SiteSearch"]
+15:I[26441,["$2","$3","$4","$5"],"OutletBoundary"]
+16:"$Sreact.suspense"
+18:"ViewportBoundary"
+19:I[26441,["$2","$3","$4","$5"],"$18"]
+1b:"MetadataBoundary"
+1c:I[26441,["$2","$3","$4","$5"],"$1b"]
+1e:"/stellas-demo/en/_next/static/chunks/2jng3-8iq9ftp.js"
+1f:I[63491,["$2","$3","$4","$5","$1e"],"default"]
+:HL["/stellas-demo/en/_next/static/chunks/1-g1bichyt2uf.css","style"]
+:HL["/stellas-demo/en/_next/static/chunks/03acn5kbx3blz.css","style"]
+:HC["/",""]
+10:X
+13:[["children",{"s":"__PAGE__","h":512,"d":{"r":["$","$1","c",{"children":["$L14",[["$","script","script-0",{"src":"/stellas-demo/en/_next/static/chunks/0ze9xb2t81h2h.js","async":true,"nonce":"$undefined"}],["$","script","script-1",{"src":"/stellas-demo/en/_next/static/chunks/3umu__pzp3e0y.js","async":true,"nonce":"$undefined"}],["$","script","script-2",{"src":"/stellas-demo/en/_next/static/chunks/2zx9it8hm3949.js","async":true,"nonce":"$undefined"}]],["$","$L15",null,{"children":["$","$16",null,{"name":"Next.MetadataOutlet","children":"$@17"}]}]]}],"p":false,"v":null}}]]
+12:[["children",{"s":{"n":"id","t":"d","k":"g-036","s":[]},"h":512,"d":{"r":["$","$1","c",{"children":[null,["$","$L8",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$Lb",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":"$10"},"c":"$Q13"}]]
+11:[["children",{"s":"view","h":512,"d":{"r":["$","$1","c",{"children":[null,["$","$L8",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$Lb",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":"$10"},"c":"$Q12"}]]
+f:[["children",{"s":"guide","h":512,"d":{"r":["$","$1","c",{"children":[null,["$","$L8",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$Lb",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":"$10"},"c":"$Q11"}]]
+0:{"P":null,"c":["","guide","view","g-036",""],"q":"","i":false,"t":{"t":{"s":"","h":528,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/stellas-demo/en/_next/static/chunks/1-g1bichyt2uf.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","link","1",{"rel":"stylesheet","href":"/stellas-demo/en/_next/static/chunks/03acn5kbx3blz.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","script","script-0",{"src":"/stellas-demo/en/_next/static/chunks/092e1s40qh5wb.js","async":true,"nonce":"$undefined"}],["$","script","script-1",{"src":"/stellas-demo/en/_next/static/chunks/0qyrt3k3lc37q.js","async":true,"nonce":"$undefined"}],["$","script","script-2",{"src":"/stellas-demo/en/_next/static/chunks/0nt-bliao0qqa.js","async":true,"nonce":"$undefined"}],["$","script","script-3",{"src":"/stellas-demo/en/_next/static/chunks/42z1qy6sgwff-.js","async":true,"nonce":"$undefined"}]],["$","html",null,{"lang":"en","data-brand":"stellas","children":["$","body",null,{"children":[["$","$L6",null,{}],["$","$L7",null,{"children":["$","$L8",null,{"parallelRouterKey":"children","error":"$a","errorStyles":[],"errorScripts":[["$","script","script-0",{"src":"/stellas-demo/en/_next/static/chunks/3zs1iga1tih_5.js","async":true,"nonce":"$undefined"}]],"template":["$","$Lb",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[["$","div",null,{"className":"relative flex min-h-dvh flex-col items-center justify-center gap-16 px-16 py-24","children":[["$","div",null,{"aria-hidden":true,"className":"fixed inset-0 -z-10 bg-(image:--gradient-app)"}],["$","main",null,{"className":"flex w-full max-w-(--grid-narrow) flex-col gap-16","children":[["$","div",null,{"className":"flex flex-wrap items-center justify-between gap-12","children":[["$","span",null,{"className":"flex items-center gap-12","children":[["$","span",null,{"aria-hidden":true,"className":"flex size-[30px] shrink-0 items-center justify-center rounded-sm bg-accent text-small-strong text-on-accent","children":"S"}],["$","span",null,{"className":"text-body-strong","children":"Stellas"}]]}],null,["$","$Lc",null,{}]]}],["$","section",null,{"className":"flex min-w-0 flex-col gap-12 rounded-lg p-20 md:p-24 bg-surface shadow-[inset_0_0_0_1px_var(--border-card)]","children":[["$","div",null,{"className":"flex flex-col gap-8","children":["$undefined",["$","h1",null,{"className":"text-h1","children":"This page doesn't exist"}],false,["$","p",null,{"className":"card-description text-body text-secondary","children":"The link may be out of date."}]]}],["$","$Ld",null,{"href":"/plan","className":"inline-flex h-[46px] items-center justify-center gap-8 rounded-button text-center text-body-strong transition-[color,background-color,scale] active:scale-[0.97] btn-primary bg-accent px-20 text-on-accent hover:bg-accent-hover w-full","children":["$undefined","Go to plan"]}]]}]]}]]}],[]],"forbidden":"$undefined","unauthorized":"$undefined"}]}],["$","$Le",null,{}]]}]}]]}],"p":false,"v":null},"c":"$Qf"},"h":{"r":["$","$1","h",{"children":[null,["$","$L19",null,{"children":"$L1a"}],["$","$L1c",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$16",null,{"name":"Next.Metadata","children":"$L1d"}]}],null]}],null]}],"p":false,"v":null}},"m":"$undefined","G":["$1f",[["$","link","0",{"rel":"stylesheet","href":"/stellas-demo/en/_next/static/chunks/1-g1bichyt2uf.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","link","1",{"rel":"stylesheet","href":"/stellas-demo/en/_next/static/chunks/03acn5kbx3blz.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]]],"S":true,"r":"$undefined","s":"$undefined","a":"$undefined","l":"$undefined","p":"$undefined","d":"$undefined","b":"wVJhSi5Di4kosqU4i5sw4"}
+20:"/stellas-demo/en/_next/static/chunks/0ze9xb2t81h2h.js"
+21:"/stellas-demo/en/_next/static/chunks/3umu__pzp3e0y.js"
+22:"/stellas-demo/en/_next/static/chunks/2zx9it8hm3949.js"
+23:I[343,["$2","$3","$4","$5","$20","$21","$22"],"GuideView"]
+10:C
+24:T2fbc,<div class="guide-media"><a href="https://gemini.google.com/share/b5c1ad06010e" target="_blank" rel="noopener noreferrer">Walkthrough in a Gemini chat (in Russian)</a></div>
+
+<p>A German adjective changes its ending depending on three things at once. The case. The gender. And the word standing in front of it.</p>
+<p>So schön isn't just schön. It's schöne, schöner, schönen, schönem, schönes, depending on how the stars align.</p>
+<p>Let me lay it all out, case by case.</p>
+<hr>
+<h2>First the main rule, nothing works without it</h2>
+<p>The adjective's ending depends on who's standing in front of it. There are three options, and you need to tell them apart like fire and water.</p>
+<div class="guide-table" tabindex="0" role="region" aria-label="Table"><table>
+<thead>
+<tr>
+<th>What stands before the adjective</th>
+<th>How the adjective behaves</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>der, das, die (definite article)</td>
+<td>weak endings, usually -e or -en</td>
+</tr>
+<tr>
+<td>ein, mein, dein (indefinite article or possessive)</td>
+<td>the adjective takes over the work and shows the gender with its tail</td>
+</tr>
+<tr>
+<td>nothing at all</td>
+<td>the adjective does the article's whole job, strong endings</td>
+</tr>
+</tbody></table></div>
+<p>Got all three? Then off we go, case by case.</p>
+<hr>
+<h2>Block 1. Nominativ: who, what</h2>
+<p>The basic case. The subject.</p>
+<p><b>Masculine</b></p>
+<div class="guide-table" tabindex="0" role="region" aria-label="Table"><table>
+<thead>
+<tr>
+<th>Form</th>
+<th>Translation</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>der schöne Baum</td>
+<td>the beautiful tree</td>
+</tr>
+<tr>
+<td>ein schöner Baum / mein schöner Baum</td>
+<td>a / my beautiful tree</td>
+</tr>
+<tr>
+<td>schöner Baum</td>
+<td>beautiful tree (no article)</td>
+</tr>
+</tbody></table></div>
+<p><b>Neuter</b></p>
+<div class="guide-table" tabindex="0" role="region" aria-label="Table"><table>
+<thead>
+<tr>
+<th>Form</th>
+<th>Translation</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>das große Fenster</td>
+<td>the big window</td>
+</tr>
+<tr>
+<td>ein großes Fenster / sein großes Fenster</td>
+<td>a / his big window</td>
+</tr>
+<tr>
+<td>großes Fenster</td>
+<td>big window</td>
+</tr>
+</tbody></table></div>
+<p><b>Feminine</b></p>
+<div class="guide-table" tabindex="0" role="region" aria-label="Table"><table>
+<thead>
+<tr>
+<th>Form</th>
+<th>Translation</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>die helle Lampe</td>
+<td>the bright lamp</td>
+</tr>
+<tr>
+<td>eine helle Lampe / deine helle Lampe</td>
+<td>a / your bright lamp</td>
+</tr>
+<tr>
+<td>helle Lampe</td>
+<td>bright lamp</td>
+</tr>
+</tbody></table></div>
+<p><b>Plural</b></p>
+<div class="guide-table" tabindex="0" role="region" aria-label="Table"><table>
+<thead>
+<tr>
+<th>Form</th>
+<th>Translation</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>die bunten Blumen</td>
+<td>the colorful flowers</td>
+</tr>
+<tr>
+<td>unsere bunten Blumen</td>
+<td>our colorful flowers</td>
+</tr>
+<tr>
+<td>bunte Blumen</td>
+<td>colorful flowers</td>
+</tr>
+</tbody></table></div>
+<hr>
+<h2>Block 2. Genitiv: whose</h2>
+<p>The case of belonging. Here the adjective gives up almost everywhere and takes -en.</p>
+<p><b>Masculine</b></p>
+<div class="guide-table" tabindex="0" role="region" aria-label="Table"><table>
+<thead>
+<tr>
+<th>Form</th>
+<th>Translation</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>des alten Mannes</td>
+<td>of the old man</td>
+</tr>
+<tr>
+<td>eines alten Mannes / meines alten Mannes</td>
+<td>of an / my old man</td>
+</tr>
+<tr>
+<td>alten Mannes</td>
+<td>of old man (no article)</td>
+</tr>
+</tbody></table></div>
+<p><b>Neuter</b></p>
+<div class="guide-table" tabindex="0" role="region" aria-label="Table"><table>
+<thead>
+<tr>
+<th>Form</th>
+<th>Translation</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>des neuen Autos</td>
+<td>of the new car</td>
+</tr>
+<tr>
+<td>eines neuen Autos / seines neuen Autos</td>
+<td>of a / his new car</td>
+</tr>
+<tr>
+<td>neuen Autos</td>
+<td>of new car (no article)</td>
+</tr>
+</tbody></table></div>
+<p><b>Feminine</b></p>
+<div class="guide-table" tabindex="0" role="region" aria-label="Table"><table>
+<thead>
+<tr>
+<th>Form</th>
+<th>Translation</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>der schönen Blume</td>
+<td>of the beautiful flower</td>
+</tr>
+<tr>
+<td>einer schönen Blume / deiner schönen Blume</td>
+<td>of a / your beautiful flower</td>
+</tr>
+<tr>
+<td>schöner Blume</td>
+<td>of beautiful flower (no article)</td>
+</tr>
+</tbody></table></div>
+<p><b>Plural</b></p>
+<div class="guide-table" tabindex="0" role="region" aria-label="Table"><table>
+<thead>
+<tr>
+<th>Form</th>
+<th>Translation</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>der hohen Berge</td>
+<td>of the high mountains</td>
+</tr>
+<tr>
+<td>unserer hohen Berge</td>
+<td>of our high mountains</td>
+</tr>
+<tr>
+<td>hoher Berge</td>
+<td>of high mountains</td>
+</tr>
+</tbody></table></div>
+<hr>
+<h2>Block 3. Dativ: to whom, to what</h2>
+<p>The recipient's case. In masculine and neuter the letter m crops up everywhere, remember it as a telltale sign of Dativ.</p>
+<p><b>Masculine</b></p>
+<div class="guide-table" tabindex="0" role="region" aria-label="Table"><table>
+<thead>
+<tr>
+<th>Form</th>
+<th>Translation</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>dem kleinen Jungen</td>
+<td>to the little boy</td>
+</tr>
+<tr>
+<td>einem kleinen Jungen / meinem kleinen Jungen</td>
+<td>to a / my little boy</td>
+</tr>
+<tr>
+<td>kleinem Jungen</td>
+<td>to little boy (no article)</td>
+</tr>
+</tbody></table></div>
+<p><b>Neuter</b></p>
+<div class="guide-table" tabindex="0" role="region" aria-label="Table"><table>
+<thead>
+<tr>
+<th>Form</th>
+<th>Translation</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>dem roten Buch</td>
+<td>to the red book</td>
+</tr>
+<tr>
+<td>einem roten Buch / seinem roten Buch</td>
+<td>to a / his red book</td>
+</tr>
+<tr>
+<td>rotem Buch</td>
+<td>to red book (no article)</td>
+</tr>
+</tbody></table></div>
+<p><b>Feminine</b></p>
+<div class="guide-table" tabindex="0" role="region" aria-label="Table"><table>
+<thead>
+<tr>
+<th>Form</th>
+<th>Translation</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>der schnellen Katze</td>
+<td>to the fast cat</td>
+</tr>
+<tr>
+<td>einer schnellen Katze / deiner schnellen Katze</td>
+<td>to a / your fast cat</td>
+</tr>
+<tr>
+<td>schneller Katze</td>
+<td>to fast cat (no article)</td>
+</tr>
+</tbody></table></div>
+<p><b>Plural</b></p>
+<div class="guide-table" tabindex="0" role="region" aria-label="Table"><table>
+<thead>
+<tr>
+<th>Form</th>
+<th>Translation</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>den kleinen Kindern</td>
+<td>to the little children</td>
+</tr>
+<tr>
+<td>unseren kleinen Kindern</td>
+<td>to our little children</td>
+</tr>
+<tr>
+<td>kleinen Kindern</td>
+<td>to little children</td>
+</tr>
+</tbody></table></div>
+<hr>
+<h2>Block 4. Akkusativ: whom, what</h2>
+<p>The case of the direct object. The one nasty trick is in the masculine, where -en pops up. The other genders are just like Nominativ, don't panic.</p>
+<p><b>Masculine</b></p>
+<div class="guide-table" tabindex="0" role="region" aria-label="Table"><table>
+<thead>
+<tr>
+<th>Form</th>
+<th>Translation</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>den schnellen Hund</td>
+<td>the fast dog</td>
+</tr>
+<tr>
+<td>einen schnellen Hund / meinen schnellen Hund</td>
+<td>a / my fast dog</td>
+</tr>
+<tr>
+<td>schnellen Hund</td>
+<td>fast dog (no article)</td>
+</tr>
+</tbody></table></div>
+<p><b>Neuter</b></p>
+<div class="guide-table" tabindex="0" role="region" aria-label="Table"><table>
+<thead>
+<tr>
+<th>Form</th>
+<th>Translation</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>das grüne Kleid</td>
+<td>the green dress</td>
+</tr>
+<tr>
+<td>ein grünes Kleid / sein grünes Kleid</td>
+<td>a / his green dress</td>
+</tr>
+<tr>
+<td>grünes Kleid</td>
+<td>green dress</td>
+</tr>
+</tbody></table></div>
+<p><b>Feminine</b></p>
+<div class="guide-table" tabindex="0" role="region" aria-label="Table"><table>
+<thead>
+<tr>
+<th>Form</th>
+<th>Translation</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>die große Tasche</td>
+<td>the big bag</td>
+</tr>
+<tr>
+<td>eine große Tasche / deine große Tasche</td>
+<td>a / your big bag</td>
+</tr>
+<tr>
+<td>große Tasche</td>
+<td>big bag</td>
+</tr>
+</tbody></table></div>
+<p><b>Plural</b></p>
+<div class="guide-table" tabindex="0" role="region" aria-label="Table"><table>
+<thead>
+<tr>
+<th>Form</th>
+<th>Translation</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>die weißen Schuhe</td>
+<td>the white shoes</td>
+</tr>
+<tr>
+<td>unsere weißen Schuhe</td>
+<td>our white shoes</td>
+</tr>
+<tr>
+<td>weiße Schuhe</td>
+<td>white shoes</td>
+</tr>
+</tbody></table></div>
+<hr>
+<h2>And now the part that really saves you</h2>
+<p>Don't try to memorize every cell by brute force, your brain will leak out. Learn the telltale signs.</p>
+<div class="guide-table" tabindex="0" role="region" aria-label="Table"><table>
+<thead>
+<tr>
+<th>Case</th>
+<th>What gives it away in the ending</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Nominativ</td>
+<td>masculine -er, neuter -es, feminine and pl. -e</td>
+</tr>
+<tr>
+<td>Genitiv</td>
+<td>-en almost everywhere, the noun often takes -s or -es</td>
+</tr>
+<tr>
+<td>Dativ</td>
+<td>masculine and neuter show an m, feminine an r; in the pl. both the noun and the adjective end in -n</td>
+</tr>
+<tr>
+<td>Akkusativ</td>
+<td>like Nominativ, but the masculine changes to -en</td>
+</tr>
+</tbody></table></div>
+<p>And the main principle that will bail you out nine times out of ten. If the article (der, dem, des) has already shown gender and case, the adjective relaxes and takes -e or -en. But if there's no article, or it's an empty one like ein, the adjective steps in and shows the gender with a strong ending.</p>
+<hr>
+<p>A German adjective changes its tail depending on case, gender and the word before it. The table is a mountain of cells, but only a couple of signs hide behind them: the letter m is Dativ, the ending -er is strong masculine, -es is strong neuter, and -en is either Genitiv, or masculine Akkusativ, or a sign that the article has already said it all for you.</p>
+<hr>
+<h3>Video</h3>
+<div class="guide-media"><a href="https://youtu.be/TgtvouwpIW4?si=FRVJKKgrFYx1y9oB" target="_blank" rel="noopener noreferrer">Watch the video on YouTube (in Russian)</a></div>
+
+<h3>Task: choose the right form of the adjective and of the word before it</h3>
+<p>Fill in the gaps in the sentences:</p>
+<ol>
+<li>Ich sehe ___ (mein / meinen) ___ (schnell / schnellen) Hund.</li>
+<li>Sie spielt mit ___ (der / den) ___ (klein / kleinen) Kindern.</li>
+<li>Er fährt mit ___ (sein / seinem) ___ (rot / roten) Auto.</li>
+<li>Wir bewundern ___ (die / der) ___ (bunt / bunten) Blumen.</li>
+<li>Ich habe ___ (ein / einen) ___ (grün / grünes) Kleid gekauft.</li>
+<li>Die Katze schläft auf ___ (dem / den) ___ (weich / weichen) Sofa.</li>
+<li>Ich kenne ___ (dieser / diesen) ___ (alt / alten) Mann.</li>
+<li>Das ist ___ (mein / meines) ___ (neues / neuen) Buch.</li>
+<li>Sie schenkt ___ (ihrer / ihre) ___ (schön / schönen) Freundin ein Geschenk.</li>
+<li>Wir sehen ___ (das / dem) ___ (groß / große) Fenster im Museum.</li>
+</ol>
+<hr>
+<h3>Answers and explanations</h3><details><summary>Show answers</summary>
+<ol>
+<li><b>meinen schnellen Hund</b>: Akkusativ, masculine → possessive + adjective with the ending -en.</li>
+<li><b>den kleinen Kindern</b>: Dativ, plural → definite article + adjective with -en.</li>
+<li><b>seinem roten Auto</b>: Dativ, neuter → possessive + adjective with -en.</li>
+<li><b>die bunten Blumen</b>: Akkusativ, plural → definite article + adjective with -en.</li>
+<li><b>ein grünes Kleid</b>: Akkusativ, neuter → indefinite article + adjective with -es.</li>
+<li><b>dem weichen Sofa</b>: Dativ, neuter → definite article + adjective with -en.</li>
+<li><b>diesen alten Mann</b>: Akkusativ, masculine → demonstrative + adjective with -en.</li>
+<li><b>mein neues Buch</b>: Nominativ, neuter → possessive + adjective with -es.</li>
+<li><b>ihrer schönen Freundin</b>: Dativ, feminine → possessive + adjective with -en.</li>
+<li><b>das große Fenster</b>: Akkusativ, neuter → definite article + adjective with -e.</li>
+</ol>
+<hr>
+<p><b>The trick:</b></p>
+<ul>
+<li>Find the <b>case</b> → pick the article or possessive;</li>
+<li>Find the <b>gender and number</b> of the noun → the adjective gets the right ending;</li>
+<li>Practice combinations like these: over time you'll “see” the form automatically.</li>
+</ul>
+</details>14:["$","$L23",null,{"id":"g-036","guide":{"title":"Declension tables","kind":"grammar","level":"A1","meta":"Weeks 9–10","html":"$24","materials":[]},"next":{"title":"The imperative","href":"/guide/view/g-037"}}]
+1a:[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1, viewport-fit=cover"}]]
+25:I[5634,["$2","$3","$4","$5"],"IconMark"]
+17:null
+1d:[["$","title","0",{"children":"Declension tables, A1 · Stellas"}],["$","meta","1",{"name":"description","content":"Declension tables: a level A1 topic explained with examples and a quiz. German for English speakers."}],["$","meta","2",{"name":"robots","content":"noindex, nofollow"}],["$","link","3",{"rel":"canonical","href":"https://stellasdeutsch-dev.github.io/stellas-demo/en/guide/view/g-036/"}],["$","link","4",{"rel":"alternate","hrefLang":"ru","href":"https://stellasdeutsch-dev.github.io/stellas-demo/guide/view/g-036/"}],["$","link","5",{"rel":"alternate","hrefLang":"en","href":"https://stellasdeutsch-dev.github.io/stellas-demo/en/guide/view/g-036/"}],["$","meta","6",{"property":"og:title","content":"Declension tables, A1 · Stellas"}],["$","meta","7",{"property":"og:description","content":"Declension tables: a level A1 topic explained with examples and a quiz. German for English speakers."}],["$","meta","8",{"property":"og:url","content":"https://stellasdeutsch-dev.github.io/stellas-demo/en/guide/view/g-036/"}],["$","meta","9",{"property":"og:image","content":"https://stellasdeutsch-dev.github.io/stellas-demo/en/og.png"}],["$","meta","10",{"property":"og:image:width","content":"1200"}],["$","meta","11",{"property":"og:image:height","content":"630"}],["$","meta","12",{"property":"og:image:alt","content":"Stellas"}],["$","meta","13",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","14",{"name":"twitter:title","content":"Declension tables, A1 · Stellas"}],["$","meta","15",{"name":"twitter:description","content":"Declension tables: a level A1 topic explained with examples and a quiz. German for English speakers."}],["$","meta","16",{"name":"twitter:image","content":"https://stellasdeutsch-dev.github.io/stellas-demo/en/og.png"}],["$","meta","17",{"name":"twitter:image:alt","content":"Stellas"}],["$","meta","18",{"name":"twitter:image:width","content":"1200"}],["$","meta","19",{"name":"twitter:image:height","content":"630"}],["$","link","20",{"rel":"icon","href":"/stellas-demo/en/icon.svg"}],["$","link","21",{"rel":"apple-touch-icon","href":"/stellas-demo/en/apple-touch-icon.png"}],["$","$L25","22",{}]]

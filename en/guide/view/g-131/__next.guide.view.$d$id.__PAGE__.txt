@@ -1,0 +1,216 @@
+1:"$Sreact.fragment"
+2:"/stellas-demo/en/_next/static/chunks/092e1s40qh5wb.js"
+3:"/stellas-demo/en/_next/static/chunks/0qyrt3k3lc37q.js"
+4:"/stellas-demo/en/_next/static/chunks/0nt-bliao0qqa.js"
+5:"/stellas-demo/en/_next/static/chunks/42z1qy6sgwff-.js"
+6:I[32818,["$2","$3","$4","$5"],"TimeTracker"]
+7:I[47168,["$2","$3","$4","$5"],"LiveProvider"]
+8:I[77511,["$2","$3","$4","$5"],"default"]
+9:"/stellas-demo/en/_next/static/chunks/3zs1iga1tih_5.js"
+a:I[58298,["$2","$3","$4","$5","$9"],"default"]
+b:I[82787,["$2","$3","$4","$5"],"default"]
+c:I[68546,["$2","$3","$4","$5"],"LanguageSwitch"]
+d:I[64482,["$2","$3","$4","$5"],""]
+e:I[45844,["$2","$3","$4","$5"],"SiteSearch"]
+19:"/stellas-demo/en/_next/static/chunks/0ze9xb2t81h2h.js"
+1a:"/stellas-demo/en/_next/static/chunks/3umu__pzp3e0y.js"
+1b:"/stellas-demo/en/_next/static/chunks/2zx9it8hm3949.js"
+1c:I[343,["$2","$3","$4","$5","$19","$1a","$1b"],"GuideView"]
+23:"ViewportBoundary"
+24:I[26441,["$2","$3","$4","$5"],"$23"]
+25:"MetadataBoundary"
+26:I[26441,["$2","$3","$4","$5"],"$25"]
+27:"$Sreact.suspense"
+:HL["/stellas-demo/en/_next/static/chunks/1-g1bichyt2uf.css","style"]
+:HL["/stellas-demo/en/_next/static/chunks/03acn5kbx3blz.css","style"]
+10:X
+13:X
+13:C
+1d:T16c8,<div class="guide-media"><a href="https://gemini.google.com/share/d456575241bd" target="_blank" rel="noopener noreferrer">Walkthrough in a Gemini chat (in Russian)</a></div>
+
+<h2><b>A German secret: how </b><i><b>wollen</b></i><b> turns into </b><i><b>sollen</b></i></h2>
+<p>German has one sneaky spot that trips up even a confident B2 speaker.</p>
+<p>The active sentence has <b>wollen</b>, and in the passive… <i>out of nowhere</i>, <b>sollen</b> shows up.</p>
+<p>Let's see why that happens and how it works.</p>
+<hr>
+<h3><b>1. What is this “perspective shift”?</b></h3>
+<ul>
+<li><b>Active:</b> the subject <b>wants</b> to do something → <i>wollen</i>.</li>
+<li><b>Passive:</b> someone <b>expects</b> the action to get done → <i>sollen</i>.</li>
+</ul>
+<p>The logic: the passive loses the person who does the wanting. What's left is a <b>demand / obligation</b> → and that is <b>sollen</b> territory.</p>
+<hr>
+<h3><b>2. The conversion pattern</b></h3>
+<p><b>Active:</b></p>
+<p><code>Subjekt + wollen + Infinitiv</code></p>
+<p>→ <b>wants to do</b></p>
+<p><b>Passive:</b></p>
+<p><code>Subjekt + sollen + Partizip II + werden</code></p>
+<p>→ <b>is supposed to be done</b></p>
+<hr>
+<h3><b>3. Before and after</b></h3>
+<p><b>Active:</b></p>
+<ul>
+<li><i>Der Chef will den Bericht lesen.</i><p>
+→ The boss wants to read the report.
+</p></li>
+</ul>
+<p><b>Passive:</b></p>
+<ul>
+<li><i>Der Bericht soll gelesen werden.</i><p>
+→ The report is supposed to be read.
+</p></li>
+</ul>
+<hr>
+<p><b>Active:</b></p>
+<ul>
+<li><i>Die Schüler wollen den Test schreiben.</i><p>
+→ The students want to write the test.
+</p></li>
+</ul>
+<p><b>Passive:</b></p>
+<ul>
+<li><i>Der Test soll geschrieben werden.</i><p>
+→ The test is supposed to be written.
+</p></li>
+</ul>
+<hr>
+<h3><b>4. Why the passive doesn't work with </b><i><b>wollen</b></i></h3>
+<ul>
+<li><i>Der Bericht will gelesen werden</i> sounds as if <b>the report itself wants</b> to be read.<p>
+Germans don't say that, except as a joke, in a children's book or in set phrases like “Das will gelernt sein” (that takes practice).
+</p></li>
+</ul>
+<hr>
+<h3><b>5. How do you remember it?</b></h3>
+<ul>
+<li><b>Active:</b> a wish → <i>wollen</i>.</li>
+<li><b>Passive:</b> an obligation / a demand → <i>sollen</i>.</li>
+<li>A trick: imagine that in the passive the wish has turned into an order.</li>
+</ul>
+<hr>
+<h3>Video</h3>
+<div class="guide-media"><a href="https://youtu.be/KEmv-x3niuU?si=JGsYYo9_tJLVUWH3" target="_blank" rel="noopener noreferrer">Watch the video on YouTube (in Russian)</a></div>
+
+<h3>Exercises: from wollen to sollen</h3>
+<hr>
+<h3>Task 1. Turn these active sentences with <b>wollen</b> into passive sentences with <b>sollen</b>.</h3>
+<ol>
+<li>Der Künstler will das Bild malen.<p>
+(The artist wants to paint the picture.)
+</p></li>
+<li>Der Koch will die Suppe kosten.<p>
+(The cook wants to taste the soup.)
+</p></li>
+<li>Die Chefin will die E-Mails beantworten.<p>
+(The boss wants to answer the emails.)
+</p></li>
+<li>Die Kinder wollen die Hausaufgaben machen.<p>
+(The children want to do their homework.)
+</p></li>
+<li>Der Mechaniker will das Auto reparieren.<p>
+(The mechanic wants to repair the car.)
+</p></li>
+</ol>
+<hr>
+<h3>Task 2. Complete the passive sentences with the right forms of <b>sollen</b> and <b>werden</b>.</h3>
+<ol>
+<li>Die Rechnungen _____ schnell bezahlt _____.<p>
+(The bills are supposed to be paid quickly.)
+</p></li>
+<li>Das Buch _____ bis morgen zurückgebracht _____.<p>
+(The book is supposed to be returned by tomorrow.)
+</p></li>
+<li>Die Fenster _____ geputzt _____.<p>
+(The windows are supposed to be cleaned.)
+</p></li>
+<li>Die Lieder _____ gesungen _____.<p>
+(The songs are supposed to be sung.)
+</p></li>
+<li>Die Tür _____ zugemacht _____.<p>
+(The door is supposed to be closed.)
+</p></li>
+</ol>
+<hr>
+<h3>Answers and explanations</h3><details><summary>Show answers</summary>
+<hr>
+</details><h3>Task 1.</h3>
+<ol>
+<li><b>Das Bild soll gemalt werden.</b><ul>
+<li><b>Explanation:</b> In the passive, “Bild” becomes the subject. The artist's wish (<b>wollen</b>) turns into a demand or expectation (<b>sollen</b>) that the picture gets painted.</li>
+</ul>
+</li>
+<li><b>Die Suppe soll gekostet werden.</b><ul>
+<li><b>Explanation:</b> “Die Suppe” is now the subject. The focus moves from what the cook wants to what should happen to the soup.</li>
+</ul>
+</li>
+<li><b>Die E-Mails sollen beantwortet werden.</b><ul>
+<li><b>Explanation:</b> In the passive, “E-Mails” becomes the subject. The boss's wish to do something turns into a demand that it gets done.</li>
+</ul>
+</li>
+<li><b>Die Hausaufgaben sollen gemacht werden.</b><ul>
+<li><b>Explanation:</b> “Hausaufgaben” is the subject. The children's wish to do their homework turns into something that simply has to happen.</li>
+</ul>
+</li>
+<li><b>Das Auto soll repariert werden.</b><ul>
+<li><b>Explanation:</b> “Das Auto” is the subject. The mechanic's wish to fix the car becomes a demand that the car gets fixed.</li>
+</ul>
+</li>
+</ol>
+<hr>
+<h3>Task 2.</h3>
+<ol>
+<li>Die Rechnungen <b>sollen</b> schnell bezahlt <b>werden</b>.<ul>
+<li><b>Explanation:</b> The subject “Rechnungen” is plural, so the form is <b>sollen</b>.</li>
+</ul>
+</li>
+<li>Das Buch <b>soll</b> bis morgen zurückgebracht <b>werden</b>.<ul>
+<li><b>Explanation:</b> The subject “Buch” is singular, so you need <b>soll</b>.</li>
+</ul>
+</li>
+<li>Die Fenster <b>sollen</b> geputzt <b>werden</b>.<ul>
+<li><b>Explanation:</b> “Fenster” is plural here, so it's <b>sollen</b>.</li>
+</ul>
+</li>
+<li>Die Lieder <b>sollen</b> gesungen <b>werden</b>.<ul>
+<li><b>Explanation:</b> “Lieder” is plural, so it's <b>sollen</b>.</li>
+</ul>
+</li>
+<li>Die Tür <b>soll</b> zugemacht <b>werden</b>.<ul>
+<li><b>Explanation:</b> “Tür” is singular, so it's <b>soll</b>.</li>
+</ul>
+</li>
+</ol>18:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[["$","$L1c",null,{"id":"g-131","guide":{"title":"Active with wollen, passive with sollen","kind":"grammar","level":"C1","meta":"Weeks 45–49","html":"$1d","materials":[]},"next":{"title":"Bekommen + Partizip II instead of the passive","href":"/guide/view/g-132"}}],["$L1e","$L1f","$L20"],"$L21"]}],"p":"$@22","v":null,"s":"$10"}}]]
+16:[["children",{"s":{"n":"id","t":"d","k":"g-131","s":[]},"h":96,"d":{"r":["$","$1","c",{"children":[null,["$","$L8",null,{"parallelRouterKey":"children","template":["$","$Lb",null,{}]}]]}],"p":"$@17","v":"$13","s":"$10"},"c":"$Q18"}]]
+14:[["children",{"s":"view","h":96,"d":{"r":["$","$1","c",{"children":[null,["$","$L8",null,{"parallelRouterKey":"children","template":["$","$Lb",null,{}]}]]}],"p":"$@15","v":"$13","s":"$10"},"c":"$Q16"}]]
+11:[["children",{"s":"guide","h":96,"d":{"r":["$","$1","c",{"children":[null,["$","$L8",null,{"parallelRouterKey":"children","template":["$","$Lb",null,{}]}]]}],"p":"$@12","v":"$13","s":"$10"},"c":"$Q14"}]]
+0:{"t":{"t":{"s":"","h":80,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/stellas-demo/en/_next/static/chunks/1-g1bichyt2uf.css","precedence":"next"}],["$","link","1",{"rel":"stylesheet","href":"/stellas-demo/en/_next/static/chunks/03acn5kbx3blz.css","precedence":"next"}],["$","script","script-0",{"src":"/stellas-demo/en/_next/static/chunks/092e1s40qh5wb.js","async":true}],["$","script","script-1",{"src":"/stellas-demo/en/_next/static/chunks/0qyrt3k3lc37q.js","async":true}],["$","script","script-2",{"src":"/stellas-demo/en/_next/static/chunks/0nt-bliao0qqa.js","async":true}],["$","script","script-3",{"src":"/stellas-demo/en/_next/static/chunks/42z1qy6sgwff-.js","async":true}]],["$","html",null,{"lang":"en","data-brand":"stellas","children":["$","body",null,{"children":[["$","$L6",null,{}],["$","$L7",null,{"children":["$","$L8",null,{"parallelRouterKey":"children","error":"$a","errorStyles":[],"errorScripts":[["$","script","script-0",{"src":"/stellas-demo/en/_next/static/chunks/3zs1iga1tih_5.js","async":true}]],"template":["$","$Lb",null,{}],"notFound":[["$","div",null,{"className":"relative flex min-h-dvh flex-col items-center justify-center gap-16 px-16 py-24","children":[["$","div",null,{"aria-hidden":true,"className":"fixed inset-0 -z-10 bg-(image:--gradient-app)"}],["$","main",null,{"className":"flex w-full max-w-(--grid-narrow) flex-col gap-16","children":[["$","div",null,{"className":"flex flex-wrap items-center justify-between gap-12","children":[["$","span",null,{"className":"flex items-center gap-12","children":[["$","span",null,{"aria-hidden":true,"className":"flex size-[30px] shrink-0 items-center justify-center rounded-sm bg-accent text-small-strong text-on-accent","children":"S"}],["$","span",null,{"className":"text-body-strong","children":"Stellas"}]]}],null,["$","$Lc",null,{}]]}],["$","section",null,{"className":"flex min-w-0 flex-col gap-12 rounded-lg p-20 md:p-24 bg-surface shadow-[inset_0_0_0_1px_var(--border-card)]","children":[["$","div",null,{"className":"flex flex-col gap-8","children":["$undefined",["$","h1",null,{"className":"text-h1","children":"This page doesn't exist"}],false,["$","p",null,{"className":"card-description text-body text-secondary","children":"The link may be out of date."}]]}],["$","$Ld",null,{"href":"/plan","className":"inline-flex h-[46px] items-center justify-center gap-8 rounded-button text-center text-body-strong transition-[color,background-color,scale] active:scale-[0.97] btn-primary bg-accent px-20 text-on-accent hover:bg-accent-hover w-full","children":["$undefined","Go to plan"]}]]}]]}]]}],[]]}]}],["$","$Le",null,{}]]}]}]]}],"p":"$@f","v":null,"s":"$10"},"c":"$Q11"},"h":{"r":["$","$1","h",{"children":[null,["$","$L24",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1, viewport-fit=cover"}]]}],["$","$L26",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$27",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Active with wollen, passive with sollen, C1 · Stellas"}],["$","meta","1",{"name":"description","content":"Active with wollen, passive with sollen: a level C1 topic explained with examples and a quiz. German for English speakers."}],["$","meta","2",{"name":"robots","content":"noindex, nofollow"}],["$","link","3",{"rel":"canonical","href":"https://stellasdeutsch-dev.github.io/stellas-demo/en/guide/view/g-131/"}],["$","link","4",{"rel":"alternate","hrefLang":"ru","href":"https://stellasdeutsch-dev.github.io/stellas-demo/guide/view/g-131/"}],["$","link","5",{"rel":"alternate","hrefLang":"en","href":"https://stellasdeutsch-dev.github.io/stellas-demo/en/guide/view/g-131/"}],["$","meta","6",{"property":"og:title","content":"Active with wollen, passive with sollen, C1 · Stellas"}],["$","meta","7",{"property":"og:description","content":"Active with wollen, passive with sollen: a level C1 topic explained with examples and a quiz. German for English speakers."}],["$","meta","8",{"property":"og:url","content":"https://stellasdeutsch-dev.github.io/stellas-demo/en/guide/view/g-131/"}],["$","meta","9",{"property":"og:image","content":"https://stellasdeutsch-dev.github.io/stellas-demo/en/og.png"}],["$","meta","10",{"property":"og:image:width","content":"1200"}],"$L28","$L29","$L2a","$L2b","$L2c","$L2d","$L2e","$L2f","$L30","$L31","$L32","$L33"]}]}],null]}],null]}],"p":"$@34","v":null,"s":"$10"}},"a":"$@35","u":"$@36","b":"wVJhSi5Di4kosqU4i5sw4"}
+37:I[26441,["$2","$3","$4","$5"],"OutletBoundary"]
+39:I[5634,["$2","$3","$4","$5"],"IconMark"]
+1e:["$","script","script-0",{"src":"/stellas-demo/en/_next/static/chunks/0ze9xb2t81h2h.js","async":true}]
+1f:["$","script","script-1",{"src":"/stellas-demo/en/_next/static/chunks/3umu__pzp3e0y.js","async":true}]
+20:["$","script","script-2",{"src":"/stellas-demo/en/_next/static/chunks/2zx9it8hm3949.js","async":true}]
+21:["$","$L37",null,{"children":["$","$27",null,{"name":"Next.MetadataOutlet","children":"$@38"}]}]
+28:["$","meta","11",{"property":"og:image:height","content":"630"}]
+29:["$","meta","12",{"property":"og:image:alt","content":"Stellas"}]
+2a:["$","meta","13",{"name":"twitter:card","content":"summary_large_image"}]
+2b:["$","meta","14",{"name":"twitter:title","content":"Active with wollen, passive with sollen, C1 · Stellas"}]
+2c:["$","meta","15",{"name":"twitter:description","content":"Active with wollen, passive with sollen: a level C1 topic explained with examples and a quiz. German for English speakers."}]
+2d:["$","meta","16",{"name":"twitter:image","content":"https://stellasdeutsch-dev.github.io/stellas-demo/en/og.png"}]
+2e:["$","meta","17",{"name":"twitter:image:alt","content":"Stellas"}]
+2f:["$","meta","18",{"name":"twitter:image:width","content":"1200"}]
+30:["$","meta","19",{"name":"twitter:image:height","content":"630"}]
+31:["$","link","20",{"rel":"icon","href":"/stellas-demo/en/icon.svg"}]
+32:["$","link","21",{"rel":"apple-touch-icon","href":"/stellas-demo/en/apple-touch-icon.png"}]
+33:["$","$L39","22",{}]
+10:300
+38:null
+36:true
+10:C
+35:0
+17:"$undefined"
+15:"$undefined"
+12:"$undefined"
+f:"$undefined"
+34:"$undefined"
+22:"$undefined"

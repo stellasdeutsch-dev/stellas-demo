@@ -1,0 +1,222 @@
+1:"$Sreact.fragment"
+2:"/stellas-demo/en/_next/static/chunks/092e1s40qh5wb.js"
+3:"/stellas-demo/en/_next/static/chunks/0qyrt3k3lc37q.js"
+4:"/stellas-demo/en/_next/static/chunks/0nt-bliao0qqa.js"
+5:"/stellas-demo/en/_next/static/chunks/42z1qy6sgwff-.js"
+6:I[32818,["$2","$3","$4","$5"],"TimeTracker"]
+7:I[47168,["$2","$3","$4","$5"],"LiveProvider"]
+8:I[77511,["$2","$3","$4","$5"],"default"]
+9:"/stellas-demo/en/_next/static/chunks/3zs1iga1tih_5.js"
+a:I[58298,["$2","$3","$4","$5","$9"],"default"]
+b:I[82787,["$2","$3","$4","$5"],"default"]
+c:I[68546,["$2","$3","$4","$5"],"LanguageSwitch"]
+d:I[64482,["$2","$3","$4","$5"],""]
+e:I[45844,["$2","$3","$4","$5"],"SiteSearch"]
+19:"/stellas-demo/en/_next/static/chunks/0ze9xb2t81h2h.js"
+1a:"/stellas-demo/en/_next/static/chunks/3umu__pzp3e0y.js"
+1b:"/stellas-demo/en/_next/static/chunks/2zx9it8hm3949.js"
+1c:I[343,["$2","$3","$4","$5","$19","$1a","$1b"],"GuideView"]
+23:"ViewportBoundary"
+24:I[26441,["$2","$3","$4","$5"],"$23"]
+25:"MetadataBoundary"
+26:I[26441,["$2","$3","$4","$5"],"$25"]
+27:"$Sreact.suspense"
+:HL["/stellas-demo/en/_next/static/chunks/1-g1bichyt2uf.css","style"]
+:HL["/stellas-demo/en/_next/static/chunks/03acn5kbx3blz.css","style"]
+10:X
+13:X
+13:C
+1d:T1619,<div class="guide-media"><a href="https://gemini.google.com/share/9be139cab550" target="_blank" rel="noopener noreferrer">Walkthrough in a Gemini chat (in Russian)</a></div>
+
+<h2>When two “no”s make one big “yes” (or do they?)</h2>
+<p><b>Doppelte Verneinung</b> in German</p>
+<hr>
+<p>“I didn't see nothing”: you know what it means, even if your English teacher just winced.</p>
+<p>German works much the same way. In dialect and emotional speech a double negative can <b>reinforce the negation</b>. In standard German it <b>cancels it</b>.</p>
+<hr>
+<h3>1. Classic negation in German</h3>
+<p>One negative word is enough:</p>
+<blockquote>
+
+<p>Ich habe nichts gesehen. I didn't see anything.</p>
+<p>Niemand kam. Nobody came.</p>
+</blockquote>
+
+<hr>
+<h3>2. Two negatives = a stronger “no” (dialect and slang only)</h3>
+<p>In dialects and very casual speech you may hear two negatives in one sentence, and the meaning <b>stays negative</b>. Learn to understand it, but don't write it: in standard German these sentences mean the opposite or are simply wrong.</p>
+<div class="guide-table" tabindex="0" role="region" aria-label="Table"><table>
+<thead>
+<tr>
+<th>Example</th>
+<th>Translation</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Niemand hat <b>nichts</b> gesagt.</td>
+<td>Nobody said nothing. (= Nobody said anything.)</td>
+</tr>
+<tr>
+<td>Er hat niemals <b>nichts</b> verstanden.</td>
+<td>He never understood nothing. (= He never understood anything.)</td>
+</tr>
+<tr>
+<td>Ohne <b>nicht</b> zu fragen, ging er weg.</td>
+<td>He left without asking. (Standard: ohne zu fragen)</td>
+</tr>
+</tbody></table></div>
+<p>You'll meet it in casual speech or as an emotional outburst: <i>Keiner hat mir gar nichts geholfen!</i> Nobody gave me no help at all!</p>
+<hr>
+<h3>3. Two negatives = a logical “yes”</h3>
+<p>This is the standard rule. If <b>one negative</b> applies to <b>another</b>, they cancel each other out and the meaning becomes <b>positive</b>.</p>
+<div class="guide-table" tabindex="0" role="region" aria-label="Table"><table>
+<thead>
+<tr>
+<th>Example</th>
+<th>Translation</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Es ist <b>nicht unmöglich</b>.</td>
+<td>It's possible.</td>
+</tr>
+<tr>
+<td>Das ist <b>nicht ohne</b>.</td>
+<td>That's no joke / that's quite something.</td>
+</tr>
+<tr>
+<td>Er ist <b>nicht unfreundlich</b>.</td>
+<td>He's quite friendly.</td>
+</tr>
+</tbody></table></div>
+<p>Here the double negative gives you a <b>softened positive</b>: a favorite in diplomatic statements.</p>
+<hr>
+<h3>4. Danger zones on the exam</h3>
+<ul>
+<li>In <b>formal writing</b>, one negative per statement is enough. “Niemand hat nichts…” will count as a mistake or be read as a “yes”.</li>
+<li>In <b>speech</b> Germans sometimes exaggerate: <i>Ich habe gar nichts nie gemacht!</i> But that's emotional, not academic.</li>
+</ul>
+<hr>
+<h3>Mini cheat sheet</h3>
+<div class="guide-table" tabindex="0" role="region" aria-label="Table"><table>
+<thead>
+<tr>
+<th>Type</th>
+<th>Example</th>
+<th>Meaning</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Reinforcement (dialect)</td>
+<td>Niemand hat nichts gesagt.</td>
+<td>Nobody said nothing. (= Nobody said anything.)</td>
+</tr>
+<tr>
+<td>Softening / positive</td>
+<td>Es ist nicht unmöglich.</td>
+<td>It's possible.</td>
+</tr>
+<tr>
+<td>Emotion (colloquial)</td>
+<td>Keiner hat mir gar nichts geholfen!</td>
+<td>Nobody gave me no help at all!</td>
+</tr>
+</tbody></table></div>
+<h3>Video</h3>
+<div class="guide-media"><a href="https://youtu.be/P0JPR-PXgUM?si=d8LanoDD9on_-jlS" target="_blank" rel="noopener noreferrer">Watch the video on YouTube</a></div>
+
+<h2>Exercise: Double negation, does it reinforce or cancel?</h2>
+<p>Here are 6 sentences in German.</p>
+<p>Your task:</p>
+<ol>
+<li>Decide whether it's <b>reinforced negation, dialect or slang only</b> (✗), <b>canceled negation → positive meaning</b> (✓) or <b>emotional emphasis</b> (★).</li>
+<li>Translate the sentence into English.</li>
+</ol>
+<hr>
+<ol>
+<li>Niemand hat mir gar nichts gesagt.</li>
+<li>Es ist nicht untypisch für ihn, spät zu kommen.</li>
+<li>Ich habe nie nichts verstanden.</li>
+<li>Das ist nicht ungefährlich.</li>
+<li>Keiner hat mir nichts gegeben.</li>
+<li>Ohne nicht zu fragen, ging er weg.</li>
+</ol>
+<hr>
+<h3>Answers and explanations</h3><details><summary>Show answers</summary>
+<ol>
+<li><b>★</b> Emotional emphasis.<p>
+Translation: <i>Nobody told me anything at all!</i>
+</p>
+
+<p>
+Two negatives at once plus “gar” for emotion. Standard: Niemand hat mir etwas gesagt.
+</p></li>
+<li><b>✓</b> Canceled negation → positive meaning.<p>
+Translation: <i>It's fairly typical of him to come late.</i>
+</p>
+
+<p>
+“nicht untypisch” = “fairly typical”.
+</p></li>
+<li><b>✗</b> Reinforced negation (dialect or slang).<p>
+Translation: <i>I never understood anything.</i>
+</p>
+
+<p>
+In slang “nie” and “nichts” reinforce each other. In standard German the sentence means “I always understood something”.
+</p></li>
+<li><b>✓</b> Canceled negation → positive (here: a warning) meaning.<p>
+Translation: <i>It's not without danger.</i> / <i>It's dangerous.</i>
+</p>
+
+<p>
+“nicht ungefährlich” = “fairly dangerous”.
+</p></li>
+<li><b>✗</b> Reinforced negation (dialect or slang).<p>
+Translation: <i>Nobody gave me anything.</i>
+</p>
+
+<p>
+Dialect again. Standard: Keiner hat mir etwas gegeben.
+</p></li>
+<li><b>✗</b> Reinforced negation in the construction with “ohne … zu”.<p>
+Translation: <i>He left without asking.</i>
+</p>
+
+<p>
+“ohne nicht zu” is meant to stress that he didn't ask at all, but standard German has only one negative here: Ohne zu fragen, ging er weg.
+</p></li>
+</ol>
+</details>18:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[["$","$L1c",null,{"id":"g-166","guide":{"title":"Doppelte Verneinung: double negation","kind":"grammar","level":"C1","meta":"Weeks 67–70","html":"$1d","materials":[]},"next":{"title":"Konjunktiv I","href":"/guide/view/g-167"}}],["$L1e","$L1f","$L20"],"$L21"]}],"p":"$@22","v":null,"s":"$10"}}]]
+16:[["children",{"s":{"n":"id","t":"d","k":"g-166","s":[]},"h":96,"d":{"r":["$","$1","c",{"children":[null,["$","$L8",null,{"parallelRouterKey":"children","template":["$","$Lb",null,{}]}]]}],"p":"$@17","v":"$13","s":"$10"},"c":"$Q18"}]]
+14:[["children",{"s":"view","h":96,"d":{"r":["$","$1","c",{"children":[null,["$","$L8",null,{"parallelRouterKey":"children","template":["$","$Lb",null,{}]}]]}],"p":"$@15","v":"$13","s":"$10"},"c":"$Q16"}]]
+11:[["children",{"s":"guide","h":96,"d":{"r":["$","$1","c",{"children":[null,["$","$L8",null,{"parallelRouterKey":"children","template":["$","$Lb",null,{}]}]]}],"p":"$@12","v":"$13","s":"$10"},"c":"$Q14"}]]
+0:{"t":{"t":{"s":"","h":80,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/stellas-demo/en/_next/static/chunks/1-g1bichyt2uf.css","precedence":"next"}],["$","link","1",{"rel":"stylesheet","href":"/stellas-demo/en/_next/static/chunks/03acn5kbx3blz.css","precedence":"next"}],["$","script","script-0",{"src":"/stellas-demo/en/_next/static/chunks/092e1s40qh5wb.js","async":true}],["$","script","script-1",{"src":"/stellas-demo/en/_next/static/chunks/0qyrt3k3lc37q.js","async":true}],["$","script","script-2",{"src":"/stellas-demo/en/_next/static/chunks/0nt-bliao0qqa.js","async":true}],["$","script","script-3",{"src":"/stellas-demo/en/_next/static/chunks/42z1qy6sgwff-.js","async":true}]],["$","html",null,{"lang":"en","data-brand":"stellas","children":["$","body",null,{"children":[["$","$L6",null,{}],["$","$L7",null,{"children":["$","$L8",null,{"parallelRouterKey":"children","error":"$a","errorStyles":[],"errorScripts":[["$","script","script-0",{"src":"/stellas-demo/en/_next/static/chunks/3zs1iga1tih_5.js","async":true}]],"template":["$","$Lb",null,{}],"notFound":[["$","div",null,{"className":"relative flex min-h-dvh flex-col items-center justify-center gap-16 px-16 py-24","children":[["$","div",null,{"aria-hidden":true,"className":"fixed inset-0 -z-10 bg-(image:--gradient-app)"}],["$","main",null,{"className":"flex w-full max-w-(--grid-narrow) flex-col gap-16","children":[["$","div",null,{"className":"flex flex-wrap items-center justify-between gap-12","children":[["$","span",null,{"className":"flex items-center gap-12","children":[["$","span",null,{"aria-hidden":true,"className":"flex size-[30px] shrink-0 items-center justify-center rounded-sm bg-accent text-small-strong text-on-accent","children":"S"}],["$","span",null,{"className":"text-body-strong","children":"Stellas"}]]}],null,["$","$Lc",null,{}]]}],["$","section",null,{"className":"flex min-w-0 flex-col gap-12 rounded-lg p-20 md:p-24 bg-surface shadow-[inset_0_0_0_1px_var(--border-card)]","children":[["$","div",null,{"className":"flex flex-col gap-8","children":["$undefined",["$","h1",null,{"className":"text-h1","children":"This page doesn't exist"}],false,["$","p",null,{"className":"card-description text-body text-secondary","children":"The link may be out of date."}]]}],["$","$Ld",null,{"href":"/plan","className":"inline-flex h-[46px] items-center justify-center gap-8 rounded-button text-center text-body-strong transition-[color,background-color,scale] active:scale-[0.97] btn-primary bg-accent px-20 text-on-accent hover:bg-accent-hover w-full","children":["$undefined","Go to plan"]}]]}]]}]]}],[]]}]}],["$","$Le",null,{}]]}]}]]}],"p":"$@f","v":null,"s":"$10"},"c":"$Q11"},"h":{"r":["$","$1","h",{"children":[null,["$","$L24",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1, viewport-fit=cover"}]]}],["$","$L26",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$27",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Doppelte Verneinung: double negation, C1 · Stellas"}],["$","meta","1",{"name":"description","content":"Doppelte Verneinung: double negation: a level C1 topic explained with examples and a quiz. German for English speakers."}],["$","meta","2",{"name":"robots","content":"noindex, nofollow"}],["$","link","3",{"rel":"canonical","href":"https://stellasdeutsch-dev.github.io/stellas-demo/en/guide/view/g-166/"}],["$","link","4",{"rel":"alternate","hrefLang":"ru","href":"https://stellasdeutsch-dev.github.io/stellas-demo/guide/view/g-166/"}],["$","link","5",{"rel":"alternate","hrefLang":"en","href":"https://stellasdeutsch-dev.github.io/stellas-demo/en/guide/view/g-166/"}],["$","meta","6",{"property":"og:title","content":"Doppelte Verneinung: double negation, C1 · Stellas"}],["$","meta","7",{"property":"og:description","content":"Doppelte Verneinung: double negation: a level C1 topic explained with examples and a quiz. German for English speakers."}],["$","meta","8",{"property":"og:url","content":"https://stellasdeutsch-dev.github.io/stellas-demo/en/guide/view/g-166/"}],["$","meta","9",{"property":"og:image","content":"https://stellasdeutsch-dev.github.io/stellas-demo/en/og.png"}],["$","meta","10",{"property":"og:image:width","content":"1200"}],["$","meta","11",{"property":"og:image:height","content":"630"}],"$L28","$L29","$L2a","$L2b","$L2c","$L2d","$L2e","$L2f","$L30","$L31","$L32"]}]}],null]}],null]}],"p":"$@33","v":null,"s":"$10"}},"a":"$@34","u":"$@35","b":"wVJhSi5Di4kosqU4i5sw4"}
+36:I[26441,["$2","$3","$4","$5"],"OutletBoundary"]
+38:I[5634,["$2","$3","$4","$5"],"IconMark"]
+1e:["$","script","script-0",{"src":"/stellas-demo/en/_next/static/chunks/0ze9xb2t81h2h.js","async":true}]
+1f:["$","script","script-1",{"src":"/stellas-demo/en/_next/static/chunks/3umu__pzp3e0y.js","async":true}]
+20:["$","script","script-2",{"src":"/stellas-demo/en/_next/static/chunks/2zx9it8hm3949.js","async":true}]
+21:["$","$L36",null,{"children":["$","$27",null,{"name":"Next.MetadataOutlet","children":"$@37"}]}]
+28:["$","meta","12",{"property":"og:image:alt","content":"Stellas"}]
+29:["$","meta","13",{"name":"twitter:card","content":"summary_large_image"}]
+2a:["$","meta","14",{"name":"twitter:title","content":"Doppelte Verneinung: double negation, C1 · Stellas"}]
+2b:["$","meta","15",{"name":"twitter:description","content":"Doppelte Verneinung: double negation: a level C1 topic explained with examples and a quiz. German for English speakers."}]
+2c:["$","meta","16",{"name":"twitter:image","content":"https://stellasdeutsch-dev.github.io/stellas-demo/en/og.png"}]
+2d:["$","meta","17",{"name":"twitter:image:alt","content":"Stellas"}]
+2e:["$","meta","18",{"name":"twitter:image:width","content":"1200"}]
+2f:["$","meta","19",{"name":"twitter:image:height","content":"630"}]
+30:["$","link","20",{"rel":"icon","href":"/stellas-demo/en/icon.svg"}]
+31:["$","link","21",{"rel":"apple-touch-icon","href":"/stellas-demo/en/apple-touch-icon.png"}]
+32:["$","$L38","22",{}]
+10:300
+37:null
+35:true
+10:C
+34:0
+17:"$undefined"
+15:"$undefined"
+12:"$undefined"
+f:"$undefined"
+33:"$undefined"
+22:"$undefined"

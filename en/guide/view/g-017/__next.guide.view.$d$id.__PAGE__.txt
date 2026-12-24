@@ -1,0 +1,259 @@
+1:"$Sreact.fragment"
+2:"/stellas-demo/en/_next/static/chunks/092e1s40qh5wb.js"
+3:"/stellas-demo/en/_next/static/chunks/0qyrt3k3lc37q.js"
+4:"/stellas-demo/en/_next/static/chunks/0nt-bliao0qqa.js"
+5:"/stellas-demo/en/_next/static/chunks/42z1qy6sgwff-.js"
+6:I[32818,["$2","$3","$4","$5"],"TimeTracker"]
+7:I[47168,["$2","$3","$4","$5"],"LiveProvider"]
+8:I[77511,["$2","$3","$4","$5"],"default"]
+9:"/stellas-demo/en/_next/static/chunks/3zs1iga1tih_5.js"
+a:I[58298,["$2","$3","$4","$5","$9"],"default"]
+b:I[82787,["$2","$3","$4","$5"],"default"]
+c:I[68546,["$2","$3","$4","$5"],"LanguageSwitch"]
+d:I[64482,["$2","$3","$4","$5"],""]
+e:I[45844,["$2","$3","$4","$5"],"SiteSearch"]
+19:"/stellas-demo/en/_next/static/chunks/0ze9xb2t81h2h.js"
+1a:"/stellas-demo/en/_next/static/chunks/3umu__pzp3e0y.js"
+1b:"/stellas-demo/en/_next/static/chunks/2zx9it8hm3949.js"
+1c:I[343,["$2","$3","$4","$5","$19","$1a","$1b"],"GuideView"]
+23:"ViewportBoundary"
+24:I[26441,["$2","$3","$4","$5"],"$23"]
+25:"MetadataBoundary"
+26:I[26441,["$2","$3","$4","$5"],"$25"]
+27:"$Sreact.suspense"
+:HL["/stellas-demo/en/_next/static/chunks/1-g1bichyt2uf.css","style"]
+:HL["/stellas-demo/en/_next/static/chunks/03acn5kbx3blz.css","style"]
+10:X
+13:X
+13:C
+1d:T1bb1,<div class="guide-media"><a href="https://gemini.google.com/share/5a2f76cafb2b" target="_blank" rel="noopener noreferrer">Walkthrough in a Gemini chat (in Russian)</a></div>
+
+<h2>1. Präsens, the tense that runs the show!</h2>
+<p>German doesn't split the present into “I do” and “I'm doing.” <b>Präsens</b> covers both, and it can handle the future and history too. Want to describe what's happening right now, what happens regularly, or even what's coming tomorrow? Just use Präsens!</p>
+<hr>
+<h3>2. When do you use Präsens? Let's look at the situations</h3>
+<p>Präsens is a real jack of all trades. Here are a few situations where it comes to the rescue:</p>
+<ul>
+<li><b>Current action</b></li>
+</ul>
+<blockquote>
+
+<p>  Georgiana isst heute Spaghetti Bolognese.</p>
+<p>  (Georgiana is having spaghetti Bolognese today.)</p>
+<p>  <i>Signal words:</i> <b>jetzt, gerade</b></p>
+</blockquote>
+
+<ul>
+<li><b>Repeated event</b></li>
+</ul>
+<blockquote>
+
+<p>  Georgiana geht jeden Montag zum Karate.</p>
+<p>  (Georgiana goes to karate every Monday.)</p>
+<p>  <i>Signal words:</i> <b>jeden Montag, jeden Morgen</b></p>
+</blockquote>
+
+<ul>
+<li><b>Ongoing state</b></li>
+</ul>
+<blockquote>
+
+<p>  Georgiana ist seit letzter Woche krank.</p>
+<p>  (Georgiana has been sick since last week.)</p>
+<p>  <i>Signal word:</i> <b>seit</b></p>
+</blockquote>
+
+<ul>
+<li><b>Established facts</b></li>
+</ul>
+<blockquote>
+
+<p>  Deutschland hat 16 Bundesländer.</p>
+<p>  (Germany has 16 federal states.)</p>
+</blockquote>
+
+<ul>
+<li><b>Future events</b> (if the plan is already set)</li>
+</ul>
+<blockquote>
+
+<p>  Nach meinem Studium mache ich ein Volontariat in einer Werbeagentur.</p>
+<p>  (After college I'm doing a traineeship at an ad agency.)</p>
+</blockquote>
+
+<ul>
+<li><b>Historical present</b></li>
+</ul>
+<blockquote>
+
+<p>  Die Titanic sinkt am 15. April 1912 gegen 2:20 Uhr.</p>
+<p>  (The Titanic sinks at around 2:20 a.m. on April 15, 1912.)</p>
+<p>  <i>Why so vivid? Because history comes alive!</i></p>
+</blockquote>
+
+<hr>
+<h3>3. How to form Präsens: every verb made simple</h3>
+<p>Step one is to figure out which kind of verb you're dealing with: <b>weak</b> or <b>strong</b>.</p>
+<h3>Weak verbs: standard conjugation</h3>
+<p>Take the infinitive, drop the ending <b>-en</b> and add the personal ending:</p>
+<blockquote>
+
+<p>Example with gehen (to go). It's actually a strong verb, but in Präsens it follows the standard pattern:</p>
+<ul>
+<li><b>ich gehe</b></li>
+<li><b>du gehst</b></li>
+<li><b>er/sie/es geht</b></li>
+<li><b>wir gehen</b></li>
+<li><b>ihr geht</b></li>
+<li><b>sie/Sie gehen</b></li>
+</ul>
+</blockquote>
+
+<h3>Strong verbs: a little more magic</h3>
+<p>In the 2nd and 3rd person singular, their stem vowel often changes.</p>
+<blockquote>
+
+<p>Example with essen (to eat):</p>
+<ul>
+<li><b>ich esse</b></li>
+<li><b>du isst</b></li>
+<li><b>er/sie/es isst</b></li>
+<li><b>wir essen</b></li>
+<li><b>ihr esst</b></li>
+<li><b>sie/Sie essen</b></li>
+</ul>
+</blockquote>
+
+<p>Also watch out for <b>fahren</b> and similar verbs: their vowel can turn into an umlaut (a → ä):</p>
+<blockquote>
+<p>ich fahre – du fährst – er fährt</p>
+</blockquote>
+<hr>
+<h3>4. Special cases and exceptions: learn them so you don't get caught!</h3>
+<p>German has <b>exceptions</b> that don't fit the standard conjugation pattern:</p>
+<ul>
+<li><b>Verbs with a stem in -s, -ß, -ss or -z</b></li>
+</ul>
+<blockquote>
+
+<p>  Example: lesen</p>
+<ul>
+<li><b>ich lese</b></li>
+<li><b>du liest</b> (notice that the s of the ending -st drops out: only t is added)</li>
+</ul>
+</blockquote>
+
+<ul>
+<li><b>Verbs with a stem ending in t or d</b><p>
+In Präsens the du, er and ihr forms add an extra <b>e</b> to make them easier to pronounce.
+</p></li>
+</ul>
+<blockquote>
+
+<p>  Example: arbeiten</p>
+<ul>
+<li><b>ich arbeite</b></li>
+<li><b>du arbeitest</b></li>
+<li><b>er arbeitet</b></li>
+</ul>
+</blockquote>
+
+<ul>
+<li><b>Verbs ending in -eln or -ern</b><p>
+In some forms the letter <b>e</b> can drop out, and <b>-n</b> alone already works as the personal ending.
+</p></li>
+</ul>
+<blockquote>
+
+<p>  Example: bedauern</p>
+<ul>
+<li><b>ich bedauere</b></li>
+<li><b>du bedauerst</b></li>
+<li><b>wir bedauern</b></li>
+</ul>
+</blockquote>
+
+<p>Remember: there are plenty of exceptions, but they're not as scary as they look. Just keep practicing, and soon these details will feel natural!</p>
+<hr>
+<h3>Summary</h3>
+<p><b>Präsens, the real power of German grammar:</b></p>
+<ul>
+<li>It describes current, repeated, general, future and even historical events!</li>
+<li>It follows clear rules for weak verbs and its own “magic” rules for strong ones.</li>
+<li>Exceptions? Yes, there are some, but you can learn them and relax!</li>
+</ul>
+<p><b>Bottom line:</b></p>
+<p>In the world of German, Präsens is your loyal companion. Don't be afraid to experiment, use signal words, learn the quirks of conjugation and make mistakes. That's how you learn!</p>
+<p><b>Onward, to new language heights!</b></p>
+<hr>
+<blockquote>
+<p>Tip: Practice conjugation, make tables for weak and strong verbs, and soon German Präsens will roll off your tongue!</p>
+</blockquote>
+<h3>Video</h3>
+<div class="guide-media"><a href="https://www.youtube.com/watch?v=IU1jX_ov79s" target="_blank" rel="noopener noreferrer">Watch the video on YouTube (in Russian)</a></div>
+
+<h3>Exercises (both sites are in Russian)</h3>
+<div class="guide-media"><a href="https://talkpal.ai/ru/grammar_exercises/prasens-%D1%83%D0%BF%D1%80%D0%B0%D0%B6%D0%BD%D0%B5%D0%BD%D0%B8%D1%8F-%D0%B4%D0%BB%D1%8F-%D0%BD%D0%B5%D0%BC%D0%B5%D1%86%D0%BA%D0%BE%D0%B9-%D0%B3%D1%80%D0%B0%D0%BC%D0%BC%D0%B0%D1%82%D0%B8%D0%BA%D0%B8/" target="_blank" rel="noopener noreferrer">talkpal.ai</a></div>
+
+<div class="guide-media"><a href="https://infourok.ru/test-po-nemeckomu-yaziku-nastoyaschee-vremya-prsens-2558955.html" target="_blank" rel="noopener noreferrer">infourok.ru</a></div>
+
+<h3>Exercise</h3>
+<hr>
+<p>Put the verb into Präsens. Then check the answers below.</p>
+<ol>
+<li>Ich (essen) jeden Morgen Müsli.</li>
+<li>Du (fahren) heute mit dem Rad zur Arbeit.</li>
+<li>Georgiana (arbeiten) seit letzter Woche von zu Hause.</li>
+<li>Wir (gehen) jeden Montag ins Fitnessstudio.</li>
+<li>Er (lesen) gerade ein interessantes Buch.</li>
+</ol>
+<hr>
+<h3>Answers</h3><details><summary>Show answers</summary>
+<ol>
+<li><b>Ich esse jeden Morgen Müsli.</b></li>
+<li><b>Du fährst heute mit dem Rad zur Arbeit.</b></li>
+<li><b>Georgiana arbeitet seit letzter Woche von zu Hause.</b></li>
+<li><b>Wir gehen jeden Montag ins Fitnessstudio.</b></li>
+<li><b>Er liest gerade ein interessantes Buch.</b></li>
+</ol>
+<hr>
+</details><h3>The breakdown, short and direct</h3>
+<ol>
+<li><b>essen</b>: a strong verb. Only du and er change the stem, ich keeps the e: ich esse.</li>
+<li><b>fahren</b>: the umlaut shows up with du, so it's fährst.</li>
+<li><b>arbeiten</b>: the stem ends in t. To make it easier to say, er arbeitet gets an extra e.</li>
+<li><b>gehen</b>: a strong verb, but in Präsens it's pure standard conjugation.</li>
+<li><b>lesen</b>: the stem vowel changes with er, so it's liest.</li>
+</ol>18:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[["$","$L1c",null,{"id":"g-017","guide":{"title":"Präsens: the present tense","kind":"grammar","level":"A1","meta":"Weeks 5–6","html":"$1d","materials":[]},"next":{"title":"Verbs: the basics","href":"/guide/view/g-018"}}],["$L1e","$L1f","$L20"],"$L21"]}],"p":"$@22","v":null,"s":"$10"}}]]
+16:[["children",{"s":{"n":"id","t":"d","k":"g-017","s":[]},"h":96,"d":{"r":["$","$1","c",{"children":[null,["$","$L8",null,{"parallelRouterKey":"children","template":["$","$Lb",null,{}]}]]}],"p":"$@17","v":"$13","s":"$10"},"c":"$Q18"}]]
+14:[["children",{"s":"view","h":96,"d":{"r":["$","$1","c",{"children":[null,["$","$L8",null,{"parallelRouterKey":"children","template":["$","$Lb",null,{}]}]]}],"p":"$@15","v":"$13","s":"$10"},"c":"$Q16"}]]
+11:[["children",{"s":"guide","h":96,"d":{"r":["$","$1","c",{"children":[null,["$","$L8",null,{"parallelRouterKey":"children","template":["$","$Lb",null,{}]}]]}],"p":"$@12","v":"$13","s":"$10"},"c":"$Q14"}]]
+0:{"t":{"t":{"s":"","h":80,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/stellas-demo/en/_next/static/chunks/1-g1bichyt2uf.css","precedence":"next"}],["$","link","1",{"rel":"stylesheet","href":"/stellas-demo/en/_next/static/chunks/03acn5kbx3blz.css","precedence":"next"}],["$","script","script-0",{"src":"/stellas-demo/en/_next/static/chunks/092e1s40qh5wb.js","async":true}],["$","script","script-1",{"src":"/stellas-demo/en/_next/static/chunks/0qyrt3k3lc37q.js","async":true}],["$","script","script-2",{"src":"/stellas-demo/en/_next/static/chunks/0nt-bliao0qqa.js","async":true}],["$","script","script-3",{"src":"/stellas-demo/en/_next/static/chunks/42z1qy6sgwff-.js","async":true}]],["$","html",null,{"lang":"en","data-brand":"stellas","children":["$","body",null,{"children":[["$","$L6",null,{}],["$","$L7",null,{"children":["$","$L8",null,{"parallelRouterKey":"children","error":"$a","errorStyles":[],"errorScripts":[["$","script","script-0",{"src":"/stellas-demo/en/_next/static/chunks/3zs1iga1tih_5.js","async":true}]],"template":["$","$Lb",null,{}],"notFound":[["$","div",null,{"className":"relative flex min-h-dvh flex-col items-center justify-center gap-16 px-16 py-24","children":[["$","div",null,{"aria-hidden":true,"className":"fixed inset-0 -z-10 bg-(image:--gradient-app)"}],["$","main",null,{"className":"flex w-full max-w-(--grid-narrow) flex-col gap-16","children":[["$","div",null,{"className":"flex flex-wrap items-center justify-between gap-12","children":[["$","span",null,{"className":"flex items-center gap-12","children":[["$","span",null,{"aria-hidden":true,"className":"flex size-[30px] shrink-0 items-center justify-center rounded-sm bg-accent text-small-strong text-on-accent","children":"S"}],["$","span",null,{"className":"text-body-strong","children":"Stellas"}]]}],null,["$","$Lc",null,{}]]}],["$","section",null,{"className":"flex min-w-0 flex-col gap-12 rounded-lg p-20 md:p-24 bg-surface shadow-[inset_0_0_0_1px_var(--border-card)]","children":[["$","div",null,{"className":"flex flex-col gap-8","children":["$undefined",["$","h1",null,{"className":"text-h1","children":"This page doesn't exist"}],false,["$","p",null,{"className":"card-description text-body text-secondary","children":"The link may be out of date."}]]}],["$","$Ld",null,{"href":"/plan","className":"inline-flex h-[46px] items-center justify-center gap-8 rounded-button text-center text-body-strong transition-[color,background-color,scale] active:scale-[0.97] btn-primary bg-accent px-20 text-on-accent hover:bg-accent-hover w-full","children":["$undefined","Go to plan"]}]]}]]}]]}],[]]}]}],["$","$Le",null,{}]]}]}]]}],"p":"$@f","v":null,"s":"$10"},"c":"$Q11"},"h":{"r":["$","$1","h",{"children":[null,["$","$L24",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1, viewport-fit=cover"}]]}],["$","$L26",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$27",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Präsens: the present tense, A1 · Stellas"}],["$","meta","1",{"name":"description","content":"Präsens: the present tense: a level A1 topic explained with examples and a quiz. German for English speakers."}],["$","meta","2",{"name":"robots","content":"noindex, nofollow"}],["$","link","3",{"rel":"canonical","href":"https://stellasdeutsch-dev.github.io/stellas-demo/en/guide/view/g-017/"}],["$","link","4",{"rel":"alternate","hrefLang":"ru","href":"https://stellasdeutsch-dev.github.io/stellas-demo/guide/view/g-017/"}],["$","link","5",{"rel":"alternate","hrefLang":"en","href":"https://stellasdeutsch-dev.github.io/stellas-demo/en/guide/view/g-017/"}],["$","meta","6",{"property":"og:title","content":"Präsens: the present tense, A1 · Stellas"}],["$","meta","7",{"property":"og:description","content":"Präsens: the present tense: a level A1 topic explained with examples and a quiz. German for English speakers."}],["$","meta","8",{"property":"og:url","content":"https://stellasdeutsch-dev.github.io/stellas-demo/en/guide/view/g-017/"}],["$","meta","9",{"property":"og:image","content":"https://stellasdeutsch-dev.github.io/stellas-demo/en/og.png"}],["$","meta","10",{"property":"og:image:width","content":"1200"}],["$","meta","11",{"property":"og:image:height","content":"630"}],"$L28","$L29","$L2a","$L2b","$L2c","$L2d","$L2e","$L2f","$L30","$L31","$L32"]}]}],null]}],null]}],"p":"$@33","v":null,"s":"$10"}},"a":"$@34","u":"$@35","b":"wVJhSi5Di4kosqU4i5sw4"}
+36:I[26441,["$2","$3","$4","$5"],"OutletBoundary"]
+38:I[5634,["$2","$3","$4","$5"],"IconMark"]
+1e:["$","script","script-0",{"src":"/stellas-demo/en/_next/static/chunks/0ze9xb2t81h2h.js","async":true}]
+1f:["$","script","script-1",{"src":"/stellas-demo/en/_next/static/chunks/3umu__pzp3e0y.js","async":true}]
+20:["$","script","script-2",{"src":"/stellas-demo/en/_next/static/chunks/2zx9it8hm3949.js","async":true}]
+21:["$","$L36",null,{"children":["$","$27",null,{"name":"Next.MetadataOutlet","children":"$@37"}]}]
+28:["$","meta","12",{"property":"og:image:alt","content":"Stellas"}]
+29:["$","meta","13",{"name":"twitter:card","content":"summary_large_image"}]
+2a:["$","meta","14",{"name":"twitter:title","content":"Präsens: the present tense, A1 · Stellas"}]
+2b:["$","meta","15",{"name":"twitter:description","content":"Präsens: the present tense: a level A1 topic explained with examples and a quiz. German for English speakers."}]
+2c:["$","meta","16",{"name":"twitter:image","content":"https://stellasdeutsch-dev.github.io/stellas-demo/en/og.png"}]
+2d:["$","meta","17",{"name":"twitter:image:alt","content":"Stellas"}]
+2e:["$","meta","18",{"name":"twitter:image:width","content":"1200"}]
+2f:["$","meta","19",{"name":"twitter:image:height","content":"630"}]
+30:["$","link","20",{"rel":"icon","href":"/stellas-demo/en/icon.svg"}]
+31:["$","link","21",{"rel":"apple-touch-icon","href":"/stellas-demo/en/apple-touch-icon.png"}]
+32:["$","$L38","22",{}]
+10:300
+37:null
+35:true
+10:C
+34:0
+17:"$undefined"
+15:"$undefined"
+12:"$undefined"
+f:"$undefined"
+33:"$undefined"
+22:"$undefined"
