@@ -1,6 +1,6 @@
 1:"$Sreact.fragment"
 2:"/stellas-demo/_next/static/chunks/1g8jaq9wa7wue.js"
-3:"/stellas-demo/_next/static/chunks/1zow0k6-uf4c4.js"
+3:"/stellas-demo/_next/static/chunks/2se7zerereiux.js"
 4:"/stellas-demo/_next/static/chunks/35r1xkpwdrz8i.js"
 5:"/stellas-demo/_next/static/chunks/181tbtpz_qamf.js"
 6:I[32818,["$2","$3","$4","$5"],"TimeTracker"]
@@ -16,168 +16,40 @@ e:I[45844,["$2","$3","$4","$5"],"SiteSearch"]
 1a:"/stellas-demo/_next/static/chunks/3umu__pzp3e0y.js"
 1b:"/stellas-demo/_next/static/chunks/2zx9it8hm3949.js"
 1c:I[343,["$2","$3","$4","$5","$19","$1a","$1b"],"GuideView"]
-23:"ViewportBoundary"
+1d:I[26441,["$2","$3","$4","$5"],"OutletBoundary"]
+1e:"$Sreact.suspense"
+21:"ViewportBoundary"
+22:I[26441,["$2","$3","$4","$5"],"$21"]
+23:"MetadataBoundary"
 24:I[26441,["$2","$3","$4","$5"],"$23"]
-25:"MetadataBoundary"
-26:I[26441,["$2","$3","$4","$5"],"$25"]
-27:"$Sreact.suspense"
 :HL["/stellas-demo/_next/static/chunks/1-g1bichyt2uf.css","style"]
 :HL["/stellas-demo/_next/static/chunks/3a2zd01v3jnfb.css","style"]
 10:X
 13:X
 13:C
-1d:T2c05,<div class="guide-media"><a href="https://stellasdeutsch-dev.github.io/stellas-guides/mini-g-050/" target="_blank" rel="noopener noreferrer">Мини-гайд по теме</a></div>
-
-<p>Союзы (Konjunktionen) в немецком языке помогают связывать части предложений, указывая на логические связи между ними. Они могут быть сочинительными (не изменяют порядок слов) и подчинительными (изменяют порядок слов, отправляя глагол в конец придаточной части). В этом гайде мы разберём основные союзы, их употребление и правила построения предложений.</p>
-<hr>
-<h2><b>1. Сочинительные союзы (не изменяют порядок слов)</b></h2>
-<p>Сочинительные союзы соединяют равноправные части предложений. После них сохраняется прямой порядок слов, где сказуемое (глагол) остаётся на втором месте.</p>
-<h3><b>ADUSO – магическая аббревиатура</b></h3>
-<p>Запомнить главные сочинительные союзы поможет аббревиатура <b>ADUSO</b>:</p>
-<ul>
-<li><b>A</b> – aber (но, а)</li>
-<li><b>D</b> – denn (так как, потому что)</li>
-<li><b>U</b> – und (и, а)</li>
-<li><b>S</b> – sondern (а, но)</li>
-<li><b>O</b> – oder (или)</li>
-</ul>
-<p><b>Примеры:</b></p>
-<ul>
-<li><b>Es ist dunkel, aber wir machen kein Licht an.</b> – Темно, но мы не включаем свет.</li>
-<li><b>Ich gehe nicht spazieren, denn ich bin krank.</b> – Я не иду гулять, потому что болею.</li>
-<li><b>Die Sonne scheint und die Vögel singen.</b> – Светит солнце, и поют птицы.</li>
-<li><b>Nicht er, sondern sie hat dieses Auto gekauft.</b> – Не он, а она купила эту машину.</li>
-<li><b>Kommst du mit oder willst du mit deinem Vater fahren?</b> – Ты пойдёшь с нами или хочешь поехать с отцом?</li>
-</ul>
-<p><b>Важно:</b> После этих союзов может быть как прямой, так и обратный порядок слов, главное – глагол всегда на втором месте!</p>
-<hr>
-<h2><b>2. Подчинительные союзы (меняют порядок слов)</b></h2>
-<p>Подчинительные союзы вводят придаточные предложения (Nebensatz) и изменяют порядок слов – сказуемое (глагол) перемещается в конец.</p>
-<h3><b>Союз dass (что)</b></h3>
-<p>Союз <b>dass</b> используется для образования сложных предложений с зависимой частью.</p>
-<p><b>Примеры:</b></p>
-<ul>
-<li><b>Ich weiß, dass er heute aus London kommt.</b> – Я знаю, что он сегодня приезжает из Лондона.</li>
-<li><b>Er meint, dass dieser Film sehr interessant ist.</b> – Он считает, что этот фильм очень интересный.</li>
-<li><b>Ich glaube, dass du mehr Wasser trinken solltest.</b> – Я думаю, что тебе следует пить больше воды.</li>
-</ul>
-<p><b>Если в предложении есть вспомогательный или модальный глагол, он тоже перемещается в конец:</b></p>
-<ul>
-<li><b>Sie haben erzählt, dass sie im Juli ihre Oma besucht haben.</b> – Они рассказали, что в июле навестили бабушку.</li>
-</ul>
-<hr>
-<h2><b>3. Союзы причины и следствия</b></h2>
-<h3><b>Союзы причины (warum?)</b></h3>
-<div class="guide-table" tabindex="0" role="region" aria-label="Таблица"><table> <tr> <td> Союз </td> <td> Тип </td> <td> Особенность </td> </tr> <tr> <td> <b>weil</b> </td> <td> подчинительный </td> <td> Глагол в конце придаточной части </td> </tr> <tr> <td> <b>da</b> </td> <td> подчинительный </td> <td> Употребляется в начале предложения, причина очевидна </td> </tr> <tr> <td> <b>denn</b> </td> <td> сочинительный </td> <td> Глагол стоит на 2-м месте </td> </tr> </table></div>
-
-<p><b>Примеры:</b></p>
-<ul>
-<li><b>Ich gehe heute nicht zur Arbeit, weil ich krank bin.</b> – Я сегодня не иду на работу, потому что болею.</li>
-<li><b>Da es kalt ist, mache ich das Fenster zu.</b> – Так как холодно, я закрываю окно.</li>
-<li><b>Ich komme nicht, denn ich habe viel Arbeit.</b> – Я не приду, потому что у меня много работы.</li>
-</ul>
-<p><b>Weil и da требуют перестановки глагола в конец! Denn сохраняет порядок слов.</b></p>
-<hr>
-<h3><b>Союзы следствия (что происходит дальше?)</b></h3>
-<div class="guide-table" tabindex="0" role="region" aria-label="Таблица"><table> <tr> <td> Союз </td> <td> Перевод </td> </tr> <tr> <td> <b>deshalb</b> </td> <td> поэтому </td> </tr> <tr> <td> <b>deswegen</b> </td> <td> поэтому </td> </tr> <tr> <td> <b>darum</b> </td> <td> поэтому </td> </tr> <tr> <td> <b>daher</b> </td> <td> поэтому </td> </tr> <tr> <td> <b>also</b> </td> <td> следовательно </td> </tr> <tr> <td> <b>folglich</b> </td> <td> следовательно </td> </tr> <tr> <td> <b>somit</b> </td> <td> таким образом </td> </tr> <tr> <td> <b>sodass</b> </td> <td> так что (глагол в конце) </td> </tr> </table></div>
-
-<p><b>Примеры:</b></p>
-<ul>
-<li><b>Ich bin krank, deshalb bleibe ich zu Hause.</b> – Я болен, поэтому остаюсь дома.</li>
-<li><b>Es regnet, deswegen nehme ich einen Regenschirm mit.</b> – Идёт дождь, поэтому я беру с собой зонт.</li>
-<li><b>Der Zug hatte Verspätung, infolgedessen kamen wir später an.</b> – Поезд задержался, вследствие этого мы прибыли позже.</li>
-</ul>
-<p><b>После союзов deshalb, deswegen, darum, daher глагол стоит на втором месте!</b></p>
-<hr>
-<h2><b>4. Отличия союзов причины и следствия</b></h2>
-<p>Сравним примеры:</p>
-<ul>
-<li><b>Ich bleibe zu Hause, weil es regnet.</b> – Я остаюсь дома, потому что идёт дождь. (<b>причина</b>)</li>
-<li><b>Es regnet, deshalb bleibe ich zu Hause.</b> – Идёт дождь, поэтому я остаюсь дома. (<b>следствие</b>)</li>
-</ul>
-<p><b>Правило:</b></p>
-<ul>
-<li>Если союз перед причиной → используем <b>weil / da</b>.</li>
-<li>Если союз перед следствием → используем <b>deshalb / darum / deswegen</b>.</li>
-</ul>
-<hr>
-<h2><b>5. Итог</b></h2>
-<p><b>ADUSO – союзы, которые НЕ меняют порядок слов (aber, denn, und, sondern, oder).</b><br> <b>DASS отправляет глагол в конец.</b><br> <b>Weil и da – союзы причины, denn – исключение (не меняет порядок слов).</b><br> <b>Deshalb, deswegen, darum – союзы следствия, после которых глагол стоит на 2-м месте.</b></p>
-<p>Теперь вы уверенно используете союзы в немецком языке!</p>
-<h3>Видео</h3>
-<div class="guide-media"><a href="https://www.youtube.com/watch?v=V1JF9PH-csM" target="_blank" rel="noopener noreferrer">Смотреть видео на YouTube</a></div>
-
-<h3>Упражнение: Соедините предложения с подходящими союзами</h3>
-<p>Выберите правильный союз (<b>ADUSO, dass, weil, da, denn, deshalb, deswegen, darum, trotzdem, damit</b>) и составьте одно предложение.</p>
-<ol>
-<li>Ich bin müde. Ich gehe trotzdem zur Arbeit. (Уступка, вопреки усталости)</li>
-<li>Er hat Hunger. Er kauft ein Sandwich. (Причина)</li>
-<li>Ich weiß. Du hast heute Geburtstag. (Подчинительный союз)</li>
-<li>Sie trinkt Kaffee. Sie liest die Zeitung. (Сочинительный союз)</li>
-<li>Wir bleiben zu Hause. Es regnet draußen. (Следствие)</li>
-<li>Du musst lernen. Du willst die Prüfung bestehen. (Цель)</li>
-<li>Ich kann nicht kommen. Ich habe viel Arbeit. (Причина)</li>
-</ol>
-<hr>
-<h3>Ответы с объяснениями</h3><details><summary>Показать ответы</summary>
-<ol>
-<li><b>Ich bin müde, trotzdem gehe ich zur Arbeit.</b><ul>
-<li><i>Объяснение:</i> Союз <b>trotzdem</b> выражает уступку: действие вопреки первой части. После него обратный порядок слов → сказуемое на втором месте.</li>
-</ul>
-</li>
-<li><b>Er kauft ein Sandwich, weil er Hunger hat.</b><ul>
-<li><i>Объяснение:</i> Подчинительный союз <b>weil</b> объясняет причину → глагол в конце придаточного предложения.</li>
-</ul>
-</li>
-<li><b>Ich weiß, dass du heute Geburtstag hast.</b><ul>
-<li><i>Объяснение:</i> Подчинительный союз <b>dass</b> вводит зависимое предложение → глагол в конце.</li>
-</ul>
-</li>
-<li><b>Sie trinkt Kaffee und liest die Zeitung.</b><ul>
-<li><i>Объяснение:</i> Сочинительный союз <b>und</b> соединяет два равноправных действия → порядок слов не меняется.</li>
-</ul>
-</li>
-<li><b>Es regnet, deshalb bleiben wir zu Hause.</b><ul>
-<li><i>Объяснение:</i> Союз следствия <b>deshalb</b> → после него обратный порядок слов, сказуемое сразу после союза.</li>
-</ul>
-</li>
-<li><b>Du musst lernen, damit du die Prüfung bestehst.</b><ul>
-<li><i>Объяснение:</i> Подчинительный союз <b>damit</b> выражает цель → глагол в конце придаточного предложения.</li>
-</ul>
-</li>
-<li><b>Ich kann nicht kommen, denn ich habe viel Arbeit.</b><ul>
-<li><i>Объяснение:</i> Сочинительный союз <b>denn</b> → причина, порядок слов сохраняется прямой, глагол остаётся на втором месте.</li>
-</ul>
-</li>
-</ol>
-</details>18:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[["$","$L1c",null,{"id":"g-050","guide":{"title":"Союзы: дополнение","kind":"grammar","level":"A2","html":"$1d","materials":[],"meta":"Недели 19–21"},"next":{"title":"Порядок слов в сложных предложениях","href":"/guide/view/g-051"}}],["$L1e","$L1f","$L20"],"$L21"]}],"p":"$@22","v":null,"s":"$10"}}]]
+18:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[["$","$L1c",null,{"id":"g-050","guide":{"title":"Союзы: дополнение","kind":"grammar","level":"A2","url":"https://stellasdeutsch-dev.github.io/stellas-guides/konjunktionen-ergaenzung/lesson/","materials":[],"meta":"Недели 19–21"},"next":{"title":"Порядок слов в сложных предложениях","href":"/guide/view/g-051"}}],[["$","script","script-0",{"src":"/stellas-demo/_next/static/chunks/1yw892uy757xi.js","async":true}],["$","script","script-1",{"src":"/stellas-demo/_next/static/chunks/3umu__pzp3e0y.js","async":true}],["$","script","script-2",{"src":"/stellas-demo/_next/static/chunks/2zx9it8hm3949.js","async":true}]],["$","$L1d",null,{"children":["$","$1e",null,{"name":"Next.MetadataOutlet","children":"$@1f"}]}]]}],"p":"$@20","v":null,"s":"$10"}}]]
 16:[["children",{"s":{"n":"id","t":"d","k":"g-050","s":[]},"h":96,"d":{"r":["$","$1","c",{"children":[null,["$","$L8",null,{"parallelRouterKey":"children","template":["$","$Lb",null,{}]}]]}],"p":"$@17","v":"$13","s":"$10"},"c":"$Q18"}]]
 14:[["children",{"s":"view","h":96,"d":{"r":["$","$1","c",{"children":[null,["$","$L8",null,{"parallelRouterKey":"children","template":["$","$Lb",null,{}]}]]}],"p":"$@15","v":"$13","s":"$10"},"c":"$Q16"}]]
 11:[["children",{"s":"guide","h":96,"d":{"r":["$","$1","c",{"children":[null,["$","$L8",null,{"parallelRouterKey":"children","template":["$","$Lb",null,{}]}]]}],"p":"$@12","v":"$13","s":"$10"},"c":"$Q14"}]]
-0:{"t":{"t":{"s":"","h":80,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/stellas-demo/_next/static/chunks/1-g1bichyt2uf.css","precedence":"next"}],["$","link","1",{"rel":"stylesheet","href":"/stellas-demo/_next/static/chunks/3a2zd01v3jnfb.css","precedence":"next"}],["$","script","script-0",{"src":"/stellas-demo/_next/static/chunks/1g8jaq9wa7wue.js","async":true}],["$","script","script-1",{"src":"/stellas-demo/_next/static/chunks/1zow0k6-uf4c4.js","async":true}],["$","script","script-2",{"src":"/stellas-demo/_next/static/chunks/35r1xkpwdrz8i.js","async":true}],["$","script","script-3",{"src":"/stellas-demo/_next/static/chunks/181tbtpz_qamf.js","async":true}]],["$","html",null,{"lang":"ru","data-brand":"stellas","children":["$","body",null,{"children":[["$","$L6",null,{}],["$","$L7",null,{"children":["$","$L8",null,{"parallelRouterKey":"children","error":"$a","errorStyles":[],"errorScripts":[["$","script","script-0",{"src":"/stellas-demo/_next/static/chunks/3zs1iga1tih_5.js","async":true}]],"template":["$","$Lb",null,{}],"notFound":[["$","div",null,{"className":"relative flex min-h-dvh flex-col items-center justify-center gap-16 px-16 py-24","children":[["$","div",null,{"aria-hidden":true,"className":"fixed inset-0 -z-10 bg-(image:--gradient-app)"}],["$","main",null,{"className":"flex w-full max-w-(--grid-narrow) flex-col gap-16","children":[["$","div",null,{"className":"flex flex-wrap items-center justify-between gap-12","children":[["$","span",null,{"className":"flex items-center gap-12","children":[["$","span",null,{"aria-hidden":true,"className":"flex size-[30px] shrink-0 items-center justify-center rounded-sm bg-accent text-small-strong text-on-accent","children":"S"}],["$","span",null,{"className":"text-body-strong","children":"Stellas"}]]}],null,["$","$Lc",null,{}]]}],["$","section",null,{"className":"flex min-w-0 flex-col gap-12 rounded-lg p-20 md:p-24 bg-surface shadow-[inset_0_0_0_1px_var(--border-card)]","children":[["$","div",null,{"className":"flex flex-col gap-8","children":["$undefined",["$","h1",null,{"className":"text-h1","children":"Такой страницы нет"}],false,["$","p",null,{"className":"card-description text-body text-secondary","children":"Возможно, ссылка устарела."}]]}],["$","$Ld",null,{"href":"/plan","className":"inline-flex h-[46px] items-center justify-center gap-8 rounded-button text-center text-body-strong transition-[color,background-color,scale] active:scale-[0.97] btn-primary bg-accent px-20 text-on-accent hover:bg-accent-hover w-full","children":["$undefined","К плану"]}]]}]]}]]}],[]]}]}],["$","$Le",null,{}]]}]}]]}],"p":"$@f","v":null,"s":"$10"},"c":"$Q11"},"h":{"r":["$","$1","h",{"children":[null,["$","$L24",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1, viewport-fit=cover"}]]}],["$","$L26",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$27",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Союзы: дополнение, A2 · Stellas"}],["$","meta","1",{"name":"description","content":"Союзы: дополнение: разбор темы уровня A2 с примерами и проверкой. Немецкий для русскоязычных."}],["$","meta","2",{"name":"robots","content":"noindex, nofollow"}],["$","link","3",{"rel":"canonical","href":"https://stellasdeutsch-dev.github.io/stellas-demo/guide/view/g-050/"}],["$","link","4",{"rel":"alternate","hrefLang":"ru","href":"https://stellasdeutsch-dev.github.io/stellas-demo/guide/view/g-050/"}],["$","link","5",{"rel":"alternate","hrefLang":"en","href":"https://stellasdeutsch-dev.github.io/stellas-demo/en/guide/view/g-050/"}],["$","meta","6",{"property":"og:title","content":"Союзы: дополнение, A2 · Stellas"}],["$","meta","7",{"property":"og:description","content":"Союзы: дополнение: разбор темы уровня A2 с примерами и проверкой. Немецкий для русскоязычных."}],["$","meta","8",{"property":"og:url","content":"https://stellasdeutsch-dev.github.io/stellas-demo/guide/view/g-050/"}],["$","meta","9",{"property":"og:image","content":"https://stellasdeutsch-dev.github.io/stellas-demo/og.png"}],["$","meta","10",{"property":"og:image:width","content":"1200"}],["$","meta","11",{"property":"og:image:height","content":"630"}],["$","meta","12",{"property":"og:image:alt","content":"Stellas"}],["$","meta","13",{"name":"twitter:card","content":"summary_large_image"}],"$L28","$L29","$L2a","$L2b","$L2c","$L2d","$L2e","$L2f","$L30"]}]}],null]}],null]}],"p":"$@31","v":null,"s":"$10"}},"a":"$@32","u":"$@33","b":"1T8gvJulwlf7CmggQMc0G"}
-34:I[26441,["$2","$3","$4","$5"],"OutletBoundary"]
-36:I[5634,["$2","$3","$4","$5"],"IconMark"]
-1e:["$","script","script-0",{"src":"/stellas-demo/_next/static/chunks/1yw892uy757xi.js","async":true}]
-1f:["$","script","script-1",{"src":"/stellas-demo/_next/static/chunks/3umu__pzp3e0y.js","async":true}]
-20:["$","script","script-2",{"src":"/stellas-demo/_next/static/chunks/2zx9it8hm3949.js","async":true}]
-21:["$","$L34",null,{"children":["$","$27",null,{"name":"Next.MetadataOutlet","children":"$@35"}]}]
-28:["$","meta","14",{"name":"twitter:title","content":"Союзы: дополнение, A2 · Stellas"}]
-29:["$","meta","15",{"name":"twitter:description","content":"Союзы: дополнение: разбор темы уровня A2 с примерами и проверкой. Немецкий для русскоязычных."}]
-2a:["$","meta","16",{"name":"twitter:image","content":"https://stellasdeutsch-dev.github.io/stellas-demo/og.png"}]
-2b:["$","meta","17",{"name":"twitter:image:alt","content":"Stellas"}]
-2c:["$","meta","18",{"name":"twitter:image:width","content":"1200"}]
-2d:["$","meta","19",{"name":"twitter:image:height","content":"630"}]
-2e:["$","link","20",{"rel":"icon","href":"/stellas-demo/icon.svg"}]
-2f:["$","link","21",{"rel":"apple-touch-icon","href":"/stellas-demo/apple-touch-icon.png"}]
-30:["$","$L36","22",{}]
+0:{"t":{"t":{"s":"","h":80,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/stellas-demo/_next/static/chunks/1-g1bichyt2uf.css","precedence":"next"}],["$","link","1",{"rel":"stylesheet","href":"/stellas-demo/_next/static/chunks/3a2zd01v3jnfb.css","precedence":"next"}],["$","script","script-0",{"src":"/stellas-demo/_next/static/chunks/1g8jaq9wa7wue.js","async":true}],["$","script","script-1",{"src":"/stellas-demo/_next/static/chunks/2se7zerereiux.js","async":true}],["$","script","script-2",{"src":"/stellas-demo/_next/static/chunks/35r1xkpwdrz8i.js","async":true}],["$","script","script-3",{"src":"/stellas-demo/_next/static/chunks/181tbtpz_qamf.js","async":true}]],["$","html",null,{"lang":"ru","data-brand":"stellas","children":["$","body",null,{"children":[["$","$L6",null,{}],["$","$L7",null,{"children":["$","$L8",null,{"parallelRouterKey":"children","error":"$a","errorStyles":[],"errorScripts":[["$","script","script-0",{"src":"/stellas-demo/_next/static/chunks/3zs1iga1tih_5.js","async":true}]],"template":["$","$Lb",null,{}],"notFound":[["$","div",null,{"className":"relative flex min-h-dvh flex-col items-center justify-center gap-16 px-16 py-24","children":[["$","div",null,{"aria-hidden":true,"className":"fixed inset-0 -z-10 bg-(image:--gradient-app)"}],["$","main",null,{"className":"flex w-full max-w-(--grid-narrow) flex-col gap-16","children":[["$","div",null,{"className":"flex flex-wrap items-center justify-between gap-12","children":[["$","span",null,{"className":"flex items-center gap-12","children":[["$","span",null,{"aria-hidden":true,"className":"flex size-[30px] shrink-0 items-center justify-center rounded-sm bg-accent text-small-strong text-on-accent","children":"S"}],["$","span",null,{"className":"text-body-strong","children":"Stellas"}]]}],null,["$","$Lc",null,{}]]}],["$","section",null,{"className":"flex min-w-0 flex-col gap-12 rounded-lg p-20 md:p-24 bg-surface shadow-[inset_0_0_0_1px_var(--border-card)]","children":[["$","div",null,{"className":"flex flex-col gap-8","children":["$undefined",["$","h1",null,{"className":"text-h1","children":"Такой страницы нет"}],false,["$","p",null,{"className":"card-description text-body text-secondary","children":"Возможно, ссылка устарела."}]]}],["$","$Ld",null,{"href":"/plan","className":"inline-flex h-[46px] items-center justify-center gap-8 rounded-button text-center text-body-strong transition-[color,background-color,scale] active:scale-[0.97] btn-primary bg-accent px-20 text-on-accent hover:bg-accent-hover w-full","children":["$undefined","К плану"]}]]}]]}]]}],[]]}]}],["$","$Le",null,{}]]}]}]]}],"p":"$@f","v":null,"s":"$10"},"c":"$Q11"},"h":{"r":["$","$1","h",{"children":[null,["$","$L22",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1, viewport-fit=cover"}]]}],["$","$L24",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$1e",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Союзы: дополнение, A2 · Stellas"}],["$","meta","1",{"name":"description","content":"Союзы: дополнение: разбор темы уровня A2 с примерами и проверкой. Немецкий для русскоязычных."}],["$","meta","2",{"name":"robots","content":"noindex, nofollow"}],["$","link","3",{"rel":"canonical","href":"https://stellasdeutsch-dev.github.io/stellas-demo/guide/view/g-050/"}],["$","link","4",{"rel":"alternate","hrefLang":"ru","href":"https://stellasdeutsch-dev.github.io/stellas-demo/guide/view/g-050/"}],["$","link","5",{"rel":"alternate","hrefLang":"en","href":"https://stellasdeutsch-dev.github.io/stellas-demo/en/guide/view/g-050/"}],["$","meta","6",{"property":"og:title","content":"Союзы: дополнение, A2 · Stellas"}],["$","meta","7",{"property":"og:description","content":"Союзы: дополнение: разбор темы уровня A2 с примерами и проверкой. Немецкий для русскоязычных."}],["$","meta","8",{"property":"og:url","content":"https://stellasdeutsch-dev.github.io/stellas-demo/guide/view/g-050/"}],["$","meta","9",{"property":"og:image","content":"https://stellasdeutsch-dev.github.io/stellas-demo/og.png"}],["$","meta","10",{"property":"og:image:width","content":"1200"}],["$","meta","11",{"property":"og:image:height","content":"630"}],["$","meta","12",{"property":"og:image:alt","content":"Stellas"}],["$","meta","13",{"name":"twitter:card","content":"summary_large_image"}],"$L25","$L26","$L27","$L28","$L29","$L2a","$L2b","$L2c","$L2d"]}]}],null]}],null]}],"p":"$@2e","v":null,"s":"$10"}},"a":"$@2f","u":"$@30","b":"eI6X0uCw-kVbgM2whe4e-"}
+31:I[5634,["$2","$3","$4","$5"],"IconMark"]
+1f:null
+25:["$","meta","14",{"name":"twitter:title","content":"Союзы: дополнение, A2 · Stellas"}]
+26:["$","meta","15",{"name":"twitter:description","content":"Союзы: дополнение: разбор темы уровня A2 с примерами и проверкой. Немецкий для русскоязычных."}]
+27:["$","meta","16",{"name":"twitter:image","content":"https://stellasdeutsch-dev.github.io/stellas-demo/og.png"}]
+28:["$","meta","17",{"name":"twitter:image:alt","content":"Stellas"}]
+29:["$","meta","18",{"name":"twitter:image:width","content":"1200"}]
+2a:["$","meta","19",{"name":"twitter:image:height","content":"630"}]
+2b:["$","link","20",{"rel":"icon","href":"/stellas-demo/icon.svg"}]
+2c:["$","link","21",{"rel":"apple-touch-icon","href":"/stellas-demo/apple-touch-icon.png"}]
+2d:["$","$L31","22",{}]
 10:300
-35:null
-33:true
+30:true
 10:C
-32:0
+2f:0
 17:"$undefined"
 15:"$undefined"
 12:"$undefined"
 f:"$undefined"
-31:"$undefined"
-22:"$undefined"
+2e:"$undefined"
+20:"$undefined"

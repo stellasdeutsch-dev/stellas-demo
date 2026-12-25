@@ -1,6 +1,6 @@
 1:"$Sreact.fragment"
 2:"/stellas-demo/en/_next/static/chunks/092e1s40qh5wb.js"
-3:"/stellas-demo/en/_next/static/chunks/0a5j132hnxftz.js"
+3:"/stellas-demo/en/_next/static/chunks/3sfwt79qg3h1c.js"
 4:"/stellas-demo/en/_next/static/chunks/08kl-eja0x77r.js"
 5:"/stellas-demo/en/_next/static/chunks/0nt-bliao0qqa.js"
 6:I[32818,["$2","$3","$4","$5"],"TimeTracker"]
@@ -16,191 +16,43 @@ e:I[45844,["$2","$3","$4","$5"],"SiteSearch"]
 1a:"/stellas-demo/en/_next/static/chunks/3umu__pzp3e0y.js"
 1b:"/stellas-demo/en/_next/static/chunks/2zx9it8hm3949.js"
 1c:I[343,["$2","$3","$4","$5","$19","$1a","$1b"],"GuideView"]
-23:"ViewportBoundary"
+1d:I[26441,["$2","$3","$4","$5"],"OutletBoundary"]
+1e:"$Sreact.suspense"
+21:"ViewportBoundary"
+22:I[26441,["$2","$3","$4","$5"],"$21"]
+23:"MetadataBoundary"
 24:I[26441,["$2","$3","$4","$5"],"$23"]
-25:"MetadataBoundary"
-26:I[26441,["$2","$3","$4","$5"],"$25"]
-27:"$Sreact.suspense"
 :HL["/stellas-demo/en/_next/static/chunks/1-g1bichyt2uf.css","style"]
 :HL["/stellas-demo/en/_next/static/chunks/3a2zd01v3jnfb.css","style"]
 10:X
 13:X
 13:C
-1d:T13ad,<div class="guide-media"><a href="https://stellasdeutsch-dev.github.io/stellas-guides/en/mini-g-165/" target="_blank" rel="noopener noreferrer">Mini guide on this topic</a></div>
-
-<h2>How to turn a long sentence into one smart word</h2>
-<p><b>Nominalisierung</b>: the secret of compact academic writing</p>
-<hr>
-<p>German can turn a whole sentence with a verb into <b>one noun with a “tail”</b>. Official texts, academic papers and C1–C2 exams love it.</p>
-<p>Pros: the text is shorter and sounds more serious.</p>
-<p>Con: it's rare in speech, where it sounds too formal.</p>
-<hr>
-<h2>1. Nominalisierung von <b>Infinitivsätzen</b></h2>
-<p><b>Infinitive + zu</b> → noun.</p>
-<div class="guide-table" tabindex="0" role="region" aria-label="Table"><table>
-<thead>
-<tr>
-<th>Verbalstil</th>
-<th>Nominalstil</th>
-</tr>
-</thead>
-<tbody><tr>
-<td><b>Deutsch zu lernen</b> ist schwer.</td>
-<td><b>Das Lernen der deutschen Sprache</b> ist schwer.</td>
-</tr>
-<tr>
-<td>Er plant, <b>im Ausland zu arbeiten</b>.</td>
-<td>Er plant <b>eine Arbeit im Ausland</b>.</td>
-</tr>
-</tbody></table></div>
-<p>Important: drop the zu. Then either the stem takes <b>-ung</b>, the infinitive in <b>-en</b> becomes a noun itself (das Lernen), or you use a ready-made Nomen.</p>
-<hr>
-<h2>2. Nominalisierung von <b>Hauptsätzen</b></h2>
-<p>The whole sentence turns into an abstract noun.</p>
-<div class="guide-table" tabindex="0" role="region" aria-label="Table"><table>
-<thead>
-<tr>
-<th>Hauptsatz</th>
-<th>Nominalisierung</th>
-</tr>
-</thead>
-<tbody><tr>
-<td><b>Alle Teilnehmer kamen pünktlich.</b></td>
-<td><b>Das pünktliche Erscheinen aller Teilnehmer</b> war überraschend.</td>
-</tr>
-<tr>
-<td><b>Die Schüler halfen einander.</b></td>
-<td><b>Die gegenseitige Hilfe der Schüler</b> war beeindruckend.</td>
-</tr>
-</tbody></table></div>
-<p>The verb becomes a noun: with <b>-ung</b>, as an infinitive or as a related noun (<i>kommen → das Kommen</i>, <i>helfen → die Hilfe</i>).</p>
-<hr>
-<h2>3. Nominalisierung von <b>Nebensätzen</b></h2>
-<p>Works with <b>dass-, weil-, wenn-, obwohl-</b> and others.</p>
-<div class="guide-table" tabindex="0" role="region" aria-label="Table"><table>
-<thead>
-<tr>
-<th>Nebensatz</th>
-<th>Nominalisierung</th>
-</tr>
-</thead>
-<tbody><tr>
-<td><b>Dass er gewonnen hat,</b> freut mich.</td>
-<td><b>Sein Sieg</b> freut mich.</td>
-</tr>
-<tr>
-<td><b>Weil er krank war,</b> blieb er zu Hause.</td>
-<td><b>Seine Krankheit</b> hielt ihn zu Hause.</td>
-</tr>
-<tr>
-<td><b>Obwohl es regnete,</b> gingen wir spazieren.</td>
-<td><b>Trotz des Regens</b> gingen wir spazieren.</td>
-</tr>
-</tbody></table></div>
-<p>Common replacements:</p>
-<ul>
-<li><b>wegen / trotz + Genitiv</b></li>
-<li><b>aufgrund + Genitiv</b></li>
-<li><b>bei + Dativ</b></li>
-</ul>
-<hr>
-<h2>Training table: Verbalstil → Nominalstil</h2>
-<div class="guide-table" tabindex="0" role="region" aria-label="Table"><table>
-<thead>
-<tr>
-<th>Verbalstil</th>
-<th>Nominalstil</th>
-</tr>
-</thead>
-<tbody><tr>
-<td>Ich habe entschieden, im Ausland zu studieren.</td>
-<td><b>Meine Entscheidung zum Studium im Ausland</b></td>
-</tr>
-<tr>
-<td>Wir müssen die Regeln einhalten.</td>
-<td><b>Die Einhaltung der Regeln</b> ist Pflicht.</td>
-</tr>
-<tr>
-<td>Wenn man zu spät kommt, stört das den Unterricht.</td>
-<td><b>Das Zuspätkommen</b> stört den Unterricht.</td>
-</tr>
-<tr>
-<td>Er hat das Auto repariert.</td>
-<td><b>Seine Reparatur des Autos</b> war erfolgreich.</td>
-</tr>
-</tbody></table></div>
-<hr>
-<h2>Formula</h2>
-<pre><code>[Verb/ganzer Satz] → [passendes Nomen + Attribute]
-</code></pre>
-<hr>
-<p><b>In real life</b></p>
-<ul>
-<li>Conversational: <i>Ich will im Ausland arbeiten.</i></li>
-<li>Formal: <i>Mein Wunsch nach einer Arbeit im Ausland.</i></li>
-</ul>
-<h2>Video</h2>
-<div class="guide-media"><a href="https://youtu.be/JR1lm8JgfeE?si=ki9M8DQeUrzhsXs4" target="_blank" rel="noopener noreferrer">Watch the video on YouTube</a></div>
-
-<h2>Exercise: Verbalstil → Nominalstil</h2>
-<p>Turn the sentences into <b>Nominalstil</b>.</p>
-<ol>
-<li>Sie möchte in Deutschland arbeiten.</li>
-<li>Wir haben beschlossen, das Projekt zu starten.</li>
-<li>Weil er krank war, konnte er nicht kommen.</li>
-<li>Alle Teilnehmer bestanden die Prüfung.</li>
-<li>Obwohl es regnete, gingen wir joggen.</li>
-</ol>
-<hr>
-<h3>Answers and explanations</h3><details><summary>Show answers</summary>
-<ol>
-<li><b>Ihr Wunsch nach einer Arbeit in Deutschland</b><p>
-<i>(“möchte” + infinitive → the noun “Wunsch”)</i>
-</p></li>
-<li><b>Unser Beschluss zum Start des Projekts</b><p>
-<i>(the verb “beschließen” → the Nomen “Beschluss”)</i>
-</p></li>
-<li><b>Seine Krankheit verhinderte sein Kommen</b> / <b>Wegen seiner Krankheit konnte er nicht kommen</b><p>
-<i>(reason → “wegen + Genitiv” or a noun)</i>
-</p></li>
-<li><b>Das Bestehen der Prüfung durch alle Teilnehmer</b><p>
-<i>(the verb “bestehen” → the Nomen “das Bestehen”)</i>
-</p></li>
-<li><b>Trotz des Regens gingen wir joggen</b><p>
-<i>(concession → “trotz + Genitiv”)</i>
-</p></li>
-</ol>
-</details>18:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[["$","$L1c",null,{"id":"g-165","guide":{"title":"Turning infinitives and clauses into nouns","kind":"grammar","level":"C1","meta":"Weeks 67–70","html":"$1d","materials":[]},"next":{"title":"Doppelte Verneinung: double negation","href":"/guide/view/g-166"}}],["$L1e","$L1f","$L20"],"$L21"]}],"p":"$@22","v":null,"s":"$10"}}]]
+18:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[["$","$L1c",null,{"id":"g-165","guide":{"title":"Turning infinitives and clauses into nouns","kind":"grammar","level":"C1","meta":"Weeks 67–70","url":"https://stellasdeutsch-dev.github.io/stellas-guides/en/substantivierung-saetze/lesson/","materials":[]},"next":{"title":"Doppelte Verneinung: double negation","href":"/guide/view/g-166"}}],[["$","script","script-0",{"src":"/stellas-demo/en/_next/static/chunks/1yw892uy757xi.js","async":true}],["$","script","script-1",{"src":"/stellas-demo/en/_next/static/chunks/3umu__pzp3e0y.js","async":true}],["$","script","script-2",{"src":"/stellas-demo/en/_next/static/chunks/2zx9it8hm3949.js","async":true}]],["$","$L1d",null,{"children":["$","$1e",null,{"name":"Next.MetadataOutlet","children":"$@1f"}]}]]}],"p":"$@20","v":null,"s":"$10"}}]]
 16:[["children",{"s":{"n":"id","t":"d","k":"g-165","s":[]},"h":96,"d":{"r":["$","$1","c",{"children":[null,["$","$L8",null,{"parallelRouterKey":"children","template":["$","$Lb",null,{}]}]]}],"p":"$@17","v":"$13","s":"$10"},"c":"$Q18"}]]
 14:[["children",{"s":"view","h":96,"d":{"r":["$","$1","c",{"children":[null,["$","$L8",null,{"parallelRouterKey":"children","template":["$","$Lb",null,{}]}]]}],"p":"$@15","v":"$13","s":"$10"},"c":"$Q16"}]]
 11:[["children",{"s":"guide","h":96,"d":{"r":["$","$1","c",{"children":[null,["$","$L8",null,{"parallelRouterKey":"children","template":["$","$Lb",null,{}]}]]}],"p":"$@12","v":"$13","s":"$10"},"c":"$Q14"}]]
-0:{"t":{"t":{"s":"","h":80,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/stellas-demo/en/_next/static/chunks/1-g1bichyt2uf.css","precedence":"next"}],["$","link","1",{"rel":"stylesheet","href":"/stellas-demo/en/_next/static/chunks/3a2zd01v3jnfb.css","precedence":"next"}],["$","script","script-0",{"src":"/stellas-demo/en/_next/static/chunks/092e1s40qh5wb.js","async":true}],["$","script","script-1",{"src":"/stellas-demo/en/_next/static/chunks/0a5j132hnxftz.js","async":true}],["$","script","script-2",{"src":"/stellas-demo/en/_next/static/chunks/08kl-eja0x77r.js","async":true}],["$","script","script-3",{"src":"/stellas-demo/en/_next/static/chunks/0nt-bliao0qqa.js","async":true}]],["$","html",null,{"lang":"en","data-brand":"stellas","children":["$","body",null,{"children":[["$","$L6",null,{}],["$","$L7",null,{"children":["$","$L8",null,{"parallelRouterKey":"children","error":"$a","errorStyles":[],"errorScripts":[["$","script","script-0",{"src":"/stellas-demo/en/_next/static/chunks/3zs1iga1tih_5.js","async":true}]],"template":["$","$Lb",null,{}],"notFound":[["$","div",null,{"className":"relative flex min-h-dvh flex-col items-center justify-center gap-16 px-16 py-24","children":[["$","div",null,{"aria-hidden":true,"className":"fixed inset-0 -z-10 bg-(image:--gradient-app)"}],["$","main",null,{"className":"flex w-full max-w-(--grid-narrow) flex-col gap-16","children":[["$","div",null,{"className":"flex flex-wrap items-center justify-between gap-12","children":[["$","span",null,{"className":"flex items-center gap-12","children":[["$","span",null,{"aria-hidden":true,"className":"flex size-[30px] shrink-0 items-center justify-center rounded-sm bg-accent text-small-strong text-on-accent","children":"S"}],["$","span",null,{"className":"text-body-strong","children":"Stellas"}]]}],null,["$","$Lc",null,{}]]}],["$","section",null,{"className":"flex min-w-0 flex-col gap-12 rounded-lg p-20 md:p-24 bg-surface shadow-[inset_0_0_0_1px_var(--border-card)]","children":[["$","div",null,{"className":"flex flex-col gap-8","children":["$undefined",["$","h1",null,{"className":"text-h1","children":"This page doesn't exist"}],false,["$","p",null,{"className":"card-description text-body text-secondary","children":"The link may be out of date."}]]}],["$","$Ld",null,{"href":"/plan","className":"inline-flex h-[46px] items-center justify-center gap-8 rounded-button text-center text-body-strong transition-[color,background-color,scale] active:scale-[0.97] btn-primary bg-accent px-20 text-on-accent hover:bg-accent-hover w-full","children":["$undefined","Go to plan"]}]]}]]}]]}],[]]}]}],["$","$Le",null,{}]]}]}]]}],"p":"$@f","v":null,"s":"$10"},"c":"$Q11"},"h":{"r":["$","$1","h",{"children":[null,["$","$L24",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1, viewport-fit=cover"}]]}],["$","$L26",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$27",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Turning infinitives and clauses into nouns, C1 · Stellas"}],["$","meta","1",{"name":"description","content":"Turning infinitives and clauses into nouns: a level C1 topic explained with examples and a quiz. German for English speakers."}],["$","meta","2",{"name":"robots","content":"noindex, nofollow"}],["$","link","3",{"rel":"canonical","href":"https://stellasdeutsch-dev.github.io/stellas-demo/en/guide/view/g-165/"}],["$","link","4",{"rel":"alternate","hrefLang":"ru","href":"https://stellasdeutsch-dev.github.io/stellas-demo/guide/view/g-165/"}],["$","link","5",{"rel":"alternate","hrefLang":"en","href":"https://stellasdeutsch-dev.github.io/stellas-demo/en/guide/view/g-165/"}],["$","meta","6",{"property":"og:title","content":"Turning infinitives and clauses into nouns, C1 · Stellas"}],["$","meta","7",{"property":"og:description","content":"Turning infinitives and clauses into nouns: a level C1 topic explained with examples and a quiz. German for English speakers."}],["$","meta","8",{"property":"og:url","content":"https://stellasdeutsch-dev.github.io/stellas-demo/en/guide/view/g-165/"}],["$","meta","9",{"property":"og:image","content":"https://stellasdeutsch-dev.github.io/stellas-demo/en/og.png"}],["$","meta","10",{"property":"og:image:width","content":"1200"}],"$L28","$L29","$L2a","$L2b","$L2c","$L2d","$L2e","$L2f","$L30","$L31","$L32","$L33"]}]}],null]}],null]}],"p":"$@34","v":null,"s":"$10"}},"a":"$@35","u":"$@36","b":"BpLQjCtbOebeIVed-9zNu"}
-37:I[26441,["$2","$3","$4","$5"],"OutletBoundary"]
-39:I[5634,["$2","$3","$4","$5"],"IconMark"]
-1e:["$","script","script-0",{"src":"/stellas-demo/en/_next/static/chunks/1yw892uy757xi.js","async":true}]
-1f:["$","script","script-1",{"src":"/stellas-demo/en/_next/static/chunks/3umu__pzp3e0y.js","async":true}]
-20:["$","script","script-2",{"src":"/stellas-demo/en/_next/static/chunks/2zx9it8hm3949.js","async":true}]
-21:["$","$L37",null,{"children":["$","$27",null,{"name":"Next.MetadataOutlet","children":"$@38"}]}]
-28:["$","meta","11",{"property":"og:image:height","content":"630"}]
-29:["$","meta","12",{"property":"og:image:alt","content":"Stellas"}]
-2a:["$","meta","13",{"name":"twitter:card","content":"summary_large_image"}]
-2b:["$","meta","14",{"name":"twitter:title","content":"Turning infinitives and clauses into nouns, C1 · Stellas"}]
-2c:["$","meta","15",{"name":"twitter:description","content":"Turning infinitives and clauses into nouns: a level C1 topic explained with examples and a quiz. German for English speakers."}]
-2d:["$","meta","16",{"name":"twitter:image","content":"https://stellasdeutsch-dev.github.io/stellas-demo/en/og.png"}]
-2e:["$","meta","17",{"name":"twitter:image:alt","content":"Stellas"}]
-2f:["$","meta","18",{"name":"twitter:image:width","content":"1200"}]
-30:["$","meta","19",{"name":"twitter:image:height","content":"630"}]
-31:["$","link","20",{"rel":"icon","href":"/stellas-demo/en/icon.svg"}]
-32:["$","link","21",{"rel":"apple-touch-icon","href":"/stellas-demo/en/apple-touch-icon.png"}]
-33:["$","$L39","22",{}]
+0:{"t":{"t":{"s":"","h":80,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/stellas-demo/en/_next/static/chunks/1-g1bichyt2uf.css","precedence":"next"}],["$","link","1",{"rel":"stylesheet","href":"/stellas-demo/en/_next/static/chunks/3a2zd01v3jnfb.css","precedence":"next"}],["$","script","script-0",{"src":"/stellas-demo/en/_next/static/chunks/092e1s40qh5wb.js","async":true}],["$","script","script-1",{"src":"/stellas-demo/en/_next/static/chunks/3sfwt79qg3h1c.js","async":true}],["$","script","script-2",{"src":"/stellas-demo/en/_next/static/chunks/08kl-eja0x77r.js","async":true}],["$","script","script-3",{"src":"/stellas-demo/en/_next/static/chunks/0nt-bliao0qqa.js","async":true}]],["$","html",null,{"lang":"en","data-brand":"stellas","children":["$","body",null,{"children":[["$","$L6",null,{}],["$","$L7",null,{"children":["$","$L8",null,{"parallelRouterKey":"children","error":"$a","errorStyles":[],"errorScripts":[["$","script","script-0",{"src":"/stellas-demo/en/_next/static/chunks/3zs1iga1tih_5.js","async":true}]],"template":["$","$Lb",null,{}],"notFound":[["$","div",null,{"className":"relative flex min-h-dvh flex-col items-center justify-center gap-16 px-16 py-24","children":[["$","div",null,{"aria-hidden":true,"className":"fixed inset-0 -z-10 bg-(image:--gradient-app)"}],["$","main",null,{"className":"flex w-full max-w-(--grid-narrow) flex-col gap-16","children":[["$","div",null,{"className":"flex flex-wrap items-center justify-between gap-12","children":[["$","span",null,{"className":"flex items-center gap-12","children":[["$","span",null,{"aria-hidden":true,"className":"flex size-[30px] shrink-0 items-center justify-center rounded-sm bg-accent text-small-strong text-on-accent","children":"S"}],["$","span",null,{"className":"text-body-strong","children":"Stellas"}]]}],null,["$","$Lc",null,{}]]}],["$","section",null,{"className":"flex min-w-0 flex-col gap-12 rounded-lg p-20 md:p-24 bg-surface shadow-[inset_0_0_0_1px_var(--border-card)]","children":[["$","div",null,{"className":"flex flex-col gap-8","children":["$undefined",["$","h1",null,{"className":"text-h1","children":"This page doesn't exist"}],false,["$","p",null,{"className":"card-description text-body text-secondary","children":"The link may be out of date."}]]}],["$","$Ld",null,{"href":"/plan","className":"inline-flex h-[46px] items-center justify-center gap-8 rounded-button text-center text-body-strong transition-[color,background-color,scale] active:scale-[0.97] btn-primary bg-accent px-20 text-on-accent hover:bg-accent-hover w-full","children":["$undefined","Go to plan"]}]]}]]}]]}],[]]}]}],["$","$Le",null,{}]]}]}]]}],"p":"$@f","v":null,"s":"$10"},"c":"$Q11"},"h":{"r":["$","$1","h",{"children":[null,["$","$L22",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1, viewport-fit=cover"}]]}],["$","$L24",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$1e",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Turning infinitives and clauses into nouns, C1 · Stellas"}],["$","meta","1",{"name":"description","content":"Turning infinitives and clauses into nouns: a level C1 topic explained with examples and a quiz. German for English speakers."}],["$","meta","2",{"name":"robots","content":"noindex, nofollow"}],["$","link","3",{"rel":"canonical","href":"https://stellasdeutsch-dev.github.io/stellas-demo/en/guide/view/g-165/"}],["$","link","4",{"rel":"alternate","hrefLang":"ru","href":"https://stellasdeutsch-dev.github.io/stellas-demo/guide/view/g-165/"}],["$","link","5",{"rel":"alternate","hrefLang":"en","href":"https://stellasdeutsch-dev.github.io/stellas-demo/en/guide/view/g-165/"}],["$","meta","6",{"property":"og:title","content":"Turning infinitives and clauses into nouns, C1 · Stellas"}],["$","meta","7",{"property":"og:description","content":"Turning infinitives and clauses into nouns: a level C1 topic explained with examples and a quiz. German for English speakers."}],["$","meta","8",{"property":"og:url","content":"https://stellasdeutsch-dev.github.io/stellas-demo/en/guide/view/g-165/"}],["$","meta","9",{"property":"og:image","content":"https://stellasdeutsch-dev.github.io/stellas-demo/en/og.png"}],["$","meta","10",{"property":"og:image:width","content":"1200"}],"$L25","$L26","$L27","$L28","$L29","$L2a","$L2b","$L2c","$L2d","$L2e","$L2f","$L30"]}]}],null]}],null]}],"p":"$@31","v":null,"s":"$10"}},"a":"$@32","u":"$@33","b":"W24iJF1ZH2AUrvG9WU5dg"}
+34:I[5634,["$2","$3","$4","$5"],"IconMark"]
+1f:null
+25:["$","meta","11",{"property":"og:image:height","content":"630"}]
+26:["$","meta","12",{"property":"og:image:alt","content":"Stellas"}]
+27:["$","meta","13",{"name":"twitter:card","content":"summary_large_image"}]
+28:["$","meta","14",{"name":"twitter:title","content":"Turning infinitives and clauses into nouns, C1 · Stellas"}]
+29:["$","meta","15",{"name":"twitter:description","content":"Turning infinitives and clauses into nouns: a level C1 topic explained with examples and a quiz. German for English speakers."}]
+2a:["$","meta","16",{"name":"twitter:image","content":"https://stellasdeutsch-dev.github.io/stellas-demo/en/og.png"}]
+2b:["$","meta","17",{"name":"twitter:image:alt","content":"Stellas"}]
+2c:["$","meta","18",{"name":"twitter:image:width","content":"1200"}]
+2d:["$","meta","19",{"name":"twitter:image:height","content":"630"}]
+2e:["$","link","20",{"rel":"icon","href":"/stellas-demo/en/icon.svg"}]
+2f:["$","link","21",{"rel":"apple-touch-icon","href":"/stellas-demo/en/apple-touch-icon.png"}]
+30:["$","$L34","22",{}]
 10:300
-38:null
-36:true
+33:true
 10:C
-35:0
+32:0
 17:"$undefined"
 15:"$undefined"
 12:"$undefined"
 f:"$undefined"
-34:"$undefined"
-22:"$undefined"
+31:"$undefined"
+20:"$undefined"

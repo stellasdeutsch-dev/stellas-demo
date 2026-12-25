@@ -1,6 +1,6 @@
 1:"$Sreact.fragment"
 2:"/stellas-demo/en/_next/static/chunks/092e1s40qh5wb.js"
-3:"/stellas-demo/en/_next/static/chunks/0a5j132hnxftz.js"
+3:"/stellas-demo/en/_next/static/chunks/3sfwt79qg3h1c.js"
 4:"/stellas-demo/en/_next/static/chunks/08kl-eja0x77r.js"
 5:"/stellas-demo/en/_next/static/chunks/0nt-bliao0qqa.js"
 6:I[32818,["$2","$3","$4","$5"],"TimeTracker"]
@@ -28,126 +28,14 @@ e:I[45844,["$2","$3","$4","$5"],"SiteSearch"]
 12:[["children",{"s":{"n":"id","t":"d","k":"g-014","s":[]},"h":512,"d":{"r":["$","$1","c",{"children":[null,["$","$L8",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$Lb",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":"$10"},"c":"$Q13"}]]
 11:[["children",{"s":"view","h":512,"d":{"r":["$","$1","c",{"children":[null,["$","$L8",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$Lb",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":"$10"},"c":"$Q12"}]]
 f:[["children",{"s":"guide","h":512,"d":{"r":["$","$1","c",{"children":[null,["$","$L8",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$Lb",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":"$10"},"c":"$Q11"}]]
-0:{"P":null,"c":["","guide","view","g-014",""],"q":"","i":false,"t":{"t":{"s":"","h":528,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/stellas-demo/en/_next/static/chunks/1-g1bichyt2uf.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","link","1",{"rel":"stylesheet","href":"/stellas-demo/en/_next/static/chunks/3a2zd01v3jnfb.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","script","script-0",{"src":"/stellas-demo/en/_next/static/chunks/092e1s40qh5wb.js","async":true,"nonce":"$undefined"}],["$","script","script-1",{"src":"/stellas-demo/en/_next/static/chunks/0a5j132hnxftz.js","async":true,"nonce":"$undefined"}],["$","script","script-2",{"src":"/stellas-demo/en/_next/static/chunks/08kl-eja0x77r.js","async":true,"nonce":"$undefined"}],["$","script","script-3",{"src":"/stellas-demo/en/_next/static/chunks/0nt-bliao0qqa.js","async":true,"nonce":"$undefined"}]],["$","html",null,{"lang":"en","data-brand":"stellas","children":["$","body",null,{"children":[["$","$L6",null,{}],["$","$L7",null,{"children":["$","$L8",null,{"parallelRouterKey":"children","error":"$a","errorStyles":[],"errorScripts":[["$","script","script-0",{"src":"/stellas-demo/en/_next/static/chunks/3zs1iga1tih_5.js","async":true,"nonce":"$undefined"}]],"template":["$","$Lb",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[["$","div",null,{"className":"relative flex min-h-dvh flex-col items-center justify-center gap-16 px-16 py-24","children":[["$","div",null,{"aria-hidden":true,"className":"fixed inset-0 -z-10 bg-(image:--gradient-app)"}],["$","main",null,{"className":"flex w-full max-w-(--grid-narrow) flex-col gap-16","children":[["$","div",null,{"className":"flex flex-wrap items-center justify-between gap-12","children":[["$","span",null,{"className":"flex items-center gap-12","children":[["$","span",null,{"aria-hidden":true,"className":"flex size-[30px] shrink-0 items-center justify-center rounded-sm bg-accent text-small-strong text-on-accent","children":"S"}],["$","span",null,{"className":"text-body-strong","children":"Stellas"}]]}],null,["$","$Lc",null,{}]]}],["$","section",null,{"className":"flex min-w-0 flex-col gap-12 rounded-lg p-20 md:p-24 bg-surface shadow-[inset_0_0_0_1px_var(--border-card)]","children":[["$","div",null,{"className":"flex flex-col gap-8","children":["$undefined",["$","h1",null,{"className":"text-h1","children":"This page doesn't exist"}],false,["$","p",null,{"className":"card-description text-body text-secondary","children":"The link may be out of date."}]]}],["$","$Ld",null,{"href":"/plan","className":"inline-flex h-[46px] items-center justify-center gap-8 rounded-button text-center text-body-strong transition-[color,background-color,scale] active:scale-[0.97] btn-primary bg-accent px-20 text-on-accent hover:bg-accent-hover w-full","children":["$undefined","Go to plan"]}]]}]]}]]}],[]],"forbidden":"$undefined","unauthorized":"$undefined"}]}],["$","$Le",null,{}]]}]}]]}],"p":false,"v":null},"c":"$Qf"},"h":{"r":["$","$1","h",{"children":[null,["$","$L19",null,{"children":"$L1a"}],["$","$L1c",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$16",null,{"name":"Next.Metadata","children":"$L1d"}]}],null]}],null]}],"p":false,"v":null}},"m":"$undefined","G":["$1f",[["$","link","0",{"rel":"stylesheet","href":"/stellas-demo/en/_next/static/chunks/1-g1bichyt2uf.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","link","1",{"rel":"stylesheet","href":"/stellas-demo/en/_next/static/chunks/3a2zd01v3jnfb.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]]],"S":true,"r":"$undefined","s":"$undefined","a":"$undefined","l":"$undefined","p":"$undefined","d":"$undefined","b":"BpLQjCtbOebeIVed-9zNu"}
+0:{"P":null,"c":["","guide","view","g-014",""],"q":"","i":false,"t":{"t":{"s":"","h":528,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/stellas-demo/en/_next/static/chunks/1-g1bichyt2uf.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","link","1",{"rel":"stylesheet","href":"/stellas-demo/en/_next/static/chunks/3a2zd01v3jnfb.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","script","script-0",{"src":"/stellas-demo/en/_next/static/chunks/092e1s40qh5wb.js","async":true,"nonce":"$undefined"}],["$","script","script-1",{"src":"/stellas-demo/en/_next/static/chunks/3sfwt79qg3h1c.js","async":true,"nonce":"$undefined"}],["$","script","script-2",{"src":"/stellas-demo/en/_next/static/chunks/08kl-eja0x77r.js","async":true,"nonce":"$undefined"}],["$","script","script-3",{"src":"/stellas-demo/en/_next/static/chunks/0nt-bliao0qqa.js","async":true,"nonce":"$undefined"}]],["$","html",null,{"lang":"en","data-brand":"stellas","children":["$","body",null,{"children":[["$","$L6",null,{}],["$","$L7",null,{"children":["$","$L8",null,{"parallelRouterKey":"children","error":"$a","errorStyles":[],"errorScripts":[["$","script","script-0",{"src":"/stellas-demo/en/_next/static/chunks/3zs1iga1tih_5.js","async":true,"nonce":"$undefined"}]],"template":["$","$Lb",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[["$","div",null,{"className":"relative flex min-h-dvh flex-col items-center justify-center gap-16 px-16 py-24","children":[["$","div",null,{"aria-hidden":true,"className":"fixed inset-0 -z-10 bg-(image:--gradient-app)"}],["$","main",null,{"className":"flex w-full max-w-(--grid-narrow) flex-col gap-16","children":[["$","div",null,{"className":"flex flex-wrap items-center justify-between gap-12","children":[["$","span",null,{"className":"flex items-center gap-12","children":[["$","span",null,{"aria-hidden":true,"className":"flex size-[30px] shrink-0 items-center justify-center rounded-sm bg-accent text-small-strong text-on-accent","children":"S"}],["$","span",null,{"className":"text-body-strong","children":"Stellas"}]]}],null,["$","$Lc",null,{}]]}],["$","section",null,{"className":"flex min-w-0 flex-col gap-12 rounded-lg p-20 md:p-24 bg-surface shadow-[inset_0_0_0_1px_var(--border-card)]","children":[["$","div",null,{"className":"flex flex-col gap-8","children":["$undefined",["$","h1",null,{"className":"text-h1","children":"This page doesn't exist"}],false,["$","p",null,{"className":"card-description text-body text-secondary","children":"The link may be out of date."}]]}],["$","$Ld",null,{"href":"/plan","className":"inline-flex h-[46px] items-center justify-center gap-8 rounded-button text-center text-body-strong transition-[color,background-color,scale] active:scale-[0.97] btn-primary bg-accent px-20 text-on-accent hover:bg-accent-hover w-full","children":["$undefined","Go to plan"]}]]}]]}]]}],[]],"forbidden":"$undefined","unauthorized":"$undefined"}]}],["$","$Le",null,{}]]}]}]]}],"p":false,"v":null},"c":"$Qf"},"h":{"r":["$","$1","h",{"children":[null,["$","$L19",null,{"children":"$L1a"}],["$","$L1c",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$16",null,{"name":"Next.Metadata","children":"$L1d"}]}],null]}],null]}],"p":false,"v":null}},"m":"$undefined","G":["$1f",[["$","link","0",{"rel":"stylesheet","href":"/stellas-demo/en/_next/static/chunks/1-g1bichyt2uf.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","link","1",{"rel":"stylesheet","href":"/stellas-demo/en/_next/static/chunks/3a2zd01v3jnfb.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]]],"S":true,"r":"$undefined","s":"$undefined","a":"$undefined","l":"$undefined","p":"$undefined","d":"$undefined","b":"W24iJF1ZH2AUrvG9WU5dg"}
 20:"/stellas-demo/en/_next/static/chunks/1yw892uy757xi.js"
 21:"/stellas-demo/en/_next/static/chunks/3umu__pzp3e0y.js"
 22:"/stellas-demo/en/_next/static/chunks/2zx9it8hm3949.js"
 23:I[343,["$2","$3","$4","$5","$20","$21","$22"],"GuideView"]
 10:C
-24:T18c2,<div class="guide-media"><a href="https://stellasdeutsch-dev.github.io/stellas-guides/en/mini-g-014/" target="_blank" rel="noopener noreferrer">Mini guide on this topic</a></div>
-
-<p>The negative article <i>kein</i> (masculine and neuter) and <i>keine</i> (feminine and plural) is used to negate nouns. It declines by case just like the indefinite article (<i>ein/eine</i>), only with “not” built in.</p>
-<hr>
-<h2><b>When do you use the negative article?</b></h2>
-<ul>
-<li><i>Kein/keine</i> goes before a noun to show that something isn't there:<ul>
-<li><i>Ich habe kein Geld.</i> I have no money.</li>
-<li><i>Das ist keine Blume.</i> That's not a flower.</li>
-<li><i>Er hat keine Freunde.</i> He has no friends.</li>
-</ul>
-</li>
-<li>Compare that with <i>nicht</i> (not):<ul>
-<li><i>Ich habe kein Auto.</i> I don't have a car. (There's no object.)</li>
-<li><i>Ich fahre nicht Auto.</i> I don't drive. (The action is negated.)</li>
-</ul>
-</li>
-</ul>
-<hr>
-<h3><b>Declension of the negative article</b></h3>
-<h3>Table 1: <i>Nominativ</i> (nominative case)</h3>
-<div class="guide-table" tabindex="0" role="region" aria-label="Table"><table> <tr> <td> <b>Kasus</b> </td> <td> <b>Maskulinum (m)</b> </td> <td> <b>Femininum (f)</b> </td> <td> <b>Neutrum (n)</b> </td> <td> <b>Plural (pl)</b> </td> </tr> <tr> <td> <b>Wer? Was?</b> </td> <td> kein Hund </td> <td> keine Tasche </td> <td> kein Kind </td> <td> keine Kinder </td> </tr> <tr> <td> Examples </td> <td> kein Freund </td> <td> keine Freundin </td> <td> kein Lied </td> <td> keine Lieder </td> </tr> </table></div>
-
-<h3>Table 2: <i>Akkusativ</i> (accusative case)</h3>
-<div class="guide-table" tabindex="0" role="region" aria-label="Table"><table> <tr> <td> <b>Kasus</b> </td> <td> <b>Maskulinum (m)</b> </td> <td> <b>Femininum (f)</b> </td> <td> <b>Neutrum (n)</b> </td> <td> <b>Plural (pl)</b> </td> </tr> <tr> <td> <b>Wen? Was?</b> </td> <td> keinen Hund </td> <td> keine Tasche </td> <td> kein Kind </td> <td> keine Kinder </td> </tr> <tr> <td> Examples </td> <td> keinen Garten </td> <td> keine Klasse </td> <td> kein Zimmer </td> <td> keine Zimmer </td> </tr> </table></div>
-
-<h3>The other cases (Dativ and Genitiv)</h3>
-<p>Here <i>kein/keine</i> also declines on the model of the indefinite article <i>ein/eine</i>.</p>
-<h3>Table 3: <i>Dativ</i> (dative case)</h3>
-<div class="guide-table" tabindex="0" role="region" aria-label="Table"><table> <tr> <td> <b>Kasus</b> </td> <td> <b>Maskulinum (m)</b> </td> <td> <b>Femininum (f)</b> </td> <td> <b>Neutrum (n)</b> </td> <td> <b>Plural (pl)</b> </td> </tr> <tr> <td> <b>Wem?</b> </td> <td> keinem Hund </td> <td> keiner Tasche </td> <td> keinem Kind </td> <td> keinen Kindern </td> </tr> <tr> <td> Examples </td> <td> keinem Freund </td> <td> keiner Lehrerin </td> <td> keinem Lied </td> <td> keinen Schülern </td> </tr> </table></div>
-
-<h3>Table 4: <i>Genitiv</i> (genitive case)</h3>
-<div class="guide-table" tabindex="0" role="region" aria-label="Table"><table> <tr> <td> <b>Kasus</b> </td> <td> <b>Maskulinum (m)</b> </td> <td> <b>Femininum (f)</b> </td> <td> <b>Neutrum (n)</b> </td> <td> <b>Plural (pl)</b> </td> </tr> <tr> <td> <b>Wessen?</b> </td> <td> keines Hundes </td> <td> keiner Tasche </td> <td> keines Kindes </td> <td> keiner Kinder </td> </tr> <tr> <td> Examples </td> <td> keines Freundes </td> <td> keiner Stadt </td> <td> keines Hauses </td> <td> keiner Lehrer </td> </tr> </table></div>
-
-<hr>
-<h3><b>Examples of the negative article</b></h3>
-<ol>
-<li><b>Nominative case (Nominativ):</b><ul>
-<li><i>Das ist kein Hund.</i> That's not a dog.</li>
-<li><i>Hier gibt es keine Blumen.</i> There are no flowers here. (Strictly speaking, es gibt takes Akkusativ. The form just looks the same.)</li>
-</ul>
-</li>
-<li><b>Accusative case (Akkusativ):</b><ul>
-<li><i>Ich sehe keinen Hund.</i> I don't see a dog.</li>
-<li><i>Wir brauchen keine Hilfe.</i> We don't need any help.</li>
-</ul>
-</li>
-<li><b>Dative case (Dativ):</b><ul>
-<li><i>Ich helfe keinem Freund.</i> I'm not helping any friend.</li>
-<li><i>Wir sprechen mit keiner Lehrerin.</i> We're not talking to any teacher.</li>
-</ul>
-</li>
-<li><b>Genitive case (Genitiv):</b><ul>
-<li><i>Das ist der Fehler keines Schülers.</i> This is no student's mistake.</li>
-<li><i>Er ist Mitglied keiner Partei.</i> He isn't a member of any party.</li>
-</ul>
-</li>
-</ol>
-<hr>
-<h3><b>When is </b><i><b>kein</b></i><b> not used?</b></h3>
-<p>The negative article <i>kein</i> is not used:</p>
-<ol>
-<li>When you correct one thing with another, “not this but that”:<ul>
-<li><i>Ich trinke nicht Kaffee, sondern Tee.</i> I drink tea, not coffee.</li>
-</ul>
-</li>
-</ol>
-<ul>
-<li><i>Ich trinke keinen Kaffee.</i> Nothing to correct? Then it's kein: I don't drink coffee.</li>
-</ul>
-<ol>
-<li>With verbs that have no noun:<ul>
-<li><i>Ich mache das nicht.</i> I'm not doing that.</li>
-</ul>
-</li>
-</ol>
-<ul>
-<li><i>Ich mache das nicht.</i> I'm not doing that.</li>
-</ul>
-<hr>
-<h3><b>Useful tips</b></h3>
-<ul>
-<li>Practice declining <i>kein/keine</i> together with nouns, and repeat the examples out loud.</li>
-<li>Remember that <i>kein/keine</i> negates a thing, while <i>nicht</i> negates an action.</li>
-<li>Learn to tell the cases apart through specific examples.</li>
-</ul>
-<p>Now you're ready to use <i>kein</i> with confidence!</p>
-<h2>Video</h2>
-<div class="guide-media"><a href="https://www.youtube.com/watch?v=NcswV-xuyMc" target="_blank" rel="noopener noreferrer">Watch the video on YouTube</a></div>
-
-<h2>Exercise</h2>
-<div class="guide-media"><a href="https://ifu-institut.at/en/online-lernen/grammatik/grammatikbungen-zu-dem-thema-13-a1" target="_blank" rel="noopener noreferrer">ifu-institut.at</a></div>
-
-<h3>Exercise: fill in the right negative article</h3>
-<ol>
-<li>Ich habe ___ Hund.</li>
-<li>Sie kauft ___ Blumen.</li>
-<li>Wir sehen ___ Auto.</li>
-<li>Ich helfe ___ Freund.</li>
-<li>Das ist der Fehler ___ Schülers.</li>
-<li>Er spricht mit ___ Lehrerin.</li>
-</ol>
-<hr>
-<h3>Answers and explanations</h3><details><summary>Show answers</summary>
-<ol>
-<li><b>keinen Hund</b>: masculine, Akkusativ.</li>
-<li><b>keine Blumen</b>: plural, Akkusativ.</li>
-<li><b>kein Auto</b>: neuter, Akkusativ.</li>
-<li><b>keinem Freund</b>: masculine, Dativ.</li>
-<li><b>keines Schülers</b>: masculine, Genitiv.</li>
-<li><b>keiner Lehrerin</b>: feminine, Dativ.</li>
-</ol>
-</details>14:["$","$L23",null,{"id":"g-014","guide":{"title":"The negative article kein","kind":"grammar","level":"A1","meta":"Weeks 3–4","html":"$24","materials":[]},"next":{"title":"Negation: nicht or kein","href":"/guide/view/g-015"}}]
+14:["$","$L23",null,{"id":"g-014","guide":{"title":"The negative article kein","kind":"grammar","level":"A1","meta":"Weeks 3–4","url":"https://stellasdeutsch-dev.github.io/stellas-guides/en/kein/lesson/","materials":[]},"next":{"title":"Negation: nicht or kein","href":"/guide/view/g-015"}}]
 1a:[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1, viewport-fit=cover"}]]
-25:I[5634,["$2","$3","$4","$5"],"IconMark"]
+24:I[5634,["$2","$3","$4","$5"],"IconMark"]
 17:null
-1d:[["$","title","0",{"children":"The negative article kein, A1 · Stellas"}],["$","meta","1",{"name":"description","content":"The negative article kein: a level A1 topic explained with examples and a quiz. German for English speakers."}],["$","meta","2",{"name":"robots","content":"noindex, nofollow"}],["$","link","3",{"rel":"canonical","href":"https://stellasdeutsch-dev.github.io/stellas-demo/en/guide/view/g-014/"}],["$","link","4",{"rel":"alternate","hrefLang":"ru","href":"https://stellasdeutsch-dev.github.io/stellas-demo/guide/view/g-014/"}],["$","link","5",{"rel":"alternate","hrefLang":"en","href":"https://stellasdeutsch-dev.github.io/stellas-demo/en/guide/view/g-014/"}],["$","meta","6",{"property":"og:title","content":"The negative article kein, A1 · Stellas"}],["$","meta","7",{"property":"og:description","content":"The negative article kein: a level A1 topic explained with examples and a quiz. German for English speakers."}],["$","meta","8",{"property":"og:url","content":"https://stellasdeutsch-dev.github.io/stellas-demo/en/guide/view/g-014/"}],["$","meta","9",{"property":"og:image","content":"https://stellasdeutsch-dev.github.io/stellas-demo/en/og.png"}],["$","meta","10",{"property":"og:image:width","content":"1200"}],["$","meta","11",{"property":"og:image:height","content":"630"}],["$","meta","12",{"property":"og:image:alt","content":"Stellas"}],["$","meta","13",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","14",{"name":"twitter:title","content":"The negative article kein, A1 · Stellas"}],["$","meta","15",{"name":"twitter:description","content":"The negative article kein: a level A1 topic explained with examples and a quiz. German for English speakers."}],["$","meta","16",{"name":"twitter:image","content":"https://stellasdeutsch-dev.github.io/stellas-demo/en/og.png"}],["$","meta","17",{"name":"twitter:image:alt","content":"Stellas"}],["$","meta","18",{"name":"twitter:image:width","content":"1200"}],["$","meta","19",{"name":"twitter:image:height","content":"630"}],["$","link","20",{"rel":"icon","href":"/stellas-demo/en/icon.svg"}],["$","link","21",{"rel":"apple-touch-icon","href":"/stellas-demo/en/apple-touch-icon.png"}],["$","$L25","22",{}]]
+1d:[["$","title","0",{"children":"The negative article kein, A1 · Stellas"}],["$","meta","1",{"name":"description","content":"The negative article kein: a level A1 topic explained with examples and a quiz. German for English speakers."}],["$","meta","2",{"name":"robots","content":"noindex, nofollow"}],["$","link","3",{"rel":"canonical","href":"https://stellasdeutsch-dev.github.io/stellas-demo/en/guide/view/g-014/"}],["$","link","4",{"rel":"alternate","hrefLang":"ru","href":"https://stellasdeutsch-dev.github.io/stellas-demo/guide/view/g-014/"}],["$","link","5",{"rel":"alternate","hrefLang":"en","href":"https://stellasdeutsch-dev.github.io/stellas-demo/en/guide/view/g-014/"}],["$","meta","6",{"property":"og:title","content":"The negative article kein, A1 · Stellas"}],["$","meta","7",{"property":"og:description","content":"The negative article kein: a level A1 topic explained with examples and a quiz. German for English speakers."}],["$","meta","8",{"property":"og:url","content":"https://stellasdeutsch-dev.github.io/stellas-demo/en/guide/view/g-014/"}],["$","meta","9",{"property":"og:image","content":"https://stellasdeutsch-dev.github.io/stellas-demo/en/og.png"}],["$","meta","10",{"property":"og:image:width","content":"1200"}],["$","meta","11",{"property":"og:image:height","content":"630"}],["$","meta","12",{"property":"og:image:alt","content":"Stellas"}],["$","meta","13",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","14",{"name":"twitter:title","content":"The negative article kein, A1 · Stellas"}],["$","meta","15",{"name":"twitter:description","content":"The negative article kein: a level A1 topic explained with examples and a quiz. German for English speakers."}],["$","meta","16",{"name":"twitter:image","content":"https://stellasdeutsch-dev.github.io/stellas-demo/en/og.png"}],["$","meta","17",{"name":"twitter:image:alt","content":"Stellas"}],["$","meta","18",{"name":"twitter:image:width","content":"1200"}],["$","meta","19",{"name":"twitter:image:height","content":"630"}],["$","link","20",{"rel":"icon","href":"/stellas-demo/en/icon.svg"}],["$","link","21",{"rel":"apple-touch-icon","href":"/stellas-demo/en/apple-touch-icon.png"}],["$","$L24","22",{}]]

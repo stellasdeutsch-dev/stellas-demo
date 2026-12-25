@@ -1,6 +1,6 @@
 1:"$Sreact.fragment"
 2:"/stellas-demo/_next/static/chunks/1g8jaq9wa7wue.js"
-3:"/stellas-demo/_next/static/chunks/1zow0k6-uf4c4.js"
+3:"/stellas-demo/_next/static/chunks/2se7zerereiux.js"
 4:"/stellas-demo/_next/static/chunks/35r1xkpwdrz8i.js"
 5:"/stellas-demo/_next/static/chunks/181tbtpz_qamf.js"
 6:I[32818,["$2","$3","$4","$5"],"TimeTracker"]
@@ -28,152 +28,14 @@ e:I[45844,["$2","$3","$4","$5"],"SiteSearch"]
 12:[["children",{"s":{"n":"id","t":"d","k":"g-158","s":[]},"h":512,"d":{"r":["$","$1","c",{"children":[null,["$","$L8",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$Lb",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":"$10"},"c":"$Q13"}]]
 11:[["children",{"s":"view","h":512,"d":{"r":["$","$1","c",{"children":[null,["$","$L8",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$Lb",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":"$10"},"c":"$Q12"}]]
 f:[["children",{"s":"guide","h":512,"d":{"r":["$","$1","c",{"children":[null,["$","$L8",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$Lb",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":"$10"},"c":"$Q11"}]]
-0:{"P":null,"c":["","guide","view","g-158",""],"q":"","i":false,"t":{"t":{"s":"","h":528,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/stellas-demo/_next/static/chunks/1-g1bichyt2uf.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","link","1",{"rel":"stylesheet","href":"/stellas-demo/_next/static/chunks/3a2zd01v3jnfb.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","script","script-0",{"src":"/stellas-demo/_next/static/chunks/1g8jaq9wa7wue.js","async":true,"nonce":"$undefined"}],["$","script","script-1",{"src":"/stellas-demo/_next/static/chunks/1zow0k6-uf4c4.js","async":true,"nonce":"$undefined"}],["$","script","script-2",{"src":"/stellas-demo/_next/static/chunks/35r1xkpwdrz8i.js","async":true,"nonce":"$undefined"}],["$","script","script-3",{"src":"/stellas-demo/_next/static/chunks/181tbtpz_qamf.js","async":true,"nonce":"$undefined"}]],["$","html",null,{"lang":"ru","data-brand":"stellas","children":["$","body",null,{"children":[["$","$L6",null,{}],["$","$L7",null,{"children":["$","$L8",null,{"parallelRouterKey":"children","error":"$a","errorStyles":[],"errorScripts":[["$","script","script-0",{"src":"/stellas-demo/_next/static/chunks/3zs1iga1tih_5.js","async":true,"nonce":"$undefined"}]],"template":["$","$Lb",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[["$","div",null,{"className":"relative flex min-h-dvh flex-col items-center justify-center gap-16 px-16 py-24","children":[["$","div",null,{"aria-hidden":true,"className":"fixed inset-0 -z-10 bg-(image:--gradient-app)"}],["$","main",null,{"className":"flex w-full max-w-(--grid-narrow) flex-col gap-16","children":[["$","div",null,{"className":"flex flex-wrap items-center justify-between gap-12","children":[["$","span",null,{"className":"flex items-center gap-12","children":[["$","span",null,{"aria-hidden":true,"className":"flex size-[30px] shrink-0 items-center justify-center rounded-sm bg-accent text-small-strong text-on-accent","children":"S"}],["$","span",null,{"className":"text-body-strong","children":"Stellas"}]]}],null,["$","$Lc",null,{}]]}],["$","section",null,{"className":"flex min-w-0 flex-col gap-12 rounded-lg p-20 md:p-24 bg-surface shadow-[inset_0_0_0_1px_var(--border-card)]","children":[["$","div",null,{"className":"flex flex-col gap-8","children":["$undefined",["$","h1",null,{"className":"text-h1","children":"Такой страницы нет"}],false,["$","p",null,{"className":"card-description text-body text-secondary","children":"Возможно, ссылка устарела."}]]}],["$","$Ld",null,{"href":"/plan","className":"inline-flex h-[46px] items-center justify-center gap-8 rounded-button text-center text-body-strong transition-[color,background-color,scale] active:scale-[0.97] btn-primary bg-accent px-20 text-on-accent hover:bg-accent-hover w-full","children":["$undefined","К плану"]}]]}]]}]]}],[]],"forbidden":"$undefined","unauthorized":"$undefined"}]}],["$","$Le",null,{}]]}]}]]}],"p":false,"v":null},"c":"$Qf"},"h":{"r":["$","$1","h",{"children":[null,["$","$L19",null,{"children":"$L1a"}],["$","$L1c",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$16",null,{"name":"Next.Metadata","children":"$L1d"}]}],null]}],null]}],"p":false,"v":null}},"m":"$undefined","G":["$1f",[["$","link","0",{"rel":"stylesheet","href":"/stellas-demo/_next/static/chunks/1-g1bichyt2uf.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","link","1",{"rel":"stylesheet","href":"/stellas-demo/_next/static/chunks/3a2zd01v3jnfb.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]]],"S":true,"r":"$undefined","s":"$undefined","a":"$undefined","l":"$undefined","p":"$undefined","d":"$undefined","b":"1T8gvJulwlf7CmggQMc0G"}
+0:{"P":null,"c":["","guide","view","g-158",""],"q":"","i":false,"t":{"t":{"s":"","h":528,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/stellas-demo/_next/static/chunks/1-g1bichyt2uf.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","link","1",{"rel":"stylesheet","href":"/stellas-demo/_next/static/chunks/3a2zd01v3jnfb.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","script","script-0",{"src":"/stellas-demo/_next/static/chunks/1g8jaq9wa7wue.js","async":true,"nonce":"$undefined"}],["$","script","script-1",{"src":"/stellas-demo/_next/static/chunks/2se7zerereiux.js","async":true,"nonce":"$undefined"}],["$","script","script-2",{"src":"/stellas-demo/_next/static/chunks/35r1xkpwdrz8i.js","async":true,"nonce":"$undefined"}],["$","script","script-3",{"src":"/stellas-demo/_next/static/chunks/181tbtpz_qamf.js","async":true,"nonce":"$undefined"}]],["$","html",null,{"lang":"ru","data-brand":"stellas","children":["$","body",null,{"children":[["$","$L6",null,{}],["$","$L7",null,{"children":["$","$L8",null,{"parallelRouterKey":"children","error":"$a","errorStyles":[],"errorScripts":[["$","script","script-0",{"src":"/stellas-demo/_next/static/chunks/3zs1iga1tih_5.js","async":true,"nonce":"$undefined"}]],"template":["$","$Lb",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[["$","div",null,{"className":"relative flex min-h-dvh flex-col items-center justify-center gap-16 px-16 py-24","children":[["$","div",null,{"aria-hidden":true,"className":"fixed inset-0 -z-10 bg-(image:--gradient-app)"}],["$","main",null,{"className":"flex w-full max-w-(--grid-narrow) flex-col gap-16","children":[["$","div",null,{"className":"flex flex-wrap items-center justify-between gap-12","children":[["$","span",null,{"className":"flex items-center gap-12","children":[["$","span",null,{"aria-hidden":true,"className":"flex size-[30px] shrink-0 items-center justify-center rounded-sm bg-accent text-small-strong text-on-accent","children":"S"}],["$","span",null,{"className":"text-body-strong","children":"Stellas"}]]}],null,["$","$Lc",null,{}]]}],["$","section",null,{"className":"flex min-w-0 flex-col gap-12 rounded-lg p-20 md:p-24 bg-surface shadow-[inset_0_0_0_1px_var(--border-card)]","children":[["$","div",null,{"className":"flex flex-col gap-8","children":["$undefined",["$","h1",null,{"className":"text-h1","children":"Такой страницы нет"}],false,["$","p",null,{"className":"card-description text-body text-secondary","children":"Возможно, ссылка устарела."}]]}],["$","$Ld",null,{"href":"/plan","className":"inline-flex h-[46px] items-center justify-center gap-8 rounded-button text-center text-body-strong transition-[color,background-color,scale] active:scale-[0.97] btn-primary bg-accent px-20 text-on-accent hover:bg-accent-hover w-full","children":["$undefined","К плану"]}]]}]]}]]}],[]],"forbidden":"$undefined","unauthorized":"$undefined"}]}],["$","$Le",null,{}]]}]}]]}],"p":false,"v":null},"c":"$Qf"},"h":{"r":["$","$1","h",{"children":[null,["$","$L19",null,{"children":"$L1a"}],["$","$L1c",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$16",null,{"name":"Next.Metadata","children":"$L1d"}]}],null]}],null]}],"p":false,"v":null}},"m":"$undefined","G":["$1f",[["$","link","0",{"rel":"stylesheet","href":"/stellas-demo/_next/static/chunks/1-g1bichyt2uf.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","link","1",{"rel":"stylesheet","href":"/stellas-demo/_next/static/chunks/3a2zd01v3jnfb.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]]],"S":true,"r":"$undefined","s":"$undefined","a":"$undefined","l":"$undefined","p":"$undefined","d":"$undefined","b":"eI6X0uCw-kVbgM2whe4e-"}
 20:"/stellas-demo/_next/static/chunks/1yw892uy757xi.js"
 21:"/stellas-demo/_next/static/chunks/3umu__pzp3e0y.js"
 22:"/stellas-demo/_next/static/chunks/2zx9it8hm3949.js"
 23:I[343,["$2","$3","$4","$5","$20","$21","$22"],"GuideView"]
 10:C
-24:T1e6f,<div class="guide-media"><a href="https://stellasdeutsch-dev.github.io/stellas-guides/mini-g-158/" target="_blank" rel="noopener noreferrer">Мини-гайд по теме</a></div>
-
-<h2>Как передать чужие слова без “он сказал, что…”</h2>
-<p><b>nach, laut, zufolge</b> и союз <b>wie</b></p>
-<hr>
-<p>В немецком есть не только стандартная косвенная речь (<i>Er sagte, dass…</i>), но и более компактные, “журнальные” способы передать чужие слова или мнение. Они встречаются в новостях, репортажах, интервью и экзаменационных текстах.</p>
-<hr>
-<h3>1. <b>nach + Dativ</b></h3>
-<p><b>Значение:</b> <i>согласно чему-то / по словам кого-то</i></p>
-<p>Обычно стоит <b>перед</b> существительным, а <b>после</b> него только в оборотах вроде meiner Meinung nach, но всегда требует <b>Dativ</b>.</p>
-<div class="guide-table" tabindex="0" role="region" aria-label="Таблица"><table>
-<thead>
-<tr>
-<th>Позиция</th>
-<th>Пример</th>
-</tr>
-</thead>
-<tbody><tr>
-<td>В начале предложения</td>
-<td><b>Nach</b> Angaben des Sprechers wird die Straße morgen gesperrt. По данным представителя, дорога будет закрыта завтра.</td>
-</tr>
-<tr>
-<td>В конце предложения</td>
-<td>Die Straße wird morgen gesperrt, <b>nach</b> Angaben des Sprechers.</td>
-</tr>
-</tbody></table></div>
-<p>Более нейтральное и газетное, чем <i>er sagte, dass…</i></p>
-<hr>
-<h3>2. <b>laut + Dativ / Genitiv</b></h3>
-<p><b>Значение:</b> <i>по мнению / согласно / как утверждает…</i></p>
-<p>В новостях часто с <b>Dativ</b>, но в формальной письменной речи допускается <b>Genitiv</b>.</p>
-<p>Пример</p>
-<hr>
-<p><b>Laut</b></p>
-<p>dem Bericht hat die Polizei drei Verdächtige festgenommen. Согласно отчёту, полиция задержала троих подозреваемых.</p>
-<hr>
-<p><b>Laut</b></p>
-<p>Aussagen von Zeugen begann der Brand um Mitternacht.</p>
-<hr>
-<p><b>laut</b> можно ставить <b>в начале предложения</b> для стилистического эффекта.</p>
-<hr>
-<h3>3. <b>zufolge + Dativ</b></h3>
-<p><b>Значение:</b> <i>по данным, по информации</i></p>
-<p>ВСЕГДА <b>после существительного</b>.</p>
-<p>Пример</p>
-<hr>
-<p>Dem Bericht</p>
-<p><b>zufolge</b></p>
-<p>war das Feuer schnell unter Kontrolle. По отчёту, пожар быстро взяли под контроль.</p>
-<hr>
-<p>Zeugenaussagen</p>
-<p><b>zufolge</b></p>
-<p>war der Mann allein unterwegs. По словам свидетелей, мужчина был один.</p>
-<hr>
-<p>Это чисто письменный/официальный вариант, в разговоре почти не используют.</p>
-<hr>
-<h3>4. <b>Nebensatz mit wie</b></h3>
-<p><b>Значение:</b> <i>как утверждает / как сказал / как описал</i></p>
-<p>Придаёт высказыванию оттенок “ссылаемся на источник”.</p>
-<p>Пример</p>
-<hr>
-<p><b>Wie</b></p>
-<p>der Bürgermeister erklärte, wird die Schule renoviert. Как пояснил мэр, школу отремонтируют.</p>
-<hr>
-<p><b>Wie</b></p>
-<p>in den Nachrichten berichtet wurde, steigen die Preise weiter. Как сообщили в новостях, цены продолжают расти.</p>
-<hr>
-<p>После <b>wie</b> идёт обычный порядок слов в Nebensatz (глагол в конце).</p>
-<hr>
-<h3>Мини-шпаргалка по стилю</h3>
-<div class="guide-table" tabindex="0" role="region" aria-label="Таблица"><table>
-<thead>
-<tr>
-<th>Конструкция</th>
-<th>Позиция</th>
-<th>Стиль</th>
-<th>Пример</th>
-</tr>
-</thead>
-<tbody><tr>
-<td><b>nach + Dat</b></td>
-<td>до Nomen (редко после)</td>
-<td>нейтрально</td>
-<td>Nach Augenzeugenberichten…</td>
-</tr>
-<tr>
-<td><b>laut + Dat/Gen</b></td>
-<td>до Nomen</td>
-<td>нейтр./офиц.</td>
-<td>Laut einer Studie…</td>
-</tr>
-<tr>
-<td><b>zufolge + Dat</b></td>
-<td>после Nomen</td>
-<td>формально</td>
-<td>Einer Studie zufolge…</td>
-</tr>
-<tr>
-<td><b>wie + Nebensatz</b></td>
-<td>в начале/середине</td>
-<td>нейтр./офиц.</td>
-<td>Wie Experten sagen…</td>
-</tr>
-</tbody></table></div>
-<h3>Видео</h3>
-<div class="guide-media"><a href="https://youtu.be/acbGDIEbxxE?si=fQcv756hnacKZk9j" target="_blank" rel="noopener noreferrer">Смотреть видео на YouTube</a></div>
-
-<h3><b>Упражнение: Передача чужих слов</b></h3>
-<p>Представьте, что вы редактор новостной статьи. Ваша задача: переписать предложения, используя разные способы передачи информации, чтобы избежать монотонности.</p>
-<p><b>Задание 1: Заполните пропуски</b></p>
-<p>Используйте подходящий союз (<b>nach</b>, <b>laut</b>, <b>zufolge</b>, <b>wie</b>) в правильной форме, чтобы завершить предложение.</p>
-<ol>
-<li>Der Preis für Benzin steigt, ... Angaben des Ministers.</li>
-<li>... Experten wird das Wetter am Wochenende besser.</li>
-<li>Dem Bericht ... war der Unfallhergang unklar.</li>
-<li>... in den Nachrichten angekündigt, bleibt die Bibliothek geschlossen.</li>
-</ol>
-<hr>
-<h3><b>Правильные ответы и объяснения</b></h3><details><summary>Показать ответы</summary>
-<p><b>Задание 1: Заполните пропуски</b></p>
-<ol>
-<li><b>... nach Angaben des Ministers.</b><ul>
-<li><b>Объяснение:</b> <b>nach</b> используется для передачи информации &quot;по словам&quot; или &quot;согласно&quot;. Он требует <b>Dativ</b> и любит слова вроде Angaben. Если назван только сам человек, говорят laut: laut dem Minister.</li>
-</ul>
-</li>
-<li><b>Laut Experten...</b><ul>
-<li><b>Объяснение:</b> <b>laut</b> идеально подходит для начала предложения, чтобы сослаться на мнение экспертов. Здесь он используется с <b>Dativ</b> (эксперты), который часто встречается в новостях.</li>
-</ul>
-</li>
-<li><b>Dem Bericht zufolge...</b><ul>
-<li><b>Объяснение:</b> <b>zufolge</b> всегда ставится <b>после</b> существительного и требует <b>Dativ</b>. Это более формальный, письменный вариант.</li>
-</ul>
-</li>
-<li><b>Wie in den Nachrichten angekündigt...</b><ul>
-<li><b>Объяснение:</b> Союз <b>wie</b> вводит сокращённое придаточное предложение, в конце стоит причастие (<b>angekündigt</b>). Эта конструкция используется, чтобы сослаться на источник информации, как это обычно делается в новостях.</li>
-</ul>
-</li>
-</ol>
-</details>14:["$","$L23",null,{"id":"g-158","guide":{"title":"Передача чужой речи с предлогами и wie","kind":"grammar","level":"C1","html":"$24","materials":[],"meta":"Недели 60–66"},"next":{"title":"Kausale Zusammenhänge, Konditionale, Konzessive","href":"/guide/view/g-159"}}]
+14:["$","$L23",null,{"id":"g-158","guide":{"title":"Передача чужой речи с предлогами и wie","kind":"grammar","level":"C1","url":"https://stellasdeutsch-dev.github.io/stellas-guides/redewiedergabe-praep/lesson/","materials":[],"meta":"Недели 60–66"},"next":{"title":"Kausale Zusammenhänge, Konditionale, Konzessive","href":"/guide/view/g-159"}}]
 1a:[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1, viewport-fit=cover"}]]
-25:I[5634,["$2","$3","$4","$5"],"IconMark"]
+24:I[5634,["$2","$3","$4","$5"],"IconMark"]
 17:null
-1d:[["$","title","0",{"children":"Передача чужой речи с предлогами и wie, C1 · Stellas"}],["$","meta","1",{"name":"description","content":"Передача чужой речи с предлогами и wie: разбор темы уровня C1 с примерами и проверкой. Немецкий для русскоязычных."}],["$","meta","2",{"name":"robots","content":"noindex, nofollow"}],["$","link","3",{"rel":"canonical","href":"https://stellasdeutsch-dev.github.io/stellas-demo/guide/view/g-158/"}],["$","link","4",{"rel":"alternate","hrefLang":"ru","href":"https://stellasdeutsch-dev.github.io/stellas-demo/guide/view/g-158/"}],["$","link","5",{"rel":"alternate","hrefLang":"en","href":"https://stellasdeutsch-dev.github.io/stellas-demo/en/guide/view/g-158/"}],["$","meta","6",{"property":"og:title","content":"Передача чужой речи с предлогами и wie, C1 · Stellas"}],["$","meta","7",{"property":"og:description","content":"Передача чужой речи с предлогами и wie: разбор темы уровня C1 с примерами и проверкой. Немецкий для русскоязычных."}],["$","meta","8",{"property":"og:url","content":"https://stellasdeutsch-dev.github.io/stellas-demo/guide/view/g-158/"}],["$","meta","9",{"property":"og:image","content":"https://stellasdeutsch-dev.github.io/stellas-demo/og.png"}],["$","meta","10",{"property":"og:image:width","content":"1200"}],["$","meta","11",{"property":"og:image:height","content":"630"}],["$","meta","12",{"property":"og:image:alt","content":"Stellas"}],["$","meta","13",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","14",{"name":"twitter:title","content":"Передача чужой речи с предлогами и wie, C1 · Stellas"}],["$","meta","15",{"name":"twitter:description","content":"Передача чужой речи с предлогами и wie: разбор темы уровня C1 с примерами и проверкой. Немецкий для русскоязычных."}],["$","meta","16",{"name":"twitter:image","content":"https://stellasdeutsch-dev.github.io/stellas-demo/og.png"}],["$","meta","17",{"name":"twitter:image:alt","content":"Stellas"}],["$","meta","18",{"name":"twitter:image:width","content":"1200"}],["$","meta","19",{"name":"twitter:image:height","content":"630"}],["$","link","20",{"rel":"icon","href":"/stellas-demo/icon.svg"}],["$","link","21",{"rel":"apple-touch-icon","href":"/stellas-demo/apple-touch-icon.png"}],["$","$L25","22",{}]]
+1d:[["$","title","0",{"children":"Передача чужой речи с предлогами и wie, C1 · Stellas"}],["$","meta","1",{"name":"description","content":"Передача чужой речи с предлогами и wie: разбор темы уровня C1 с примерами и проверкой. Немецкий для русскоязычных."}],["$","meta","2",{"name":"robots","content":"noindex, nofollow"}],["$","link","3",{"rel":"canonical","href":"https://stellasdeutsch-dev.github.io/stellas-demo/guide/view/g-158/"}],["$","link","4",{"rel":"alternate","hrefLang":"ru","href":"https://stellasdeutsch-dev.github.io/stellas-demo/guide/view/g-158/"}],["$","link","5",{"rel":"alternate","hrefLang":"en","href":"https://stellasdeutsch-dev.github.io/stellas-demo/en/guide/view/g-158/"}],["$","meta","6",{"property":"og:title","content":"Передача чужой речи с предлогами и wie, C1 · Stellas"}],["$","meta","7",{"property":"og:description","content":"Передача чужой речи с предлогами и wie: разбор темы уровня C1 с примерами и проверкой. Немецкий для русскоязычных."}],["$","meta","8",{"property":"og:url","content":"https://stellasdeutsch-dev.github.io/stellas-demo/guide/view/g-158/"}],["$","meta","9",{"property":"og:image","content":"https://stellasdeutsch-dev.github.io/stellas-demo/og.png"}],["$","meta","10",{"property":"og:image:width","content":"1200"}],["$","meta","11",{"property":"og:image:height","content":"630"}],["$","meta","12",{"property":"og:image:alt","content":"Stellas"}],["$","meta","13",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","14",{"name":"twitter:title","content":"Передача чужой речи с предлогами и wie, C1 · Stellas"}],["$","meta","15",{"name":"twitter:description","content":"Передача чужой речи с предлогами и wie: разбор темы уровня C1 с примерами и проверкой. Немецкий для русскоязычных."}],["$","meta","16",{"name":"twitter:image","content":"https://stellasdeutsch-dev.github.io/stellas-demo/og.png"}],["$","meta","17",{"name":"twitter:image:alt","content":"Stellas"}],["$","meta","18",{"name":"twitter:image:width","content":"1200"}],["$","meta","19",{"name":"twitter:image:height","content":"630"}],["$","link","20",{"rel":"icon","href":"/stellas-demo/icon.svg"}],["$","link","21",{"rel":"apple-touch-icon","href":"/stellas-demo/apple-touch-icon.png"}],["$","$L24","22",{}]]

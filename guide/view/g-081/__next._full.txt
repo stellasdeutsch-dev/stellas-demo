@@ -1,6 +1,6 @@
 1:"$Sreact.fragment"
 2:"/stellas-demo/_next/static/chunks/1g8jaq9wa7wue.js"
-3:"/stellas-demo/_next/static/chunks/1zow0k6-uf4c4.js"
+3:"/stellas-demo/_next/static/chunks/2se7zerereiux.js"
 4:"/stellas-demo/_next/static/chunks/35r1xkpwdrz8i.js"
 5:"/stellas-demo/_next/static/chunks/181tbtpz_qamf.js"
 6:I[32818,["$2","$3","$4","$5"],"TimeTracker"]
@@ -28,125 +28,14 @@ e:I[45844,["$2","$3","$4","$5"],"SiteSearch"]
 12:[["children",{"s":{"n":"id","t":"d","k":"g-081","s":[]},"h":512,"d":{"r":["$","$1","c",{"children":[null,["$","$L8",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$Lb",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":"$10"},"c":"$Q13"}]]
 11:[["children",{"s":"view","h":512,"d":{"r":["$","$1","c",{"children":[null,["$","$L8",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$Lb",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":"$10"},"c":"$Q12"}]]
 f:[["children",{"s":"guide","h":512,"d":{"r":["$","$1","c",{"children":[null,["$","$L8",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$Lb",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":"$10"},"c":"$Q11"}]]
-0:{"P":null,"c":["","guide","view","g-081",""],"q":"","i":false,"t":{"t":{"s":"","h":528,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/stellas-demo/_next/static/chunks/1-g1bichyt2uf.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","link","1",{"rel":"stylesheet","href":"/stellas-demo/_next/static/chunks/3a2zd01v3jnfb.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","script","script-0",{"src":"/stellas-demo/_next/static/chunks/1g8jaq9wa7wue.js","async":true,"nonce":"$undefined"}],["$","script","script-1",{"src":"/stellas-demo/_next/static/chunks/1zow0k6-uf4c4.js","async":true,"nonce":"$undefined"}],["$","script","script-2",{"src":"/stellas-demo/_next/static/chunks/35r1xkpwdrz8i.js","async":true,"nonce":"$undefined"}],["$","script","script-3",{"src":"/stellas-demo/_next/static/chunks/181tbtpz_qamf.js","async":true,"nonce":"$undefined"}]],["$","html",null,{"lang":"ru","data-brand":"stellas","children":["$","body",null,{"children":[["$","$L6",null,{}],["$","$L7",null,{"children":["$","$L8",null,{"parallelRouterKey":"children","error":"$a","errorStyles":[],"errorScripts":[["$","script","script-0",{"src":"/stellas-demo/_next/static/chunks/3zs1iga1tih_5.js","async":true,"nonce":"$undefined"}]],"template":["$","$Lb",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[["$","div",null,{"className":"relative flex min-h-dvh flex-col items-center justify-center gap-16 px-16 py-24","children":[["$","div",null,{"aria-hidden":true,"className":"fixed inset-0 -z-10 bg-(image:--gradient-app)"}],["$","main",null,{"className":"flex w-full max-w-(--grid-narrow) flex-col gap-16","children":[["$","div",null,{"className":"flex flex-wrap items-center justify-between gap-12","children":[["$","span",null,{"className":"flex items-center gap-12","children":[["$","span",null,{"aria-hidden":true,"className":"flex size-[30px] shrink-0 items-center justify-center rounded-sm bg-accent text-small-strong text-on-accent","children":"S"}],["$","span",null,{"className":"text-body-strong","children":"Stellas"}]]}],null,["$","$Lc",null,{}]]}],["$","section",null,{"className":"flex min-w-0 flex-col gap-12 rounded-lg p-20 md:p-24 bg-surface shadow-[inset_0_0_0_1px_var(--border-card)]","children":[["$","div",null,{"className":"flex flex-col gap-8","children":["$undefined",["$","h1",null,{"className":"text-h1","children":"Такой страницы нет"}],false,["$","p",null,{"className":"card-description text-body text-secondary","children":"Возможно, ссылка устарела."}]]}],["$","$Ld",null,{"href":"/plan","className":"inline-flex h-[46px] items-center justify-center gap-8 rounded-button text-center text-body-strong transition-[color,background-color,scale] active:scale-[0.97] btn-primary bg-accent px-20 text-on-accent hover:bg-accent-hover w-full","children":["$undefined","К плану"]}]]}]]}]]}],[]],"forbidden":"$undefined","unauthorized":"$undefined"}]}],["$","$Le",null,{}]]}]}]]}],"p":false,"v":null},"c":"$Qf"},"h":{"r":["$","$1","h",{"children":[null,["$","$L19",null,{"children":"$L1a"}],["$","$L1c",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$16",null,{"name":"Next.Metadata","children":"$L1d"}]}],null]}],null]}],"p":false,"v":null}},"m":"$undefined","G":["$1f",[["$","link","0",{"rel":"stylesheet","href":"/stellas-demo/_next/static/chunks/1-g1bichyt2uf.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","link","1",{"rel":"stylesheet","href":"/stellas-demo/_next/static/chunks/3a2zd01v3jnfb.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]]],"S":true,"r":"$undefined","s":"$undefined","a":"$undefined","l":"$undefined","p":"$undefined","d":"$undefined","b":"1T8gvJulwlf7CmggQMc0G"}
+0:{"P":null,"c":["","guide","view","g-081",""],"q":"","i":false,"t":{"t":{"s":"","h":528,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/stellas-demo/_next/static/chunks/1-g1bichyt2uf.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","link","1",{"rel":"stylesheet","href":"/stellas-demo/_next/static/chunks/3a2zd01v3jnfb.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","script","script-0",{"src":"/stellas-demo/_next/static/chunks/1g8jaq9wa7wue.js","async":true,"nonce":"$undefined"}],["$","script","script-1",{"src":"/stellas-demo/_next/static/chunks/2se7zerereiux.js","async":true,"nonce":"$undefined"}],["$","script","script-2",{"src":"/stellas-demo/_next/static/chunks/35r1xkpwdrz8i.js","async":true,"nonce":"$undefined"}],["$","script","script-3",{"src":"/stellas-demo/_next/static/chunks/181tbtpz_qamf.js","async":true,"nonce":"$undefined"}]],["$","html",null,{"lang":"ru","data-brand":"stellas","children":["$","body",null,{"children":[["$","$L6",null,{}],["$","$L7",null,{"children":["$","$L8",null,{"parallelRouterKey":"children","error":"$a","errorStyles":[],"errorScripts":[["$","script","script-0",{"src":"/stellas-demo/_next/static/chunks/3zs1iga1tih_5.js","async":true,"nonce":"$undefined"}]],"template":["$","$Lb",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[["$","div",null,{"className":"relative flex min-h-dvh flex-col items-center justify-center gap-16 px-16 py-24","children":[["$","div",null,{"aria-hidden":true,"className":"fixed inset-0 -z-10 bg-(image:--gradient-app)"}],["$","main",null,{"className":"flex w-full max-w-(--grid-narrow) flex-col gap-16","children":[["$","div",null,{"className":"flex flex-wrap items-center justify-between gap-12","children":[["$","span",null,{"className":"flex items-center gap-12","children":[["$","span",null,{"aria-hidden":true,"className":"flex size-[30px] shrink-0 items-center justify-center rounded-sm bg-accent text-small-strong text-on-accent","children":"S"}],["$","span",null,{"className":"text-body-strong","children":"Stellas"}]]}],null,["$","$Lc",null,{}]]}],["$","section",null,{"className":"flex min-w-0 flex-col gap-12 rounded-lg p-20 md:p-24 bg-surface shadow-[inset_0_0_0_1px_var(--border-card)]","children":[["$","div",null,{"className":"flex flex-col gap-8","children":["$undefined",["$","h1",null,{"className":"text-h1","children":"Такой страницы нет"}],false,["$","p",null,{"className":"card-description text-body text-secondary","children":"Возможно, ссылка устарела."}]]}],["$","$Ld",null,{"href":"/plan","className":"inline-flex h-[46px] items-center justify-center gap-8 rounded-button text-center text-body-strong transition-[color,background-color,scale] active:scale-[0.97] btn-primary bg-accent px-20 text-on-accent hover:bg-accent-hover w-full","children":["$undefined","К плану"]}]]}]]}]]}],[]],"forbidden":"$undefined","unauthorized":"$undefined"}]}],["$","$Le",null,{}]]}]}]]}],"p":false,"v":null},"c":"$Qf"},"h":{"r":["$","$1","h",{"children":[null,["$","$L19",null,{"children":"$L1a"}],["$","$L1c",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$16",null,{"name":"Next.Metadata","children":"$L1d"}]}],null]}],null]}],"p":false,"v":null}},"m":"$undefined","G":["$1f",[["$","link","0",{"rel":"stylesheet","href":"/stellas-demo/_next/static/chunks/1-g1bichyt2uf.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","link","1",{"rel":"stylesheet","href":"/stellas-demo/_next/static/chunks/3a2zd01v3jnfb.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]]],"S":true,"r":"$undefined","s":"$undefined","a":"$undefined","l":"$undefined","p":"$undefined","d":"$undefined","b":"eI6X0uCw-kVbgM2whe4e-"}
 20:"/stellas-demo/_next/static/chunks/1yw892uy757xi.js"
 21:"/stellas-demo/_next/static/chunks/3umu__pzp3e0y.js"
 22:"/stellas-demo/_next/static/chunks/2zx9it8hm3949.js"
 23:I[343,["$2","$3","$4","$5","$20","$21","$22"],"GuideView"]
 10:C
-24:T1ca6,<div class="guide-callout">
-
-<p><b>Короткий гайд в PDF:</b> <a href="https://drive.google.com/file/d/1-rqXIpAhXqJizKkwGzi0CGLLcf2kkKMM/view" target="_blank" rel="noopener noreferrer">Indefinitpronomen - открыть</a></p>
-</div>
-
-<div class="guide-media"><a href="https://stellasdeutsch-dev.github.io/stellas-guides/mini-g-081/" target="_blank" rel="noopener noreferrer">Мини-гайд по теме</a></div>
-
-<hr>
-<h2><b>1. Irgendein- и irgendwelch- (какой-то, какой-либо)</b></h2>
-<p>Эти местоимения используются, когда мы говорим о неопределённом объекте или лице.</p>
-<p><b>Irgendein-</b> – в единственном числе:</p>
-<ul>
-<li><i>Ich brauche irgendein Buch.</i> – Мне нужна <b>какая-то</b> книга.</li>
-<li><i>Hast du irgendeinen Vorschlag?</i> – У тебя есть <b>какое-то</b> предложение?</li>
-</ul>
-<p><b>Irgendwelch-</b> – во множественном числе:</p>
-<ul>
-<li><i>Hast du irgendwelche Fragen?</i> – У тебя есть <b>какие-то</b> вопросы?</li>
-<li><i>Irgendwelche Leute haben angerufen.</i> – <b>Какие-то</b> люди звонили.</li>
-</ul>
-<hr>
-<h3><b>2. Jede- (каждый, каждая, каждое)</b></h3>
-<p>Используется, когда речь идёт о каждом объекте <b>из группы в отдельности</b>. Склоняется по родам и падежам, всегда в единственном числе.</p>
-<ul>
-<li><i>Jeder Schüler hat das Buch gelesen.</i> – <b>Каждый</b> ученик прочитал книгу.</li>
-<li><i>Jede Frau in der Stadt kennt ihn.</i> – <b>Каждая</b> женщина в городе его знает.</li>
-<li><i>Ich habe jede Aufgabe erledigt.</i> – Я выполнил <b>каждое</b> задание.</li>
-</ul>
-<hr>
-<h3><b>3. Alle (все)</b></h3>
-<p>Обозначает <b>всю группу</b> объектов или людей и <b>используется во множественном числе</b>.</p>
-<ul>
-<li><i>Alle Schüler sind gekommen.</i> – <b>Все</b> ученики пришли.</li>
-<li><i>Alle Bücher sind auf dem Tisch.</i> – <b>Все</b> книги на столе.</li>
-<li><i>Er hat alle Probleme gelöst.</i> – Он решил <b>все</b> проблемы.</li>
-</ul>
-<hr>
-<h3><b>4. Einige- и Manche- (несколько, некоторые)</b></h3>
-<p><b>Einige-</b> – небольшое количество объектов:</p>
-<ul>
-<li><i>Einige Leute verstehen das nicht.</i> – <b>Некоторые</b> люди этого не понимают.</li>
-<li><i>Ich habe einige Fragen.</i> – У меня есть <b>несколько</b> вопросов.</li>
-<li><i>Einige Tage später kam er zurück.</i> – <b>Несколько</b> дней спустя он вернулся.</li>
-</ul>
-<p><b>Manche-</b> – не про количество, в отличие от <b>einige</b>, а “некоторые, но не все”:</p>
-<ul>
-<li><i>Manche Leute mögen dieses Essen nicht.</i> – <b>Некоторые</b> люди не любят эту еду.</li>
-<li><i>Manche Bücher sind sehr teuer.</i> – <b>Некоторые</b> книги очень дорогие.</li>
-<li><i>Manche Kinder sind schon gegangen.</i> – <b>Некоторые</b> дети уже ушли.</li>
-</ul>
-<hr>
-<h3><b>5. Viele- и Wenige- (много, мало)</b></h3>
-<p><b>Viele-</b> – обозначает <b>большое количество</b>:</p>
-<ul>
-<li><i>Viele Menschen arbeiten heute von zu Hause.</i> – <b>Многие</b> люди работают из дома.</li>
-<li><i>Ich habe viele Freunde in dieser Stadt.</i> – У меня <b>много</b> друзей в этом городе.</li>
-<li><i>Viele Probleme wurden gelöst.</i> – <b>Многие</b> проблемы были решены.</li>
-</ul>
-<p><b>Wenige-</b> – обозначает <b>малое количество</b>:</p>
-<ul>
-<li><i>Wenige Schüler haben die Prüfung bestanden.</i> – <b>Немногие</b> ученики сдали экзамен.</li>
-<li><i>Es gibt wenige Restaurants in diesem Dorf.</i> – В этой деревне <b>мало</b> ресторанов.</li>
-<li><i>Wenige wissen die Wahrheit.</i> – <b>Немногие</b> знают правду.</li>
-</ul>
-<hr>
-<h3><b>6. Jemand и Niemand (кто-то, никто)</b></h3>
-<p><b>Jemand</b> – <b>кто-то</b> (единственное число):</p>
-<ul>
-<li><i>Jemand hat an der Tür geklopft.</i> – <b>Кто-то</b> постучал в дверь.</li>
-<li><i>Hat jemand meinen Schlüssel gesehen?</i> – <b>Кто-нибудь</b> видел мой ключ?</li>
-<li><i>Jemand muss die Aufgabe erledigen.</i> – <b>Кто-то</b> должен выполнить задание.</li>
-</ul>
-<p><b>Niemand</b> – <b>никто</b> (единственное число):</p>
-<ul>
-<li><i>Niemand war zu Hause.</i> – <b>Никого</b> не было дома.</li>
-<li><i>Niemand kennt die Antwort.</i> – <b>Никто</b> не знает ответа.</li>
-<li><i>Niemand hat mir geholfen.</i> – <b>Никто</b> мне не помог.</li>
-</ul>
-<hr>
-<h3><b>Итоги</b></h3>
-<p>Немецкие местоимения делают речь гибкой и точной.<br> Они помогают выражать неопределённость, количество и общие понятия.<br> Используйте их правильно, чтобы звучать <b>естественно и уверенно</b>!</p>
-<p><b>А какие из этих местоимений ты уже использовал в своей речи?</b></p>
-<h3><b>Упражнение</b></h3>
-<p>Вставь правильное местоимение из списка (если нужно, поменяй окончание; иногда подходит не одно):</p>
-<p><b>(jemand, niemand, irgendein, irgendwelche, jede, alle, einige, manche, viele, wenige)</b></p>
-<ol>
-<li>_ hat an die Tür geklopft.</li>
-<li>Ich habe _ Freunde in Berlin.</li>
-<li>Kennst du _ gute Restaurants hier?</li>
-<li>_ Schüler hat die Hausaufgaben gemacht.</li>
-<li>_ Leute verstehen diesen Witz nicht.</li>
-<li>Er hat _ Fehler gemacht.</li>
-<li>_ war gestern im Büro, es war leer.</li>
-<li>Ich habe _ Bücher gelesen, aber nicht alle.</li>
-<li>_ Kinder spielen im Park.</li>
-<li>Hat _ mein Handy genommen?</li>
-</ol>
-<hr>
-<h3><b>Ответы</b></h3><details><summary>Показать ответы</summary>
-<ol>
-<li><b>Jemand</b> hat an die Tür geklopft.</li>
-<li>Ich habe <b>viele</b> Freunde in Berlin.</li>
-<li>Kennst du <b>irgendwelche</b> gute Restaurants hier?</li>
-<li><b>Jeder</b> Schüler hat die Hausaufgaben gemacht.</li>
-<li><b>Manche</b> Leute verstehen diesen Witz nicht.</li>
-<li>Er hat <b>wenige</b> Fehler gemacht.</li>
-<li><b>Niemand</b> war gestern im Büro, es war leer.</li>
-<li>Ich habe <b>einige</b> Bücher gelesen, aber nicht alle.</li>
-<li><b>Alle</b> Kinder spielen im Park.</li>
-<li>Hat <b>jemand</b> mein Handy genommen?</li>
-</ol>
-</details>14:["$","$L23",null,{"id":"g-081","guide":{"title":"Местоимения irgendein, jede, alle, manche, jemand, niemand","kind":"grammar","level":"B1","html":"$24","materials":[],"meta":"Недели 10–12"},"next":{"title":"Возвратное местоимение в Dativ","href":"/guide/view/g-082"}}]
+14:["$","$L23",null,{"id":"g-081","guide":{"title":"Местоимения irgendein, jede, alle, manche, jemand, niemand","kind":"grammar","level":"B1","url":"https://stellasdeutsch-dev.github.io/stellas-guides/irgendein-jeder-alle/lesson/","materials":[],"meta":"Недели 10–12"},"next":{"title":"Возвратное местоимение в Dativ","href":"/guide/view/g-082"}}]
 1a:[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1, viewport-fit=cover"}]]
-25:I[5634,["$2","$3","$4","$5"],"IconMark"]
+24:I[5634,["$2","$3","$4","$5"],"IconMark"]
 17:null
-1d:[["$","title","0",{"children":"Местоимения irgendein, jede, alle, manche, jemand, niemand, B1 · Stellas"}],["$","meta","1",{"name":"description","content":"Местоимения irgendein, jede, alle, manche, jemand, niemand: разбор темы уровня B1 с примерами и проверкой. Немецкий для русскоязычных."}],["$","meta","2",{"name":"robots","content":"noindex, nofollow"}],["$","link","3",{"rel":"canonical","href":"https://stellasdeutsch-dev.github.io/stellas-demo/guide/view/g-081/"}],["$","link","4",{"rel":"alternate","hrefLang":"ru","href":"https://stellasdeutsch-dev.github.io/stellas-demo/guide/view/g-081/"}],["$","link","5",{"rel":"alternate","hrefLang":"en","href":"https://stellasdeutsch-dev.github.io/stellas-demo/en/guide/view/g-081/"}],["$","meta","6",{"property":"og:title","content":"Местоимения irgendein, jede, alle, manche, jemand, niemand, B1 · Stellas"}],["$","meta","7",{"property":"og:description","content":"Местоимения irgendein, jede, alle, manche, jemand, niemand: разбор темы уровня B1 с примерами и проверкой. Немецкий для русскоязычных."}],["$","meta","8",{"property":"og:url","content":"https://stellasdeutsch-dev.github.io/stellas-demo/guide/view/g-081/"}],["$","meta","9",{"property":"og:image","content":"https://stellasdeutsch-dev.github.io/stellas-demo/og.png"}],["$","meta","10",{"property":"og:image:width","content":"1200"}],["$","meta","11",{"property":"og:image:height","content":"630"}],["$","meta","12",{"property":"og:image:alt","content":"Stellas"}],["$","meta","13",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","14",{"name":"twitter:title","content":"Местоимения irgendein, jede, alle, manche, jemand, niemand, B1 · Stellas"}],["$","meta","15",{"name":"twitter:description","content":"Местоимения irgendein, jede, alle, manche, jemand, niemand: разбор темы уровня B1 с примерами и проверкой. Немецкий для русскоязычных."}],["$","meta","16",{"name":"twitter:image","content":"https://stellasdeutsch-dev.github.io/stellas-demo/og.png"}],["$","meta","17",{"name":"twitter:image:alt","content":"Stellas"}],["$","meta","18",{"name":"twitter:image:width","content":"1200"}],["$","meta","19",{"name":"twitter:image:height","content":"630"}],["$","link","20",{"rel":"icon","href":"/stellas-demo/icon.svg"}],["$","link","21",{"rel":"apple-touch-icon","href":"/stellas-demo/apple-touch-icon.png"}],["$","$L25","22",{}]]
+1d:[["$","title","0",{"children":"Местоимения irgendein, jede, alle, manche, jemand, niemand, B1 · Stellas"}],["$","meta","1",{"name":"description","content":"Местоимения irgendein, jede, alle, manche, jemand, niemand: разбор темы уровня B1 с примерами и проверкой. Немецкий для русскоязычных."}],["$","meta","2",{"name":"robots","content":"noindex, nofollow"}],["$","link","3",{"rel":"canonical","href":"https://stellasdeutsch-dev.github.io/stellas-demo/guide/view/g-081/"}],["$","link","4",{"rel":"alternate","hrefLang":"ru","href":"https://stellasdeutsch-dev.github.io/stellas-demo/guide/view/g-081/"}],["$","link","5",{"rel":"alternate","hrefLang":"en","href":"https://stellasdeutsch-dev.github.io/stellas-demo/en/guide/view/g-081/"}],["$","meta","6",{"property":"og:title","content":"Местоимения irgendein, jede, alle, manche, jemand, niemand, B1 · Stellas"}],["$","meta","7",{"property":"og:description","content":"Местоимения irgendein, jede, alle, manche, jemand, niemand: разбор темы уровня B1 с примерами и проверкой. Немецкий для русскоязычных."}],["$","meta","8",{"property":"og:url","content":"https://stellasdeutsch-dev.github.io/stellas-demo/guide/view/g-081/"}],["$","meta","9",{"property":"og:image","content":"https://stellasdeutsch-dev.github.io/stellas-demo/og.png"}],["$","meta","10",{"property":"og:image:width","content":"1200"}],["$","meta","11",{"property":"og:image:height","content":"630"}],["$","meta","12",{"property":"og:image:alt","content":"Stellas"}],["$","meta","13",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","14",{"name":"twitter:title","content":"Местоимения irgendein, jede, alle, manche, jemand, niemand, B1 · Stellas"}],["$","meta","15",{"name":"twitter:description","content":"Местоимения irgendein, jede, alle, manche, jemand, niemand: разбор темы уровня B1 с примерами и проверкой. Немецкий для русскоязычных."}],["$","meta","16",{"name":"twitter:image","content":"https://stellasdeutsch-dev.github.io/stellas-demo/og.png"}],["$","meta","17",{"name":"twitter:image:alt","content":"Stellas"}],["$","meta","18",{"name":"twitter:image:width","content":"1200"}],["$","meta","19",{"name":"twitter:image:height","content":"630"}],["$","link","20",{"rel":"icon","href":"/stellas-demo/icon.svg"}],["$","link","21",{"rel":"apple-touch-icon","href":"/stellas-demo/apple-touch-icon.png"}],["$","$L24","22",{}]]

@@ -1,6 +1,6 @@
 1:"$Sreact.fragment"
 2:"/stellas-demo/_next/static/chunks/1g8jaq9wa7wue.js"
-3:"/stellas-demo/_next/static/chunks/1zow0k6-uf4c4.js"
+3:"/stellas-demo/_next/static/chunks/2se7zerereiux.js"
 4:"/stellas-demo/_next/static/chunks/35r1xkpwdrz8i.js"
 5:"/stellas-demo/_next/static/chunks/181tbtpz_qamf.js"
 6:I[32818,["$2","$3","$4","$5"],"TimeTracker"]
@@ -28,180 +28,14 @@ e:I[45844,["$2","$3","$4","$5"],"SiteSearch"]
 12:[["children",{"s":{"n":"id","t":"d","k":"g-162","s":[]},"h":512,"d":{"r":["$","$1","c",{"children":[null,["$","$L8",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$Lb",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":"$10"},"c":"$Q13"}]]
 11:[["children",{"s":"view","h":512,"d":{"r":["$","$1","c",{"children":[null,["$","$L8",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$Lb",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":"$10"},"c":"$Q12"}]]
 f:[["children",{"s":"guide","h":512,"d":{"r":["$","$1","c",{"children":[null,["$","$L8",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$Lb",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":"$10"},"c":"$Q11"}]]
-0:{"P":null,"c":["","guide","view","g-162",""],"q":"","i":false,"t":{"t":{"s":"","h":528,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/stellas-demo/_next/static/chunks/1-g1bichyt2uf.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","link","1",{"rel":"stylesheet","href":"/stellas-demo/_next/static/chunks/3a2zd01v3jnfb.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","script","script-0",{"src":"/stellas-demo/_next/static/chunks/1g8jaq9wa7wue.js","async":true,"nonce":"$undefined"}],["$","script","script-1",{"src":"/stellas-demo/_next/static/chunks/1zow0k6-uf4c4.js","async":true,"nonce":"$undefined"}],["$","script","script-2",{"src":"/stellas-demo/_next/static/chunks/35r1xkpwdrz8i.js","async":true,"nonce":"$undefined"}],["$","script","script-3",{"src":"/stellas-demo/_next/static/chunks/181tbtpz_qamf.js","async":true,"nonce":"$undefined"}]],["$","html",null,{"lang":"ru","data-brand":"stellas","children":["$","body",null,{"children":[["$","$L6",null,{}],["$","$L7",null,{"children":["$","$L8",null,{"parallelRouterKey":"children","error":"$a","errorStyles":[],"errorScripts":[["$","script","script-0",{"src":"/stellas-demo/_next/static/chunks/3zs1iga1tih_5.js","async":true,"nonce":"$undefined"}]],"template":["$","$Lb",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[["$","div",null,{"className":"relative flex min-h-dvh flex-col items-center justify-center gap-16 px-16 py-24","children":[["$","div",null,{"aria-hidden":true,"className":"fixed inset-0 -z-10 bg-(image:--gradient-app)"}],["$","main",null,{"className":"flex w-full max-w-(--grid-narrow) flex-col gap-16","children":[["$","div",null,{"className":"flex flex-wrap items-center justify-between gap-12","children":[["$","span",null,{"className":"flex items-center gap-12","children":[["$","span",null,{"aria-hidden":true,"className":"flex size-[30px] shrink-0 items-center justify-center rounded-sm bg-accent text-small-strong text-on-accent","children":"S"}],["$","span",null,{"className":"text-body-strong","children":"Stellas"}]]}],null,["$","$Lc",null,{}]]}],["$","section",null,{"className":"flex min-w-0 flex-col gap-12 rounded-lg p-20 md:p-24 bg-surface shadow-[inset_0_0_0_1px_var(--border-card)]","children":[["$","div",null,{"className":"flex flex-col gap-8","children":["$undefined",["$","h1",null,{"className":"text-h1","children":"Такой страницы нет"}],false,["$","p",null,{"className":"card-description text-body text-secondary","children":"Возможно, ссылка устарела."}]]}],["$","$Ld",null,{"href":"/plan","className":"inline-flex h-[46px] items-center justify-center gap-8 rounded-button text-center text-body-strong transition-[color,background-color,scale] active:scale-[0.97] btn-primary bg-accent px-20 text-on-accent hover:bg-accent-hover w-full","children":["$undefined","К плану"]}]]}]]}]]}],[]],"forbidden":"$undefined","unauthorized":"$undefined"}]}],["$","$Le",null,{}]]}]}]]}],"p":false,"v":null},"c":"$Qf"},"h":{"r":["$","$1","h",{"children":[null,["$","$L19",null,{"children":"$L1a"}],["$","$L1c",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$16",null,{"name":"Next.Metadata","children":"$L1d"}]}],null]}],null]}],"p":false,"v":null}},"m":"$undefined","G":["$1f",[["$","link","0",{"rel":"stylesheet","href":"/stellas-demo/_next/static/chunks/1-g1bichyt2uf.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","link","1",{"rel":"stylesheet","href":"/stellas-demo/_next/static/chunks/3a2zd01v3jnfb.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]]],"S":true,"r":"$undefined","s":"$undefined","a":"$undefined","l":"$undefined","p":"$undefined","d":"$undefined","b":"1T8gvJulwlf7CmggQMc0G"}
+0:{"P":null,"c":["","guide","view","g-162",""],"q":"","i":false,"t":{"t":{"s":"","h":528,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/stellas-demo/_next/static/chunks/1-g1bichyt2uf.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","link","1",{"rel":"stylesheet","href":"/stellas-demo/_next/static/chunks/3a2zd01v3jnfb.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","script","script-0",{"src":"/stellas-demo/_next/static/chunks/1g8jaq9wa7wue.js","async":true,"nonce":"$undefined"}],["$","script","script-1",{"src":"/stellas-demo/_next/static/chunks/2se7zerereiux.js","async":true,"nonce":"$undefined"}],["$","script","script-2",{"src":"/stellas-demo/_next/static/chunks/35r1xkpwdrz8i.js","async":true,"nonce":"$undefined"}],["$","script","script-3",{"src":"/stellas-demo/_next/static/chunks/181tbtpz_qamf.js","async":true,"nonce":"$undefined"}]],["$","html",null,{"lang":"ru","data-brand":"stellas","children":["$","body",null,{"children":[["$","$L6",null,{}],["$","$L7",null,{"children":["$","$L8",null,{"parallelRouterKey":"children","error":"$a","errorStyles":[],"errorScripts":[["$","script","script-0",{"src":"/stellas-demo/_next/static/chunks/3zs1iga1tih_5.js","async":true,"nonce":"$undefined"}]],"template":["$","$Lb",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[["$","div",null,{"className":"relative flex min-h-dvh flex-col items-center justify-center gap-16 px-16 py-24","children":[["$","div",null,{"aria-hidden":true,"className":"fixed inset-0 -z-10 bg-(image:--gradient-app)"}],["$","main",null,{"className":"flex w-full max-w-(--grid-narrow) flex-col gap-16","children":[["$","div",null,{"className":"flex flex-wrap items-center justify-between gap-12","children":[["$","span",null,{"className":"flex items-center gap-12","children":[["$","span",null,{"aria-hidden":true,"className":"flex size-[30px] shrink-0 items-center justify-center rounded-sm bg-accent text-small-strong text-on-accent","children":"S"}],["$","span",null,{"className":"text-body-strong","children":"Stellas"}]]}],null,["$","$Lc",null,{}]]}],["$","section",null,{"className":"flex min-w-0 flex-col gap-12 rounded-lg p-20 md:p-24 bg-surface shadow-[inset_0_0_0_1px_var(--border-card)]","children":[["$","div",null,{"className":"flex flex-col gap-8","children":["$undefined",["$","h1",null,{"className":"text-h1","children":"Такой страницы нет"}],false,["$","p",null,{"className":"card-description text-body text-secondary","children":"Возможно, ссылка устарела."}]]}],["$","$Ld",null,{"href":"/plan","className":"inline-flex h-[46px] items-center justify-center gap-8 rounded-button text-center text-body-strong transition-[color,background-color,scale] active:scale-[0.97] btn-primary bg-accent px-20 text-on-accent hover:bg-accent-hover w-full","children":["$undefined","К плану"]}]]}]]}]]}],[]],"forbidden":"$undefined","unauthorized":"$undefined"}]}],["$","$Le",null,{}]]}]}]]}],"p":false,"v":null},"c":"$Qf"},"h":{"r":["$","$1","h",{"children":[null,["$","$L19",null,{"children":"$L1a"}],["$","$L1c",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$16",null,{"name":"Next.Metadata","children":"$L1d"}]}],null]}],null]}],"p":false,"v":null}},"m":"$undefined","G":["$1f",[["$","link","0",{"rel":"stylesheet","href":"/stellas-demo/_next/static/chunks/1-g1bichyt2uf.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","link","1",{"rel":"stylesheet","href":"/stellas-demo/_next/static/chunks/3a2zd01v3jnfb.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]]],"S":true,"r":"$undefined","s":"$undefined","a":"$undefined","l":"$undefined","p":"$undefined","d":"$undefined","b":"eI6X0uCw-kVbgM2whe4e-"}
 20:"/stellas-demo/_next/static/chunks/1yw892uy757xi.js"
 21:"/stellas-demo/_next/static/chunks/3umu__pzp3e0y.js"
 22:"/stellas-demo/_next/static/chunks/2zx9it8hm3949.js"
 23:I[343,["$2","$3","$4","$5","$20","$21","$22"],"GuideView"]
 10:C
-24:T1ce0,<div class="guide-media"><a href="https://stellasdeutsch-dev.github.io/stellas-guides/mini-g-162/" target="_blank" rel="noopener noreferrer">Мини-гайд по теме</a></div>
-
-<h2>Как играть словами, не ломая немецкий</h2>
-<p><b>Variationen der Satzstellung</b> - меняем порядок слов для стиля и акцента</p>
-<hr>
-<p>В немецком <b>Satzstellung</b> это не просто “подлежащее, сказуемое, дополнение”.</p>
-<p>Меняя порядок слов, мы можем <b>менять фокус внимания</b>, <b>добавлять драматичность</b> или <b>подчёркивать причину / время / место</b>.</p>
-<p>Главное правило: <b>глагол в главном предложении всегда на втором месте</b>, всё остальное можно крутить.</p>
-<hr>
-<h3>1. Стандартный порядок (SVO)</h3>
-<div class="guide-table" tabindex="0" role="region" aria-label="Таблица"><table>
-<thead>
-<tr>
-<th>Формула</th>
-<th>Пример</th>
-</tr>
-</thead>
-<tbody><tr>
-<td><b>Subjekt – Verb – Objekt</b></td>
-<td><b>Ich</b> lese ein Buch. Я читаю книгу.</td>
-</tr>
-</tbody></table></div>
-<p>Подходит для нейтрального стиля и учебных текстов.</p>
-<hr>
-<h3>2. Инверсия (V2 mit Vorfeld)</h3>
-<p><b>На первое место</b> ставим что-то важное (время, место, причина), а <b>подлежащее</b> уходит после глагола.</p>
-<div class="guide-table" tabindex="0" role="region" aria-label="Таблица"><table>
-<thead>
-<tr>
-<th>Позиция</th>
-<th>Пример</th>
-</tr>
-</thead>
-<tbody><tr>
-<td>Время</td>
-<td><b>Heute</b> gehe ich ins Kino. Сегодня я иду в кино.</td>
-</tr>
-<tr>
-<td>Место</td>
-<td><b>In Berlin</b> findet die Konferenz statt. В Берлине проходит конференция.</td>
-</tr>
-<tr>
-<td>Причина</td>
-<td><b>Wegen des Wetters</b> bleiben wir zu Hause. Из-за погоды мы остаёмся дома.</td>
-</tr>
-</tbody></table></div>
-<p>Часто используется в письмах и новостях, чтобы избежать однообразия.</p>
-<hr>
-<h3>3. Topikalisierung - перенос важного в начало</h3>
-<p>Можно вынести <b>объект или дополнение</b> в начало, чтобы выделить его.</p>
-<blockquote>
-
-<p>Dieses Buch habe ich schon dreimal gelesen.</p>
-<p>Эту книгу я уже трижды читал.</p>
-</blockquote>
-
-<p>Работает для акцента или контраста: <i>Den Film mag ich, das Buch aber nicht.</i></p>
-<hr>
-<h3>4. Mittelfeld-Variationen</h3>
-<p>В середине предложения можно играть с порядком обстоятельств:</p>
-<p><b>TeKaMoLo</b> - <i>Temporal – Kausal – Modal – Lokal</i></p>
-<blockquote>
-<p>Ich fahre morgen (когда) wegen eines Termins (почему) mit dem Auto (как) nach München (куда).</p>
-</blockquote>
-<p>Иногда ради стиля меняют порядок, но не нарушая читаемость.</p>
-<hr>
-<h3>5. Satzklammer-эффект</h3>
-<p>В немецком сказуемое может “разрывать” предложение, а между частями мы можем вставлять инфо.</p>
-<blockquote>
-
-<p>Er hat gestern in Berlin ein neues Auto gekauft.</p>
-<p>Он вчера в Берлине купил новую машину.</p>
-</blockquote>
-
-<p>В сложных текстах “внутренняя начинка” может быть огромной: важно следить, чтобы читатель не потерял нить.</p>
-<hr>
-<h3>6. Dramatische Satzstellung - эффектная перестановка</h3>
-<p>В художественной речи или речи на эмоциях можно начать с дополнения, обстоятельства или даже части сказуемого:</p>
-<blockquote>
-
-<p>Plötzlich stand er vor mir. Вдруг он оказался передо мной.</p>
-<p><b>Gefallen</b> hat mir der Film nicht. Фильм мне не понравился.</p>
-</blockquote>
-
-<hr>
-<h2>Таблица: как менять порядок для разных целей</h2>
-<div class="guide-table" tabindex="0" role="region" aria-label="Таблица"><table>
-<thead>
-<tr>
-<th>Цель</th>
-<th>Приём</th>
-<th>Пример</th>
-</tr>
-</thead>
-<tbody><tr>
-<td>Акцент на времени</td>
-<td>Инверсия с Temporal</td>
-<td>Heute gehe ich ins Kino.</td>
-</tr>
-<tr>
-<td>Акцент на месте</td>
-<td>Инверсия с Lokal</td>
-<td>In Berlin findet die Messe statt.</td>
-</tr>
-<tr>
-<td>Контраст</td>
-<td>Topikalisierung</td>
-<td>Diesen Film mag ich, das Buch nicht.</td>
-</tr>
-<tr>
-<td>Стильная подача</td>
-<td>Dramatische Form</td>
-<td>Plötzlich kam er herein.</td>
-</tr>
-<tr>
-<td>Логическая структура</td>
-<td>TeKaMoLo</td>
-<td>Ich fahre morgen wegen der Arbeit mit dem Zug nach Köln.</td>
-</tr>
-</tbody></table></div>
-<h3>Видео</h3>
-<div class="guide-media"><a href="https://youtu.be/TRLvtJNtVlk?si=Mua5KVnvjHu0kyxM" target="_blank" rel="noopener noreferrer">Смотреть видео на YouTube</a></div>
-
-<h3>Упражнение: Поменяй порядок слов для акцента</h3>
-<p>Перед тобой 5 предложений в стандартном порядке (SVO).</p>
-<p>Твоя задача: перестроить их, применяя <b>инверсию</b>, <b>топикализацию</b> или <b>TeKaMoLo</b>, чтобы подчеркнуть указанную часть.</p>
-<hr>
-<ol>
-<li>Ich trinke morgens Kaffee. <i>(акцент на времени)</i></li>
-<li>Wir treffen uns im Park. <i>(акцент на месте)</i></li>
-<li>Ich mag diesen Film. <i>(контраст: фильм да, книга нет)</i></li>
-<li>Er hat gestern ein neues Handy gekauft. <i>(TeKaMoLo: добавь причину и способ)</i></li>
-<li>Der Hund schläft auf dem Sofa. <i>(драматический эффект: начни с plötzlich, возьми einschlafen в прошедшем)</i></li>
-</ol>
-<hr>
-<h3>Ответы и пояснения</h3><details><summary>Показать ответы</summary>
-<ol>
-<li><p><b>Morgens trinke ich Kaffee.</b></p>
-<p>
-Инверсия: время на первом месте.
-</p>
-
-</li>
-<li><p><b>Im Park treffen wir uns.</b></p>
-<p>
-Инверсия: место на первом месте.
-</p>
-
-</li>
-<li><p><b>Diesen Film mag ich, das Buch aber nicht.</b></p>
-<p>
-Топикализация для контраста.
-</p>
-
-</li>
-<li><p><b>Er hat gestern wegen eines Sonderangebots mit Rabatt ein neues Handy gekauft.</b></p>
-<p>
-TeKaMoLo: Temporal → Kausal → Modal → Lokal.
-</p>
-
-</li>
-<li><p><b>Plötzlich schlief der Hund auf dem Sofa ein.</b></p>
-<p>
-Dramatische Satzstellung для усиления эффекта.
-</p></li>
-</ol>
-</details>14:["$","$L23",null,{"id":"g-162","guide":{"title":"Варианты порядка слов","kind":"grammar","level":"C1","html":"$24","materials":[],"meta":"Недели 67–70"},"next":{"title":"Partizipialsätze: причастные предложения","href":"/guide/view/g-163"}}]
+14:["$","$L23",null,{"id":"g-162","guide":{"title":"Варианты порядка слов","kind":"grammar","level":"C1","url":"https://stellasdeutsch-dev.github.io/stellas-guides/wortstellung-varianten/lesson/","materials":[],"meta":"Недели 67–70"},"next":{"title":"Partizipialsätze: причастные предложения","href":"/guide/view/g-163"}}]
 1a:[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1, viewport-fit=cover"}]]
-25:I[5634,["$2","$3","$4","$5"],"IconMark"]
+24:I[5634,["$2","$3","$4","$5"],"IconMark"]
 17:null
-1d:[["$","title","0",{"children":"Варианты порядка слов, C1 · Stellas"}],["$","meta","1",{"name":"description","content":"Варианты порядка слов: разбор темы уровня C1 с примерами и проверкой. Немецкий для русскоязычных."}],["$","meta","2",{"name":"robots","content":"noindex, nofollow"}],["$","link","3",{"rel":"canonical","href":"https://stellasdeutsch-dev.github.io/stellas-demo/guide/view/g-162/"}],["$","link","4",{"rel":"alternate","hrefLang":"ru","href":"https://stellasdeutsch-dev.github.io/stellas-demo/guide/view/g-162/"}],["$","link","5",{"rel":"alternate","hrefLang":"en","href":"https://stellasdeutsch-dev.github.io/stellas-demo/en/guide/view/g-162/"}],["$","meta","6",{"property":"og:title","content":"Варианты порядка слов, C1 · Stellas"}],["$","meta","7",{"property":"og:description","content":"Варианты порядка слов: разбор темы уровня C1 с примерами и проверкой. Немецкий для русскоязычных."}],["$","meta","8",{"property":"og:url","content":"https://stellasdeutsch-dev.github.io/stellas-demo/guide/view/g-162/"}],["$","meta","9",{"property":"og:image","content":"https://stellasdeutsch-dev.github.io/stellas-demo/og.png"}],["$","meta","10",{"property":"og:image:width","content":"1200"}],["$","meta","11",{"property":"og:image:height","content":"630"}],["$","meta","12",{"property":"og:image:alt","content":"Stellas"}],["$","meta","13",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","14",{"name":"twitter:title","content":"Варианты порядка слов, C1 · Stellas"}],["$","meta","15",{"name":"twitter:description","content":"Варианты порядка слов: разбор темы уровня C1 с примерами и проверкой. Немецкий для русскоязычных."}],["$","meta","16",{"name":"twitter:image","content":"https://stellasdeutsch-dev.github.io/stellas-demo/og.png"}],["$","meta","17",{"name":"twitter:image:alt","content":"Stellas"}],["$","meta","18",{"name":"twitter:image:width","content":"1200"}],["$","meta","19",{"name":"twitter:image:height","content":"630"}],["$","link","20",{"rel":"icon","href":"/stellas-demo/icon.svg"}],["$","link","21",{"rel":"apple-touch-icon","href":"/stellas-demo/apple-touch-icon.png"}],["$","$L25","22",{}]]
+1d:[["$","title","0",{"children":"Варианты порядка слов, C1 · Stellas"}],["$","meta","1",{"name":"description","content":"Варианты порядка слов: разбор темы уровня C1 с примерами и проверкой. Немецкий для русскоязычных."}],["$","meta","2",{"name":"robots","content":"noindex, nofollow"}],["$","link","3",{"rel":"canonical","href":"https://stellasdeutsch-dev.github.io/stellas-demo/guide/view/g-162/"}],["$","link","4",{"rel":"alternate","hrefLang":"ru","href":"https://stellasdeutsch-dev.github.io/stellas-demo/guide/view/g-162/"}],["$","link","5",{"rel":"alternate","hrefLang":"en","href":"https://stellasdeutsch-dev.github.io/stellas-demo/en/guide/view/g-162/"}],["$","meta","6",{"property":"og:title","content":"Варианты порядка слов, C1 · Stellas"}],["$","meta","7",{"property":"og:description","content":"Варианты порядка слов: разбор темы уровня C1 с примерами и проверкой. Немецкий для русскоязычных."}],["$","meta","8",{"property":"og:url","content":"https://stellasdeutsch-dev.github.io/stellas-demo/guide/view/g-162/"}],["$","meta","9",{"property":"og:image","content":"https://stellasdeutsch-dev.github.io/stellas-demo/og.png"}],["$","meta","10",{"property":"og:image:width","content":"1200"}],["$","meta","11",{"property":"og:image:height","content":"630"}],["$","meta","12",{"property":"og:image:alt","content":"Stellas"}],["$","meta","13",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","14",{"name":"twitter:title","content":"Варианты порядка слов, C1 · Stellas"}],["$","meta","15",{"name":"twitter:description","content":"Варианты порядка слов: разбор темы уровня C1 с примерами и проверкой. Немецкий для русскоязычных."}],["$","meta","16",{"name":"twitter:image","content":"https://stellasdeutsch-dev.github.io/stellas-demo/og.png"}],["$","meta","17",{"name":"twitter:image:alt","content":"Stellas"}],["$","meta","18",{"name":"twitter:image:width","content":"1200"}],["$","meta","19",{"name":"twitter:image:height","content":"630"}],["$","link","20",{"rel":"icon","href":"/stellas-demo/icon.svg"}],["$","link","21",{"rel":"apple-touch-icon","href":"/stellas-demo/apple-touch-icon.png"}],["$","$L24","22",{}]]

@@ -1,6 +1,6 @@
 1:"$Sreact.fragment"
 2:"/stellas-demo/en/_next/static/chunks/092e1s40qh5wb.js"
-3:"/stellas-demo/en/_next/static/chunks/0a5j132hnxftz.js"
+3:"/stellas-demo/en/_next/static/chunks/3sfwt79qg3h1c.js"
 4:"/stellas-demo/en/_next/static/chunks/08kl-eja0x77r.js"
 5:"/stellas-demo/en/_next/static/chunks/0nt-bliao0qqa.js"
 6:I[32818,["$2","$3","$4","$5"],"TimeTracker"]
@@ -16,456 +16,41 @@ e:I[45844,["$2","$3","$4","$5"],"SiteSearch"]
 1a:"/stellas-demo/en/_next/static/chunks/3umu__pzp3e0y.js"
 1b:"/stellas-demo/en/_next/static/chunks/2zx9it8hm3949.js"
 1c:I[343,["$2","$3","$4","$5","$19","$1a","$1b"],"GuideView"]
-23:"ViewportBoundary"
+1d:I[26441,["$2","$3","$4","$5"],"OutletBoundary"]
+1e:"$Sreact.suspense"
+21:"ViewportBoundary"
+22:I[26441,["$2","$3","$4","$5"],"$21"]
+23:"MetadataBoundary"
 24:I[26441,["$2","$3","$4","$5"],"$23"]
-25:"MetadataBoundary"
-26:I[26441,["$2","$3","$4","$5"],"$25"]
-27:"$Sreact.suspense"
 :HL["/stellas-demo/en/_next/static/chunks/1-g1bichyt2uf.css","style"]
 :HL["/stellas-demo/en/_next/static/chunks/3a2zd01v3jnfb.css","style"]
 10:X
 13:X
 13:C
-1d:T3250,<div class="guide-media"><a href="https://stellasdeutsch-dev.github.io/stellas-guides/en/mini-g-059/" target="_blank" rel="noopener noreferrer">Mini guide on this topic</a></div>
-
-<p>Genitiv scares beginners more than any other case. It shouldn't. There aren't many prepositions here, there's just one ending, and the big secret at the end will save half your nerves.</p>
-<p>We'll build this step by step. First, what it's for. Then the four main prepositions that cover almost everything. Then the rare ones. Then the ending. And for the finale, the secret that turns Genitiv into Dativ.</p>
-<hr>
-<h2>Step 0. Why prepositions need this case at all</h2>
-<p>These prepositions answer three types of questions. When, why, and where in relation to something. Time, reason, location. That's it.</p>
-<div class="guide-table" tabindex="0" role="region" aria-label="Table"><table>
-<thead>
-<tr>
-<th>What you're expressing</th>
-<th>Which preposition answers</th>
-</tr>
-</thead>
-<tbody><tr>
-<td>Time. During what</td>
-<td>während</td>
-</tr>
-<tr>
-<td>Reason. Because of what</td>
-<td>wegen</td>
-</tr>
-<tr>
-<td>Concession. Despite what</td>
-<td>trotz</td>
-</tr>
-<tr>
-<td>Replacement. Instead of what</td>
-<td>statt</td>
-</tr>
-<tr>
-<td>Place. Inside, outside, nearby</td>
-<td>innerhalb, außerhalb, unweit</td>
-</tr>
-</tbody></table></div>
-<p>See a preposition from the list below? The next noun goes into Genitiv automatically. No questions needed. An iron rule, just like with the Akkusativ prepositions.</p>
-<hr>
-<h2>Step 1. The core. Four prepositions for every day</h2>
-<p>Learn just these four and you've covered about eighty percent of real speech. The rest are rare, you'll come back to them later.</p>
-<div class="guide-table" tabindex="0" role="region" aria-label="Table"><table>
-<thead>
-<tr>
-<th>Preposition</th>
-<th>Meaning</th>
-<th>Example</th>
-<th>Translation</th>
-</tr>
-</thead>
-<tbody><tr>
-<td><b>während</b></td>
-<td>during</td>
-<td>Während <b>des</b> Gewitters blitzt es.</td>
-<td>During the thunderstorm there's lightning</td>
-</tr>
-<tr>
-<td><b>wegen</b></td>
-<td>because of</td>
-<td>Wegen <b>meiner</b> Krankheit gehe ich nicht zur Schule.</td>
-<td>Because of my illness, I'm not going to school</td>
-</tr>
-<tr>
-<td><b>trotz</b></td>
-<td>despite</td>
-<td>Trotz <b>seiner</b> schlechten Leistung bestand er die Prüfung.</td>
-<td>Despite his poor performance, he passed the exam</td>
-</tr>
-<tr>
-<td><b>statt</b></td>
-<td>instead of</td>
-<td>Statt <b>eines</b> Mantels kaufe ich eine Hose.</td>
-<td>Instead of a coat, I'm buying pants</td>
-</tr>
-</tbody></table></div>
-<blockquote>
-<p><b>Life hack.</b> Learn them in pairs. während and wegen both start with w: time and reason. trotz and statt mark a sharp break: despite and instead. Four words, two pairs, it holds tight.</p>
-</blockquote>
-<hr>
-<h2>Step 2. Three of the main prepositions have a double</h2>
-<p>Good to know right away. Three of the four core ones have a brother with the same meaning, only more bookish. That's the one you'll meet in newspapers and laws.</p>
-<div class="guide-table" tabindex="0" role="region" aria-label="Table"><table>
-<thead>
-<tr>
-<th>Simple preposition</th>
-<th>Bookish double</th>
-<th>Shared meaning</th>
-</tr>
-</thead>
-<tbody><tr>
-<td>wegen</td>
-<td>aufgrund, infolge</td>
-<td>because of, as a result of</td>
-</tr>
-<tr>
-<td>trotz</td>
-<td>ungeachtet</td>
-<td>despite</td>
-</tr>
-<tr>
-<td>statt</td>
-<td>anstatt</td>
-<td>instead of</td>
-</tr>
-</tbody></table></div>
-<div class="guide-table" tabindex="0" role="region" aria-label="Table"><table>
-<thead>
-<tr>
-<th>Example</th>
-<th>Translation</th>
-</tr>
-</thead>
-<tbody><tr>
-<td><b>Aufgrund eines</b> Unglücks hatte der Zug Verspätung.</td>
-<td>Because of an accident, the train was late</td>
-</tr>
-<tr>
-<td><b>Infolge starker</b> Schneefälle wurde die Straße gesperrt.</td>
-<td>As a result of heavy snowfall, the road was closed</td>
-</tr>
-</tbody></table></div>
-<blockquote>
-<p><b>Life hack.</b> In conversation say wegen and trotz, the simple forms. As for the bookish aufgrund, infolge, ungeachtet, just recognize them in texts, don't stick them in yourself. Too many of them in speech and you sound like you're reading a manual out loud.</p>
-</blockquote>
-<hr>
-<h2>Step 3. Prepositions of place. Where in relation to what</h2>
-<p>A separate group, united by the idea of a boundary. Inside, outside, not far away. They're all built the same way, so they go together.</p>
-<div class="guide-table" tabindex="0" role="region" aria-label="Table"><table>
-<thead>
-<tr>
-<th>Preposition</th>
-<th>Meaning</th>
-<th>Example</th>
-<th>Translation</th>
-</tr>
-</thead>
-<tbody><tr>
-<td><b>innerhalb</b></td>
-<td>inside, within</td>
-<td>Bezahlen Sie <b>innerhalb einer</b> Woche.</td>
-<td>Please pay within a week</td>
-</tr>
-<tr>
-<td><b>außerhalb</b></td>
-<td>outside</td>
-<td><b>Außerhalb der</b> Stadt gibt es viel Wald.</td>
-<td>There's a lot of forest outside the city</td>
-</tr>
-<tr>
-<td><b>unweit</b></td>
-<td>not far from</td>
-<td><b>Unweit dieses</b> Parks gibt es ein Schloss.</td>
-<td>Not far from this park there's a castle</td>
-</tr>
-</tbody></table></div>
-<blockquote>
-<p><b>Life hack.</b> innerhalb and außerhalb work for both place and time. Within the city and within a week. One preposition for space and for deadlines. Notice the root halb and the opposite prefixes inner and außer, inside and outside. Half the word is shared, only the direction changes.</p>
-</blockquote>
-<hr>
-<h2>Step 4. Rare but useful</h2>
-<p>These come up less often, but they surface in the news and in smart talk. Worth knowing by sight.</p>
-<div class="guide-table" tabindex="0" role="region" aria-label="Table"><table>
-<thead>
-<tr>
-<th>Preposition</th>
-<th>Meaning</th>
-<th>Example</th>
-<th>Translation</th>
-</tr>
-</thead>
-<tbody><tr>
-<td><b>laut</b></td>
-<td>according to</td>
-<td><b>Laut einer</b> Studie sind 50 Prozent glücklich.</td>
-<td>According to a study, 50 percent are happy</td>
-</tr>
-<tr>
-<td><b>angesichts</b></td>
-<td>in view of, given</td>
-<td><b>Angesichts wachsender</b> Vorurteile wird es schwieriger.</td>
-<td>In view of growing prejudice, things are getting harder</td>
-</tr>
-</tbody></table></div>
-<blockquote>
-<p><b>Life hack.</b> laut is special. With an article it takes Genitiv, laut einer Studie. But with a bare word and no article, it's usually Dativ, laut Plan. A small quirk that people stumble over.</p>
-</blockquote>
-<hr>
-<h2>Step 5. The ending. What to add to the noun</h2>
-<p>The main mechanics of Genitiv. The noun itself changes too, not just the article.</p>
-<p>Masculine and neuter nouns in the singular get <b>-s</b> or <b>-es</b> at the end.</p>
-<div class="guide-table" tabindex="0" role="region" aria-label="Table"><table>
-<thead>
-<tr>
-<th>Word</th>
-<th>In Genitiv</th>
-<th>Translation</th>
-</tr>
-</thead>
-<tbody><tr>
-<td>der Mantel</td>
-<td>des Mantel<b>s</b></td>
-<td>coat</td>
-</tr>
-<tr>
-<td>das Gewitter</td>
-<td>des Gewitter<b>s</b></td>
-<td>thunderstorm</td>
-</tr>
-<tr>
-<td>der Mann</td>
-<td>des Mann<b>es</b></td>
-<td>man</td>
-</tr>
-</tbody></table></div>
-<p>Feminine and plural nouns add nothing. Only the article changes.</p>
-<div class="guide-table" tabindex="0" role="region" aria-label="Table"><table>
-<thead>
-<tr>
-<th>Word</th>
-<th>In Genitiv</th>
-<th>Translation</th>
-</tr>
-</thead>
-<tbody><tr>
-<td>die Woche</td>
-<td>der Woche</td>
-<td>week</td>
-</tr>
-<tr>
-<td>die Stadt</td>
-<td>der Stadt</td>
-<td>city</td>
-</tr>
-</tbody></table></div>
-<blockquote>
-<p><b>Life hack.</b> A short word takes the long -es, a long word takes the short -s. des Mannes, but des Gewitters. The language balances the length so the word doesn't trip over its consonants. Say both out loud and you'll hear why it's easier that way.</p>
-</blockquote>
-<hr>
-<h2>Step 6. The big secret. In conversation, Genitiv turns into Dativ</h2>
-<p>The most important thing in this topic, and you won't find it in the usual tables. In everyday speech, Germans constantly replace Genitiv after wegen, trotz, statt with Dativ. It's not a street mistake, it's a recognized colloquial norm.</p>
-<div class="guide-table" tabindex="0" role="region" aria-label="Table"><table>
-<thead>
-<tr>
-<th>Bookish, Genitiv</th>
-<th>Colloquial, Dativ</th>
-<th>Translation</th>
-</tr>
-</thead>
-<tbody><tr>
-<td>wegen <b>des</b> Wetter<b>s</b></td>
-<td>wegen <b>dem</b> Wetter</td>
-<td>because of the weather</td>
-</tr>
-<tr>
-<td>trotz <b>des</b> Regen<b>s</b></td>
-<td>trotz <b>dem</b> Regen</td>
-<td>despite the rain</td>
-</tr>
-<tr>
-<td>während <b>des</b> Essen<b>s</b></td>
-<td>während <b>dem</b> Essen</td>
-<td>during the meal</td>
-</tr>
-</tbody></table></div>
-<p>There's even a German saying about it. Der Dativ ist dem Genitiv sein Tod, the dative is the death of the genitive. Native speakers themselves joke that Genitiv is slowly dying out in conversation.</p>
-<blockquote>
-<p><b>Life hack.</b> A strategy for beginners. In writing and in exams, stick with Genitiv, des Wetters. In casual chat, feel free to use Dativ, wegen dem Wetter: people will understand you and nobody will wince. Know both forms and pick one to fit the situation. That takes away half the fear of this case.</p>
-</blockquote>
-<hr>
-<h2>The whole cheat sheet</h2>
-<div class="guide-table" tabindex="0" role="region" aria-label="Table"><table>
-<thead>
-<tr>
-<th>Preposition</th>
-<th>Meaning</th>
-<th>Group</th>
-</tr>
-</thead>
-<tbody><tr>
-<td>während</td>
-<td>during</td>
-<td>core, time</td>
-</tr>
-<tr>
-<td>wegen</td>
-<td>because of</td>
-<td>core, reason</td>
-</tr>
-<tr>
-<td>trotz</td>
-<td>despite</td>
-<td>core, concession</td>
-</tr>
-<tr>
-<td>statt</td>
-<td>instead of</td>
-<td>core, replacement</td>
-</tr>
-<tr>
-<td>aufgrund, infolge</td>
-<td>as a result of</td>
-<td>bookish doubles of wegen</td>
-</tr>
-<tr>
-<td>ungeachtet</td>
-<td>despite</td>
-<td>bookish double of trotz</td>
-</tr>
-<tr>
-<td>anstatt</td>
-<td>instead of</td>
-<td>bookish double of statt</td>
-</tr>
-<tr>
-<td>innerhalb</td>
-<td>inside, within</td>
-<td>place and time</td>
-</tr>
-<tr>
-<td>außerhalb</td>
-<td>outside</td>
-<td>place</td>
-</tr>
-<tr>
-<td>unweit</td>
-<td>not far from</td>
-<td>place</td>
-</tr>
-<tr>
-<td>laut</td>
-<td>according to</td>
-<td>rare, Genitiv with an article</td>
-</tr>
-<tr>
-<td>angesichts</td>
-<td>in view of</td>
-<td>rare</td>
-</tr>
-</tbody></table></div>
-<hr>
-<h2>Study plan. What to learn in what order</h2>
-<p>So you don't drown, take the topic in layers.</p>
-<div class="guide-table" tabindex="0" role="region" aria-label="Table"><table>
-<thead>
-<tr>
-<th>Stage</th>
-<th>What to learn</th>
-<th>Why</th>
-</tr>
-</thead>
-<tbody><tr>
-<td>1</td>
-<td>während, wegen, trotz, statt</td>
-<td>they cover almost all speech</td>
-</tr>
-<tr>
-<td>2</td>
-<td>the endings -s and -es for m and n</td>
-<td>without them Genitiv isn't Genitiv</td>
-</tr>
-<tr>
-<td>3</td>
-<td>the secret with Dativ in conversation</td>
-<td>takes away the fear of speaking</td>
-</tr>
-<tr>
-<td>4</td>
-<td>innerhalb, außerhalb, unweit</td>
-<td>the place group</td>
-</tr>
-<tr>
-<td>5</td>
-<td>the bookish doubles and the rare ones</td>
-<td>for reading and understanding</td>
-</tr>
-</tbody></table></div>
-<hr>
-<h2>Summary</h2>
-<p>Genitiv after prepositions rests on four words. während, wegen, trotz, statt. Time, reason, concession, replacement.</p>
-<p>You add -s or -es to masculine and neuter nouns, and leave feminine and plural as they are.</p>
-<p>And here's the big secret. In conversation, Genitiv happily lives as Dativ, and native speakers talk that way themselves. So write strictly, speak freely, and the scary case will turn out to be the easiest of them all.</p>
-<h3>Video</h3>
-<div class="guide-media"><a href="https://www.youtube.com/watch?v=jV6pqNFQ1Mo" target="_blank" rel="noopener noreferrer">Watch the video on YouTube</a></div>
-
-<h3><b>Exercise: Genitiv prepositions</b></h3>
-<p>Fill in the right preposition from the list (sometimes more than one fits):</p>
-<p><b>während</b>, <b>wegen</b>, <b>aufgrund</b>, <b>statt</b>, <b>trotz</b>, <b>außerhalb</b>, <b>innerhalb</b>, <b>infolge</b>, <b>laut</b>, <b>angesichts</b>, <b>unweit</b>.</p>
-<ol>
-<li>___ des starken Regens wurde das Spiel abgesagt.</li>
-<li>Wir bleiben ___ der Öffnungszeiten im Gebäude.</li>
-<li>___ der Ferien ist die Schule geschlossen.</li>
-<li>___ technischer Probleme fährt der Zug nicht weiter.</li>
-<li>Er kaufte ein Fahrrad ___ eines Autos.</li>
-<li>___ der Gefahr mussten alle das Gebäude verlassen.</li>
-<li>___ einer aktuellen Umfrage sind viele Menschen unzufrieden.</li>
-<li>Es gibt viele schöne Seen ___ der Stadt.</li>
-<li>___ des Nebels kam es zu mehreren Unfällen.</li>
-<li>___ neuer Regeln wird das Projekt verschoben.</li>
-</ol>
-<hr>
-<h3><b>Answers</b></h3><details><summary>Show answers</summary>
-<ol>
-<li>Wegen</li>
-<li>innerhalb</li>
-<li>Während</li>
-<li>Aufgrund</li>
-<li>statt</li>
-<li>Angesichts</li>
-<li>Laut</li>
-<li>außerhalb</li>
-<li>Infolge</li>
-<li>Aufgrund / Angesichts</li>
-</ol>
-</details>18:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[["$","$L1c",null,{"id":"g-059","guide":{"title":"Genitiv prepositions","kind":"grammar","level":"A2","meta":"Weeks 22–24","html":"$1d","materials":[]},"next":{"title":"Relative pronouns","href":"/guide/view/g-060"}}],["$L1e","$L1f","$L20"],"$L21"]}],"p":"$@22","v":null,"s":"$10"}}]]
+18:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[["$","$L1c",null,{"id":"g-059","guide":{"title":"Genitiv prepositions","kind":"grammar","level":"A2","meta":"Weeks 22–24","url":"https://stellasdeutsch-dev.github.io/stellas-guides/en/genitiv-praepositionen/lesson/","materials":[]},"next":{"title":"Relative pronouns","href":"/guide/view/g-060"}}],[["$","script","script-0",{"src":"/stellas-demo/en/_next/static/chunks/1yw892uy757xi.js","async":true}],["$","script","script-1",{"src":"/stellas-demo/en/_next/static/chunks/3umu__pzp3e0y.js","async":true}],["$","script","script-2",{"src":"/stellas-demo/en/_next/static/chunks/2zx9it8hm3949.js","async":true}]],["$","$L1d",null,{"children":["$","$1e",null,{"name":"Next.MetadataOutlet","children":"$@1f"}]}]]}],"p":"$@20","v":null,"s":"$10"}}]]
 16:[["children",{"s":{"n":"id","t":"d","k":"g-059","s":[]},"h":96,"d":{"r":["$","$1","c",{"children":[null,["$","$L8",null,{"parallelRouterKey":"children","template":["$","$Lb",null,{}]}]]}],"p":"$@17","v":"$13","s":"$10"},"c":"$Q18"}]]
 14:[["children",{"s":"view","h":96,"d":{"r":["$","$1","c",{"children":[null,["$","$L8",null,{"parallelRouterKey":"children","template":["$","$Lb",null,{}]}]]}],"p":"$@15","v":"$13","s":"$10"},"c":"$Q16"}]]
 11:[["children",{"s":"guide","h":96,"d":{"r":["$","$1","c",{"children":[null,["$","$L8",null,{"parallelRouterKey":"children","template":["$","$Lb",null,{}]}]]}],"p":"$@12","v":"$13","s":"$10"},"c":"$Q14"}]]
-0:{"t":{"t":{"s":"","h":80,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/stellas-demo/en/_next/static/chunks/1-g1bichyt2uf.css","precedence":"next"}],["$","link","1",{"rel":"stylesheet","href":"/stellas-demo/en/_next/static/chunks/3a2zd01v3jnfb.css","precedence":"next"}],["$","script","script-0",{"src":"/stellas-demo/en/_next/static/chunks/092e1s40qh5wb.js","async":true}],["$","script","script-1",{"src":"/stellas-demo/en/_next/static/chunks/0a5j132hnxftz.js","async":true}],["$","script","script-2",{"src":"/stellas-demo/en/_next/static/chunks/08kl-eja0x77r.js","async":true}],["$","script","script-3",{"src":"/stellas-demo/en/_next/static/chunks/0nt-bliao0qqa.js","async":true}]],["$","html",null,{"lang":"en","data-brand":"stellas","children":["$","body",null,{"children":[["$","$L6",null,{}],["$","$L7",null,{"children":["$","$L8",null,{"parallelRouterKey":"children","error":"$a","errorStyles":[],"errorScripts":[["$","script","script-0",{"src":"/stellas-demo/en/_next/static/chunks/3zs1iga1tih_5.js","async":true}]],"template":["$","$Lb",null,{}],"notFound":[["$","div",null,{"className":"relative flex min-h-dvh flex-col items-center justify-center gap-16 px-16 py-24","children":[["$","div",null,{"aria-hidden":true,"className":"fixed inset-0 -z-10 bg-(image:--gradient-app)"}],["$","main",null,{"className":"flex w-full max-w-(--grid-narrow) flex-col gap-16","children":[["$","div",null,{"className":"flex flex-wrap items-center justify-between gap-12","children":[["$","span",null,{"className":"flex items-center gap-12","children":[["$","span",null,{"aria-hidden":true,"className":"flex size-[30px] shrink-0 items-center justify-center rounded-sm bg-accent text-small-strong text-on-accent","children":"S"}],["$","span",null,{"className":"text-body-strong","children":"Stellas"}]]}],null,["$","$Lc",null,{}]]}],["$","section",null,{"className":"flex min-w-0 flex-col gap-12 rounded-lg p-20 md:p-24 bg-surface shadow-[inset_0_0_0_1px_var(--border-card)]","children":[["$","div",null,{"className":"flex flex-col gap-8","children":["$undefined",["$","h1",null,{"className":"text-h1","children":"This page doesn't exist"}],false,["$","p",null,{"className":"card-description text-body text-secondary","children":"The link may be out of date."}]]}],["$","$Ld",null,{"href":"/plan","className":"inline-flex h-[46px] items-center justify-center gap-8 rounded-button text-center text-body-strong transition-[color,background-color,scale] active:scale-[0.97] btn-primary bg-accent px-20 text-on-accent hover:bg-accent-hover w-full","children":["$undefined","Go to plan"]}]]}]]}]]}],[]]}]}],["$","$Le",null,{}]]}]}]]}],"p":"$@f","v":null,"s":"$10"},"c":"$Q11"},"h":{"r":["$","$1","h",{"children":[null,["$","$L24",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1, viewport-fit=cover"}]]}],["$","$L26",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$27",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Genitiv prepositions, A2 · Stellas"}],["$","meta","1",{"name":"description","content":"Genitiv prepositions: a level A2 topic explained with examples and a quiz. German for English speakers."}],["$","meta","2",{"name":"robots","content":"noindex, nofollow"}],["$","link","3",{"rel":"canonical","href":"https://stellasdeutsch-dev.github.io/stellas-demo/en/guide/view/g-059/"}],["$","link","4",{"rel":"alternate","hrefLang":"ru","href":"https://stellasdeutsch-dev.github.io/stellas-demo/guide/view/g-059/"}],["$","link","5",{"rel":"alternate","hrefLang":"en","href":"https://stellasdeutsch-dev.github.io/stellas-demo/en/guide/view/g-059/"}],["$","meta","6",{"property":"og:title","content":"Genitiv prepositions, A2 · Stellas"}],["$","meta","7",{"property":"og:description","content":"Genitiv prepositions: a level A2 topic explained with examples and a quiz. German for English speakers."}],["$","meta","8",{"property":"og:url","content":"https://stellasdeutsch-dev.github.io/stellas-demo/en/guide/view/g-059/"}],["$","meta","9",{"property":"og:image","content":"https://stellasdeutsch-dev.github.io/stellas-demo/en/og.png"}],["$","meta","10",{"property":"og:image:width","content":"1200"}],["$","meta","11",{"property":"og:image:height","content":"630"}],["$","meta","12",{"property":"og:image:alt","content":"Stellas"}],"$L28","$L29","$L2a","$L2b","$L2c","$L2d","$L2e","$L2f","$L30","$L31"]}]}],null]}],null]}],"p":"$@32","v":null,"s":"$10"}},"a":"$@33","u":"$@34","b":"BpLQjCtbOebeIVed-9zNu"}
-35:I[26441,["$2","$3","$4","$5"],"OutletBoundary"]
-37:I[5634,["$2","$3","$4","$5"],"IconMark"]
-1e:["$","script","script-0",{"src":"/stellas-demo/en/_next/static/chunks/1yw892uy757xi.js","async":true}]
-1f:["$","script","script-1",{"src":"/stellas-demo/en/_next/static/chunks/3umu__pzp3e0y.js","async":true}]
-20:["$","script","script-2",{"src":"/stellas-demo/en/_next/static/chunks/2zx9it8hm3949.js","async":true}]
-21:["$","$L35",null,{"children":["$","$27",null,{"name":"Next.MetadataOutlet","children":"$@36"}]}]
-28:["$","meta","13",{"name":"twitter:card","content":"summary_large_image"}]
-29:["$","meta","14",{"name":"twitter:title","content":"Genitiv prepositions, A2 · Stellas"}]
-2a:["$","meta","15",{"name":"twitter:description","content":"Genitiv prepositions: a level A2 topic explained with examples and a quiz. German for English speakers."}]
-2b:["$","meta","16",{"name":"twitter:image","content":"https://stellasdeutsch-dev.github.io/stellas-demo/en/og.png"}]
-2c:["$","meta","17",{"name":"twitter:image:alt","content":"Stellas"}]
-2d:["$","meta","18",{"name":"twitter:image:width","content":"1200"}]
-2e:["$","meta","19",{"name":"twitter:image:height","content":"630"}]
-2f:["$","link","20",{"rel":"icon","href":"/stellas-demo/en/icon.svg"}]
-30:["$","link","21",{"rel":"apple-touch-icon","href":"/stellas-demo/en/apple-touch-icon.png"}]
-31:["$","$L37","22",{}]
+0:{"t":{"t":{"s":"","h":80,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/stellas-demo/en/_next/static/chunks/1-g1bichyt2uf.css","precedence":"next"}],["$","link","1",{"rel":"stylesheet","href":"/stellas-demo/en/_next/static/chunks/3a2zd01v3jnfb.css","precedence":"next"}],["$","script","script-0",{"src":"/stellas-demo/en/_next/static/chunks/092e1s40qh5wb.js","async":true}],["$","script","script-1",{"src":"/stellas-demo/en/_next/static/chunks/3sfwt79qg3h1c.js","async":true}],["$","script","script-2",{"src":"/stellas-demo/en/_next/static/chunks/08kl-eja0x77r.js","async":true}],["$","script","script-3",{"src":"/stellas-demo/en/_next/static/chunks/0nt-bliao0qqa.js","async":true}]],["$","html",null,{"lang":"en","data-brand":"stellas","children":["$","body",null,{"children":[["$","$L6",null,{}],["$","$L7",null,{"children":["$","$L8",null,{"parallelRouterKey":"children","error":"$a","errorStyles":[],"errorScripts":[["$","script","script-0",{"src":"/stellas-demo/en/_next/static/chunks/3zs1iga1tih_5.js","async":true}]],"template":["$","$Lb",null,{}],"notFound":[["$","div",null,{"className":"relative flex min-h-dvh flex-col items-center justify-center gap-16 px-16 py-24","children":[["$","div",null,{"aria-hidden":true,"className":"fixed inset-0 -z-10 bg-(image:--gradient-app)"}],["$","main",null,{"className":"flex w-full max-w-(--grid-narrow) flex-col gap-16","children":[["$","div",null,{"className":"flex flex-wrap items-center justify-between gap-12","children":[["$","span",null,{"className":"flex items-center gap-12","children":[["$","span",null,{"aria-hidden":true,"className":"flex size-[30px] shrink-0 items-center justify-center rounded-sm bg-accent text-small-strong text-on-accent","children":"S"}],["$","span",null,{"className":"text-body-strong","children":"Stellas"}]]}],null,["$","$Lc",null,{}]]}],["$","section",null,{"className":"flex min-w-0 flex-col gap-12 rounded-lg p-20 md:p-24 bg-surface shadow-[inset_0_0_0_1px_var(--border-card)]","children":[["$","div",null,{"className":"flex flex-col gap-8","children":["$undefined",["$","h1",null,{"className":"text-h1","children":"This page doesn't exist"}],false,["$","p",null,{"className":"card-description text-body text-secondary","children":"The link may be out of date."}]]}],["$","$Ld",null,{"href":"/plan","className":"inline-flex h-[46px] items-center justify-center gap-8 rounded-button text-center text-body-strong transition-[color,background-color,scale] active:scale-[0.97] btn-primary bg-accent px-20 text-on-accent hover:bg-accent-hover w-full","children":["$undefined","Go to plan"]}]]}]]}]]}],[]]}]}],["$","$Le",null,{}]]}]}]]}],"p":"$@f","v":null,"s":"$10"},"c":"$Q11"},"h":{"r":["$","$1","h",{"children":[null,["$","$L22",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1, viewport-fit=cover"}]]}],["$","$L24",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$1e",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Genitiv prepositions, A2 · Stellas"}],["$","meta","1",{"name":"description","content":"Genitiv prepositions: a level A2 topic explained with examples and a quiz. German for English speakers."}],["$","meta","2",{"name":"robots","content":"noindex, nofollow"}],["$","link","3",{"rel":"canonical","href":"https://stellasdeutsch-dev.github.io/stellas-demo/en/guide/view/g-059/"}],["$","link","4",{"rel":"alternate","hrefLang":"ru","href":"https://stellasdeutsch-dev.github.io/stellas-demo/guide/view/g-059/"}],["$","link","5",{"rel":"alternate","hrefLang":"en","href":"https://stellasdeutsch-dev.github.io/stellas-demo/en/guide/view/g-059/"}],["$","meta","6",{"property":"og:title","content":"Genitiv prepositions, A2 · Stellas"}],["$","meta","7",{"property":"og:description","content":"Genitiv prepositions: a level A2 topic explained with examples and a quiz. German for English speakers."}],["$","meta","8",{"property":"og:url","content":"https://stellasdeutsch-dev.github.io/stellas-demo/en/guide/view/g-059/"}],["$","meta","9",{"property":"og:image","content":"https://stellasdeutsch-dev.github.io/stellas-demo/en/og.png"}],["$","meta","10",{"property":"og:image:width","content":"1200"}],["$","meta","11",{"property":"og:image:height","content":"630"}],["$","meta","12",{"property":"og:image:alt","content":"Stellas"}],"$L25","$L26","$L27","$L28","$L29","$L2a","$L2b","$L2c","$L2d","$L2e"]}]}],null]}],null]}],"p":"$@2f","v":null,"s":"$10"}},"a":"$@30","u":"$@31","b":"W24iJF1ZH2AUrvG9WU5dg"}
+32:I[5634,["$2","$3","$4","$5"],"IconMark"]
+1f:null
+25:["$","meta","13",{"name":"twitter:card","content":"summary_large_image"}]
+26:["$","meta","14",{"name":"twitter:title","content":"Genitiv prepositions, A2 · Stellas"}]
+27:["$","meta","15",{"name":"twitter:description","content":"Genitiv prepositions: a level A2 topic explained with examples and a quiz. German for English speakers."}]
+28:["$","meta","16",{"name":"twitter:image","content":"https://stellasdeutsch-dev.github.io/stellas-demo/en/og.png"}]
+29:["$","meta","17",{"name":"twitter:image:alt","content":"Stellas"}]
+2a:["$","meta","18",{"name":"twitter:image:width","content":"1200"}]
+2b:["$","meta","19",{"name":"twitter:image:height","content":"630"}]
+2c:["$","link","20",{"rel":"icon","href":"/stellas-demo/en/icon.svg"}]
+2d:["$","link","21",{"rel":"apple-touch-icon","href":"/stellas-demo/en/apple-touch-icon.png"}]
+2e:["$","$L32","22",{}]
 10:300
-36:null
-34:true
+31:true
 10:C
-33:0
+30:0
 17:"$undefined"
 15:"$undefined"
 12:"$undefined"
 f:"$undefined"
-32:"$undefined"
-22:"$undefined"
+2f:"$undefined"
+20:"$undefined"

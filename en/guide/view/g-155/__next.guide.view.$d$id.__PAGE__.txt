@@ -1,6 +1,6 @@
 1:"$Sreact.fragment"
 2:"/stellas-demo/en/_next/static/chunks/092e1s40qh5wb.js"
-3:"/stellas-demo/en/_next/static/chunks/0a5j132hnxftz.js"
+3:"/stellas-demo/en/_next/static/chunks/3sfwt79qg3h1c.js"
 4:"/stellas-demo/en/_next/static/chunks/08kl-eja0x77r.js"
 5:"/stellas-demo/en/_next/static/chunks/0nt-bliao0qqa.js"
 6:I[32818,["$2","$3","$4","$5"],"TimeTracker"]
@@ -16,204 +16,42 @@ e:I[45844,["$2","$3","$4","$5"],"SiteSearch"]
 1a:"/stellas-demo/en/_next/static/chunks/3umu__pzp3e0y.js"
 1b:"/stellas-demo/en/_next/static/chunks/2zx9it8hm3949.js"
 1c:I[343,["$2","$3","$4","$5","$19","$1a","$1b"],"GuideView"]
-23:"ViewportBoundary"
+1d:I[26441,["$2","$3","$4","$5"],"OutletBoundary"]
+1e:"$Sreact.suspense"
+21:"ViewportBoundary"
+22:I[26441,["$2","$3","$4","$5"],"$21"]
+23:"MetadataBoundary"
 24:I[26441,["$2","$3","$4","$5"],"$23"]
-25:"MetadataBoundary"
-26:I[26441,["$2","$3","$4","$5"],"$25"]
-27:"$Sreact.suspense"
 :HL["/stellas-demo/en/_next/static/chunks/1-g1bichyt2uf.css","style"]
 :HL["/stellas-demo/en/_next/static/chunks/3a2zd01v3jnfb.css","style"]
 10:X
 13:X
 13:C
-1d:T17b3,<div class="guide-media"><a href="https://stellasdeutsch-dev.github.io/stellas-guides/en/mini-g-155/" target="_blank" rel="noopener noreferrer">Mini guide on this topic</a></div>
-
-<hr>
-<h2>Zweiteilige restriktive Konnektoren: how to slip in a “but only if” in German</h2>
-<blockquote>
-
-<p>You're building a sentence. It all seems logical.</p>
-<p>And then you need to add:</p>
-<p><b>“…unless”, “…except that”</b>,</p>
-<p>And that's when these step into the ring:</p>
-<p><b>es sei denn, außer wenn, außer dass, nur dass</b></p>
-</blockquote>
-
-<hr>
-<h2>What are they, anyway?</h2>
-<p><b>Zweiteilige restriktive Konnektoren</b> are connectors that:</p>
-<ul>
-<li>add an <b>exception</b> or a <b>restriction</b> to the main statement;</li>
-<li>work like a filter: <i>something happens, BUT only under a certain condition</i>;</li>
-<li>sit right where <b>logic meets C1 grammar</b>.</li>
-</ul>
-<hr>
-<h2>The main goal: to limit the statement</h2>
-<p>To say: “yes, but…”</p>
-<p>“all true, except...”</p>
-<p>“it'll happen, unless...”</p>
-<hr>
-<h2>The main connectors:</h2>
-<h3>es sei denn (dass) …</h3>
-<p>= unless</p>
-<p>Introduces an exception to what was just said. After it comes a normal main clause with the verb in second place. Only es sei denn, dass sends the verb to the end.</p>
-<p><b>Example:</b></p>
-<p>Wir gehen heute wandern, es sei denn, es regnet.</p>
-<p>→ We're going hiking today unless it rains.</p>
-<p>Alternative:</p>
-<p>Wir gehen heute wandern, <b>außer wenn</b> es regnet.</p>
-<hr>
-<h3>außer wenn …</h3>
-<p>= except when / unless</p>
-<p>A conditional exception. It introduces a Nebensatz, so the verb goes to the end.</p>
-<p><b>Example:</b></p>
-<p>Ich gehe nicht ins Kino, außer wenn du mitkommst.</p>
-<p>→ I'm not going to the movies unless you come along.</p>
-<hr>
-<h3>außer dass …</h3>
-<p>= except that</p>
-<p>Adds an exception to <b>the content</b>, not to the condition.</p>
-<p><b>Example:</b></p>
-<p>Die beiden Wohnungen sind gleich, außer dass die eine größer ist.</p>
-<p>→ The two apartments are the same, except that one is bigger.</p>
-<hr>
-<h3>nur dass …</h3>
-<p>= it's just that / only</p>
-<p>Use it to name <b>the one difference</b>. Often sounds like a gentle “but…”.</p>
-<p><b>Example:</b></p>
-<p>Der Plan ist gut, nur dass er viel Geld kostet.</p>
-<p>→ The plan is good, it's just that it costs a lot of money.</p>
-<hr>
-<h3>Comparing the constructions:</h3>
-<div class="guide-table" tabindex="0" role="region" aria-label="Table"><table>
-<thead>
-<tr>
-<th>Connector</th>
-<th>What it does</th>
-<th>Example</th>
-</tr>
-</thead>
-<tbody><tr>
-<td>es sei denn</td>
-<td>exception by condition</td>
-<td>Ich fahre los, es sei denn, es schneit.</td>
-</tr>
-<tr>
-<td>außer wenn</td>
-<td>the same, but more conversational</td>
-<td>Ich fahre los, außer wenn es schneit.</td>
-</tr>
-<tr>
-<td>außer dass</td>
-<td>exception in content</td>
-<td>Alles ist perfekt, außer dass es laut ist.</td>
-</tr>
-<tr>
-<td>nur dass</td>
-<td>one difference</td>
-<td>Alles ist perfekt, nur dass es teuer ist.</td>
-</tr>
-</tbody></table></div>
-<hr>
-<h3>Formulas</h3>
-<ol>
-<li>Hauptsatz + <b>es sei denn</b> + Hauptsatz</li>
-<li>Hauptsatz + <b>außer wenn</b> + Nebensatz</li>
-<li>Hauptsatz + <b>außer dass</b> + Nebensatz</li>
-<li>Hauptsatz + <b>nur dass</b> + Nebensatz</li>
-</ol>
-<h3>Video</h3>
-<div class="guide-media"><a href="https://youtu.be/s3x3Ip2vLGs?si=meRvmzC3of7qQz5U" target="_blank" rel="noopener noreferrer">Watch the video on YouTube (in German)</a></div>
-
-<h3><b>Exercises: restrictive connectors</b></h3>
-<p><b>Task 1: Pick the right connector (after dass and wenn the verb would then move to the end)</b></p>
-<ol>
-<li>Ich kann dir helfen, ... ich muss morgen früh aufstehen.<ul>
-<li>a) es sei denn</li>
-<li>b) außer dass</li>
-<li>c) nur dass</li>
-</ul>
-</li>
-<li>Wir können heute Abend ausgehen, ... die Kinder haben Hausaufgaben.<ul>
-<li>a) es sei denn</li>
-<li>b) nur dass</li>
-<li>c) außer dass</li>
-</ul>
-</li>
-<li>Ich mag das Auto sehr, ... die Farbe gefällt mir nicht.<ul>
-<li>a) außer dass</li>
-<li>b) nur dass</li>
-<li>c) außer wenn</li>
-</ul>
-</li>
-<li>Wir fahren morgen ans Meer, ... das Wetter ist schlecht.<ul>
-<li>a) nur dass</li>
-<li>b) außer wenn</li>
-<li>c) außer dass</li>
-</ul>
-</li>
-<li>Die Party war super, ... das Essen war nicht so lecker.<ul>
-<li>a) es sei denn</li>
-<li>b) außer wenn</li>
-<li>c) nur dass</li>
-</ul>
-</li>
-</ol>
-<hr>
-<h3><b>Correct answers and explanations</b></h3><details><summary>Show answers</summary>
-<p><b>Task 1: Pick the right connector</b></p>
-<ol>
-<li><b>Correct answer: c) nur dass</b><ul>
-<li><b>Explanation:</b> <b>nur dass</b> adds one single restriction or detail. The person can help, but there's one “but”: getting up early tomorrow. That's a fact, not an “if”, so “es sei denn” (unless) doesn't fit. In full: nur dass ich morgen früh aufstehen muss.</li>
-</ul>
-</li>
-<li><b>Correct answer: a) es sei denn</b><ul>
-<li><b>Explanation:</b> <b>es sei denn</b> introduces an exception. We can go out tonight, but one thing would cancel it: the kids having homework. A classic “unless”.</li>
-</ul>
-</li>
-<li><b>Correct answer: b) nur dass</b><ul>
-<li><b>Explanation:</b> As in the first example, it's <b>nur dass</b>. It adds one detail to a good impression: the only thing wrong with the car is the color. “Außer dass” is possible too, but nur dass is the usual choice for one small drawback.</li>
-</ul>
-</li>
-<li><b>Correct answer: b) außer wenn</b><ul>
-<li><b>Explanation:</b> <b>außer wenn</b> introduces a conditional exception. It's very close to <b>es sei denn</b>, only more conversational. We're going to the ocean unless the weather is bad. Bad weather is the condition that would cancel the trip.</li>
-</ul>
-</li>
-<li><b>Correct answer: c) nur dass</b><ul>
-<li><b>Explanation:</b> <b>nur dass</b> again points to one single flaw. The party was great, with one small remark: the food wasn't that good. That doesn't cancel the “super”, it just adds a footnote.</li>
-</ul>
-</li>
-</ol>
-</details>18:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[["$","$L1c",null,{"id":"g-155","guide":{"title":"Two-part restrictive conjunctions","kind":"grammar","level":"C1","meta":"Weeks 60–66","html":"$1d","materials":[]},"next":{"title":"Unreal consequence clauses","href":"/guide/view/g-156"}}],["$L1e","$L1f","$L20"],"$L21"]}],"p":"$@22","v":null,"s":"$10"}}]]
+18:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[["$","$L1c",null,{"id":"g-155","guide":{"title":"Two-part restrictive conjunctions","kind":"grammar","level":"C1","meta":"Weeks 60–66","url":"https://stellasdeutsch-dev.github.io/stellas-guides/en/zweiteilige-restriktiv/lesson/","materials":[]},"next":{"title":"Unreal consequence clauses","href":"/guide/view/g-156"}}],[["$","script","script-0",{"src":"/stellas-demo/en/_next/static/chunks/1yw892uy757xi.js","async":true}],["$","script","script-1",{"src":"/stellas-demo/en/_next/static/chunks/3umu__pzp3e0y.js","async":true}],["$","script","script-2",{"src":"/stellas-demo/en/_next/static/chunks/2zx9it8hm3949.js","async":true}]],["$","$L1d",null,{"children":["$","$1e",null,{"name":"Next.MetadataOutlet","children":"$@1f"}]}]]}],"p":"$@20","v":null,"s":"$10"}}]]
 16:[["children",{"s":{"n":"id","t":"d","k":"g-155","s":[]},"h":96,"d":{"r":["$","$1","c",{"children":[null,["$","$L8",null,{"parallelRouterKey":"children","template":["$","$Lb",null,{}]}]]}],"p":"$@17","v":"$13","s":"$10"},"c":"$Q18"}]]
 14:[["children",{"s":"view","h":96,"d":{"r":["$","$1","c",{"children":[null,["$","$L8",null,{"parallelRouterKey":"children","template":["$","$Lb",null,{}]}]]}],"p":"$@15","v":"$13","s":"$10"},"c":"$Q16"}]]
 11:[["children",{"s":"guide","h":96,"d":{"r":["$","$1","c",{"children":[null,["$","$L8",null,{"parallelRouterKey":"children","template":["$","$Lb",null,{}]}]]}],"p":"$@12","v":"$13","s":"$10"},"c":"$Q14"}]]
-0:{"t":{"t":{"s":"","h":80,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/stellas-demo/en/_next/static/chunks/1-g1bichyt2uf.css","precedence":"next"}],["$","link","1",{"rel":"stylesheet","href":"/stellas-demo/en/_next/static/chunks/3a2zd01v3jnfb.css","precedence":"next"}],["$","script","script-0",{"src":"/stellas-demo/en/_next/static/chunks/092e1s40qh5wb.js","async":true}],["$","script","script-1",{"src":"/stellas-demo/en/_next/static/chunks/0a5j132hnxftz.js","async":true}],["$","script","script-2",{"src":"/stellas-demo/en/_next/static/chunks/08kl-eja0x77r.js","async":true}],["$","script","script-3",{"src":"/stellas-demo/en/_next/static/chunks/0nt-bliao0qqa.js","async":true}]],["$","html",null,{"lang":"en","data-brand":"stellas","children":["$","body",null,{"children":[["$","$L6",null,{}],["$","$L7",null,{"children":["$","$L8",null,{"parallelRouterKey":"children","error":"$a","errorStyles":[],"errorScripts":[["$","script","script-0",{"src":"/stellas-demo/en/_next/static/chunks/3zs1iga1tih_5.js","async":true}]],"template":["$","$Lb",null,{}],"notFound":[["$","div",null,{"className":"relative flex min-h-dvh flex-col items-center justify-center gap-16 px-16 py-24","children":[["$","div",null,{"aria-hidden":true,"className":"fixed inset-0 -z-10 bg-(image:--gradient-app)"}],["$","main",null,{"className":"flex w-full max-w-(--grid-narrow) flex-col gap-16","children":[["$","div",null,{"className":"flex flex-wrap items-center justify-between gap-12","children":[["$","span",null,{"className":"flex items-center gap-12","children":[["$","span",null,{"aria-hidden":true,"className":"flex size-[30px] shrink-0 items-center justify-center rounded-sm bg-accent text-small-strong text-on-accent","children":"S"}],["$","span",null,{"className":"text-body-strong","children":"Stellas"}]]}],null,["$","$Lc",null,{}]]}],["$","section",null,{"className":"flex min-w-0 flex-col gap-12 rounded-lg p-20 md:p-24 bg-surface shadow-[inset_0_0_0_1px_var(--border-card)]","children":[["$","div",null,{"className":"flex flex-col gap-8","children":["$undefined",["$","h1",null,{"className":"text-h1","children":"This page doesn't exist"}],false,["$","p",null,{"className":"card-description text-body text-secondary","children":"The link may be out of date."}]]}],["$","$Ld",null,{"href":"/plan","className":"inline-flex h-[46px] items-center justify-center gap-8 rounded-button text-center text-body-strong transition-[color,background-color,scale] active:scale-[0.97] btn-primary bg-accent px-20 text-on-accent hover:bg-accent-hover w-full","children":["$undefined","Go to plan"]}]]}]]}]]}],[]]}]}],["$","$Le",null,{}]]}]}]]}],"p":"$@f","v":null,"s":"$10"},"c":"$Q11"},"h":{"r":["$","$1","h",{"children":[null,["$","$L24",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1, viewport-fit=cover"}]]}],["$","$L26",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$27",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Two-part restrictive conjunctions, C1 · Stellas"}],["$","meta","1",{"name":"description","content":"Two-part restrictive conjunctions: a level C1 topic explained with examples and a quiz. German for English speakers."}],["$","meta","2",{"name":"robots","content":"noindex, nofollow"}],["$","link","3",{"rel":"canonical","href":"https://stellasdeutsch-dev.github.io/stellas-demo/en/guide/view/g-155/"}],["$","link","4",{"rel":"alternate","hrefLang":"ru","href":"https://stellasdeutsch-dev.github.io/stellas-demo/guide/view/g-155/"}],["$","link","5",{"rel":"alternate","hrefLang":"en","href":"https://stellasdeutsch-dev.github.io/stellas-demo/en/guide/view/g-155/"}],["$","meta","6",{"property":"og:title","content":"Two-part restrictive conjunctions, C1 · Stellas"}],["$","meta","7",{"property":"og:description","content":"Two-part restrictive conjunctions: a level C1 topic explained with examples and a quiz. German for English speakers."}],["$","meta","8",{"property":"og:url","content":"https://stellasdeutsch-dev.github.io/stellas-demo/en/guide/view/g-155/"}],["$","meta","9",{"property":"og:image","content":"https://stellasdeutsch-dev.github.io/stellas-demo/en/og.png"}],["$","meta","10",{"property":"og:image:width","content":"1200"}],["$","meta","11",{"property":"og:image:height","content":"630"}],"$L28","$L29","$L2a","$L2b","$L2c","$L2d","$L2e","$L2f","$L30","$L31","$L32"]}]}],null]}],null]}],"p":"$@33","v":null,"s":"$10"}},"a":"$@34","u":"$@35","b":"BpLQjCtbOebeIVed-9zNu"}
-36:I[26441,["$2","$3","$4","$5"],"OutletBoundary"]
-38:I[5634,["$2","$3","$4","$5"],"IconMark"]
-1e:["$","script","script-0",{"src":"/stellas-demo/en/_next/static/chunks/1yw892uy757xi.js","async":true}]
-1f:["$","script","script-1",{"src":"/stellas-demo/en/_next/static/chunks/3umu__pzp3e0y.js","async":true}]
-20:["$","script","script-2",{"src":"/stellas-demo/en/_next/static/chunks/2zx9it8hm3949.js","async":true}]
-21:["$","$L36",null,{"children":["$","$27",null,{"name":"Next.MetadataOutlet","children":"$@37"}]}]
-28:["$","meta","12",{"property":"og:image:alt","content":"Stellas"}]
-29:["$","meta","13",{"name":"twitter:card","content":"summary_large_image"}]
-2a:["$","meta","14",{"name":"twitter:title","content":"Two-part restrictive conjunctions, C1 · Stellas"}]
-2b:["$","meta","15",{"name":"twitter:description","content":"Two-part restrictive conjunctions: a level C1 topic explained with examples and a quiz. German for English speakers."}]
-2c:["$","meta","16",{"name":"twitter:image","content":"https://stellasdeutsch-dev.github.io/stellas-demo/en/og.png"}]
-2d:["$","meta","17",{"name":"twitter:image:alt","content":"Stellas"}]
-2e:["$","meta","18",{"name":"twitter:image:width","content":"1200"}]
-2f:["$","meta","19",{"name":"twitter:image:height","content":"630"}]
-30:["$","link","20",{"rel":"icon","href":"/stellas-demo/en/icon.svg"}]
-31:["$","link","21",{"rel":"apple-touch-icon","href":"/stellas-demo/en/apple-touch-icon.png"}]
-32:["$","$L38","22",{}]
+0:{"t":{"t":{"s":"","h":80,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/stellas-demo/en/_next/static/chunks/1-g1bichyt2uf.css","precedence":"next"}],["$","link","1",{"rel":"stylesheet","href":"/stellas-demo/en/_next/static/chunks/3a2zd01v3jnfb.css","precedence":"next"}],["$","script","script-0",{"src":"/stellas-demo/en/_next/static/chunks/092e1s40qh5wb.js","async":true}],["$","script","script-1",{"src":"/stellas-demo/en/_next/static/chunks/3sfwt79qg3h1c.js","async":true}],["$","script","script-2",{"src":"/stellas-demo/en/_next/static/chunks/08kl-eja0x77r.js","async":true}],["$","script","script-3",{"src":"/stellas-demo/en/_next/static/chunks/0nt-bliao0qqa.js","async":true}]],["$","html",null,{"lang":"en","data-brand":"stellas","children":["$","body",null,{"children":[["$","$L6",null,{}],["$","$L7",null,{"children":["$","$L8",null,{"parallelRouterKey":"children","error":"$a","errorStyles":[],"errorScripts":[["$","script","script-0",{"src":"/stellas-demo/en/_next/static/chunks/3zs1iga1tih_5.js","async":true}]],"template":["$","$Lb",null,{}],"notFound":[["$","div",null,{"className":"relative flex min-h-dvh flex-col items-center justify-center gap-16 px-16 py-24","children":[["$","div",null,{"aria-hidden":true,"className":"fixed inset-0 -z-10 bg-(image:--gradient-app)"}],["$","main",null,{"className":"flex w-full max-w-(--grid-narrow) flex-col gap-16","children":[["$","div",null,{"className":"flex flex-wrap items-center justify-between gap-12","children":[["$","span",null,{"className":"flex items-center gap-12","children":[["$","span",null,{"aria-hidden":true,"className":"flex size-[30px] shrink-0 items-center justify-center rounded-sm bg-accent text-small-strong text-on-accent","children":"S"}],["$","span",null,{"className":"text-body-strong","children":"Stellas"}]]}],null,["$","$Lc",null,{}]]}],["$","section",null,{"className":"flex min-w-0 flex-col gap-12 rounded-lg p-20 md:p-24 bg-surface shadow-[inset_0_0_0_1px_var(--border-card)]","children":[["$","div",null,{"className":"flex flex-col gap-8","children":["$undefined",["$","h1",null,{"className":"text-h1","children":"This page doesn't exist"}],false,["$","p",null,{"className":"card-description text-body text-secondary","children":"The link may be out of date."}]]}],["$","$Ld",null,{"href":"/plan","className":"inline-flex h-[46px] items-center justify-center gap-8 rounded-button text-center text-body-strong transition-[color,background-color,scale] active:scale-[0.97] btn-primary bg-accent px-20 text-on-accent hover:bg-accent-hover w-full","children":["$undefined","Go to plan"]}]]}]]}]]}],[]]}]}],["$","$Le",null,{}]]}]}]]}],"p":"$@f","v":null,"s":"$10"},"c":"$Q11"},"h":{"r":["$","$1","h",{"children":[null,["$","$L22",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1, viewport-fit=cover"}]]}],["$","$L24",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$1e",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Two-part restrictive conjunctions, C1 · Stellas"}],["$","meta","1",{"name":"description","content":"Two-part restrictive conjunctions: a level C1 topic explained with examples and a quiz. German for English speakers."}],["$","meta","2",{"name":"robots","content":"noindex, nofollow"}],["$","link","3",{"rel":"canonical","href":"https://stellasdeutsch-dev.github.io/stellas-demo/en/guide/view/g-155/"}],["$","link","4",{"rel":"alternate","hrefLang":"ru","href":"https://stellasdeutsch-dev.github.io/stellas-demo/guide/view/g-155/"}],["$","link","5",{"rel":"alternate","hrefLang":"en","href":"https://stellasdeutsch-dev.github.io/stellas-demo/en/guide/view/g-155/"}],["$","meta","6",{"property":"og:title","content":"Two-part restrictive conjunctions, C1 · Stellas"}],["$","meta","7",{"property":"og:description","content":"Two-part restrictive conjunctions: a level C1 topic explained with examples and a quiz. German for English speakers."}],["$","meta","8",{"property":"og:url","content":"https://stellasdeutsch-dev.github.io/stellas-demo/en/guide/view/g-155/"}],["$","meta","9",{"property":"og:image","content":"https://stellasdeutsch-dev.github.io/stellas-demo/en/og.png"}],["$","meta","10",{"property":"og:image:width","content":"1200"}],["$","meta","11",{"property":"og:image:height","content":"630"}],"$L25","$L26","$L27","$L28","$L29","$L2a","$L2b","$L2c","$L2d","$L2e","$L2f"]}]}],null]}],null]}],"p":"$@30","v":null,"s":"$10"}},"a":"$@31","u":"$@32","b":"W24iJF1ZH2AUrvG9WU5dg"}
+33:I[5634,["$2","$3","$4","$5"],"IconMark"]
+1f:null
+25:["$","meta","12",{"property":"og:image:alt","content":"Stellas"}]
+26:["$","meta","13",{"name":"twitter:card","content":"summary_large_image"}]
+27:["$","meta","14",{"name":"twitter:title","content":"Two-part restrictive conjunctions, C1 · Stellas"}]
+28:["$","meta","15",{"name":"twitter:description","content":"Two-part restrictive conjunctions: a level C1 topic explained with examples and a quiz. German for English speakers."}]
+29:["$","meta","16",{"name":"twitter:image","content":"https://stellasdeutsch-dev.github.io/stellas-demo/en/og.png"}]
+2a:["$","meta","17",{"name":"twitter:image:alt","content":"Stellas"}]
+2b:["$","meta","18",{"name":"twitter:image:width","content":"1200"}]
+2c:["$","meta","19",{"name":"twitter:image:height","content":"630"}]
+2d:["$","link","20",{"rel":"icon","href":"/stellas-demo/en/icon.svg"}]
+2e:["$","link","21",{"rel":"apple-touch-icon","href":"/stellas-demo/en/apple-touch-icon.png"}]
+2f:["$","$L33","22",{}]
 10:300
-37:null
-35:true
+32:true
 10:C
-34:0
+31:0
 17:"$undefined"
 15:"$undefined"
 12:"$undefined"
 f:"$undefined"
-33:"$undefined"
-22:"$undefined"
+30:"$undefined"
+20:"$undefined"
