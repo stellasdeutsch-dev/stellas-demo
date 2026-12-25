@@ -1,8 +1,8 @@
 :HL["/stellas-demo/en/_next/static/chunks/1-g1bichyt2uf.css","style"]
-:HL["/stellas-demo/en/_next/static/chunks/1j37cin-qjvdc.css","style"]
+:HL["/stellas-demo/en/_next/static/chunks/2j_vwc8u3wb_q.css","style"]
 :HC["/",""]
 4:[["children",{"s":"__PAGE__","h":160}]]
 3:[["children",{"s":{"n":"id","t":"d","k":"g-089","s":[]},"h":96,"c":"$Q4"}]]
 2:[["children",{"s":"view","h":96,"c":"$Q3"}]]
 1:[["children",{"s":"guide","h":96,"c":"$Q2"}]]
-0:{"b":"0y-j3W1v5hYotFlhjOUVq","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
+0:{"b":"yLqXVZtUqCN6M3u3dna6E","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
